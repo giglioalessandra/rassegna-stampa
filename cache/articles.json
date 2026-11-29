@@ -1,6 +1,6 @@
 {
- "generated_at": 1795891521,
- "updated_at": 1795891521,
+ "generated_at": 1795911666,
+ "updated_at": 1795911666,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -12,16 +12,11 @@
    "area": "mondo",
    "title": "Giornata di riflessione in famiglia per i candidati alle elezioni politiche in Spagna",
    "summary": "Ma il leader del Pp Feijoo rompe la tradizione e vola a Ceuta",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_c1fed763-2de7-4c1a-8320-0dadf7a8ca3b.html",
-   "pub_ts": 1795889040,
-   "n_sources": 7,
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_391e207b-91d3-4eeb-8ff5-1916b31ce7c6.html",
+   "pub_ts": 1795896960,
+   "n_sources": 6,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_c1fed763-2de7-4c1a-8320-0dadf7a8ca3b.html",
-     "title": "Giornata di riflessione in famiglia per i candidati alle elezioni politiche in Spagna"
-    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_391e207b-91d3-4eeb-8ff5-1916b31ce7c6.html",
@@ -57,18 +52,87 @@
   {
    "category": "politica",
    "area": "italia",
-   "title": "Nordio: 'Stiamo superando i dissidi, completa sintonia con Meloni. I magistrati accettino di rateizzare gli stipendi arretrati'",
-   "summary": "Il ministro della Giustizia al congresso dell'Anm: 'Preso atto dei risultati del referendum, vanno eseguiti'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
-   "pub_ts": 1795889880,
-   "n_sources": 6,
+   "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme",
+   "summary": "l leader uscente propone un esecutivo di unità con il ruolo di primo ministro a rotazione. Il rivale accetta la sfida: “Vediamoci subito”",
+   "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
+   "pub_ts": 1795895255,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
-     "title": "Nordio: 'Stiamo superando i dissidi, completa sintonia con Meloni. I magistrati accettino di rateizzare gli stipendi arretrati'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
+     "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme"
     },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_f66fb446-f34a-4fca-b267-58afa8d2a79d.html",
+     "title": "L'ultima mossa di Netanyahu, apre a Eisenkot premier a rotazione"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/governo-unita-israele-netanyahu-eisenkot-oggi-ultime-notizie_11EnxFrnNxyLFwzaNztkoz",
+     "title": "Israele, Netanyahu apre a governo di unità nazionale: domenica l'incontro con Eisenkot"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/due-operatori-medici-senza-frontiere-uccisi-gaza-attacco-israeliano-AJAdnvVC",
+     "title": "Israele, domenica mattina previsto incontro Netanyahu-Eisenkot"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/11/28/israele-netanyahu-eisenkot-governo-notizie/8586918/",
+     "title": "Israele, Netanyahu rilancia: “Governo di unità nazionale con Eisenkot premier per primo, poi ci alterniamo”. E divide i partiti"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Msf denuncia l’uccisione di due operatori a Gaza, 17 dall’inizio della guerra. L'Idf: “Terroristi di Hamas”",
+   "summary": "Le vittime sono Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, impiegati in una delle cliniche che Medici Senza Frontiere gestisce nel nord della Striscia",
+   "link": "https://www.repubblica.it/esteri/2026/11/28/news/msf_denuncia_uccisione_due_operatori_gaza_idf_erano_terroristi_hamas-425756417/?rss",
+   "pub_ts": 1795889940,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/msf_denuncia_uccisione_due_operatori_gaza_idf_erano_terroristi_hamas-425756417/?rss",
+     "title": "Msf denuncia l’uccisione di due operatori a Gaza, 17 dall’inizio della guerra. L'Idf: “Terroristi di Hamas”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/attacco-alla-clinica-di-msf-a-gaza-city-e-stato-preciso-chirurgico-be57d1a4-9a73-4069-b32e-385f2964d1bf.html",
+     "title": "Gaza, Israele uccide due operatori di Medici Senza Frontiere"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/28/msf-uccisi-gaza/",
+     "title": "Due membri di Medici Senza Frontiere sono stati uccisi in un attacco israeliano a Gaza"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/coop-al-fianco-di-medici-senza-frontiere-raccolta-fondi-per-lospedale-di-amman-yvyg4wm9",
+     "title": "Coop al fianco di Medici senza frontiere: raccolta fondi per l’ospedale di Amman"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/11/28/gaza-raid-israele-ospedale-morti-medici-senza-frontiere/8586668/",
+     "title": "Gaza, raid di Israele su una clinica: uccisi due collaboratori di Medici Senza Frontiere"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Nordio, magistrati accettino di rateizzare gli stipendi arretrati",
+   "summary": "Pagamento può essere differito in questa fase di sacrifici. Credo che magistratura lo farà",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-magistrati-accettino-di-rateizzare-gli-stipendi-arretrati_7cb815b1-af65-40af-a4d1-9355db20d6d3.html",
+   "pub_ts": 1795889880,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
     {
      "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-magistrati-accettino-di-rateizzare-gli-stipendi-arretrati_7cb815b1-af65-40af-a4d1-9355db20d6d3.html",
@@ -92,24 +156,24 @@
     {
      "name": "la Repubblica",
      "link": "https://napoli.repubblica.it/cronaca/2026/11/28/news/congresso_anm_nordio_magistrati_stiamo_superando_i_dissidi_lavoriamo_insieme-425756143/",
-     "title": "Nordio apre ai magistrati: “Le sentenze vanno eseguite, pagare gli arretrati”. Ma propone le rate"
+     "title": "Nordio all'Anm: “Paghiamo gli arretrati degli stipendi a rate”. No di Gratteri. Tajani: “FI non è contro i magistrati”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Legge elettorale, Schlein: 'Inaccettabile l'intimidazione di La Russa, piantatela con gli attacchi ai giudici'",
-   "summary": "La segretaria dem: \"Avete già provato a stravolgere la Costituzione e vi hanno fermato 15 milioni di persone\"",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-inaccettabile-intimidazione-la-russa-piantatela-con-attacchi-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-   "pub_ts": 1795890404,
-   "n_sources": 5,
+   "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
+   "summary": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
+   "pub_ts": 1795893437,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-inaccettabile-intimidazione-la-russa-piantatela-con-attacchi-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-     "title": "Legge elettorale, Schlein: 'Inaccettabile l'intimidazione di La Russa, piantatela con gli attacchi ai giudici'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
+     "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'"
     },
     {
      "name": "ANSA Cronaca",
@@ -120,53 +184,6 @@
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/politica/2026/11/28/news/schlein_la_russa_intimidazione_consulta-425756691/",
      "title": "La Russa, Schlein: “Inaccettabile l’intimidazione alla Consulta”. Conte: “Ingerenza indebita”"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/28/legge-elettorale-la-russa-consulta-opposizione-voto-anticipato/",
-     "title": "«Togliere l’indicazione del premier favorisce la sinistra»: bufera sulle parole di La Russa alla Consulta. Schlein: «Intimidazione inaccettabile»"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-elettorale-la-russa-consulta-indicazione-premier-aiuto-sinistra-reazioni-qqgxynas",
-     "title": "Legge elettorale, La Russa: «Il no della Consulta all’indicazione del premier sarebbe un aiuto alla sinistra»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Israele, la mossa di Netanyahu: “Governo con Eisenkot”",
-   "summary": "Bibi prova a evitare la nascita di un esecutivo senza di lui: “Pronto a fare il premier a rotazione”",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-   "pub_ts": 1795887645,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-     "title": "Israele, la mossa di Netanyahu: “Governo con Eisenkot”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_222aa7d3-7ad2-40e4-acbb-21b5555dd807.html",
-     "title": "Netanyahu, 'accetto che Eisenkot sia primo premier in governo di unità a rotazione'"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/due-operatori-medici-senza-frontiere-uccisi-gaza-attacco-israeliano-AJAdnvVC",
-     "title": "Israele, Netanyahu apre a un governo di unità nazionale con Eisenkot inizialmente premier"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-netanyahu-accetto-eisenkot-premier-governo-unita-rotazione-j4hrjvaj",
-     "title": "Israele, Netanyahu: «Accetto che Eisenkot sia il primo premier in un governo di unità a rotazione»"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/28/israele-netanyahu-eisenkot-governo-notizie/8586918/",
-     "title": "Israele, Netanyahu rilancia: “Governo di unità nazionale con Eisenkot premier per primo, poi ci alterniamo”. E divide i partiti"
     }
    ]
   },
@@ -200,33 +217,6 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea",
-   "summary": "(Adnkronos) - Il 18 novembre droni e missili da crociera ucraini avevano colpito il ponte, in quello che è stato uno degli attacchi dal maggiore valore simbolico dall'inizio dell'invasione russa del 2022",
-   "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-   "pub_ts": 1795864023,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-     "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/russia-ucraina-ponte-crimea-attacchi-morti-caso-italia-libia-notizie-oggi-28-novembre-dkoecw5w",
-     "title": "Media, Kiev vuole abbattere del tutto il ponte di Crimea"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/media-zelensky-vuole-distruggere-completamente-il-ponte-della-crimea-la-guerra-in-ucraina-73e54686-d859-4e55-81d1-a17a319a44b0.html",
-     "title": "Media, Zelensky vuole distruggere completamente il ponte della Crimea"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
    "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'",
    "summary": "Per gli esperti è una candidata 'più solida' del marito",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
@@ -249,22 +239,44 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Ucraina, Vannacci: \"Kiev porta guerra nel Mediterraneo, non la Russia\"",
-   "summary": "(Adnkronos) - Il leader di Futuro Nazionale dopo l'attacco ucraino alle navi russe a Bengasi",
-   "link": "https://www.adnkronos.com/internazionale/esteri/vannacci-ucraina-attacco-russia-libia_1nCAO5sUlsB15oZuyLmkNZ",
-   "pub_ts": 1795887380,
+   "title": "Guerra Ucraina-Russia, le news di oggi. Offensiva di Kiev causa la morte di 4 civili nel Donetsk",
+   "summary": "Gli attacchi colpiscono anche una stazione di pompaggio del petrolio in territorio russo, a 1300 chilometri dal fronte",
+   "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/guerra_ucraina_russia_news_oggi-425758179/",
+   "pub_ts": 1795907672,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/guerra_ucraina_russia_news_oggi-425758179/",
+     "title": "Guerra Ucraina-Russia, le news di oggi. Offensiva di Kiev causa la morte di 4 civili nel Donetsk"
+    },
+    {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/vannacci-ucraina-attacco-russia-libia_1nCAO5sUlsB15oZuyLmkNZ",
      "title": "Ucraina, Vannacci: \"Kiev porta guerra nel Mediterraneo, non la Russia\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "La camera ardente per De Gennaro, commozione e sconcerto",
+   "summary": "Tanti esponenti dello Stato hanno reso omaggio all'ex capo della Polizia. C'era anche il generale Mario Mori, coinvolto e poi assolto nei processi sulle stragi",
+   "link": "https://www.rainews.it/video/2026/11/camera-ardente-per-de-gennaro-commozione-e-sconcerto-mario-mori-tg1-la-venia-bc5f2328-5e55-4481-ad4f-8300c5bc77e8.html",
+   "pub_ts": 1795893180,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/camera-ardente-per-de-gennaro-commozione-e-sconcerto-mario-mori-tg1-la-venia-bc5f2328-5e55-4481-ad4f-8300c5bc77e8.html",
+     "title": "La camera ardente per De Gennaro, commozione e sconcerto"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/28/vannacci-report-segreto-invasione-ucraina-notizie/8586928/",
-     "title": "“Improbabile un’invasione russa dell’Ucraina”. Ecco cosa scriveva Vannacci nel report segreto 8 giorni prima della guerra. Lui ribadisce: “Documento perfetto”"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/11/28/diretta/de_gennaro_camera_ardente_oggi-425756151/",
+     "title": "La camera ardente di De Gennaro. La moglie: “Non voleva fare la fine di Contrada”"
     }
    ]
   },
@@ -287,28 +299,6 @@
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/11/28/mattarella-scrive-a-meloni-rilievi-sulla-legge-coltivaitalia-e-il-terzo-richiamo-in-un-mese/8586767/",
      "title": "Mattarella scrive a Meloni, rilievi sulla legge sull’agricoltura: è il terzo richiamo in un mese"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "I britannici difendono l’Ucraina: “Operazione in Libia del tutto legittima”",
-   "summary": "Ma Tajani, dal palco della conferenza anglo-italiana di Pontignano, gela la sala: “Un errore grave esportare la guerra nel Mediterraneo”",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/ucraina_raid_libia_britannici_difendono_l_ucraina_operazione_legittima-425755489/?rss",
-   "pub_ts": 1795824000,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/ucraina_raid_libia_britannici_difendono_l_ucraina_operazione_legittima-425755489/?rss",
-     "title": "I britannici difendono l’Ucraina: “Operazione in Libia del tutto legittima”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/ucraina_raid_libia_britannici_difendono_l_ucraina_operazione_legittima-425755489/",
-     "title": "I britannici difendono l’Ucraina: “Operazione in Libia del tutto legittima”"
     }
    ]
   },
@@ -342,6 +332,28 @@
   {
    "category": "tech",
    "area": null,
+   "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'",
+   "summary": "L'azienda di ChatGpt denuncia il colosso del tech: 'Ha ottenuto i nostri piani'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
+   "pub_ts": 1795892189,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
+     "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali/",
+     "title": "OpenAI denuncia Apple per furto di segreti commerciali"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
    "title": "LinkedIn in Italia ha oltre 27 milioni di utenti, l'IA ridefinisce le professioni",
    "summary": "La piattafforma festeggia 15 anni nel paese, lavoro ibrido richiesto e resta gender gap",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/26/ansa-linkedin-in-italia-ha-oltre-27-milioni-di-utenti-ia-ridefinisce-le-professioni_dab62c4b-9b18-4f00-b169-e4927c50902b.html",
@@ -359,36 +371,65 @@
   {
    "category": "tech",
    "area": null,
-   "title": "OpenAI denuncia Apple per furto di segreti commerciali",
-   "summary": "OpenAI ha accusato Apple di aver rubato i suoi segreti commerciali e di minacciare i fornitori hardware che collaborano con entrambe le aziende. The post OpenAI denuncia Apple per furto di segreti commerciali appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali/",
-   "pub_ts": 1795883202,
+   "title": "Masaai bloccano la strada ai turisti diretti al Serengeti (settembre 2025)",
+   "summary": "Per protestare contro lo sfratto dalle loro terre e l'intensificarsi del turismo nei loro territori, i Masai della riserva dello Ngorongoro hanno bloccato la strada che porta in Kenya al confinante parco Serengeti (settembre 2025)",
+   "link": "https://www.rainews.it/video/2026/11/masaai-2025-a333564c-65a5-495e-8952-8a30fff9ef08.html",
+   "pub_ts": 1795884720,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali/",
-     "title": "OpenAI denuncia Apple per furto di segreti commerciali"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/masaai-2025-a333564c-65a5-495e-8952-8a30fff9ef08.html",
+     "title": "Masaai bloccano la strada ai turisti diretti al Serengeti (settembre 2025)"
     }
    ]
   },
   {
-   "category": "tech",
+   "category": "varia",
    "area": null,
-   "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”",
-   "summary": "Studiare l'intelligenza artificiale come un interlocutore, anziché come una mente pensante, permette di comprenderne meglio potenzialità e rischi. Da qui muove la ricerca della sociologa, che fa la spola tra la Germania e l’Emilia-Romagna, a cui il Premio Balzan 2026 ha appena...",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-   "pub_ts": 1795821600,
-   "n_sources": 1,
-   "documented": false,
+   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
+   "summary": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
+   "pub_ts": 1795905352,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-     "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
+     "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/28/sciopero-scala-prima-cub/",
+     "title": "È stato indetto uno sciopero dei lavoratori della Scala di Milano il 4 e il 7 dicembre, giorno della prima"
     }
-   ]
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
+   "summary": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+   "pub_ts": 1795892587,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+     "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta"
+    },
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sanita-de-pascale-500-milioni-in-manovra-non-chiudono-buco-lo-allargano_e55dca9b-14fe-48d0-b87f-ea6fb23b6429.html",
+     "title": "Sanità: De Pascale, 500 milioni in manovra non chiudono buco, lo allargano"
+    }
+   ],
+   "subtype": "scienza"
   },
   {
    "category": "varia",
@@ -396,8 +437,8 @@
    "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani",
    "summary": "Mauro: 'Fu testimone del secolo'. La figlia Natalia: 'Amava l'Europa, ha vissuto di corsa'",
    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html",
-   "pub_ts": 1795888937,
-   "n_sources": 3,
+   "pub_ts": 1795891560,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -409,11 +450,6 @@
      "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/il-memorial-per-augias-i-ricordi-di-famiglia-e-i-beatles-suonati-da-piovani_050b09a4-1807-4d60-a514-c919694f17a9.html",
      "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/corrado-augias-lultimo-saluto-allauditorium-piovani-al-pianoforte-e-i-ricordi-di-famiglia-ef5d4ec3-9dbd-4809-b774-1e1631e654c5.html",
-     "title": "Corrado Augias, l'ultimo saluto all'Auditorium: Piovani al pianoforte e i ricordi di famiglia"
     }
    ],
    "subtype": "cultura"
@@ -444,123 +480,87 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Un milione di data center nello spazio",
-   "summary": "Mercoledì 25 novembre la Fcc ha annunciato di aver autorizzato SpaceX a dispiegare una costellazione di un milione di satelliti destinati a fungere da data center nello spazio. Andreas Kaufer (Eso): «Questo progetto non solo avrà profonde conseguenze per l’astronomia, ma cambierà radicalmente il cielo notturno per tutti sul pianeta»",
-   "link": "https://www.media.inaf.it/2026/11/27/un-milione-di-data-center-nello-spazio/",
-   "pub_ts": 1795804014,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Media INAF",
-     "link": "https://www.media.inaf.it/2026/11/27/un-milione-di-data-center-nello-spazio/",
-     "title": "Un milione di data center nello spazio"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/quanto-consumano-i-data-center-davvero/",
-     "title": "Quanto consumano i data center, davvero"
-    }
-   ],
-   "subtype": "scienza"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Turni fiume e pochi diritti, i medici specializzandi sono 42mila",
-   "summary": "\"Fino a 250 ore al mese. Serve riforma strutturale\". Anche loro il 5 dicembre in piazza",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html",
-   "pub_ts": 1795889773,
+   "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
+   "summary": "Fondazione Limpe: \"Raccontare cambiamenti secondari può aiutare a anticipare la diagnosi\"",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+   "pub_ts": 1795897422,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html",
-     "title": "Turni fiume e pochi diritti, i medici specializzandi sono 42mila"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+     "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore"
     }
    ],
    "subtype": "scienza"
   },
   {
-   "category": "varia",
-   "area": null,
-   "title": "A Roberto Colonnelli il premio letterario Melina Doti",
-   "summary": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_630db95f-0b05-4336-ba62-926df0d4d5b1.html",
-   "pub_ts": 1795889506,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_630db95f-0b05-4336-ba62-926df0d4d5b1.html",
-     "title": "A Roberto Colonnelli il premio letterario Melina Doti"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
    "category": "cronaca",
    "area": null,
-   "title": "Colpita una clinica di Medici Senza Frontiere a Gaza, morti due membri del personale",
-   "summary": "L'esercito israeliano li ha definiti terroristi. Lavoravano come addetti alla sicurezza della struttura. Ira dell'Oms: 'Attacchi scandalosi e inaccettabili'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/colpita-una-clinica-di-medici-senza-frontiere-a-gaza-morti-due-membri_36fef5d0-d3c6-434a-be1a-afbdc702532f.html",
-   "pub_ts": 1795889958,
-   "n_sources": 5,
+   "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
+   "summary": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
+   "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
+   "pub_ts": 1795907220,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
+     "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
+    },
+    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/colpita-una-clinica-di-medici-senza-frontiere-a-gaza-morti-due-membri_36fef5d0-d3c6-434a-be1a-afbdc702532f.html",
-     "title": "Colpita una clinica di Medici Senza Frontiere a Gaza, morti due membri del personale"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html",
+     "title": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_fd3e5659-c176-4a75-9070-591d11d2e29d.html",
+     "title": "Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/due-operatori-di-msf-uccisi-in-un-attacco-israeliano-a-gaza-ce3589fc-d6e7-464b-ac8f-54aceec93905.html",
-     "title": "Gaza, Israele uccide due operatori di Medici senza Frontiere"
+     "link": "https://www.rainews.it/maratona/2026/11/zelensky-coinvolti-i-partner-europei-nellattacco-a-bengasi-ma-poi-fa-dietrofront-e-sente-meloni-669f0195-74cf-464a-9d6b-4f3efa680535.html",
+     "title": "Kiev colpisce base droni russa a Berdyansk, 30 morti. Attacco russo a Kiev, muore una donna"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/28/msf-uccisi-gaza/",
-     "title": "Due membri di Medici Senza Frontiere sono stati uccisi in un attacco israeliano a Gaza"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/",
+     "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/coop-al-fianco-di-medici-senza-frontiere-raccolta-fondi-per-lospedale-di-amman-yvyg4wm9",
-     "title": "Coop al fianco di Medici senza frontiere: raccolta fondi per l’ospedale di Amman"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/28/gaza-raid-israele-ospedale-morti-medici-senza-frontiere/8586668/",
-     "title": "Gaza, raid di Israele su una clinica: uccisi due collaboratori di Medici Senza Frontiere"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/kiev-colpita-unita-elite-russa-berdyansk-30-morti-e-70-feriti-AJ0832VC",
+     "title": "Kiev: colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti"
     }
    ]
   },
   {
    "category": "cronaca",
    "area": null,
-   "title": "Strage dei cacciatori nel messinese, arrestato il superstite",
-   "summary": "Accusato di omicidio volontario, la svolta dalle analisi del Ris",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html",
-   "pub_ts": 1795885346,
+   "title": "Raid su un matrimonio in Myanmar, 21 i morti, anche cinque bambini",
+   "summary": "Esercito birmano ha colpito la sala in una zona di conflitto",
+   "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/11/28/raid-su-un-matrimonio-in-myanmar-21-i-morti-anche-cinque-bambini_e5c75e4f-0c4d-4d06-83e8-56b69ea7761f.html",
+   "pub_ts": 1795893780,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html",
-     "title": "Strage dei cacciatori nel messinese, arrestato il superstite"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/11/28/raid-su-un-matrimonio-in-myanmar-21-i-morti-anche-cinque-bambini_e5c75e4f-0c4d-4d06-83e8-56b69ea7761f.html",
+     "title": "Raid su un matrimonio in Myanmar, 21 i morti, anche cinque bambini"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto_0a77eadc-dc4c-40fb-98f8-bdd66e511d8f.html",
-     "title": "Svolta nel giallo dei cacciatori uccisi nel Messinese, un arresto"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/canarie_spagna_migranti_naufragio_14_migranti_morti_oltre_duemila_arrivi_due_giorni-425756132/?rss",
+     "title": "Canarie, tragedia in mare: 14 migranti morti su un barcone, oltre 2.100 arrivi in due giorni"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/cacciatori-uccisi-messina-arrestato-omicidio-unico-superstite-85f77a5e-9304-40fb-992d-c063e898b72f.html",
-     "title": "Cacciatori uccisi nel Messinese, arrestato per omicidio l'unico superstite"
+     "link": "https://www.rainews.it/video/2026/11/myanmar-governo-bombarda-festa-matrimonio-strage-federica-zoja-tg1-4f8f14ef-e9bf-4c33-a23d-f1c709a57496.html",
+     "title": "Myanmar, il governo bombarda un matrimonio. Almeno 21 morti e 40 feriti"
     }
    ]
   }
@@ -568,37 +568,46 @@
  "articles": [
   {
    "title": "Giornata di riflessione in famiglia per i candidati alle elezioni politiche in Spagna",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_c1fed763-2de7-4c1a-8320-0dadf7a8ca3b.html",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_391e207b-91d3-4eeb-8ff5-1916b31ce7c6.html",
    "description": "Ma il leader del Pp Feijoo rompe la tradizione e vola a Ceuta",
-   "pub_ts": 1795889040,
-   "source": "ANSA",
+   "pub_ts": 1795896960,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Nordio: 'Stiamo superando i dissidi, completa sintonia con Meloni. I magistrati accettino di rateizzare gli stipendi arretrati'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html",
-   "description": "Il ministro della Giustizia al congresso dell'Anm: 'Preso atto dei risultati del referendum, vanno eseguiti'",
-   "pub_ts": 1795889880,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Legge elettorale, Schlein: 'Inaccettabile l'intimidazione di La Russa, piantatela con gli attacchi ai giudici'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-inaccettabile-intimidazione-la-russa-piantatela-con-attacchi-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-   "description": "La segretaria dem: \"Avete già provato a stravolgere la Costituzione e vi hanno fermato 15 milioni di persone\"",
-   "pub_ts": 1795890404,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Israele, la mossa di Netanyahu: “Governo con Eisenkot”",
+   "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme",
    "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-   "description": "Bibi prova a evitare la nascita di un esecutivo senza di lui: “Pronto a fare il premier a rotazione”",
-   "pub_ts": 1795887645,
+   "description": "l leader uscente propone un esecutivo di unità con il ruolo di primo ministro a rotazione. Il rivale accetta la sfida: “Vediamoci subito”",
+   "pub_ts": 1795895255,
    "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Msf denuncia l’uccisione di due operatori a Gaza, 17 dall’inizio della guerra. L'Idf: “Terroristi di Hamas”",
+   "link": "https://www.repubblica.it/esteri/2026/11/28/news/msf_denuncia_uccisione_due_operatori_gaza_idf_erano_terroristi_hamas-425756417/?rss",
+   "description": "Le vittime sono Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, impiegati in una delle cliniche che Medici Senza Frontiere gestisce nel nord della Striscia",
+   "pub_ts": 1795889940,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Nordio, magistrati accettino di rateizzare gli stipendi arretrati",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-magistrati-accettino-di-rateizzare-gli-stipendi-arretrati_7cb815b1-af65-40af-a4d1-9355db20d6d3.html",
+   "description": "Pagamento può essere differito in questa fase di sacrifici. Credo che magistratura lo farà",
+   "pub_ts": 1795889880,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
+   "description": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
+   "pub_ts": 1795893437,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -612,15 +621,6 @@
    "section": "politica"
   },
   {
-   "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea",
-   "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-   "description": "(Adnkronos) - Il 18 novembre droni e missili da crociera ucraini avevano colpito il ponte, in quello che è stato uno degli attacchi dal maggiore valore simbolico dall'inizio dell'invasione russa del 2022",
-   "pub_ts": 1795864023,
-   "source": "Adnkronos Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
    "description": "Per gli esperti è una candidata 'più solida' del marito",
@@ -630,11 +630,20 @@
    "section": "politica"
   },
   {
-   "title": "Ucraina, Vannacci: \"Kiev porta guerra nel Mediterraneo, non la Russia\"",
-   "link": "https://www.adnkronos.com/internazionale/esteri/vannacci-ucraina-attacco-russia-libia_1nCAO5sUlsB15oZuyLmkNZ",
-   "description": "(Adnkronos) - Il leader di Futuro Nazionale dopo l'attacco ucraino alle navi russe a Bengasi",
-   "pub_ts": 1795887380,
-   "source": "Adnkronos Esteri",
+   "title": "Guerra Ucraina-Russia, le news di oggi. Offensiva di Kiev causa la morte di 4 civili nel Donetsk",
+   "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/guerra_ucraina_russia_news_oggi-425758179/",
+   "description": "Gli attacchi colpiscono anche una stazione di pompaggio del petrolio in territorio russo, a 1300 chilometri dal fronte",
+   "pub_ts": 1795907672,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "La camera ardente per De Gennaro, commozione e sconcerto",
+   "link": "https://www.rainews.it/video/2026/11/camera-ardente-per-de-gennaro-commozione-e-sconcerto-mario-mori-tg1-la-venia-bc5f2328-5e55-4481-ad4f-8300c5bc77e8.html",
+   "description": "Tanti esponenti dello Stato hanno reso omaggio all'ex capo della Polizia. C'era anche il generale Mario Mori, coinvolto e poi assolto nei processi sulle stragi",
+   "pub_ts": 1795893180,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
@@ -648,20 +657,20 @@
    "section": "politica"
   },
   {
-   "title": "I britannici difendono l’Ucraina: “Operazione in Libia del tutto legittima”",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/ucraina_raid_libia_britannici_difendono_l_ucraina_operazione_legittima-425755489/?rss",
-   "description": "Ma Tajani, dal palco della conferenza anglo-italiana di Pontignano, gela la sala: “Un errore grave esportare la guerra nel Mediterraneo”",
-   "pub_ts": 1795824000,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Più satelliti che stelle nel cielo notturno di molte città",
    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/11/28/piu-satelliti-che-stelle-nel-cielo-notturno-di-molte-citta_6c95c2c1-f28e-4269-94e8-24e9cc6a2172.html",
    "description": "Un centinaio sono visibili grazie alla luce solare dopo il tramonto e prima dell'alba",
    "pub_ts": 1795850291,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
+   "description": "L'azienda di ChatGpt denuncia il colosso del tech: 'Ha ottenuto i nostri piani'",
+   "pub_ts": 1795892189,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -675,28 +684,37 @@
    "section": "tech"
   },
   {
-   "title": "OpenAI denuncia Apple per furto di segreti commerciali",
-   "link": "https://www.punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali/",
-   "description": "OpenAI ha accusato Apple di aver rubato i suoi segreti commerciali e di minacciare i fornitori hardware che collaborano con entrambe le aziende. The post OpenAI denuncia Apple per furto di segreti commerciali appeared first on Punto Informatico .",
-   "pub_ts": 1795883202,
-   "source": "Punto Informatico",
+   "title": "Masaai bloccano la strada ai turisti diretti al Serengeti (settembre 2025)",
+   "link": "https://www.rainews.it/video/2026/11/masaai-2025-a333564c-65a5-495e-8952-8a30fff9ef08.html",
+   "description": "Per protestare contro lo sfratto dalle loro terre e l'intensificarsi del turismo nei loro territori, i Masai della riserva dello Ngorongoro hanno bloccato la strada che porta in Kenya al confinante parco Serengeti (settembre 2025)",
+   "pub_ts": 1795884720,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-   "description": "Studiare l'intelligenza artificiale come un interlocutore, anziché come una mente pensante, permette di comprenderne meglio potenzialità e rischi. Da qui muove la ricerca della sociologa, che fa la spola tra la Germania e l’Emilia-Romagna, a cui il Premio Balzan 2026 ha appena...",
-   "pub_ts": 1795821600,
-   "source": "Repubblica Tecnologia",
+   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
+   "description": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
+   "pub_ts": 1795905352,
+   "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "tech"
+   "section": "varia"
+  },
+  {
+   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+   "description": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
+   "pub_ts": 1795892587,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "varia"
   },
   {
    "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani",
    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html",
    "description": "Mauro: 'Fu testimone del secolo'. La figlia Natalia: 'Amava l'Europa, ha vissuto di corsa'",
-   "pub_ts": 1795888937,
+   "pub_ts": 1795891560,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
@@ -711,47 +729,29 @@
    "section": "varia"
   },
   {
-   "title": "Un milione di data center nello spazio",
-   "link": "https://www.media.inaf.it/2026/11/27/un-milione-di-data-center-nello-spazio/",
-   "description": "Mercoledì 25 novembre la Fcc ha annunciato di aver autorizzato SpaceX a dispiegare una costellazione di un milione di satelliti destinati a fungere da data center nello spazio. Andreas Kaufer (Eso): «Questo progetto non solo avrà profonde conseguenze per l’astronomia, ma cambierà radicalmente il cielo notturno per tutti sul pianeta»",
-   "pub_ts": 1795804014,
-   "source": "Media INAF",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Turni fiume e pochi diritti, i medici specializzandi sono 42mila",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/28/specializzandi-turni-fino-a-250-ore-al-mese-serve-contratto-di-lavoro_57d56ba5-9277-4a8d-9067-b542c7ea0415.html",
-   "description": "\"Fino a 250 ore al mese. Serve riforma strutturale\". Anche loro il 5 dicembre in piazza",
-   "pub_ts": 1795889773,
+   "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+   "description": "Fondazione Limpe: \"Raccontare cambiamenti secondari può aiutare a anticipare la diagnosi\"",
+   "pub_ts": 1795897422,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "A Roberto Colonnelli il premio letterario Melina Doti",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_630db95f-0b05-4336-ba62-926df0d4d5b1.html",
-   "description": "Racconti brevi di over 50, a Potenza la cerimonia finale della settima edizione",
-   "pub_ts": 1795889506,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Colpita una clinica di Medici Senza Frontiere a Gaza, morti due membri del personale",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/colpita-una-clinica-di-medici-senza-frontiere-a-gaza-morti-due-membri_36fef5d0-d3c6-434a-be1a-afbdc702532f.html",
-   "description": "L'esercito israeliano li ha definiti terroristi. Lavoravano come addetti alla sicurezza della struttura. Ira dell'Oms: 'Attacchi scandalosi e inaccettabili'",
-   "pub_ts": 1795889958,
-   "source": "ANSA",
+   "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
+   "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
+   "description": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
+   "pub_ts": 1795907220,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Strage dei cacciatori nel messinese, arrestato il superstite",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/svolta-nel-giallo-dei-cacciatori-uccisi-nel-messinese-un-arresto-_3c7f37fd-7c54-41a9-94ee-23f1d3463981.html",
-   "description": "Accusato di omicidio volontario, la svolta dalle analisi del Ris",
-   "pub_ts": 1795885346,
-   "source": "ANSA",
+   "title": "Raid su un matrimonio in Myanmar, 21 i morti, anche cinque bambini",
+   "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/11/28/raid-su-un-matrimonio-in-myanmar-21-i-morti-anche-cinque-bambini_e5c75e4f-0c4d-4d06-83e8-56b69ea7761f.html",
+   "description": "Esercito birmano ha colpito la sala in una zona di conflitto",
+   "pub_ts": 1795893780,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   }
