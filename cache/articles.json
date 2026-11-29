@@ -1,6 +1,6 @@
 {
- "generated_at": 1795941097,
- "updated_at": 1795941097,
+ "generated_at": 1795973743,
+ "updated_at": 1795973743,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -10,74 +10,89 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "In Spagna seggi aperti per le elezioni politiche",
-   "summary": "Si rinnovano Congresso e Senato. Urne dalle 9 alle 20",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-   "pub_ts": 1795940532,
-   "n_sources": 8,
+   "title": "In Spagna alle 18 affluenza al 68%, record storico",
+   "summary": "È di oltre 14,8 punti superiore alle elezioni del 2023 alla stessa ora",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
+   "pub_ts": 1795973696,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-     "title": "In Spagna seggi aperti per le elezioni politiche"
-    },
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/giornata-di-riflessione-in-famiglia-per-i-candidati-alle-elezioni-politiche-in-spagna_391e207b-91d3-4eeb-8ff5-1916b31ce7c6.html",
-     "title": "Giornata di riflessione in famiglia per i candidati alle elezioni politiche in Spagna"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
+     "title": "In Spagna alle 18 affluenza al 68%, record storico"
     },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/sanchez_incubo_franco_assist_machista_pp_feijoo_zittisce_ada_colau_speranza_socialisti-425755545/?rss",
-     "title": "Spagna, la gaffe sessista del leader dei popolari. Sánchez torna a sperare"
+     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
+     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/elezioni-spagna-2026-spiegazione/",
-     "title": "Si vota in Spagna e a Sánchez serve un miracolo"
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/29/elezioni-spagna-diretta-affluenza-exit-poll-risultati-tempo-reale/",
+     "title": "Spagna al voto, affluenza record alle 18. Sánchez sogna la rimonta sulla destra: «Mobilitazione storica» – La diretta"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/spagna-alta-affluenza-voto-sanchez-spera-recupero-AJM7iWWC",
+     "title": "Spagna, affluenza record alle 18: ha votato il 68% degli aventi diritto"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/spagna-elezioni-affluenza-record-45-7-sanchez-punta-75-l30p8jbv",
+     "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/elezioni-in-spagna-paese-bivio-b6e4fc9f-daf3-4fdd-9ebb-31fcb1ca809c.html",
+     "title": "Elezioni in Spagna, il paese a un bivio"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/elezioni_spagna_2026_sanchez_feijoo_abascal_risultati-425758037/",
+     "title": "Elezioni in Spagna, le news in diretta. Record di affluenza: 67,7% alle 18"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-oggi-spagna-sanchez-feijoo-sondaggi_7qRdXyMPIBGNA4uKxeBCnF",
-     "title": "Elezioni in Spagna, oggi il voto: sfida tra Sanchez e Feijóo"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/sanchez-contro-feijoo-l-ultimo-duello-prima-voto-spagna-AJAUdfVC",
-     "title": "Sánchez contro Feijóo, l’ultimo duello prima del voto in Spagna"
+     "title": "Elezioni in Spagna, affluenza record: 68% alle 18, superato il dato del 1996"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/29/elezioni-spagna-2026-urne-aperte-sanchez-destra-vox-popolari-colau/8586642/",
-     "title": "Elezioni in Spagna, seggi aperti dalle 9 alle 21. La destra in vantaggio nei sondaggi, ma Sanchez spera nella rimonta"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/atlanticoquotidiano/quotidiano/aq-esteri/spagna-al-voto-anche-il-modello-di-potere-sudamericano-di-sanchez/",
-     "title": "Spagna, al voto anche il modello di potere “sudamericano” di Sanchez"
+     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/11/29/elezioni-spagna-2026-risultati-diretta-live-news-oggi/8587356/",
+     "title": "Elezioni Spagna, alle 18 affluenza oltre il 68%: è record storico. Oltre 15 punti in più rispetto al 2023. Boom di voti a Ceuta, Catalogna e Paesi Baschi"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme. Oggi l’incontro",
-   "summary": "l leader uscente propone un esecutivo di unità con il ruolo di primo ministro a rotazione. Il rivale accetta la sfida. Si incontrano alla kirya, il quartier Generale della difesa a Tel Aviv",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-   "pub_ts": 1795940099,
-   "n_sources": 5,
+   "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
+   "summary": "Il leader di Change bloc invita il premier uscente a creare un governo di unità nazionale sulla base delle linee programmatiche",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
+   "pub_ts": 1795972485,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-     "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme. Oggi l’incontro"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
+     "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/netanyahu-accetto-che-eisenkot-sia-primo-premier-in-governo-di-unita-a-rotazione_222aa7d3-7ad2-40e4-acbb-21b5555dd807.html",
-     "title": "Netanyahu, 'accetto che Eisenkot sia primo premier in governo di unità a rotazione'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/eisenkot-a-netanyahu-likud-si-unisca-dopo-formazione-governo_7903426a-67af-4613-b96b-5416d33eae53.html",
+     "title": "Eisenkot a Netanyahu, 'Likud si unisca dopo formazione governo'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
+     "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme: l’incontro durato due ore"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/29/israele-unita-nazionale-negoziati/",
+     "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale"
     },
     {
      "name": "Adnkronos Esteri",
@@ -98,16 +113,53 @@
   },
   {
    "category": "politica",
+   "area": "mondo",
+   "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
+   "summary": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
+   "pub_ts": 1795969922,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
+     "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/29/israele-pena-morte-palestinese-terrorismo/",
+     "title": "Israele, chiesta per la prima volta la pena di morte per un palestinese accusato di terrorismo"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-pena-di-morte-palestinese_2R0M3qhDdWbITrcYanl37B",
+     "title": "Israele, procura militare chiederà pena di morte per palestinese che ha ucciso colono"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/cisgiordania-procura-israeliana-chiede-la-pena-di-morte-per-un-palestinese-ben-gvir-posta-cappio-f73e311f-9e56-4a48-9165-c2a2273b5042.html",
+     "title": "Cisgiordania, procura israeliana chiede la pena di morte per un palestinese. Ben Gvir posta cappio"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/11/29/israele-prima-richiesta-di-condanna-a-morte-per-un-palestinese-applicata-la-legge-voluta-dal-ministro-ben-gvir/8587577/",
+     "title": "Israele, prima richiesta di condanna a morte per un palestinese. Ben Gvir esulta con la foto di un cappio"
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "area": "italia",
    "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
    "summary": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-   "pub_ts": 1795930207,
+   "pub_ts": 1795949577,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
+     "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
      "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'"
     },
@@ -125,111 +177,116 @@
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Sánchez, il giorno della verità: il premier sogna la rimonta, le destre lo accusano di brogli",
-   "summary": "Oggi il voto, nei sondaggi Psoe in svantaggio rispetto a Pp e Vox: cruciale l’affluenza. I nazionalisti con l’aiuto dei filorussi li attaccano: hanno preparato un complotto",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/spagna_elezioni_oggi_voto_sanchez_socialisti_sognano_rimonta_destre_accusano_brogli-425757789/?rss",
-   "pub_ts": 1795910400,
-   "n_sources": 2,
+   "area": "italia",
+   "title": "Perché Meloni se l’è presa con Zelensky",
+   "summary": "L'attacco dell'Ucraina in Libia ha preoccupato e messo in imbarazzo il governo italiano, e Zelensky si è scusato",
+   "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
+   "pub_ts": 1795853726,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/spagna_elezioni_oggi_voto_sanchez_socialisti_sognano_rimonta_destre_accusano_brogli-425757789/?rss",
-     "title": "Sánchez, il giorno della verità: il premier sogna la rimonta, le destre lo accusano di brogli"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
+     "title": "Perché Meloni se l’è presa con Zelensky"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/spagna_elezioni_oggi_voto_sanchez_socialisti_sognano_rimonta_destre_accusano_brogli-425757789/",
-     "title": "Sánchez, il giorno della verità: il premier sogna la rimonta, le destre lo accusano di brogli"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”",
-   "summary": "Parla il regista rivelazione di “As Bestas” e di “Dieci capodanni”, che ha invitato a votare il fronte delle sinistre",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
-   "pub_ts": 1795910400,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
-     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/meloni-zelensky-telefonata-attacco-ucraina-libia_2tJ7irh9bOXN5FWqBZ9PaX",
+     "title": "Attacco alle navi russe in Libia, Zelensky si scusa con Meloni: \"Alleati non sapevano\". Mosca: \"Italia apra gli occhi\""
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/",
-     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/meloni-sbotta-al-telefono-con-zelensky-mi-sono-davvero-stufata/",
+     "title": "Meloni sbotta al telefono con Zelensky: “Mi sono davvero stufata”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Perché Mattarella sarà presente ai funerali di Gianni De Gennaro",
-   "summary": "L'analisi su La Stampa del senso istituzionale e umano della presenza del Capo dello Stato alla cerimonia solenne in Santa Maria degli Angeli. Il messaggio sul «combattere la mafia uniti», la chiamata al fratello Andrea L'articolo Perché Mattarella sarà presente ai funerali di Gianni De Gennaro proviene da Open.",
-   "link": "https://www.open.online/2026/11/29/perche-mattarella-presente-funerali-gianni-de-gennaro/",
-   "pub_ts": 1795938824,
+   "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi",
+   "summary": "Faccia a faccia di due ore alla Kirya, ma non c'è l'accordo. Il leader di Yashar invita il Likud a unirsi all'esecutivo una volta che si sarà insediato. Il leader arabo Abbas dichiara Hamas organizzazione terroristica",
+   "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
+   "pub_ts": 1795960915,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/perche-mattarella-presente-funerali-gianni-de-gennaro/",
-     "title": "Perché Mattarella sarà presente ai funerali di Gianni De Gennaro"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
+     "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/11/29/news/funerali_de_gennaro_mattarella_leader_meloni_la_russa_salvini-425757958/",
-     "title": "De Gennaro: domani i funerali, ci sarà Mattarella. Si defilano la premier e i leader politici"
+     "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/",
+     "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'",
+   "summary": "'E' un compromesso molto grande'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
+   "pub_ts": 1795951395,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
+     "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/guerra_ucraina_russia_news_oggi-425758179/",
+     "title": "Guerra Ucraina-Russia, le news di oggi. Zelensky: “Pronti a cessate il fuoco sulla linea del fronte”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Legge elettorale, La Russa frena sulle polemiche: «Mai ipotizzato una Consulta schierata, ma fuori dall’Aula esprimo le mie opinioni»",
-   "summary": "Il presidente del Senato al Corriere: «Io non ce l'ho con la Corte, ce l'ho con chi tra mille ricorsi e conciliaboli nei corridoi — perché lì sì, il re è nudo — vuole far passare l'idea che la legge sia incostituzionale e che la Corte deve solo sottoscriverlo. Sono loro e non io, che… L'articolo Legge elettorale, La Russa frena sulle polemiche: «Mai ipotizzato una Consulta schierata, ma fuori…",
-   "link": "https://www.open.online/2026/11/29/legge-elettorale-ignazio-la-russa-consulta-esprimo-mie-opinioni-intervista/",
-   "pub_ts": 1795932193,
+   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
+   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "pub_ts": 1795941490,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/legge-elettorale-ignazio-la-russa-consulta-esprimo-mie-opinioni-intervista/",
-     "title": "Legge elettorale, La Russa frena sulle polemiche: «Mai ipotizzato una Consulta schierata, ma fuori dall’Aula esprimo le mie opinioni»"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+     "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista-meloni-vergognoso-1ae87764-fcb5-437d-8b1d-4e75eefd78e2.html",
+     "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista. Meloni: \"Vergognoso\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\"",
+   "summary": "Il presidente del Senato prova a chiudere la polemica: dice di avere piena fiducia nei giudici, ma ripete anche quale sentenza si attende",
+   "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
+   "pub_ts": 1795963260,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
+     "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\""
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/italia/legge-elettorale-la-russa-consulta-indicazione-premier-aiuto-sinistra-reazioni-qqgxynas",
      "title": "Legge elettorale, La Russa: «Il no della Consulta all’indicazione del premier sarebbe un aiuto alla sinistra»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'",
-   "summary": "Per gli esperti è una candidata 'più solida' del marito",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
-   "pub_ts": 1795883804,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
-     "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/ossessione_famiglia_trump_per_nobel_pace_passa_a_melania-425756623/?rss",
-     "title": "L'ossessione dei Trump per il Nobel per la Pace, dopo Donald ora il sogno passa a Melania"
     }
    ]
   },
@@ -256,19 +313,24 @@
    ]
   },
   {
-   "category": "politica",
-   "area": "mondo",
-   "title": "A Gaza uccide anche la meningite, solo una stanza per i bimbi malati",
-   "summary": "Nelle tende senza servizi si diffonde la malattia: 270 casi a ottobre, 15 le vittime. E anche i trumpiani accusano Netanyahu",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/gaza_bambini_morti_meningite_guerra_israele-425757545/?rss",
-   "pub_ts": 1795910400,
-   "n_sources": 1,
-   "documented": false,
+   "category": "tech",
+   "area": null,
+   "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
+   "summary": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
+   "pub_ts": 1795962158,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/gaza_bambini_morti_meningite_guerra_israele-425757545/?rss",
-     "title": "A Gaza uccide anche la meningite, solo una stanza per i bimbi malati"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
+     "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_026488bd-f706-4b8a-a99c-23265e4aff5e.html",
+     "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti"
     }
    ]
   },
@@ -297,51 +359,34 @@
   {
    "category": "tech",
    "area": null,
-   "title": "8 dicembre in famiglia? 5 prompt di ChatGPT contro la noia",
-   "summary": "Prima che tutti si ritirino sul divano con il telefono in mano, 5 prompt trasformano ChatGPT in un animatore per il giorno dell'Immacolata. The post 8 dicembre in famiglia? 5 prompt di ChatGPT contro la noia appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/8-dicembre-famiglia-5-prompt-chatgpt-contro-noia/",
-   "pub_ts": 1795941000,
+   "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\"",
+   "summary": "\"Un vero amico non ti racconta menzogne, non ti inventa le cose. Ti accetta come sei, ma ti invita anche a crescere\" ha detto il Pontefice",
+   "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
+   "pub_ts": 1795971480,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/8-dicembre-famiglia-5-prompt-chatgpt-contro-noia/",
-     "title": "8 dicembre in famiglia? 5 prompt di ChatGPT contro la noia"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
+     "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\""
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "LinkedIn in Italia ha oltre 27 milioni di utenti, l'IA ridefinisce le professioni",
-   "summary": "La piattafforma festeggia 15 anni nel paese, lavoro ibrido richiesto e resta gender gap",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/26/ansa-linkedin-in-italia-ha-oltre-27-milioni-di-utenti-ia-ridefinisce-le-professioni_dab62c4b-9b18-4f00-b169-e4927c50902b.html",
-   "pub_ts": 1795868393,
+   "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA",
+   "summary": "Novità del social: i genitori potranno conoscere meglio le attività online dei figli, dalle interazioni ai contenuti pubblicati. Arrivano anche strumenti per verificare immagini e video generati con l'intelligenza artificiale",
+   "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
+   "pub_ts": 1795966020,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/26/ansa-linkedin-in-italia-ha-oltre-27-milioni-di-utenti-ia-ridefinisce-le-professioni_dab62c4b-9b18-4f00-b169-e4927c50902b.html",
-     "title": "LinkedIn in Italia ha oltre 27 milioni di utenti, l'IA ridefinisce le professioni"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”",
-   "summary": "Studiare l'intelligenza artificiale come un interlocutore, anziché come una mente pensante, permette di comprenderne meglio potenzialità e rischi. Da qui muove la ricerca della sociologa, che fa la spola tra la Germania e l’Emilia-Romagna, a cui il Premio Balzan 2026 ha appena...",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-   "pub_ts": 1795821600,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-     "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
+     "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA"
     }
    ]
   },
@@ -351,8 +396,8 @@
    "title": "Addio a Mike Love, cofondatore dei Beach Boys",
    "summary": "Autore e cantante di successi che hanno segnato un'epoca, aveva 85 anni",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
-   "pub_ts": 1795940580,
-   "n_sources": 5,
+   "pub_ts": 1795957620,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -369,16 +414,6 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/11/29/mike-love-beach-boys-morto/",
      "title": "È morto a 85 anni Mike Love, cantante dei Beach Boys"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/mike-love-morto-cofondatore-voce-beach-boys/",
-     "title": "Addio a Mike Love, morto a 85 anni il cofondatore e voce storica dei Beach Boys"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/11/29/news/mike_love_morto_cofondatore_dei_beach_boys-425758293/",
-     "title": "Mike Love è morto, addio al cofondatore dei Beach Boys: aveva 85 anni"
     }
    ],
    "subtype": "cultura"
@@ -414,6 +449,52 @@
   {
    "category": "varia",
    "area": null,
+   "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
+   "summary": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
+   "pub_ts": 1795972112,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
+     "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/umbria/notizie/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_e5b06e47-587c-42d6-850b-cf5dd62cc9d9.html",
+     "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'",
+   "summary": "\"Rappresenta l'11,6% delle sequenze disponibili nel mondo, contro l'1% di metà agosto\"",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
+   "pub_ts": 1795962186,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
+     "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/intervista-a-fabrizio-pregliasco-su-nuova-variante-covid-c9f52af0-b4b5-4541-9edb-ebc73631ab1c.html",
+     "title": "Nuova variante Covid, Pregliasco: \"Il virus corre anche in Italia\""
+    }
+   ],
+   "subtype": "scienza"
+  },
+  {
+   "category": "varia",
+   "area": null,
    "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
    "summary": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
@@ -422,7 +503,7 @@
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
+     "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
      "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta"
     },
@@ -435,54 +516,13 @@
    "subtype": "scienza"
   },
   {
-   "category": "varia",
-   "area": null,
-   "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani",
-   "summary": "Mauro: 'Fu testimone del secolo'. La figlia Natalia: 'Amava l'Europa, ha vissuto di corsa'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html",
-   "pub_ts": 1795891560,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html",
-     "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/il-memorial-per-augias-i-ricordi-di-famiglia-e-i-beatles-suonati-da-piovani_050b09a4-1807-4d60-a514-c919694f17a9.html",
-     "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
-   "summary": "Fondazione Limpe: \"Raccontare cambiamenti secondari può aiutare a anticipare la diagnosi\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
-   "pub_ts": 1795897422,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
-     "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore"
-    }
-   ],
-   "subtype": "scienza"
-  },
-  {
    "category": "cronaca",
    "area": null,
    "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
    "summary": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
    "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
-   "pub_ts": 1795933920,
-   "n_sources": 6,
+   "pub_ts": 1795946823,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -491,19 +531,9 @@
      "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/kiev-colpita-ununita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_6d0d4f1f-9046-4db7-abeb-242f01753138.html",
-     "title": "Colpo mortale di Kiev all'unità di droni russa, '30 uccisi a Berdyansk'"
-    },
-    {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_fd3e5659-c176-4a75-9070-591d11d2e29d.html",
      "title": "Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/11/zelensky-coinvolti-i-partner-europei-nellattacco-a-bengasi-ma-poi-fa-dietrofront-e-sente-meloni-669f0195-74cf-464a-9d6b-4f3efa680535.html",
-     "title": "Kiev colpisce base droni russa a Berdyansk, 30 morti. Attacco russo a Kiev, muore una donna"
     },
     {
      "name": "la Repubblica",
@@ -520,20 +550,29 @@
  ],
  "articles": [
   {
-   "title": "In Spagna seggi aperti per le elezioni politiche",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/in-spagna-seggi-aperti-per-le-elezioni-politiche_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-   "description": "Si rinnovano Congresso e Senato. Urne dalle 9 alle 20",
-   "pub_ts": 1795940532,
+   "title": "In Spagna alle 18 affluenza al 68%, record storico",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
+   "description": "È di oltre 14,8 punti superiore alle elezioni del 2023 alla stessa ora",
+   "pub_ts": 1795973696,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
+   "description": "Il leader di Change bloc invita il premier uscente a creare un governo di unità nazionale sulla base delle linee programmatiche",
+   "pub_ts": 1795972485,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme. Oggi l’incontro",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-   "description": "l leader uscente propone un esecutivo di unità con il ruolo di primo ministro a rotazione. Il rivale accetta la sfida. Si incontrano alla kirya, il quartier Generale della difesa a Tel Aviv",
-   "pub_ts": 1795940099,
-   "source": "Repubblica Esteri",
+   "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
+   "description": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
+   "pub_ts": 1795969922,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
@@ -541,53 +580,53 @@
    "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
    "description": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
-   "pub_ts": 1795930207,
+   "pub_ts": 1795949577,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Perché Meloni se l’è presa con Zelensky",
+   "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
+   "description": "L'attacco dell'Ucraina in Libia ha preoccupato e messo in imbarazzo il governo italiano, e Zelensky si è scusato",
+   "pub_ts": 1795853726,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi",
+   "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
+   "description": "Faccia a faccia di due ore alla Kirya, ma non c'è l'accordo. Il leader di Yashar invita il Likud a unirsi all'esecutivo una volta che si sarà insediato. Il leader arabo Abbas dichiara Hamas organizzazione terroristica",
+   "pub_ts": 1795960915,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
+   "description": "'E' un compromesso molto grande'",
+   "pub_ts": 1795951395,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Sánchez, il giorno della verità: il premier sogna la rimonta, le destre lo accusano di brogli",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/spagna_elezioni_oggi_voto_sanchez_socialisti_sognano_rimonta_destre_accusano_brogli-425757789/?rss",
-   "description": "Oggi il voto, nei sondaggi Psoe in svantaggio rispetto a Pp e Vox: cruciale l’affluenza. I nazionalisti con l’aiuto dei filorussi li attaccano: hanno preparato un complotto",
-   "pub_ts": 1795910400,
-   "source": "Repubblica Esteri",
+   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "description": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
+   "pub_ts": 1795941490,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
-   "description": "Parla il regista rivelazione di “As Bestas” e di “Dieci capodanni”, che ha invitato a votare il fronte delle sinistre",
-   "pub_ts": 1795910400,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Perché Mattarella sarà presente ai funerali di Gianni De Gennaro",
-   "link": "https://www.open.online/2026/11/29/perche-mattarella-presente-funerali-gianni-de-gennaro/",
-   "description": "L'analisi su La Stampa del senso istituzionale e umano della presenza del Capo dello Stato alla cerimonia solenne in Santa Maria degli Angeli. Il messaggio sul «combattere la mafia uniti», la chiamata al fratello Andrea L'articolo Perché Mattarella sarà presente ai funerali di Gianni De Gennaro proviene da Open.",
-   "pub_ts": 1795938824,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Legge elettorale, La Russa frena sulle polemiche: «Mai ipotizzato una Consulta schierata, ma fuori dall’Aula esprimo le mie opinioni»",
-   "link": "https://www.open.online/2026/11/29/legge-elettorale-ignazio-la-russa-consulta-esprimo-mie-opinioni-intervista/",
-   "description": "Il presidente del Senato al Corriere: «Io non ce l'ho con la Corte, ce l'ho con chi tra mille ricorsi e conciliaboli nei corridoi — perché lì sì, il re è nudo — vuole far passare l'idea che la legge sia incostituzionale e che la Corte deve solo sottoscriverlo. Sono loro e non io, che… L'articolo Legge elettorale, La Russa frena sulle polemiche: «Mai ipotizzato una Consulta schierata, ma fuori…",
-   "pub_ts": 1795932193,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
-   "description": "Per gli esperti è una candidata 'più solida' del marito",
-   "pub_ts": 1795883804,
-   "source": "ANSA Mondo",
+   "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\"",
+   "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
+   "description": "Il presidente del Senato prova a chiudere la polemica: dice di avere piena fiducia nei giudici, ma ripete anche quale sentenza si attende",
+   "pub_ts": 1795963260,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
@@ -601,13 +640,13 @@
    "section": "politica"
   },
   {
-   "title": "A Gaza uccide anche la meningite, solo una stanza per i bimbi malati",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/gaza_bambini_morti_meningite_guerra_israele-425757545/?rss",
-   "description": "Nelle tende senza servizi si diffonde la malattia: 270 casi a ottobre, 15 le vittime. E anche i trumpiani accusano Netanyahu",
-   "pub_ts": 1795910400,
-   "source": "Repubblica Esteri",
+   "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
+   "description": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
+   "pub_ts": 1795962158,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
   },
   {
    "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'",
@@ -619,29 +658,20 @@
    "section": "tech"
   },
   {
-   "title": "8 dicembre in famiglia? 5 prompt di ChatGPT contro la noia",
-   "link": "https://www.punto-informatico.it/8-dicembre-famiglia-5-prompt-chatgpt-contro-noia/",
-   "description": "Prima che tutti si ritirino sul divano con il telefono in mano, 5 prompt trasformano ChatGPT in un animatore per il giorno dell'Immacolata. The post 8 dicembre in famiglia? 5 prompt di ChatGPT contro la noia appeared first on Punto Informatico .",
-   "pub_ts": 1795941000,
-   "source": "Punto Informatico",
+   "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\"",
+   "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
+   "description": "\"Un vero amico non ti racconta menzogne, non ti inventa le cose. Ti accetta come sei, ma ti invita anche a crescere\" ha detto il Pontefice",
+   "pub_ts": 1795971480,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "LinkedIn in Italia ha oltre 27 milioni di utenti, l'IA ridefinisce le professioni",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/26/ansa-linkedin-in-italia-ha-oltre-27-milioni-di-utenti-ia-ridefinisce-le-professioni_dab62c4b-9b18-4f00-b169-e4927c50902b.html",
-   "description": "La piattafforma festeggia 15 anni nel paese, lavoro ibrido richiesto e resta gender gap",
-   "pub_ts": 1795868393,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Elena Esposito: “L’IA è una tecnologia della comunicazione, più che una forma di pensiero”",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/28/news/elena_esposito_l_ia_e_una_tecnologia_della_comunicazione_piu_che_una_forma_di_pensiero-425752060/?rss",
-   "description": "Studiare l'intelligenza artificiale come un interlocutore, anziché come una mente pensante, permette di comprenderne meglio potenzialità e rischi. Da qui muove la ricerca della sociologa, che fa la spola tra la Germania e l’Emilia-Romagna, a cui il Premio Balzan 2026 ha appena...",
-   "pub_ts": 1795821600,
-   "source": "Repubblica Tecnologia",
+   "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA",
+   "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
+   "description": "Novità del social: i genitori potranno conoscere meglio le attività online dei figli, dalle interazioni ai contenuti pubblicati. Arrivano anche strumenti per verificare immagini e video generati con l'intelligenza artificiale",
+   "pub_ts": 1795966020,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
@@ -649,7 +679,7 @@
    "title": "Addio a Mike Love, cofondatore dei Beach Boys",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
    "description": "Autore e cantante di successi che hanno segnato un'epoca, aveva 85 anni",
-   "pub_ts": 1795940580,
+   "pub_ts": 1795957620,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
@@ -664,29 +694,29 @@
    "section": "varia"
   },
   {
-   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
-   "description": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
-   "pub_ts": 1795892587,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Il Memorial per Augias, i ricordi di famiglia e i Beatles suonati da Piovani",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/28/augias-il-ricordo-dei-familiari-al-memoriale-fino-allultimo-ha-fatto-progetti_72dccf87-a050-4fe8-89ac-22d6f110d0fd.html",
-   "description": "Mauro: 'Fu testimone del secolo'. La figlia Natalia: 'Amava l'Europa, ha vissuto di corsa'",
-   "pub_ts": 1795891560,
+   "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
+   "description": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
+   "pub_ts": 1795972112,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
-   "description": "Fondazione Limpe: \"Raccontare cambiamenti secondari può aiutare a anticipare la diagnosi\"",
-   "pub_ts": 1795897422,
+   "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
+   "description": "\"Rappresenta l'11,6% delle sequenze disponibili nel mondo, contro l'1% di metà agosto\"",
+   "pub_ts": 1795962186,
    "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+   "description": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
+   "pub_ts": 1795892587,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "varia"
   },
@@ -694,7 +724,7 @@
    "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
    "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
    "description": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
-   "pub_ts": 1795933920,
+   "pub_ts": 1795946823,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
