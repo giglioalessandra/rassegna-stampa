@@ -1,6 +1,6 @@
 {
- "generated_at": 1795973743,
- "updated_at": 1795973743,
+ "generated_at": 1795996430,
+ "updated_at": 1795996430,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,18 +9,23 @@
  "items": [
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "In Spagna alle 18 affluenza al 68%, record storico",
-   "summary": "È di oltre 14,8 punti superiore alle elezioni del 2023 alla stessa ora",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
-   "pub_ts": 1795973696,
-   "n_sources": 9,
+   "area": "italia",
+   "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+   "summary": "Affluenza storica al 78%. 'Feijoo sarà premier', Sanchez sconfitto",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+   "pub_ts": 1795994754,
+   "n_sources": 11,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+     "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
-     "title": "In Spagna alle 18 affluenza al 68%, record storico"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/pp-vinceremo-le-elezioni-e-feijoo-sara-premier_c650f831-4740-438c-974f-e33bf7db39c7.html",
+     "title": "Pp, 'vinceremo le elezioni e Feijoo sarà premier'"
     },
     {
      "name": "Repubblica Esteri",
@@ -28,14 +33,24 @@
      "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/elezioni-spagna-diretta-affluenza-exit-poll-risultati-tempo-reale/",
-     "title": "Spagna al voto, affluenza record alle 18. Sánchez sogna la rimonta sulla destra: «Mobilitazione storica» – La diretta"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-feijoo-partito-popolare-premier_2PTWf1v1lq8U3MReeyccxZ",
+     "title": "Elezioni in Spagna, Feijoo batte Sanchez: chi è il leader del Partito Popolare"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/",
+     "title": "La destra ha vinto le elezioni in Spagna"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/elezioni-in-spagna-madrid-blinda-il-voto-con-piano-cyber-anti-hacker-b2f87226-cea3-4927-8544-092ad7f43f30.html",
+     "title": "Elezioni in Spagna: Madrid blinda il voto con un piano cyber anti-hacker"
     },
     {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/spagna-alta-affluenza-voto-sanchez-spera-recupero-AJM7iWWC",
-     "title": "Spagna, affluenza record alle 18: ha votato il 68% degli aventi diritto"
+     "title": "Spagna, partito popolare vince le elezioni, Fejoo avrà maggioranza assoluta con l’appoggio di Vox"
     },
     {
      "name": "Domani",
@@ -43,41 +58,36 @@
      "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/elezioni-in-spagna-paese-bivio-b6e4fc9f-daf3-4fdd-9ebb-31fcb1ca809c.html",
-     "title": "Elezioni in Spagna, il paese a un bivio"
-    },
-    {
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/elezioni_spagna_2026_sanchez_feijoo_abascal_risultati-425758037/",
-     "title": "Elezioni in Spagna, le news in diretta. Record di affluenza: 67,7% alle 18"
+     "title": "Elezioni in Spagna, le news in diretta. Pp + Vox superano la maggioranza assoluta. Affluenza al 78%, record dal 1982. Feijóo: “Governeremo per tutti i cittadini”. Abascal: “Missione compiuta”. Sanchez ammette la sconfitta"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-oggi-spagna-sanchez-feijoo-sondaggi_7qRdXyMPIBGNA4uKxeBCnF",
-     "title": "Elezioni in Spagna, affluenza record: 68% alle 18, superato il dato del 1996"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/spagna-pronta-alla-svolta-a-destra-sanchez-al-capolinea/",
+     "title": "Spagna pronta alla svolta a destra, Sanchez al capolinea"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/11/29/elezioni-spagna-2026-risultati-diretta-live-news-oggi/8587356/",
-     "title": "Elezioni Spagna, alle 18 affluenza oltre il 68%: è record storico. Oltre 15 punti in più rispetto al 2023. Boom di voti a Ceuta, Catalogna e Paesi Baschi"
+     "link": "https://www.ilfattoquotidiano.it/2026/11/29/elezioni-in-spagna-file-record-seggi-anziani-dittatura-franco-gen-z/8587658/",
+     "title": "Elezioni in Spagna, dagli anziani che hanno conosciuto la dittatura di Franco alla Gen Z: tutti in fila per votare"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
-   "summary": "Il leader di Change bloc invita il premier uscente a creare un governo di unità nazionale sulla base delle linee programmatiche",
+   "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
+   "summary": "'Alla Knesset giovedì'. Herzog invita premier e procura a un'intesa sul processo",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-   "pub_ts": 1795972485,
-   "n_sources": 7,
+   "pub_ts": 1795979576,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-     "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale"
+     "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'"
     },
     {
      "name": "ANSA Mondo",
@@ -90,9 +100,9 @@
      "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme: l’incontro durato due ore"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/israele-unita-nazionale-negoziati/",
-     "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-netanyahu-governo-unita-nazionale-colloquio-profonde-divergenze-nf6ywk0v",
+     "title": "Israele, Eisenkot e Netanyahu a colloquio: «Profonde divergenze»"
     },
     {
      "name": "Adnkronos Esteri",
@@ -103,11 +113,6 @@
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/due-operatori-medici-senza-frontiere-uccisi-gaza-attacco-israeliano-AJAdnvVC",
      "title": "Israele, domenica mattina previsto incontro Netanyahu-Eisenkot"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-netanyahu-accetto-eisenkot-premier-governo-unita-rotazione-j4hrjvaj",
-     "title": "Israele, Netanyahu: «Accetto che Eisenkot sia il primo premier in un governo di unità a rotazione»"
     }
    ]
   },
@@ -117,7 +122,7 @@
    "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
    "summary": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
-   "pub_ts": 1795969922,
+   "pub_ts": 1795981680,
    "n_sources": 5,
    "documented": true,
    "sources": [
@@ -125,6 +130,11 @@
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
      "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/la-prima-richiesta-di-morte-in-israele-1fae26db-708c-466e-bdbd-47caf48f3f81.html",
+     "title": "La prima richiesta di morte in Israele"
     },
     {
      "name": "Open",
@@ -137,11 +147,6 @@
      "title": "Israele, procura militare chiederà pena di morte per palestinese che ha ucciso colono"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/cisgiordania-procura-israeliana-chiede-la-pena-di-morte-per-un-palestinese-ben-gvir-posta-cappio-f73e311f-9e56-4a48-9165-c2a2273b5042.html",
-     "title": "Cisgiordania, procura israeliana chiede la pena di morte per un palestinese. Ben Gvir posta cappio"
-    },
-    {
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/11/29/israele-prima-richiesta-di-condanna-a-morte-per-un-palestinese-applicata-la-legge-voluta-dal-ministro-ben-gvir/8587577/",
      "title": "Israele, prima richiesta di condanna a morte per un palestinese. Ben Gvir esulta con la foto di un cappio"
@@ -150,55 +155,116 @@
   },
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
-   "summary": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-   "pub_ts": 1795949577,
+   "area": "mondo",
+   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
+   "summary": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+   "pub_ts": 1795993296,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-     "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/schlein-inaccettabile-intimidazione-di-la-russa-piantatela-con-attacchi-ai-giudici_0cd6bdbd-2bdd-4c16-825e-aa93ce0a1bb8.html",
-     "title": "Schlein, inaccettabile intimidazione di La Russa, piantatela con attacchi ai giudici"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
+     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/11/29/news/schlein_conte_consulta_la_russa-425758289/",
-     "title": "L’opposizione difende la Consulta dagli attacchi di La Russa. Schlein: “Basta intimidazioni”"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-partito-popolare-neofranchisti-vox-sanchez-riconosce-sconfitta-fp06vsln",
+     "title": "Elezioni in Spagna, vittoria del Partito popolare e dei neofranchisti di Vox. Sánchez riconosce la sconfitta: «Notte triste per il paese»"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Perché Meloni se l’è presa con Zelensky",
-   "summary": "L'attacco dell'Ucraina in Libia ha preoccupato e messo in imbarazzo il governo italiano, e Zelensky si è scusato",
-   "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
-   "pub_ts": 1795853726,
-   "n_sources": 3,
+   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+   "pub_ts": 1795993482,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
-     "title": "Perché Meloni se l’è presa con Zelensky"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+     "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/meloni-zelensky-telefonata-attacco-ucraina-libia_2tJ7irh9bOXN5FWqBZ9PaX",
-     "title": "Attacco alle navi russe in Libia, Zelensky si scusa con Meloni: \"Alleati non sapevano\". Mosca: \"Italia apra gli occhi\""
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-congratulazioni-agli-amici-feijo-e-abascal-affluenza-bel-segnale_1b9419a3-fedb-4b9f-a791-4539723d4291.html",
+     "title": "Meloni, congratulazioni agli amici Feijo e Abascal, affluenza bel segnale"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta",
+   "summary": "Al Partito Popolare 134 deputati, all'estrema destra 50, 2 a Upn-Pp. Il Psoe a 117",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
+   "pub_ts": 1795986633,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
+     "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta"
     },
     {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/meloni-sbotta-al-telefono-con-zelensky-mi-sono-davvero-stufata/",
-     "title": "Meloni sbotta al telefono con Zelensky: “Mi sono davvero stufata”"
+     "link": "https://www.nicolaporro.it/spagna-primi-exit-poll-partito-popolare-in-testa-possibile-maggioranza-con-vox/",
+     "title": "Spagna, primi exit poll: Partito Popolare in testa, possibile maggioranza con Vox"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
+   "summary": "Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
+   "pub_ts": 1795984901,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
+     "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/seggi-aperti-spagna-voto-386-milioni-spagnoli-AJBMfJWC",
+     "title": "Voto in Spagna: forte affluenza, alle 14 al 45,5% (+5 punti sul 2023)"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
+   "summary": "Domani il voto di fiducia in Parlamento. L'estrema destra resta fuori",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
+   "pub_ts": 1795982900,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
+     "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/svezia-premier-uscente-kristersson-ha-sostegno-un-governo-minoranza-AJffycWC",
+     "title": "Svezia, premier uscente Kristersson ha il sostegno per un governo di minoranza"
     }
    ]
   },
@@ -226,89 +292,85 @@
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'",
-   "summary": "'E' un compromesso molto grande'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
-   "pub_ts": 1795951395,
+   "area": "italia",
+   "title": "I guai di Sánchez che hanno portato al voto",
+   "summary": "Dai casi giudiziari che coinvolgono moglie, fratello ed ex collaboratori alle crisi politiche e sociali: le vicende che hanno logorato il premier spagnolo fino alla conclusione anticipata della legislatura",
+   "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
+   "pub_ts": 1795981500,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
+     "title": "I guai di Sánchez che hanno portato al voto"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/spagna-al-voto-sanchez-tutto-e-i-popolari-devono-fare-i-conti-con-vox/",
+     "title": "Voto Spagna, Sanchez a rischio. E i popolari devono fare i conti con Vox"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
+   "summary": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
+   "pub_ts": 1795989734,
+   "n_sources": 10,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
+     "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'"
+    },
+    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
-     "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/il-washington-post-liran-ha-usato-starlink-per-attaccare-obiettivi-usa_e251a518-57ac-4768-84e0-fb94d819b8b0.html",
+     "title": "Il Washington Post: 'L'Iran ha usato Starlink per attaccare gli Usa, ira di Musk'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/washington-post-iran-starlink-attacco-obiettivi-usa-musk-furioso-ok4jg149",
+     "title": "Washington Post: «L’Iran ha usato Starlink per attaccare obiettivi Usa. Musk furioso»"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/29/starlink-iran-washington-post/",
+     "title": "L’Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/liran-uso-starlink-per-attacchi-a-obbiettivi-usa-lira-di-musk-1420eae3-84aa-4ccc-b873-0a02f8a6c755.html",
+     "title": "L'Iran usò Starlink per attacchi a obbiettivi Usa, l'ira di Musk"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/29/iran-usa-starlink-attacchi-elon-musk/",
+     "title": "Washington Post: «L’Iran ha usato Starlink per colpire le forze Usa». L’ira di Elon Musk"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/iran-ha-usato-starlink-attaccare-basi-usa-l-ira-musk-AJLpsMWC",
+     "title": "WP: Iran ha usato Starlink contro Usa. Pentagono e SpaceX smentiscono"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/guerra_ucraina_russia_news_oggi-425758179/",
-     "title": "Guerra Ucraina-Russia, le news di oggi. Zelensky: “Pronti a cessate il fuoco sulla linea del fronte”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
-   "pub_ts": 1795941490,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
-     "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista"
+     "link": "https://www.repubblica.it/esteri/2026/11/29/news/iran_uso_starlink_colpire_usa_musk_furioso-425758675/",
+     "title": "“Teheran ha usato Starlink per colpire gli Usa, Musk furioso”: la rivelazione del Washington Post"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista-meloni-vergognoso-1ae87764-fcb5-437d-8b1d-4e75eefd78e2.html",
-     "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista. Meloni: \"Vergognoso\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\"",
-   "summary": "Il presidente del Senato prova a chiudere la polemica: dice di avere piena fiducia nei giudici, ma ripete anche quale sentenza si attende",
-   "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
-   "pub_ts": 1795963260,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
-     "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\""
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/starlink-usato-iran-attacchi-contro-stati-uniti/",
+     "title": "Starlink usato dall’Iran per attacchi contro gli Stati Uniti"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-elettorale-la-russa-consulta-indicazione-premier-aiuto-sinistra-reazioni-qqgxynas",
-     "title": "Legge elettorale, La Russa: «Il no della Consulta all’indicazione del premier sarebbe un aiuto alla sinistra»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea",
-   "summary": "(Adnkronos) - Il 18 novembre droni e missili da crociera ucraini avevano colpito il ponte, in quello che è stato uno degli attacchi dal maggiore valore simbolico dall'inizio dell'invasione russa del 2022",
-   "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-   "pub_ts": 1795864023,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-     "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/russia-ucraina-ponte-crimea-attacchi-morti-caso-italia-libia-notizie-oggi-28-novembre-dkoecw5w",
-     "title": "Media, Kiev vuole abbattere del tutto il ponte di Crimea"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/11/29/spacex-contro-il-washington-post-liran-non-ha-mai-usato-starlink-contro-gli-usa-anche-il-pentagono-smentisce/8587664/",
+     "title": "SpaceX contro il Washington Post: “L’Iran non ha mai usato Starlink contro gli Usa”. Anche il Pentagono smentisce"
     }
    ]
   },
@@ -359,47 +421,35 @@
   {
    "category": "tech",
    "area": null,
-   "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\"",
-   "summary": "\"Un vero amico non ti racconta menzogne, non ti inventa le cose. Ti accetta come sei, ma ti invita anche a crescere\" ha detto il Pontefice",
-   "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
-   "pub_ts": 1795971480,
+   "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby",
+   "summary": "Vincendo così la prima edizione del Nations Championship, dopo una partita combattuta ed emozionante",
+   "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
+   "pub_ts": 1795983802,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
-     "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\""
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA",
-   "summary": "Novità del social: i genitori potranno conoscere meglio le attività online dei figli, dalle interazioni ai contenuti pubblicati. Arrivano anche strumenti per verificare immagini e video generati con l'intelligenza artificiale",
-   "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
-   "pub_ts": 1795966020,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
-     "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
+     "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby"
     }
    ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Addio a Mike Love, cofondatore dei Beach Boys",
-   "summary": "Autore e cantante di successi che hanno segnato un'epoca, aveva 85 anni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
-   "pub_ts": 1795957620,
-   "n_sources": 3,
+   "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'",
+   "summary": "Il co-fondatore dei Beach Boys si era esibito diverse volte a Mar-a-Lago",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
+   "pub_ts": 1795978837,
+   "n_sources": 4,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
+     "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'"
+    },
     {
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
@@ -407,8 +457,8 @@
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/e-morto-mike-love-dei-beach-boys-canto-surfin-usa-e-california-girls-ead7a435-601d-4840-9f4a-7a981421a97b.html",
-     "title": "È morto Mike Love dei Beach Boys: cantò \"Surfin' USA\" e \"California Girls\""
+     "link": "https://www.rainews.it/video/2026/11/morto-mike-love-dei-beach-boys-fe384121-d5db-44c0-a048-854aeb51f8b0.html",
+     "title": "Addio a Mike Love cofondatore dei Beach Boys"
     },
     {
      "name": "Il Post",
@@ -449,6 +499,29 @@
   {
    "category": "varia",
    "area": null,
+   "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
+   "summary": "Siaaic: 'Non confondere l'allergia, potenzialmente fatale, con l'intolleranza al lattosio'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
+   "pub_ts": 1795984341,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
+     "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/allergie-fatali-lesperto-chi-e-allergico-porti-con-se-ladrenalina-da50ed1d-ceb3-40d9-9211-2995bd5220ca.html",
+     "title": "Allergie fatali, l'esperto: \"Chi è allergico porti con sé l'adrenalina\""
+    }
+   ],
+   "subtype": "scienza"
+  },
+  {
+   "category": "varia",
+   "area": null,
    "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
    "summary": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
@@ -472,45 +545,17 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'",
-   "summary": "\"Rappresenta l'11,6% delle sequenze disponibili nel mondo, contro l'1% di metà agosto\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
-   "pub_ts": 1795962186,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'",
+   "summary": "Da Roma forniti 150 milioni per 2026-2028 rispetto a 185 milioni del triennio precedente",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+   "pub_ts": 1795986518,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
-     "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/intervista-a-fabrizio-pregliasco-su-nuova-variante-covid-c9f52af0-b4b5-4541-9edb-ebc73631ab1c.html",
-     "title": "Nuova variante Covid, Pregliasco: \"Il virus corre anche in Italia\""
-    }
-   ],
-   "subtype": "scienza"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
-   "summary": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
-   "pub_ts": 1795892587,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
-     "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta"
-    },
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sanita-de-pascale-500-milioni-in-manovra-non-chiudono-buco-lo-allargano_e55dca9b-14fe-48d0-b87f-ea6fb23b6429.html",
-     "title": "Sanità: De Pascale, 500 milioni in manovra non chiudono buco, lo allargano"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+     "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'"
     }
    ],
    "subtype": "scienza"
@@ -522,18 +567,13 @@
    "summary": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
    "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
    "pub_ts": 1795946823,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
      "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_fd3e5659-c176-4a75-9070-591d11d2e29d.html",
-     "title": "Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'"
     },
     {
      "name": "la Repubblica",
@@ -550,19 +590,19 @@
  ],
  "articles": [
   {
-   "title": "In Spagna alle 18 affluenza al 68%, record storico",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-alle-18-affluenza-al-68-record-storico_3be79cac-069f-44a8-bbc9-123b0caf6fdb.html",
-   "description": "È di oltre 14,8 punti superiore alle elezioni del 2023 alla stessa ora",
-   "pub_ts": 1795973696,
-   "source": "ANSA Mondo",
+   "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+   "description": "Affluenza storica al 78%. 'Feijoo sarà premier', Sanchez sconfitto",
+   "pub_ts": 1795994754,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Prove di dialogo tra Eisenkot e Netanyahu, il leader di Change bloc invita a creare un governo di unità nazionale",
+   "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-   "description": "Il leader di Change bloc invita il premier uscente a creare un governo di unità nazionale sulla base delle linee programmatiche",
-   "pub_ts": 1795972485,
+   "description": "'Alla Knesset giovedì'. Herzog invita premier e procura a un'intesa sul processo",
+   "pub_ts": 1795979576,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -571,26 +611,53 @@
    "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
    "description": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
-   "pub_ts": 1795969922,
+   "pub_ts": 1795981680,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Schlein attacca La Russa: 'Inaccettabile intimidazione, basta affronti ai giudici'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/schlein-attacca-la-russa-inaccettabile-intimidazione-basta-affronti-ai-giudici_e6901f62-1455-4688-8e67-f225f4840ba2.html",
-   "description": "L'opposizione insorge. Conte: 'Dal presidente del Senato ingerenza indebita sulla Consulta'",
-   "pub_ts": 1795949577,
-   "source": "ANSA Politica",
+   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+   "description": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
+   "pub_ts": 1795993296,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Perché Meloni se l’è presa con Zelensky",
-   "link": "https://www.ilpost.it/2026/11/28/meloni-zelensky-polemiche-libia/",
-   "description": "L'attacco dell'Ucraina in Libia ha preoccupato e messo in imbarazzo il governo italiano, e Zelensky si è scusato",
-   "pub_ts": 1795853726,
-   "source": "Il Post",
+   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+   "description": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+   "pub_ts": 1795993482,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
+   "description": "Al Partito Popolare 134 deputati, all'estrema destra 50, 2 a Upn-Pp. Il Psoe a 117",
+   "pub_ts": 1795986633,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
+   "description": "Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982",
+   "pub_ts": 1795984901,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
+   "description": "Domani il voto di fiducia in Parlamento. L'estrema destra resta fuori",
+   "pub_ts": 1795982900,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
@@ -604,40 +671,22 @@
    "section": "politica"
   },
   {
-   "title": "Zelensky: 'Pronti a cessate il fuoco sulla linea del fronte'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/zelensky-pronti-a-cessate-il-fuoco-sulla-linea-del-fronte_b862a0e2-4d07-490f-bf22-496e0e21f66f.html",
-   "description": "'E' un compromesso molto grande'",
-   "pub_ts": 1795951395,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
-   "description": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
-   "pub_ts": 1795941490,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "La Russa: \"Piena fiducia nella Consulta, sono convinto che non boccerà l’indicazione del premier\"",
-   "link": "https://www.rainews.it/articoli/2026/11/la-russa-piena-fiducia-nella-consulta-ma-non-tocchi-il-candidato-premier-4c2084f3-8f2e-4297-bfbf-e2d3db78db80.html",
-   "description": "Il presidente del Senato prova a chiudere la polemica: dice di avere piena fiducia nei giudici, ma ripete anche quale sentenza si attende",
-   "pub_ts": 1795963260,
+   "title": "I guai di Sánchez che hanno portato al voto",
+   "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
+   "description": "Dai casi giudiziari che coinvolgono moglie, fratello ed ex collaboratori alle crisi politiche e sociali: le vicende che hanno logorato il premier spagnolo fino alla conclusione anticipata della legislatura",
+   "pub_ts": 1795981500,
    "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Ucraina, media: Zelensky vuole distruggere completamente il ponte di Crimea",
-   "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-ponte-crimea_3Bo0cLk8LuuovkFCNfr5Xl",
-   "description": "(Adnkronos) - Il 18 novembre droni e missili da crociera ucraini avevano colpito il ponte, in quello che è stato uno degli attacchi dal maggiore valore simbolico dall'inizio dell'invasione russa del 2022",
-   "pub_ts": 1795864023,
-   "source": "Adnkronos Esteri",
+   "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
+   "description": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
+   "pub_ts": 1795989734,
+   "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
   },
   {
    "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
@@ -658,29 +707,20 @@
    "section": "tech"
   },
   {
-   "title": "Il Papa ai giovani: \"Un inganno che il vostro migliore amico sia un chatbot\"",
-   "link": "https://www.rainews.it/articoli/2026/11/il-papa-ai-giovani-un-inganno-che-il-vostro-migliore-amico-sia-un-chatbot-06b184e6-45fa-4c15-af93-2e4db7a2b05a.html",
-   "description": "\"Un vero amico non ti racconta menzogne, non ti inventa le cose. Ti accetta come sei, ma ti invita anche a crescere\" ha detto il Pontefice",
-   "pub_ts": 1795971480,
-   "source": "Rai News",
+   "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby",
+   "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
+   "description": "Vincendo così la prima edizione del Nations Championship, dopo una partita combattuta ed emozionante",
+   "pub_ts": 1795983802,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA",
-   "link": "https://www.rainews.it/articoli/2026/11/tiktok-nuovi-strumenti-per-le-famiglie-piu-controlli-e-attenzione-ai-contenuti-creati-con-lia-4381eacc-fee3-4c80-8478-b9c9391e8e59.html",
-   "description": "Novità del social: i genitori potranno conoscere meglio le attività online dei figli, dalle interazioni ai contenuti pubblicati. Arrivano anche strumenti per verificare immagini e video generati con l'intelligenza artificiale",
-   "pub_ts": 1795966020,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Addio a Mike Love, cofondatore dei Beach Boys",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
-   "description": "Autore e cantante di successi che hanno segnato un'epoca, aveva 85 anni",
-   "pub_ts": 1795957620,
-   "source": "ANSA Cultura",
+   "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
+   "description": "Il co-fondatore dei Beach Boys si era esibito diverse volte a Mar-a-Lago",
+   "pub_ts": 1795978837,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "varia"
   },
@@ -694,6 +734,15 @@
    "section": "varia"
   },
   {
+   "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
+   "description": "Siaaic: 'Non confondere l'allergia, potenzialmente fatale, con l'intolleranza al lattosio'",
+   "pub_ts": 1795984341,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
    "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
    "description": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
@@ -703,20 +752,11 @@
    "section": "varia"
   },
   {
-   "title": "Covid, Pregliasco 'Aumentati i casi di variante canadese nel mondo'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/29/covid-pregliasco-aumentati-i-casi-di-variante-canadese-nel-mondo_eca27ab0-2b4c-4f42-b3a5-50569dc8516d.html",
-   "description": "\"Rappresenta l'11,6% delle sequenze disponibili nel mondo, contro l'1% di metà agosto\"",
-   "pub_ts": 1795962186,
+   "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+   "description": "Da Roma forniti 150 milioni per 2026-2028 rispetto a 185 milioni del triennio precedente",
+   "pub_ts": 1795986518,
    "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
-   "description": "I sindacati chiedono di non colpire le pensioni più alte. Fumarola: 'Trovare soldi altrove'",
-   "pub_ts": 1795892587,
-   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "varia"
   },
