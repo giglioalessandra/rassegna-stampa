@@ -1,6 +1,6 @@
 {
- "generated_at": 1796024356,
- "updated_at": 1796024356,
+ "generated_at": 1796072713,
+ "updated_at": 1796072713,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -10,17 +10,106 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
-   "summary": "",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
-   "pub_ts": 1796021701,
-   "n_sources": 8,
+   "title": "Sanchez si dimette da segretario del Partito socialista",
+   "summary": "Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
+   "pub_ts": 1796050243,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
-     "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
+     "title": "Sanchez si dimette da segretario del Partito socialista"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/sconfitta_pedro_sanchez_socialisti_motivi_elezioni_spagna-425759683/?rss",
+     "title": "Addio ai sogni di rimonta: Pedro Sánchez “il resistente” condannato dagli scandali"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/30/ragioni-sconfitta-sinistra-spagna/",
+     "title": "A Pedro Sánchez è mancata la sinistra"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/diretta/elezioni_spagna_risultati_sanchez_destra_ultime_news-425759962/",
+     "title": "Elezioni in Spagna, Sánchez si dimette da segretario Psoe. Il partito: “Grazie di tutto Pedro”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagnole-vittoria-destra-popolari-vox-reazioni-leader-europei-meloni-salvini-tajani-d8dw5mhp",
+     "title": "Sánchez si dimette da segretario del Psoe e rinuncia al seggio. Le reazioni delle destre europee sulle elezioni spagnole"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
+     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-30-novembre-2026/",
+     "title": "Sánchez perde, come rosicano a sinistra"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'",
+   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+   "pub_ts": 1796066580,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+     "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-commenta-le-elezioni-in-spagna-una-grande-notizia_62540c94-7f09-4bd2-9286-229ba30293a9.html",
+     "title": "Trump commenta le elezioni in Spagna, 'una grande notizia'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/spagna-feijo-e-abascal-alla-prova-del-governo-insieme-37d6ed3a-49e6-41e5-96c3-3a41161fb201.html",
+     "title": "Spagna, Feijóo e Abascal alla prova del governo insieme"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/trump-sanchez-elezioni-spagna_azuvVr1QHNIiXC0i1Ii2T",
+     "title": "Elezioni in Spagna, Trump: \"Sanchez ha perso, se lo merita\""
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/",
+     "title": "La destra ha vinto le elezioni in Spagna"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/spagna-elezioni-affluenza-record-45-7-sanchez-punta-75-l30p8jbv",
+     "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'",
+   "summary": "'Rinuncio anche alla presidenza dell'Internazionale socialista'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html",
+   "pub_ts": 1796037409,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html",
+     "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'"
     },
     {
      "name": "Repubblica Esteri",
@@ -28,29 +117,19 @@
      "title": "La destra si prende la Spagna: vincono i popolari, boom di Vox. Insieme hanno la maggioranza"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/30/le-prime-pagine-di-oggi-4749/",
-     "title": "Le prime pagine di oggi"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-destra-risultati-news_2QsK2FKs0nmuHEveUO3U4t",
+     "title": "Spagna, alla destra la maggioranza assoluta: Sanchez si dimette da leader Psoe, non sarà deputato"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/la-spagna-svolta-a-destra-partito-popolare-e-vox-vincono-le-elezioni-034f3142-7729-4aec-a902-2f8ba2e55eb9.html",
-     "title": "La Spagna svolta a destra, Partito popolare e Vox vincono le elezioni"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_elezioni_risultati_vincitori_popolari_estrema_destra-425759800/",
-     "title": "La destra si prende la Spagna: vincono i popolari, boom di Vox. Insieme hanno la maggioranza"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/spagna-vincono-destre-finisce-l-era-sanchez-AJNwlqWC",
+     "title": "Spagna, vincono Popolari e Vox. Sanchez: «Mi dimetto da leader e da deputato»"
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-partito-popolare-neofranchisti-vox-sanchez-riconosce-sconfitta-fp06vsln",
      "title": "Elezioni in Spagna, vittoria del Partito popolare e dei neofranchisti di Vox. Sánchez: «Notte triste per il paese»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-feijoo-partito-popolare-premier_2PTWf1v1lq8U3MReeyccxZ",
-     "title": "Elezioni in Spagna, Feijoo batte Sanchez: chi è il leader del Partito Popolare"
     },
     {
      "name": "Nicola Porro",
@@ -61,48 +140,38 @@
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023",
-   "summary": "Secondo i dati diffusi dal ministero dell'Interno",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
-   "pub_ts": 1796022485,
-   "n_sources": 7,
+   "area": "italia",
+   "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto",
+   "summary": "Il Consiglio supremo di difesa: 'Contro le insidie ibride risorse e sinergia istituzionale'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
+   "pub_ts": 1796072160,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
-     "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
+     "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
-     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/consiglio-supremo-difesacontro-minacce-ibride-servono-competenze-e-risorse-adeguate_3705bf23-91c4-4e2e-9b08-8d1e6490521f.html",
+     "title": "Consiglio supremo difesa,contro minacce ibride servono competenze e risorse adeguate"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/ep-1338-la-spagna-va-a-destra-e-le-altre-storie-di-oggi/",
-     "title": "Ep. 1338 – La Spagna va a destra e le altre storie di oggi"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/11/guerra-ucraina-russia-putin-zelensky-libia-bengasi-patriot-trump-negoziati-missili-droni-energia-raffinerie-merz-meloni-8004e6c3-8e81-4c1e-aa7c-09d207c7eeb1.html",
+     "title": "Consiglio supremo a difesa: \"Evitare che il Mediterraneo diventi teatro scontri tra Mosca e Kiev\""
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/spagna-alta-affluenza-voto-sanchez-spera-recupero-AJM7iWWC",
-     "title": "Spagna, partito popolare vince le elezioni, Fejoo avrà maggioranza assoluta con l’appoggio di Vox"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/spagna-elezioni-affluenza-record-45-7-sanchez-punta-75-l30p8jbv",
-     "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-oggi-spagna-sanchez-feijoo-sondaggi_7qRdXyMPIBGNA4uKxeBCnF",
-     "title": "Elezioni in Spagna, seggi chiusi: affluenza record, 68% alle 18"
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/30/ucraina-libia-consiglio-supremo-difesa-guerra-meloni-zelensky-video/",
+     "title": "Ucraina, il Consiglio Supremo di Difesa: «La guerra non arrivi nel Mediterraneo». E Meloni striglia Zelensky – Il video"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/29/elezioni-in-spagna-file-record-seggi-anziani-dittatura-franco-gen-z/8587658/",
-     "title": "Elezioni in Spagna, dagli anziani che hanno conosciuto la dittatura di Franco alla Gen Z: tutti in fila per votare"
+     "link": "https://www.ilfattoquotidiano.it/2026/11/30/consiglio-supremo-difesa-attacco-ucraino-libia-notizie/8588898/",
+     "title": "Consiglio supremo di difesa: “Attacco ucraino in Libia aumenta l’instabilità nella regione, va scongiurato l’allargamento del conflitto”"
     }
    ]
   },
@@ -112,8 +181,8 @@
    "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
    "summary": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
    "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
-   "pub_ts": 1796002860,
-   "n_sources": 6,
+   "pub_ts": 1796029920,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -122,19 +191,9 @@
      "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-     "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/eisenkot-a-netanyahu-likud-si-unisca-dopo-formazione-governo_7903426a-67af-4613-b96b-5416d33eae53.html",
-     "title": "Eisenkot a Netanyahu, 'Likud si unisca dopo formazione governo'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/israele-continuano-le-consultazioni-sfuma-lipotesi-di-un-governo-di-unita-nazionale-7c7f7f92-a4e8-41d0-ad0f-9ef7399e5e62.html",
-     "title": "Israele, continuano le consultazioni: sfuma l'ipotesi di un governo di unità nazionale"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/in-israele-trattative-serrate-eisenkot-e-religiosi-ancora-dialogo-netanyahu-e-bennett-AJgopxWC",
+     "title": "In Israele trattative serrate tra Eisenkot e i religiosi, ancora dialogo tra Netanyahu e Bennett"
     },
     {
      "name": "Il Post",
@@ -151,206 +210,44 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52",
-   "summary": "Psoe si ferma a 116 seggi, Fluente Amplio a 10",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
-   "pub_ts": 1796022028,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
-     "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/flash/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_0c7c5e93-923b-4a9f-bfea-3d9433979adf.html",
-     "title": "++ Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52 ++"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-2026-risultati-news-diretta_5jmXUvhFUchJkwmbsO3X51",
-     "title": "Elezioni Spagna, Popolari vincono: maggioranza assoluta con Vox. Feijóo: \"Il paese ha parlato\". Sanchez: \"Notte triste\""
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/spagna-primi-exit-poll-partito-popolare-in-testa-possibile-maggioranza-con-vox/",
-     "title": "Spagna, primi exit poll: Partito Popolare in testa, possibile maggioranza con Vox"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'",
-   "summary": "Rezaei alla Cnn: 'Per gli americani sarà peggiore di quella del 1929'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
-   "pub_ts": 1796023940,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
-     "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-iran-news-oggi-30-novembre-2026_1I2TANNcZNPvdmYyPV0EfD",
-     "title": "Iran, Rezaei: \"Se Trump riaprirà conflitto, scateneremo la più grande crisi economica del secolo\""
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/11/israele-forza-internazionale-di-stabilizzazione-a-gaza-per-disarmare-hamas-ea4b9dc2-86a1-44d4-9224-c5214ce4fab6.html",
-     "title": "Teheran: \"Se Usa attaccano pronti a scatenare crisi economica del secolo\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
-   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-   "pub_ts": 1796022367,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-     "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-congratulazioni-agli-amici-feijo-e-abascal-affluenza-bel-segnale_1b9419a3-fedb-4b9f-a791-4539723d4291.html",
-     "title": "Meloni, congratulazioni agli amici Feijo e Abascal, affluenza bel segnale"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagnole-vittoria-destra-popolari-vox-reazioni-leader-europei-meloni-salvini-tajani-d8dw5mhp",
-     "title": "La destra europea esulta per la vittoria di Pp e Vox. Meloni: «Pronti a lavorare insieme»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
-   "summary": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-   "pub_ts": 1796002500,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna-79f28594-df82-417b-91b3-09934ccfdd08.html",
-     "title": "Sanchez: \"Non è il risultato che aspettavamo, notte triste per la Spagna\""
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
-     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”",
-   "summary": "Il premier in pectore si affaccia al balcone del partito e la piazza lo acclama: “Abbiamo preso in mano il timone. Grazie anche a chi non ci ha votato”",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
-   "pub_ts": 1795998900,
+   "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso",
+   "summary": "Il dossier “What We Know Now”, redatto dalla commissione di vigilanza della Camera, è il primo che dal 1979 si focalizza sulla figura di Lee Harvey Oswald, che sparò a Jfk a Dallas nel ‘63",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
+   "pub_ts": 1796065747,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
-     "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”"
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
+     "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/feijoo-abbattuto-il-muro-governeremo-per-tutti-8ec15e0f-2cd1-47aa-a57d-4afe81109034.html",
-     "title": "Feijoo: \"Abbattuto il muro, governeremo per tutti\""
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-cia-insabbio-la-verita-sul-killer-di-jfk-a-dallas_4501300f-b497-4bea-ac7f-29ce8e1e2c67.html",
+     "title": "'La Cia insabbiò la verità sul killer di Jfk a Dallas'"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/",
-     "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”"
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/",
+     "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
-   "summary": "Meglio le vendite on line. I prodotti elettronici traino per gli acquisti pre natalizi",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
-   "pub_ts": 1796015295,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
-     "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/30/dopo-black-friday-cyber-monday-arriva-travel-tuesday-giorno-viaggi-scontati/",
-     "title": "Dopo il Black Friday e il Cyber Monday arriva il Travel Tuesday: parte la caccia ai viaggi scontati"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
-   "summary": "Domani il voto di fiducia in Parlamento. L'estrema destra resta fuori",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
-   "pub_ts": 1795982900,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
-     "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/svezia-premier-uscente-kristersson-ha-sostegno-un-governo-minoranza-AJffycWC",
-     "title": "Svezia, premier uscente Kristersson ha il sostegno per un governo di minoranza"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
    "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
    "summary": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
    "pub_ts": 1795989734,
-   "n_sources": 7,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
      "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/il-washington-post-liran-ha-usato-starlink-per-attaccare-obiettivi-usa_e251a518-57ac-4768-84e0-fb94d819b8b0.html",
-     "title": "Il Washington Post: 'L'Iran ha usato Starlink per attaccare gli Usa, ira di Musk'"
     },
     {
      "name": "Domani",
@@ -361,21 +258,72 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/11/29/starlink-iran-washington-post/",
      "title": "L’Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni",
+   "summary": "Pp e Vox crescono di cinque punti e raccolgono 14 milioni di voti. A trainare l’avanzata soprattutto gli elettori più giovani",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/?rss",
+   "pub_ts": 1796066145,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/?rss",
+     "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/iran-ha-usato-starlink-attaccare-basi-usa-l-ira-musk-AJLpsMWC",
-     "title": "WP: Iran ha usato Starlink contro Usa. Pentagono e SpaceX smentiscono"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/",
+     "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
+   "summary": "Frenetici negoziati Eisenkot-ultraortodossi. L'ok di Israele a Forza internazionale a Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
+   "pub_ts": 1796064369,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
+     "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/starlink-usato-iran-attacchi-contro-stati-uniti/",
-     "title": "Starlink usato dall’Iran per attacchi contro gli Stati Uniti (update)"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/trump-israele-non-deve-attaccare-liran-prima-di-un-nuovo-governo_3ea72b40-d3f4-4c8e-96bb-16b470cf0563.html",
+     "title": "Trump, 'Israele non deve attaccare l'Iran prima di un nuovo governo'"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'",
+   "summary": "'Coalizione Ursula fuori dal tempo, serve politica economica totalmente diversa'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
+   "pub_ts": 1796060411,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
+     "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/29/spacex-contro-il-washington-post-liran-non-ha-mai-usato-starlink-contro-gli-usa-anche-il-pentagono-smentisce/8587664/",
-     "title": "SpaceX contro il Washington Post: “L’Iran non ha mai usato Starlink contro gli Usa”. Anche il Pentagono smentisce"
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/30/voto-spagna-sanchez-salvini-von-der-leyen-m5s-socialisti-ue/",
+     "title": "Salvini pronto al ribaltone in Ue dopo la sconfitta di Sánchez: «Ora maggioranza a destra». Il M5S: «I Socialisti mollino von der Leyen» – Il video"
     }
    ]
   },
@@ -385,7 +333,7 @@
    "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
    "summary": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
-   "pub_ts": 1795962158,
+   "pub_ts": 1796040773,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -404,56 +352,78 @@
   {
    "category": "tech",
    "area": null,
-   "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi",
-   "summary": "Dieci domande al giorno a un chatbot valgono meno di 100 MB al mese, ma cambiano il modo in cui usiamo le reti. L'Ericsson Mobility Report di novembre racconta anche un 5G ancora a metà strada, le prime corsie preferenziali a pagamento in Italia e il peso crescente dei data...",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
-   "pub_ts": 1796023018,
+   "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni",
+   "summary": "L’intelligenza artificiale sta diventando una confidente a cui affidiamo problemi sentimentali e decisioni personali. Con quali conseguenze? Ne abbiamo parlato con Simone Schnall, professoressa di psicologia sociale sperimentale all’Università di Cambridge, secondo cui alcuni...",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
+   "pub_ts": 1796064128,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
-     "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi"
+     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
+     "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday",
-   "summary": "Il Magic Mouse originale di Apple scende a un prezzo super conveniente per il Cyber Monday: Bluetooth, Multi-Touch e ricarica USB-C. The post Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
-   "pub_ts": 1796022964,
+   "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)",
+   "summary": "Dall’iPod nano lanciato nel 2006 a oggi, Apple e i suoi clienti hanno raccolto oltre 250 milioni di dollari per combattere l’AIDS. La nuova collezione comprende Apple Watch, AirPods, HomePod mini e AirTag",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
+   "pub_ts": 1796063907,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
-     "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
+     "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Post social creati con l'IA, le interazioni in calo fino al 24%",
+   "summary": "Ricerca, il 78% degli utenti preferisce i contenuti reali",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
+   "pub_ts": 1796060083,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
+     "title": "Post social creati con l'IA, le interazioni in calo fino al 24%"
     }
    ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni",
-   "summary": "Il presidente Díaz-Canel consegna l'onorificenza, l'artista la dedica alla trova",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
-   "pub_ts": 1796006789,
-   "n_sources": 2,
+   "title": "Treccani, è 'coraggio' la parola per il 2026",
+   "summary": "Mancuso: \"Una terapia per le ansie di oggi\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
+   "pub_ts": 1796060214,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
-     "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
+     "title": "Treccani, è 'coraggio' la parola per il 2026"
     },
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_ca91d291-fcfb-4989-bbaf-6348b4d5150f.html",
-     "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/11/30/news/coraggio_parola_anno_treccani-425760349/",
+     "title": "“Coraggio” è la parola dell’anno per la Treccani"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/coraggio-e-la-parola-per-il-2026-scelta-dalla-treccani_5UJ8bAqiTnedl2gvYRp2ln",
+     "title": "'Coraggio' è la parola per il 2026 scelta dalla Treccani"
     }
    ],
    "subtype": "cultura"
@@ -461,22 +431,27 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso",
-   "summary": "Il film racconta l'incontro tra una donna transgender e un bambino ebreo in fuga",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
-   "pub_ts": 1796003400,
-   "n_sources": 2,
+   "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala",
+   "summary": "Prima inaugurazione firmata Michieletto, incognita sciopero",
+   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
+   "pub_ts": 1796059510,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
-     "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso"
+     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
+     "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/torino-film-festival-isabelle-huppert-il-mio-amore-per-i-personaggi-scomodi-e-inquieti-e505a050-3c6d-4e2f-bbe8-4b3d83a3aa21.html",
-     "title": "Torino Film Festival, Isabelle Huppert: \"Il mio amore per i personaggi scomodi e inquieti\""
+     "link": "https://www.rainews.it/articoli/2026/11/musica-teatro-alla-scala-il-7-dicembre-si-apre-con-otello-debutta-chung-288b627e-78f2-41ac-8e93-950259b971ff.html",
+     "title": "Teatro alla Scala, il 7 dicembre si apre con Otello: debutta Chung"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/11/30/prima-della-scala-2026-tutto-sullotello-di-verdi-che-inaugura-la-stagione-il-7-dicembre-il-cast-la-regia-di-damiano-michieletto-la-trama-e-dove-vedere-lopera-in-diretta-assenti-meloni-mattarella/8588775/",
+     "title": "Prima della Scala 2026, tutto sull’Otello di Verdi che inaugura la stagione il 7 dicembre: il cast, la regia di Damiano Michieletto, la trama e dove vedere l’opera in diretta. Assenti sia Meloni che Mattarella"
     }
    ],
    "subtype": "cultura"
@@ -484,40 +459,50 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
-   "summary": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
-   "pub_ts": 1795972112,
+   "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo",
+   "summary": "Una scena di un suo film contiene una battuta sul pene della statua che ne sminuirebbe il valore culturale",
+   "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
+   "pub_ts": 1796062644,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
+     "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/11/battuta-sul-david-di-michelangelo-in-un-film-netflix-dovra-risarcire-il-ministero-della-cultura-8ac11a6e-531b-43f0-b2d1-1a72cd0577ca.html",
+     "title": "Battuta sul David di Michelangelo in un film: Netflix dovrà risarcire il Ministero della Cultura"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/genitali-david-multa-netflix-quanto-pagare_2niwfeHj1nfjin9aCWTryJ",
+     "title": "Battuta sui genitali del David di Michelangelo, Netflix condannata a pagare"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste",
+   "summary": "Basate sul Dna, aprono a trattamenti più mirati",
+   "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
+   "pub_ts": 1796067981,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
-     "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
+     "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/umbria/notizie/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_e5b06e47-587c-42d6-850b-cf5dd62cc9d9.html",
-     "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'",
-   "summary": "Da Roma forniti 150 milioni per 2026-2028 rispetto a 185 milioni del triennio precedente",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
-   "pub_ts": 1795986518,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
-     "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'"
+     "name": "Media INAF",
+     "link": "https://www.media.inaf.it/2026/11/30/alzheimer-microgravita/",
+     "title": "L’Alzheimer visto dallo spazio"
     }
    ],
    "subtype": "scienza"
@@ -525,17 +510,22 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv",
-   "summary": "\"Cambiare le parole con cui raccontiamo il virus favorisce la prevenzione e i test\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
-   "pub_ts": 1795986492,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Suicidi in carcere, rischio fino a 20 volte superiore rispetto a chi è libero",
+   "summary": "'Osservatorio permanente regionale per la sanità penitenziaria della Campania'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/suicidi-in-carcere-rischio-fino-a-20-volte-superiore-rispetto-a-chi-e-libero_79a6cc51-4269-4295-8e3f-308b121fd903.html",
+   "pub_ts": 1796065493,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
-     "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/suicidi-in-carcere-rischio-fino-a-20-volte-superiore-rispetto-a-chi-e-libero_79a6cc51-4269-4295-8e3f-308b121fd903.html",
+     "title": "Suicidi in carcere, rischio fino a 20 volte superiore rispetto a chi è libero"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/11/30/news/salute_mentale_in_carcere_rischio_suicido_20_volte_superiore-425760808/?rss",
+     "title": "Salute mentale in carcere: in Italia il rischio suicido è 20 volte superiore rispetto a chi è libero"
     }
    ],
    "subtype": "scienza"
@@ -543,20 +533,38 @@
  ],
  "articles": [
   {
-   "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
-   "description": "",
-   "pub_ts": 1796021701,
-   "source": "ANSA",
+   "title": "Sanchez si dimette da segretario del Partito socialista",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
+   "description": "Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione",
+   "pub_ts": 1796050243,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
-   "description": "Secondo i dati diffusi dal ministero dell'Interno",
-   "pub_ts": 1796022485,
+   "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+   "description": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+   "pub_ts": 1796066580,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html",
+   "description": "'Rinuncio anche alla presidenza dell'Internazionale socialista'",
+   "pub_ts": 1796037409,
    "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
+   "description": "Il Consiglio supremo di difesa: 'Contro le insidie ibride risorse e sinergia istituzionale'",
+   "pub_ts": 1796072160,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -564,71 +572,17 @@
    "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
    "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
    "description": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
-   "pub_ts": 1796002860,
+   "pub_ts": 1796029920,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
-   "description": "Psoe si ferma a 116 seggi, Fluente Amplio a 10",
-   "pub_ts": 1796022028,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
-   "description": "Rezaei alla Cnn: 'Per gli americani sarà peggiore di quella del 1929'",
-   "pub_ts": 1796023940,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-   "description": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "pub_ts": 1796022367,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-   "description": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
-   "pub_ts": 1796002500,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
-   "description": "Il premier in pectore si affaccia al balcone del partito e la piazza lo acclama: “Abbiamo preso in mano il timone. Grazie anche a chi non ci ha votato”",
-   "pub_ts": 1795998900,
+   "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
+   "description": "Il dossier “What We Know Now”, redatto dalla commissione di vigilanza della Camera, è il primo che dal 1979 si focalizza sulla figura di Lee Harvey Oswald, che sparò a Jfk a Dallas nel ‘63",
+   "pub_ts": 1796065747,
    "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
-   "description": "Meglio le vendite on line. I prodotti elettronici traino per gli acquisti pre natalizi",
-   "pub_ts": 1796015295,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_2a9b91fe-843a-4b27-852d-1941948bc9d2.html",
-   "description": "Domani il voto di fiducia in Parlamento. L'estrema destra resta fuori",
-   "pub_ts": 1795982900,
-   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
@@ -639,76 +593,112 @@
    "pub_ts": 1795989734,
    "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
+  },
+  {
+   "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/?rss",
+   "description": "Pp e Vox crescono di cinque punti e raccolgono 14 milioni di voti. A trainare l’avanzata soprattutto gli elettori più giovani",
+   "pub_ts": 1796066145,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
+   "description": "Frenetici negoziati Eisenkot-ultraortodossi. L'ok di Israele a Forza internazionale a Gaza",
+   "pub_ts": 1796064369,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
+   "description": "'Coalizione Ursula fuori dal tempo, serve politica economica totalmente diversa'",
+   "pub_ts": 1796060411,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
   },
   {
    "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
    "description": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
-   "pub_ts": 1795962158,
+   "pub_ts": 1796040773,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
-   "description": "Dieci domande al giorno a un chatbot valgono meno di 100 MB al mese, ma cambiano il modo in cui usiamo le reti. L'Ericsson Mobility Report di novembre racconta anche un 5G ancora a metà strada, le prime corsie preferenziali a pagamento in Italia e il peso crescente dei data...",
-   "pub_ts": 1796023018,
+   "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
+   "description": "L’intelligenza artificiale sta diventando una confidente a cui affidiamo problemi sentimentali e decisioni personali. Con quali conseguenze? Ne abbiamo parlato con Simone Schnall, professoressa di psicologia sociale sperimentale all’Università di Cambridge, secondo cui alcuni...",
+   "pub_ts": 1796064128,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday",
-   "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
-   "description": "Il Magic Mouse originale di Apple scende a un prezzo super conveniente per il Cyber Monday: Bluetooth, Multi-Touch e ricarica USB-C. The post Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday appeared first on Punto Informatico .",
-   "pub_ts": 1796022964,
-   "source": "Punto Informatico",
+   "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
+   "description": "Dall’iPod nano lanciato nel 2006 a oggi, Apple e i suoi clienti hanno raccolto oltre 250 milioni di dollari per combattere l’AIDS. La nuova collezione comprende Apple Watch, AirPods, HomePod mini e AirTag",
+   "pub_ts": 1796063907,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
-   "description": "Il presidente Díaz-Canel consegna l'onorificenza, l'artista la dedica alla trova",
-   "pub_ts": 1796006789,
-   "source": "ANSA Mondo",
+   "title": "Post social creati con l'IA, le interazioni in calo fino al 24%",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
+   "description": "Ricerca, il 78% degli utenti preferisce i contenuti reali",
+   "pub_ts": 1796060083,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
-   "section": "varia"
+   "section": "tech"
   },
   {
-   "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
-   "description": "Il film racconta l'incontro tra una donna transgender e un bambino ebreo in fuga",
-   "pub_ts": 1796003400,
+   "title": "Treccani, è 'coraggio' la parola per il 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
+   "description": "Mancuso: \"Una terapia per le ansie di oggi\"",
+   "pub_ts": 1796060214,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Nel cuore dell'Umbria uno dei più grandi anfiteatri romani del centro Italia",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/29/nel-cuore-dellumbria-uno-dei-piu-grandi-anfiteatri-romani-del_384e0807-3898-4a1e-b735-43f13e9a2c36.html",
-   "description": "Trovato a Foligno durante gli scavi nell'area di Santa Maria in Campis",
-   "pub_ts": 1795972112,
+   "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala",
+   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
+   "description": "Prima inaugurazione firmata Michieletto, incognita sciopero",
+   "pub_ts": 1796059510,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Aids, infettivologi 'no a tagli Fondo Globale o si rischia ripresa epidemia'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
-   "description": "Da Roma forniti 150 milioni per 2026-2028 rispetto a 185 milioni del triennio precedente",
-   "pub_ts": 1795986518,
-   "source": "ANSA Salute",
+   "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo",
+   "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
+   "description": "Una scena di un suo film contiene una battuta sul pene della statua che ne sminuirebbe il valore culturale",
+   "pub_ts": 1796062644,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
-   "description": "\"Cambiare le parole con cui raccontiamo il virus favorisce la prevenzione e i test\"",
-   "pub_ts": 1795986492,
+   "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste",
+   "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
+   "description": "Basate sul Dna, aprono a trattamenti più mirati",
+   "pub_ts": 1796067981,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Suicidi in carcere, rischio fino a 20 volte superiore rispetto a chi è libero",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/30/suicidi-in-carcere-rischio-fino-a-20-volte-superiore-rispetto-a-chi-e-libero_79a6cc51-4269-4295-8e3f-308b121fd903.html",
+   "description": "'Osservatorio permanente regionale per la sanità penitenziaria della Campania'",
+   "pub_ts": 1796065493,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
