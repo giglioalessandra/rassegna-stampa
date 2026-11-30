@@ -1,6 +1,6 @@
 {
- "generated_at": 1795996430,
- "updated_at": 1795996430,
+ "generated_at": 1796024356,
+ "updated_at": 1796024356,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,28 +9,43 @@
  "items": [
   {
    "category": "politica",
-   "area": "italia",
-   "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
-   "summary": "Affluenza storica al 78%. 'Feijoo sarà premier', Sanchez sconfitto",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-   "pub_ts": 1795994754,
-   "n_sources": 11,
+   "area": "mondo",
+   "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+   "summary": "",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
+   "pub_ts": 1796021701,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-     "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/pp-vinceremo-le-elezioni-e-feijoo-sara-premier_c650f831-4740-438c-974f-e33bf7db39c7.html",
-     "title": "Pp, 'vinceremo le elezioni e Feijoo sarà premier'"
+     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
+     "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa"
     },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
-     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_elezioni_risultati_vincitori_popolari_estrema_destra-425759800/?rss",
+     "title": "La destra si prende la Spagna: vincono i popolari, boom di Vox. Insieme hanno la maggioranza"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/30/le-prime-pagine-di-oggi-4749/",
+     "title": "Le prime pagine di oggi"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/la-spagna-svolta-a-destra-partito-popolare-e-vox-vincono-le-elezioni-034f3142-7729-4aec-a902-2f8ba2e55eb9.html",
+     "title": "La Spagna svolta a destra, Partito popolare e Vox vincono le elezioni"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_elezioni_risultati_vincitori_popolari_estrema_destra-425759800/",
+     "title": "La destra si prende la Spagna: vincono i popolari, boom di Vox. Insieme hanno la maggioranza"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-partito-popolare-neofranchisti-vox-sanchez-riconosce-sconfitta-fp06vsln",
+     "title": "Elezioni in Spagna, vittoria del Partito popolare e dei neofranchisti di Vox. Sánchez: «Notte triste per il paese»"
     },
     {
      "name": "Adnkronos Esteri",
@@ -38,14 +53,36 @@
      "title": "Elezioni in Spagna, Feijoo batte Sanchez: chi è il leader del Partito Popolare"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/",
-     "title": "La destra ha vinto le elezioni in Spagna"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/spagna-pronta-alla-svolta-a-destra-sanchez-al-capolinea/",
+     "title": "Spagna pronta alla svolta a destra, Sanchez al capolinea"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023",
+   "summary": "Secondo i dati diffusi dal ministero dell'Interno",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
+   "pub_ts": 1796022485,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
+     "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/elezioni-in-spagna-madrid-blinda-il-voto-con-piano-cyber-anti-hacker-b2f87226-cea3-4927-8544-092ad7f43f30.html",
-     "title": "Elezioni in Spagna: Madrid blinda il voto con un piano cyber anti-hacker"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/29/news/elezioni_spagna_sorogoyen_intervista_regista_destra_clima_violenza_voto_fronte_sinistre-425757796/?rss",
+     "title": "Elezioni Spagna, Sorogoyen: “Nazionalisti creano un clima di violenza, per la prima volta ho paura”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/episodes/ep-1338-la-spagna-va-a-destra-e-le-altre-storie-di-oggi/",
+     "title": "Ep. 1338 – La Spagna va a destra e le altre storie di oggi"
     },
     {
      "name": "Sole 24 Ore Mondo",
@@ -58,14 +95,9 @@
      "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/diretta/elezioni_spagna_2026_sanchez_feijoo_abascal_risultati-425758037/",
-     "title": "Elezioni in Spagna, le news in diretta. Pp + Vox superano la maggioranza assoluta. Affluenza al 78%, record dal 1982. Feijóo: “Governeremo per tutti i cittadini”. Abascal: “Missione compiuta”. Sanchez ammette la sconfitta"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/spagna-pronta-alla-svolta-a-destra-sanchez-al-capolinea/",
-     "title": "Spagna pronta alla svolta a destra, Sanchez al capolinea"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-oggi-spagna-sanchez-feijoo-sondaggi_7qRdXyMPIBGNA4uKxeBCnF",
+     "title": "Elezioni in Spagna, seggi chiusi: affluenza record, 68% alle 18"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -77,13 +109,18 @@
   {
    "category": "politica",
    "area": "italia",
-   "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
-   "summary": "'Alla Knesset giovedì'. Herzog invita premier e procura a un'intesa sul processo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-   "pub_ts": 1795979576,
+   "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
+   "summary": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
+   "pub_ts": 1796002860,
    "n_sources": 6,
    "documented": true,
    "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
+     "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu"
+    },
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
@@ -95,127 +132,46 @@
      "title": "Eisenkot a Netanyahu, 'Likud si unisca dopo formazione governo'"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/israele_elezioni_mossa_netanyahu_governo_con_eisenkot-425757511/?rss",
-     "title": "Israele, Netanyahu: “Eisenkot premier”. Colloqui per il governo insieme: l’incontro durato due ore"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/israele-continuano-le-consultazioni-sfuma-lipotesi-di-un-governo-di-unita-nazionale-7c7f7f92-a4e8-41d0-ad0f-9ef7399e5e62.html",
+     "title": "Israele, continuano le consultazioni: sfuma l'ipotesi di un governo di unità nazionale"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/11/29/israele-unita-nazionale-negoziati/",
+     "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale"
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-netanyahu-governo-unita-nazionale-colloquio-profonde-divergenze-nf6ywk0v",
      "title": "Israele, Eisenkot e Netanyahu a colloquio: «Profonde divergenze»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/governo-unita-israele-netanyahu-eisenkot-oggi-ultime-notizie_11EnxFrnNxyLFwzaNztkoz",
-     "title": "Israele, Netanyahu apre a governo di unità nazionale: domenica l'incontro con Eisenkot"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/due-operatori-medici-senza-frontiere-uccisi-gaza-attacco-israeliano-AJAdnvVC",
-     "title": "Israele, domenica mattina previsto incontro Netanyahu-Eisenkot"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
-   "summary": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
-   "pub_ts": 1795981680,
-   "n_sources": 5,
+   "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52",
+   "summary": "Psoe si ferma a 116 seggi, Fluente Amplio a 10",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
+   "pub_ts": 1796022028,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
-     "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
+     "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52"
     },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/la-prima-richiesta-di-morte-in-israele-1fae26db-708c-466e-bdbd-47caf48f3f81.html",
-     "title": "La prima richiesta di morte in Israele"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/israele-pena-morte-palestinese-terrorismo/",
-     "title": "Israele, chiesta per la prima volta la pena di morte per un palestinese accusato di terrorismo"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-pena-di-morte-palestinese_2R0M3qhDdWbITrcYanl37B",
-     "title": "Israele, procura militare chiederà pena di morte per palestinese che ha ucciso colono"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/29/israele-prima-richiesta-di-condanna-a-morte-per-un-palestinese-applicata-la-legge-voluta-dal-ministro-ben-gvir/8587577/",
-     "title": "Israele, prima richiesta di condanna a morte per un palestinese. Ben Gvir esulta con la foto di un cappio"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
-   "summary": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-   "pub_ts": 1795993296,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
-     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-partito-popolare-neofranchisti-vox-sanchez-riconosce-sconfitta-fp06vsln",
-     "title": "Elezioni in Spagna, vittoria del Partito popolare e dei neofranchisti di Vox. Sánchez riconosce la sconfitta: «Notte triste per il paese»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
-   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-   "pub_ts": 1795993482,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-     "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'"
+     "link": "https://www.ansa.it/sito/notizie/flash/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_0c7c5e93-923b-4a9f-bfea-3d9433979adf.html",
+     "title": "++ Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52 ++"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-congratulazioni-agli-amici-feijo-e-abascal-affluenza-bel-segnale_1b9419a3-fedb-4b9f-a791-4539723d4291.html",
-     "title": "Meloni, congratulazioni agli amici Feijo e Abascal, affluenza bel segnale"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta",
-   "summary": "Al Partito Popolare 134 deputati, all'estrema destra 50, 2 a Upn-Pp. Il Psoe a 117",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
-   "pub_ts": 1795986633,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
-     "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-2026-risultati-news-diretta_5jmXUvhFUchJkwmbsO3X51",
+     "title": "Elezioni Spagna, Popolari vincono: maggioranza assoluta con Vox. Feijóo: \"Il paese ha parlato\". Sanchez: \"Notte triste\""
     },
     {
      "name": "Nicola Porro",
@@ -227,22 +183,130 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
-   "summary": "Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
-   "pub_ts": 1795984901,
-   "n_sources": 2,
+   "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'",
+   "summary": "Rezaei alla Cnn: 'Per gli americani sarà peggiore di quella del 1929'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
+   "pub_ts": 1796023940,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
-     "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
+     "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/seggi-aperti-spagna-voto-386-milioni-spagnoli-AJBMfJWC",
-     "title": "Voto in Spagna: forte affluenza, alle 14 al 45,5% (+5 punti sul 2023)"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-iran-news-oggi-30-novembre-2026_1I2TANNcZNPvdmYyPV0EfD",
+     "title": "Iran, Rezaei: \"Se Trump riaprirà conflitto, scateneremo la più grande crisi economica del secolo\""
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/11/israele-forza-internazionale-di-stabilizzazione-a-gaza-per-disarmare-hamas-ea4b9dc2-86a1-44d4-9224-c5214ce4fab6.html",
+     "title": "Teheran: \"Se Usa attaccano pronti a scatenare crisi economica del secolo\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
+   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+   "pub_ts": 1796022367,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
+     "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-congratulazioni-agli-amici-feijo-e-abascal-affluenza-bel-segnale_1b9419a3-fedb-4b9f-a791-4539723d4291.html",
+     "title": "Meloni, congratulazioni agli amici Feijo e Abascal, affluenza bel segnale"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagnole-vittoria-destra-popolari-vox-reazioni-leader-europei-meloni-salvini-tajani-d8dw5mhp",
+     "title": "La destra europea esulta per la vittoria di Pp e Vox. Meloni: «Pronti a lavorare insieme»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
+   "summary": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+   "pub_ts": 1796002500,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna-79f28594-df82-417b-91b3-09934ccfdd08.html",
+     "title": "Sanchez: \"Non è il risultato che aspettavamo, notte triste per la Spagna\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
+     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”",
+   "summary": "Il premier in pectore si affaccia al balcone del partito e la piazza lo acclama: “Abbiamo preso in mano il timone. Grazie anche a chi non ci ha votato”",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
+   "pub_ts": 1795998900,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
+     "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/11/feijoo-abbattuto-il-muro-governeremo-per-tutti-8ec15e0f-2cd1-47aa-a57d-4afe81109034.html",
+     "title": "Feijoo: \"Abbattuto il muro, governeremo per tutti\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/",
+     "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
+   "summary": "Meglio le vendite on line. I prodotti elettronici traino per gli acquisti pre natalizi",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
+   "pub_ts": 1796015295,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
+     "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/11/30/dopo-black-friday-cyber-monday-arriva-travel-tuesday-giorno-viaggi-scontati/",
+     "title": "Dopo il Black Friday e il Cyber Monday arriva il Travel Tuesday: parte la caccia ai viaggi scontati"
     }
    ]
   },
@@ -269,57 +333,13 @@
    ]
   },
   {
-   "category": "politica",
-   "area": "italia",
-   "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi",
-   "summary": "Faccia a faccia di due ore alla Kirya, ma non c'è l'accordo. Il leader di Yashar invita il Likud a unirsi all'esecutivo una volta che si sarà insediato. Il leader arabo Abbas dichiara Hamas organizzazione terroristica",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
-   "pub_ts": 1795960915,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
-     "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/",
-     "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "I guai di Sánchez che hanno portato al voto",
-   "summary": "Dai casi giudiziari che coinvolgono moglie, fratello ed ex collaboratori alle crisi politiche e sociali: le vicende che hanno logorato il premier spagnolo fino alla conclusione anticipata della legislatura",
-   "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
-   "pub_ts": 1795981500,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
-     "title": "I guai di Sánchez che hanno portato al voto"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/spagna-al-voto-sanchez-tutto-e-i-popolari-devono-fare-i-conti-con-vox/",
-     "title": "Voto Spagna, Sanchez a rischio. E i popolari devono fare i conti con Vox"
-    }
-   ]
-  },
-  {
    "category": "tech",
    "area": null,
    "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
    "summary": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
    "pub_ts": 1795989734,
-   "n_sources": 10,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
@@ -343,29 +363,14 @@
      "title": "L’Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/liran-uso-starlink-per-attacchi-a-obbiettivi-usa-lira-di-musk-1420eae3-84aa-4ccc-b873-0a02f8a6c755.html",
-     "title": "L'Iran usò Starlink per attacchi a obbiettivi Usa, l'ira di Musk"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/29/iran-usa-starlink-attacchi-elon-musk/",
-     "title": "Washington Post: «L’Iran ha usato Starlink per colpire le forze Usa». L’ira di Elon Musk"
-    },
-    {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/iran-ha-usato-starlink-attaccare-basi-usa-l-ira-musk-AJLpsMWC",
      "title": "WP: Iran ha usato Starlink contro Usa. Pentagono e SpaceX smentiscono"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/29/news/iran_uso_starlink_colpire_usa_musk_furioso-425758675/",
-     "title": "“Teheran ha usato Starlink per colpire gli Usa, Musk furioso”: la rivelazione del Washington Post"
-    },
-    {
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/starlink-usato-iran-attacchi-contro-stati-uniti/",
-     "title": "Starlink usato dall’Iran per attacchi contro gli Stati Uniti"
+     "title": "Starlink usato dall’Iran per attacchi contro gli Stati Uniti (update)"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -399,125 +404,82 @@
   {
    "category": "tech",
    "area": null,
-   "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'",
-   "summary": "L'azienda di ChatGpt denuncia il colosso del tech: 'Ha ottenuto i nostri piani'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
-   "pub_ts": 1795892189,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi",
+   "summary": "Dieci domande al giorno a un chatbot valgono meno di 100 MB al mese, ma cambiano il modo in cui usiamo le reti. L'Ericsson Mobility Report di novembre racconta anche un 5G ancora a metà strada, le prime corsie preferenziali a pagamento in Italia e il peso crescente dei data...",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
+   "pub_ts": 1796023018,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
-     "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/openai-denuncia-apple-furto-segreti-commerciali/",
-     "title": "OpenAI denuncia Apple per furto di segreti commerciali"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
+     "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby",
-   "summary": "Vincendo così la prima edizione del Nations Championship, dopo una partita combattuta ed emozionante",
-   "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
-   "pub_ts": 1795983802,
+   "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday",
+   "summary": "Il Magic Mouse originale di Apple scende a un prezzo super conveniente per il Cyber Monday: Bluetooth, Multi-Touch e ricarica USB-C. The post Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday appeared first on Punto Informatico .",
+   "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
+   "pub_ts": 1796022964,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
-     "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
+     "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday"
     }
    ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'",
-   "summary": "Il co-fondatore dei Beach Boys si era esibito diverse volte a Mar-a-Lago",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
-   "pub_ts": 1795978837,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
-     "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/29/e-morto-mike-love-cofondatore-dei-beach-boys_c91f9251-10a4-4833-9705-6a2a088be071.html",
-     "title": "Addio a Mike Love, cofondatore dei Beach Boys"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/morto-mike-love-dei-beach-boys-fe384121-d5db-44c0-a048-854aeb51f8b0.html",
-     "title": "Addio a Mike Love cofondatore dei Beach Boys"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/mike-love-beach-boys-morto/",
-     "title": "È morto a 85 anni Mike Love, cantante dei Beach Boys"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
-   "summary": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
-   "pub_ts": 1795940288,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
-     "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_f7dd3b14-00b9-4139-a5c7-4b9ec1853f0d.html",
-     "title": "Sindacati base proclamano sciopero generale il 4 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/sciopero-trasporti-3-4-dicembre/",
-     "title": "Tra il 3 e il 4 dicembre è previsto uno sciopero dei lavoratori dei trasporti, in adesione allo sciopero generale"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
-   "summary": "Siaaic: 'Non confondere l'allergia, potenzialmente fatale, con l'intolleranza al lattosio'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
-   "pub_ts": 1795984341,
+   "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni",
+   "summary": "Il presidente Díaz-Canel consegna l'onorificenza, l'artista la dedica alla trova",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
+   "pub_ts": 1796006789,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
-     "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
+     "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_ca91d291-fcfb-4989-bbaf-6348b4d5150f.html",
+     "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso",
+   "summary": "Il film racconta l'incontro tra una donna transgender e un bambino ebreo in fuga",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
+   "pub_ts": 1796003400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
+     "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/allergie-fatali-lesperto-chi-e-allergico-porti-con-se-ladrenalina-da50ed1d-ceb3-40d9-9211-2995bd5220ca.html",
-     "title": "Allergie fatali, l'esperto: \"Chi è allergico porti con sé l'adrenalina\""
+     "link": "https://www.rainews.it/video/2026/11/torino-film-festival-isabelle-huppert-il-mio-amore-per-i-personaggi-scomodi-e-inquieti-e505a050-3c6d-4e2f-bbe8-4b3d83a3aa21.html",
+     "title": "Torino Film Festival, Isabelle Huppert: \"Il mio amore per i personaggi scomodi e inquieti\""
     }
    ],
-   "subtype": "scienza"
+   "subtype": "cultura"
   },
   {
    "category": "varia",
@@ -561,66 +523,66 @@
    "subtype": "scienza"
   },
   {
-   "category": "cronaca",
+   "category": "varia",
    "area": null,
-   "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
-   "summary": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
-   "pub_ts": 1795946823,
-   "n_sources": 3,
-   "documented": true,
+   "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv",
+   "summary": "\"Cambiare le parole con cui raccontiamo il virus favorisce la prevenzione e i test\"",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
+   "pub_ts": 1795986492,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
-     "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/",
-     "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/kiev-colpita-unita-elite-russa-berdyansk-30-morti-e-70-feriti-AJ0832VC",
-     "title": "Kiev: colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
+     "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv"
     }
-   ]
+   ],
+   "subtype": "scienza"
   }
  ],
  "articles": [
   {
-   "title": "La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
-   "description": "Affluenza storica al 78%. 'Feijoo sarà premier', Sanchez sconfitto",
-   "pub_ts": 1795994754,
+   "title": "PRIME PAGINE | La Spagna vira a destra, Vox vola e porta il Partito popolare alla Moncloa",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/11/30/prime-pagine-la-spagna-vira-a-destra-vox-vola-e-porta-il-partito-popolare_1c95e130-9f50-4ab9-be58-849bb8160f03.html",
+   "description": "",
+   "pub_ts": 1796021701,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, Eisenkot non abbocca: 'Il Likud di Netanyahu si unisca al governo fatto'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/processo-netanyahu-herzog-invita-le-parti-ad-unintesa-per-concludere-il-dibattimento_c58334e0-9c88-4987-b686-06a4a6ad0e3c.html",
-   "description": "'Alla Knesset giovedì'. Herzog invita premier e procura a un'intesa sul processo",
-   "pub_ts": 1795979576,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Israele, per la prima volta procura chiede pena di morte per un terrorista",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/29/israele-per-la-prima-volta-procura-chiede-pena-di-morte-per-un-terrorista_6e91158a-22c1-422a-a5ac-6414be06bd68.html",
-   "description": "Media, 'applicata la nuova legge'. In attentato fu ucciso cittadino franco-israeliano",
-   "pub_ts": 1795981680,
+   "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
+   "description": "Secondo i dati diffusi dal ministero dell'Interno",
+   "pub_ts": 1796022485,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
-   "description": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
-   "pub_ts": 1795993296,
+   "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
+   "description": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
+   "pub_ts": 1796002860,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Risultati finali Spagna, Pp vince con 132 seggi e boom di Vox con 52",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/risultati-finali-spagna-pp-vince-con-132-seggi-e-boom-di-vox-con_6d4b9b7f-b21a-4e8f-be13-9c65b1435524.html",
+   "description": "Psoe si ferma a 116 seggi, Fluente Amplio a 10",
+   "pub_ts": 1796022028,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Teheran, 'se Usa riprendono la guerra scateneremo la più grande crisi economica'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/teheran-se-usa-riprendono-la-guerra-scateneremo-la-piu-grande-crisi-economica_01dc75c4-54ee-41e8-a481-96d089a46abe.html",
+   "description": "Rezaei alla Cnn: 'Per gli americani sarà peggiore di quella del 1929'",
+   "pub_ts": 1796023940,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
@@ -629,26 +591,35 @@
    "title": "Meloni agli amici Feijóo e Abascal: 'Pronti a lavorare insieme'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/11/29/meloni-agli-amici-feijoo-e-abascal-pronti-a-lavorare-insieme_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
    "description": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "pub_ts": 1795993482,
+   "pub_ts": 1796022367,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Al 60% dello spoglio, Pp e Vox a 186 seggi consolidano la maggioranza assoluta",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/al-60-dello-spoglio-pp-e-vox-a-186-seggi-consolidano-la-maggioranza-assoluta_c1bf7496-f520-47b1-93c9-a2e024d03a24.html",
-   "description": "Al Partito Popolare 134 deputati, all'estrema destra 50, 2 a Upn-Pp. Il Psoe a 117",
-   "pub_ts": 1795986633,
+   "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_7f284154-810e-4175-9c7e-e12d15342a02.html",
+   "description": "Il premier uscente ammette la sconfitta, 'ma non ci arrendiamo'",
+   "pub_ts": 1796002500,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "In Spagna affluenza finale oltre il 78%, la più alta in 40 anni",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/in-spagna-affluenza-finale-oltre-il-78-la-piu-alta-in-40-anni_e3d756c0-8d06-46d6-a5c2-d678583c81b9.html",
-   "description": "Calcolo definitivo ancora in corso, livelli vicini a quelli del 1982",
-   "pub_ts": 1795984901,
-   "source": "ANSA Mondo",
+   "title": "Il boato della folla per Feijóo, con lui i popolari tornano al governo: “Abbiamo abbattuto un muro”",
+   "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_prossimo_premier_feijoo_partito_popolare-425759787/?rss",
+   "description": "Il premier in pectore si affaccia al balcone del partito e la piazza lo acclama: “Abbiamo preso in mano il timone. Grazie anche a chi non ci ha votato”",
+   "pub_ts": 1795998900,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Black Friday positivo negli Usa, stime in rialzo anche per Cyber Monday",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/29/black-friday-positivo-negli-usa-stime-in-rialzo-anche-per-cyber_a978dcbb-fcf7-4d4f-ad55-505aba3df49b.html",
+   "description": "Meglio le vendite on line. I prodotti elettronici traino per gli acquisti pre natalizi",
+   "pub_ts": 1796015295,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -658,24 +629,6 @@
    "description": "Domani il voto di fiducia in Parlamento. L'estrema destra resta fuori",
    "pub_ts": 1795982900,
    "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Eisenkot-Netanyahu, niente unità: l’ex generale verso un governo con ultraortodossi e (forse) arabi",
-   "link": "https://www.repubblica.it/esteri/2026/11/29/news/eisenkot_colloqui_netanyahu_niente_unita_governo_israele_ultraortodossi_arabi-425758908/?rss",
-   "description": "Faccia a faccia di due ore alla Kirya, ma non c'è l'accordo. Il leader di Yashar invita il Likud a unirsi all'esecutivo una volta che si sarà insediato. Il leader arabo Abbas dichiara Hamas organizzazione terroristica",
-   "pub_ts": 1795960915,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "I guai di Sánchez che hanno portato al voto",
-   "link": "https://www.rainews.it/video/2026/11/i-guai-di-sanchez-che-hanno-portato-al-voto-afa4cb2b-fac7-429c-9cce-29c85dd1e65e.html",
-   "description": "Dai casi giudiziari che coinvolgono moglie, fratello ed ex collaboratori alle crisi politiche e sociali: le vicende che hanno logorato il premier spagnolo fino alla conclusione anticipata della legislatura",
-   "pub_ts": 1795981500,
-   "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
@@ -698,47 +651,38 @@
    "section": "tech"
   },
   {
-   "title": "OpenAI accusa Apple, 'rubati nostri segreti grazie ad un ex dipendente'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/28/openai-accusa-apple-rubati-nostri-segreti-grazie-ad-un-ex-dipendente_33fe6daa-1f02-4e4a-9db0-71c82776859c.html",
-   "description": "L'azienda di ChatGpt denuncia il colosso del tech: 'Ha ottenuto i nostri piani'",
-   "pub_ts": 1795892189,
-   "source": "ANSA Tecnologia",
+   "title": "Il traffico dell'IA sulla rete mobile è cresciuto di cinque volte in 18 mesi",
+   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/il_traffico_dell_ia_sulla_rete_mobile_e_cresciuto_di_cinque_volte_in_18_mesi-425759943/?rss",
+   "description": "Dieci domande al giorno a un chatbot valgono meno di 100 MB al mese, ma cambiano il modo in cui usiamo le reti. L'Ericsson Mobility Report di novembre racconta anche un 5G ancora a metà strada, le prime corsie preferenziali a pagamento in Italia e il peso crescente dei data...",
+   "pub_ts": 1796023018,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "La meta all’ultimo secondo con cui la Francia ha battuto il Sudafrica a rugby",
-   "link": "https://www.ilpost.it/flashes/francia-sudafrica-meta-rugby-nations-championship/",
-   "description": "Vincendo così la prima edizione del Nations Championship, dopo una partita combattuta ed emozionante",
-   "pub_ts": 1795983802,
-   "source": "Il Post",
+   "title": "Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday",
+   "link": "https://www.punto-informatico.it/magic-mouse-apple-prezzo-stracciato-cyber-monday/",
+   "description": "Il Magic Mouse originale di Apple scende a un prezzo super conveniente per il Cyber Monday: Bluetooth, Multi-Touch e ricarica USB-C. The post Il Magic Mouse di Apple a prezzo stracciato per il Cyber Monday appeared first on Punto Informatico .",
+   "pub_ts": 1796022964,
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Trump celebra Mike Love, 'un mio grande amico, una voce che ci mancherà'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-celebra-mike-love-un-mio-grande-amico-una-voce-che_7cb02a23-1724-4276-97d5-dd567467d727.html",
-   "description": "Il co-fondatore dei Beach Boys si era esibito diverse volte a Mar-a-Lago",
-   "pub_ts": 1795978837,
+   "title": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/11/30/cuba-il-musicista-silvio-rodriguez-riceve-lordine-jose-marti-a-80-anni_3e345947-f83a-4fbf-ae50-a36096e1f7ae.html",
+   "description": "Il presidente Díaz-Canel consegna l'onorificenza, l'artista la dedica alla trova",
+   "pub_ts": 1796006789,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_e02a2547-f30f-461f-b254-18c0b39163a0.html",
-   "description": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
-   "pub_ts": 1795940288,
+   "title": "Audrey La Mer, al Torino Film Festival il film di Levi Riso",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/audrey-la-mer-al-torino-film-festival-il-film-di-levi-riso_01362d1e-9821-4fe4-b22d-2fb8292df6cc.html",
+   "description": "Il film racconta l'incontro tra una donna transgender e un bambino ebreo in fuga",
+   "pub_ts": 1796003400,
    "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Quattordicenne morta, l'esperto: 'Chi è allergico porti con sé l'adrenalina'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/14enne-morta-esperto-chi-e-allergico-porti-con-se-adrenalina_b7017e7a-c5b5-48a3-9552-ce4eee2fbd5c.html",
-   "description": "Siaaic: 'Non confondere l'allergia, potenzialmente fatale, con l'intolleranza al lattosio'",
-   "pub_ts": 1795984341,
-   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   },
@@ -761,13 +705,13 @@
    "section": "varia"
   },
   {
-   "title": "Kiev colpisce il centro d’élite dei droni di Mosca: “Oltre 30 morti e 70 feriti”",
-   "link": "https://www.repubblica.it/esteri/2026/11/28/news/kiev_colpisce_centro_elite_droni_mosca_base_rubikon_berdyansk-425758066/?rss",
-   "description": "L’attacco sulla base del Rubikon, a una settantina di chilometri a ovest di Mariupol. Nel mirino il centro che sviluppa nuove tecnologie e tattiche per la guerra con i sistemi senza pilota",
-   "pub_ts": 1795946823,
-   "source": "Repubblica Esteri",
+   "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
+   "description": "\"Cambiare le parole con cui raccontiamo il virus favorisce la prevenzione e i test\"",
+   "pub_ts": 1795986492,
+   "source": "ANSA Salute",
    "source_priority": 1,
-   "section": "cronaca"
+   "section": "varia"
   }
  ]
 }
