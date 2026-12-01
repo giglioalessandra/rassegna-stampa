@@ -1,6 +1,6 @@
 {
- "generated_at": 1796072713,
- "updated_at": 1796072713,
+ "generated_at": 1796121221,
+ "updated_at": 1796121221,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,90 +9,58 @@
  "items": [
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Sanchez si dimette da segretario del Partito socialista",
-   "summary": "Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
-   "pub_ts": 1796050243,
-   "n_sources": 7,
+   "area": "italia",
+   "title": "Cisgiordania, i coloni mettono a ferro e fuoco i villaggi di Taybeh e Aboud: tre chiese attaccate",
+   "summary": "Ritrovate scritte in ebraico di incitamento all'odio. Il Patriarcato latino di Gerusalemme ha condannato gli attacchi definendoli “atti di terrore contro i luoghi sacri e le comunità che vivono in quelle aree”. Netanyahu: “Sconvolto”. Eisenkot: “Denigrano valori di Israele”",
+   "link": "https://www.repubblica.it/esteri/2026/12/01/news/cisgiordania_coloni_mettono_a_ferro_e_fuoco_villaggi_taybeh_aboud_tre_chiese_incendiate-425762523/?rss",
+   "pub_ts": 1796120658,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
-     "title": "Sanchez si dimette da segretario del Partito socialista"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/01/news/cisgiordania_coloni_mettono_a_ferro_e_fuoco_villaggi_taybeh_aboud_tre_chiese_incendiate-425762523/?rss",
+     "title": "Cisgiordania, i coloni mettono a ferro e fuoco i villaggi di Taybeh e Aboud: tre chiese attaccate"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/sconfitta_pedro_sanchez_socialisti_motivi_elezioni_spagna-425759683/?rss",
-     "title": "Addio ai sogni di rimonta: Pedro Sánchez “il resistente” condannato dagli scandali"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/tre-chiese-incendiate-in-un-attacco-di-coloni-in-cisgiordania-a-taybeh-e-aboud_70fc4c0c-9137-412f-bc37-3b236f6e3a1b.html",
+     "title": "Tre chiese incendiate in un attacco di coloni in Cisgiordania. Netanyahu 'sconvolto'. Eisenkot: 'Atti di terrorismo'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/01/eisenkot-attacchi-alle-chiese-atti-di-terrorismo-denigrano-valori-di-israele_fceb1b3b-44f9-46ac-82f0-a900a3227dd6.html",
+     "title": "Eisenkot, 'attacchi alle chiese atti di terrorismo, denigrano valori di Israele'"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/30/ragioni-sconfitta-sinistra-spagna/",
-     "title": "A Pedro Sánchez è mancata la sinistra"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/diretta/elezioni_spagna_risultati_sanchez_destra_ultime_news-425759962/",
-     "title": "Elezioni in Spagna, Sánchez si dimette da segretario Psoe. Il partito: “Grazie di tutto Pedro”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagnole-vittoria-destra-popolari-vox-reazioni-leader-europei-meloni-salvini-tajani-d8dw5mhp",
-     "title": "Sánchez si dimette da segretario del Psoe e rinuncia al seggio. Le reazioni delle destre europee sulle elezioni spagnole"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/sanchez-sconfitta-elezioni-spagna-risultati_1f4cGKJUxvOfHsA9t5coiv",
-     "title": "Elezioni in Spagna, Sanchez: \"Notte triste per il paese\""
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-30-novembre-2026/",
-     "title": "Sánchez perde, come rosicano a sinistra"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'",
-   "summary": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-   "pub_ts": 1796066580,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-     "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-commenta-le-elezioni-in-spagna-una-grande-notizia_62540c94-7f09-4bd2-9286-229ba30293a9.html",
-     "title": "Trump commenta le elezioni in Spagna, 'una grande notizia'"
+     "link": "https://www.ilpost.it/2026/12/01/coloni-israeliani-attacco-chiese-cisgiordania/",
+     "title": "Alcuni coloni israeliani hanno attaccato tre chiese in Cisgiordania"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/11/spagna-feijo-e-abascal-alla-prova-del-governo-insieme-37d6ed3a-49e6-41e5-96c3-3a41161fb201.html",
-     "title": "Spagna, Feijóo e Abascal alla prova del governo insieme"
+     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-gaza-iran-israele-eisenkot-respinge-lusinghe-netanyahu-vuole-colpo-di-stato-296f8ef1-9786-4888-876c-72b3b73c64d7.html",
+     "title": "Cisgiordania, i coloni attaccano tre chiese. Eisenkot: \"atti di terrorismo, offesa a valori Israele\""
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/01/cisgiordania-attacchi-coloni-chiese/",
+     "title": "Gli attacchi dei coloni israeliani alle chiese cristiane in Cisgiordania"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/01/news/cisgiordania_coloni_mettono_a_ferro_e_fuoco_villaggi_taybeh_aboud_tre_chiese_incendiate-425762523/",
+     "title": "Cisgiordania, i coloni mettono a ferro e fuoco i villaggi di Taybeh e Aboud: tre chiese attaccate"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/trump-sanchez-elezioni-spagna_azuvVr1QHNIiXC0i1Ii2T",
-     "title": "Elezioni in Spagna, Trump: \"Sanchez ha perso, se lo merita\""
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/risultati-elezioni-spagna-2026/",
-     "title": "La destra ha vinto le elezioni in Spagna"
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-prima-telefonata-trump-eisenkot_2HZvtsVq4A9BKfda33iHcF",
+     "title": "Tre chiese incendiate in un attacco di coloni in Cisgiordania. Netanyahu: \"Spregevole\". Eisenkot: \"Atti di terrorismo\""
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/spagna-elezioni-affluenza-record-45-7-sanchez-punta-75-l30p8jbv",
-     "title": "Elezioni in Spagna, alle 18 affluenza record del 68%. Sánchez puntava almeno al 75%"
+     "link": "https://www.editorialedomani.it/politica/mondo/chiese-incendiate-coloni-cisgiordania-indagine-patriarcato-gerusalemme-nota-jyukub04",
+     "title": "Cisgiordania, due chiese incendiate in un attacco di coloni a Taybeh e Aboud"
     }
    ]
   },
@@ -102,7 +70,7 @@
    "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'",
    "summary": "'Rinuncio anche alla presidenza dell'Internazionale socialista'",
    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html",
-   "pub_ts": 1796037409,
+   "pub_ts": 1796119620,
    "n_sources": 6,
    "documented": true,
    "sources": [
@@ -117,9 +85,14 @@
      "title": "La destra si prende la Spagna: vincono i popolari, boom di Vox. Insieme hanno la maggioranza"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-spagna-destra-risultati-news_2QsK2FKs0nmuHEveUO3U4t",
-     "title": "Spagna, alla destra la maggioranza assoluta: Sanchez si dimette da leader Psoe, non sarà deputato"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/elezioni-politiche-in-spagna-oltre-38-milioni-di-cittadini-al-voto-sfida-partido-popular-psoe-feijoo-sanchez-38d150e0-41cf-410c-98da-7573b6f392b4.html",
+     "title": "Spagna, vince il Partido Popular. Vox è terzo partito. Sanchez si dimette da leader Psoe e deputato"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagnole-vittoria-destra-popolari-vox-reazioni-leader-europei-meloni-salvini-tajani-d8dw5mhp",
+     "title": "Sánchez si dimette da segretario del Psoe e rinuncia al seggio. Le reazioni delle destre europee sulle elezioni spagnole"
     },
     {
      "name": "Sole 24 Ore Mondo",
@@ -127,137 +100,110 @@
      "title": "Spagna, vincono Popolari e Vox. Sanchez: «Mi dimetto da leader e da deputato»"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-partito-popolare-neofranchisti-vox-sanchez-riconosce-sconfitta-fp06vsln",
-     "title": "Elezioni in Spagna, vittoria del Partito popolare e dei neofranchisti di Vox. Sánchez: «Notte triste per il paese»"
-    },
-    {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/spagna-pronta-alla-svolta-a-destra-sanchez-al-capolinea/",
-     "title": "Spagna pronta alla svolta a destra, Sanchez al capolinea"
+     "link": "https://www.nicolaporro.it/sanchez-la-fine-del-mito-si-dimette-dal-psoe/",
+     "title": "Sánchez, La Fine Del Mito: Si Dimette Pure Dal Psoe"
     }
    ]
   },
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto",
-   "summary": "Il Consiglio supremo di difesa: 'Contro le insidie ibride risorse e sinergia istituzionale'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
-   "pub_ts": 1796072160,
+   "area": "mondo",
+   "title": "Fondi ad Hamas, rinviato a giudizio Mohammad Hannoun",
+   "summary": "Processo al via il 25 febbraio",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/fondi-ad-hamas-rinviato-a-giudizio-mohammad-hannoun-_a17def66-4069-47ca-b571-916c4c557d7b.html",
+   "pub_ts": 1796120220,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
-     "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/consiglio-supremo-difesacontro-minacce-ibride-servono-competenze-e-risorse-adeguate_3705bf23-91c4-4e2e-9b08-8d1e6490521f.html",
-     "title": "Consiglio supremo difesa,contro minacce ibride servono competenze e risorse adeguate"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/fondi-ad-hamas-rinviato-a-giudizio-mohammad-hannoun-_a17def66-4069-47ca-b571-916c4c557d7b.html",
+     "title": "Fondi ad Hamas, rinviato a giudizio Mohammad Hannoun"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/11/guerra-ucraina-russia-putin-zelensky-libia-bengasi-patriot-trump-negoziati-missili-droni-energia-raffinerie-merz-meloni-8004e6c3-8e81-4c1e-aa7c-09d207c7eeb1.html",
-     "title": "Consiglio supremo a difesa: \"Evitare che il Mediterraneo diventi teatro scontri tra Mosca e Kiev\""
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/30/ucraina-libia-consiglio-supremo-difesa-guerra-meloni-zelensky-video/",
-     "title": "Ucraina, il Consiglio Supremo di Difesa: «La guerra non arrivi nel Mediterraneo». E Meloni striglia Zelensky – Il video"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/30/consiglio-supremo-difesa-attacco-ucraino-libia-notizie/8588898/",
-     "title": "Consiglio supremo di difesa: “Attacco ucraino in Libia aumenta l’instabilità nella regione, va scongiurato l’allargamento del conflitto”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
-   "summary": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
-   "pub_ts": 1796029920,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
-     "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/in-israele-trattative-serrate-eisenkot-e-religiosi-ancora-dialogo-netanyahu-e-bennett-AJgopxWC",
-     "title": "In Israele trattative serrate tra Eisenkot e i religiosi, ancora dialogo tra Netanyahu e Bennett"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/israele-unita-nazionale-negoziati/",
-     "title": "In Israele sono già falliti i negoziati per un governo di unità nazionale"
+     "link": "https://www.rainews.it/articoli/2026/12/hannoun-rinviato-a-giudizio-per-i-presunti-finanziamenti-ad-hamas-61aeb2e5-cc36-4e2d-83a9-4de78779570d.html",
+     "title": "Hannoun rinviato a giudizio per i presunti finanziamenti ad Hamas"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-netanyahu-governo-unita-nazionale-colloquio-profonde-divergenze-nf6ywk0v",
-     "title": "Israele, Eisenkot e Netanyahu a colloquio: «Profonde divergenze»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso",
-   "summary": "Il dossier “What We Know Now”, redatto dalla commissione di vigilanza della Camera, è il primo che dal 1979 si focalizza sulla figura di Lee Harvey Oswald, che sparò a Jfk a Dallas nel ‘63",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
-   "pub_ts": 1796065747,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
-     "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-cia-insabbio-la-verita-sul-killer-di-jfk-a-dallas_4501300f-b497-4bea-ac7f-29ce8e1e2c67.html",
-     "title": "'La Cia insabbiò la verità sul killer di Jfk a Dallas'"
+     "link": "https://www.editorialedomani.it/fatti/fondi-ad-hamas-hannoun-rinviato-a-giudizio-te5lnt3s",
+     "title": "Fondi ad Hamas, Hannoun rinviato a giudizio"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/",
-     "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso"
+     "link": "https://genova.repubblica.it/cronaca/2026/12/01/news/mohammad_hannoun_decisione_rinvio_a_giudizio_hamas_terrorismo_genova-425762746/",
+     "title": "“Hanno finanziato Hamas”, Mohammad Hannoun e altri cinque rinviati a giudizio"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/01/hannoun-processo-fondi-hamas-ultime-notizie/8589293/",
+     "title": "“Fondi ad Hamas”: l’attivista palestinese Hannoun rinviato a giudizio"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
-   "summary": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
-   "pub_ts": 1795989734,
+   "title": "Kim è arrivato in treno a Pechino, attesa per l’incontro con Xi. E’ la prima visita di Stato in Cina",
+   "summary": "Il leader nordcoreano nella capitale cinese su invito ufficiale del presidente che lo ha accolto con una cerimonia nella Grande sala del popolo. Con lui la moglie Ri Sol-ju e diversi alti funzionari del Partito e del governo",
+   "link": "https://www.repubblica.it/esteri/2026/12/01/news/kim_jong_hun_arrivato_treno_pechino_attesa_per_incontro_con_xi_prima_visita_di_stato_cina-425762603/?rss",
+   "pub_ts": 1796116727,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/01/news/kim_jong_hun_arrivato_treno_pechino_attesa_per_incontro_con_xi_prima_visita_di_stato_cina-425762603/?rss",
+     "title": "Kim è arrivato in treno a Pechino, attesa per l’incontro con Xi. E’ la prima visita di Stato in Cina"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/media-kim-in-treno-per-la-cina-prima-visita-di-stato-dal-1982_17748e02-0634-4c25-a1e0-3f239a70298c.html",
+     "title": "Media, 'Kim in treno per la Cina, prima visita di Stato dal 1982'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/cina-corea-del-nord-kim-jong-un-in-visita-di-stato-su-invito-di-xi-bfa71008-11a6-438a-a9e8-dcf95a1d08dd.html",
+     "title": "Cina-Corea del Nord: Kim Jong-un in visita di Stato, Xi lo accoglie a Pechino"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/01/visita-cina-kim-treno/",
+     "title": "Kim Jong Un è in Cina, ed è già contento così"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/01/kim-jong-un-pechino-visita-stato-notizie/8589205/",
+     "title": "Kim Jong Un a Pechino per la prima visita di Stato in Cina: l’incontro con Xi Jinping e la mediazione possibile con Donald Trump"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Estonia, scattata la chiusura del confine terrestre con la Russia",
+   "summary": "Il ministro degli Esteri Tsahkna: 'La misura finché la minaccia non sarà cessata'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_3f316fa0-3156-4f8d-90fd-41b31acbe534.html",
+   "pub_ts": 1796120373,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_3f316fa0-3156-4f8d-90fd-41b31acbe534.html",
+     "title": "Estonia, scattata la chiusura del confine terrestre con la Russia"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
-     "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_a872990d-7562-4ebc-b4ba-b7010d6b2020.html",
+     "title": "Estonia, scattata la chiusura del confine terrestre con la Russia"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/washington-post-iran-starlink-attacco-obiettivi-usa-musk-furioso-ok4jg149",
-     "title": "Washington Post: «L’Iran ha usato Starlink per attaccare obiettivi Usa. Musk furioso»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/29/starlink-iran-washington-post/",
-     "title": "L’Iran avrebbe usato Starlink per colpire obiettivi statunitensi durante la guerra in Medio Oriente, secondo il Washington Post"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/guerra-ucraina-merz-a-roma-legittimo-attacco-ucraino-in-libia-consiglio-supremo-difesa-non-allargare-la-guerra-d5b6e0b6-26e4-4b20-9bd9-93ca20f96000.html",
+     "title": "Raid russi su Zaporizhzhia, Kiev e Odessa. Estonia: riapertura confine con Russia a guerra finita"
     }
    ]
   },
@@ -267,8 +213,8 @@
    "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni",
    "summary": "Pp e Vox crescono di cinque punti e raccolgono 14 milioni di voti. A trainare l’avanzata soprattutto gli elettori più giovani",
    "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/?rss",
-   "pub_ts": 1796066145,
-   "n_sources": 2,
+   "pub_ts": 1796079840,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -277,209 +223,265 @@
      "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/",
-     "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/unione-europea-elezioni-2027_4VuDF5I5TAacVZSiaRQoZ3",
+     "title": "Europa al voto dopo la svolta a destra della Spagna: sette elezioni in Ue nel 2027"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-spagna-vittoria-destra-vox-equilibri-governo-rp9gm8ub",
+     "title": "La Spagna svolta a destra, ma è Vox a cambiare gli equilibri"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Kyiv ha chiuso tutti i suoi ponti per alcune ore durante un raro attacco diurno della Russia",
+   "summary": "",
+   "link": "https://www.ilpost.it/2026/12/01/kyiv-chiusura-ponti-dnipro/",
+   "pub_ts": 1796120768,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/01/kyiv-chiusura-ponti-dnipro/",
+     "title": "Kyiv ha chiuso tutti i suoi ponti per alcune ore durante un raro attacco diurno della Russia"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/chiude-ponte-amicizia-estonia-sbarra-il-confine-con-russia-macerollo-reportage-f2057d17-b52f-424b-885e-17983cb31c9c.html",
+     "title": "Chiude il \"Ponte dell'Amicizia\", l'Estonia sbarra il confine con la Russia"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-30-novembre-2026_2ci1YXXsUylFgwa6f3KgCF",
+     "title": "Ucraina, Lavrov: \"Europa pianifica un conflitto con la Russia entro 3-5 anni\". Polonia dispiega i caccia per attacco vicino al confine"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
-   "summary": "Frenetici negoziati Eisenkot-ultraortodossi. L'ok di Israele a Forza internazionale a Gaza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
-   "pub_ts": 1796064369,
+   "title": "Il Cremlino accoglie 'con grande favore' le dichiarazioni di Meloni sui negoziati",
+   "summary": "Peskov: 'Interessati ai leader europei che desiderano dialogare con noi'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/il-cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_434fc47e-d600-4377-bbab-c9aad9f0d496.html",
+   "pub_ts": 1796119822,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
-     "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/il-cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_434fc47e-d600-4377-bbab-c9aad9f0d496.html",
+     "title": "Il Cremlino accoglie 'con grande favore' le dichiarazioni di Meloni sui negoziati"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/30/trump-israele-non-deve-attaccare-liran-prima-di-un-nuovo-governo_3ea72b40-d3f4-4c8e-96bb-16b470cf0563.html",
-     "title": "Trump, 'Israele non deve attaccare l'Iran prima di un nuovo governo'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_e12145e2-b7d6-479a-959f-392a78064aca.html",
+     "title": "Cremlino accoglie 'con grande favore' le dichiarazioni di Meloni sui negoziati"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'",
-   "summary": "'Coalizione Ursula fuori dal tempo, serve politica economica totalmente diversa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
-   "pub_ts": 1796060411,
+   "title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
+   "summary": "Alert anche sullo spalma-crediti. Interlocuzioni in corso fra il governo e l'Abi",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+   "pub_ts": 1796112511,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+     "title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/11/30/news/manovra_critica_bce_banche_contributo-425761916/",
+     "title": "Manovra, l’affondo della Bce: “Indebolisce le banche”. Il Mef: in linea con le attese"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Canada, 'siamo stati vittime di un cyberattacco con l'IA'",
+   "summary": "'Colpito un sito federale che gestisce le licenza per l'export militare'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_c9f55a46-fd4e-477b-9eb2-28fb0bec8711.html",
+   "pub_ts": 1796108667,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
-     "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_c9f55a46-fd4e-477b-9eb2-28fb0bec8711.html",
+     "title": "Canada, 'siamo stati vittime di un cyberattacco con l'IA'"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/11/30/voto-spagna-sanchez-salvini-von-der-leyen-m5s-socialisti-ue/",
-     "title": "Salvini pronto al ribaltone in Ue dopo la sconfitta di Sánchez: «Ora maggioranza a destra». Il M5S: «I Socialisti mollino von der Leyen» – Il video"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/canada-attacco-cyber-governo-ai_12PvfaN5EPu2BOrxAGF8Tf",
+     "title": "Canada, governo colpito da cyberattacco organizzato con Ia"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
-   "summary": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
-   "pub_ts": 1796040773,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
-     "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_026488bd-f706-4b8a-a99c-23265e4aff5e.html",
-     "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni",
-   "summary": "L’intelligenza artificiale sta diventando una confidente a cui affidiamo problemi sentimentali e decisioni personali. Con quali conseguenze? Ne abbiamo parlato con Simone Schnall, professoressa di psicologia sociale sperimentale all’Università di Cambridge, secondo cui alcuni...",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
-   "pub_ts": 1796064128,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
-     "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)",
-   "summary": "Dall’iPod nano lanciato nel 2006 a oggi, Apple e i suoi clienti hanno raccolto oltre 250 milioni di dollari per combattere l’AIDS. La nuova collezione comprende Apple Watch, AirPods, HomePod mini e AirTag",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
-   "pub_ts": 1796063907,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
-     "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Post social creati con l'IA, le interazioni in calo fino al 24%",
-   "summary": "Ricerca, il 78% degli utenti preferisce i contenuti reali",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
-   "pub_ts": 1796060083,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
-     "title": "Post social creati con l'IA, le interazioni in calo fino al 24%"
-    }
-   ]
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Treccani, è 'coraggio' la parola per il 2026",
-   "summary": "Mancuso: \"Una terapia per le ansie di oggi\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
-   "pub_ts": 1796060214,
-   "n_sources": 3,
+   "title": "Oxford elegge 'slopaganda' parola del 2026, è la propaganda generata con l'IA",
+   "summary": "Balzo del 1.300% in un anno. Oxford Languages, 'influenza le nostre convinzioni di base'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/01/oxford-elegge-slopaganda-parola-del-2026-e-la-propaganda-generata-con-lia_c15fa2f0-0422-4e1f-bda4-916ceb64fc3a.html",
+   "pub_ts": 1796120571,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
-     "title": "Treccani, è 'coraggio' la parola per il 2026"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/01/oxford-elegge-slopaganda-parola-del-2026-e-la-propaganda-generata-con-lia_c15fa2f0-0422-4e1f-bda4-916ceb64fc3a.html",
+     "title": "Oxford elegge 'slopaganda' parola del 2026, è la propaganda generata con l'IA"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/11/30/news/coraggio_parola_anno_treccani-425760349/",
-     "title": "“Coraggio” è la parola dell’anno per la Treccani"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/01/oxford-elegge-slopaganda-parola-del-2026-e-la-propaganda-generata-con-lia_72a8cfc4-0958-4209-b46a-0d44015fe400.html",
+     "title": "Oxford elegge 'slopaganda' parola del 2026, è la propaganda generata con l'IA"
+    },
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/01/news/slopaganda-parola-anno-2026-dizionario-oxford-425762973/?rss",
+     "title": "“Slopaganda” è la parola dell’anno per il dizionario Oxford: così l’IA ha cambiato la propaganda"
     },
     {
      "name": "Adnkronos Cultura",
      "link": "https://www.adnkronos.com/cultura/coraggio-e-la-parola-per-il-2026-scelta-dalla-treccani_5UJ8bAqiTnedl2gvYRp2ln",
      "title": "'Coraggio' è la parola per il 2026 scelta dalla Treccani"
     }
-   ],
-   "subtype": "cultura"
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Apple TV, le novità in arrivo a dicembre 2026",
+   "summary": "Il ritorno della commedia poliziesca Bad Monkey, il documentario sull’artista Justin Timberlake e lo speciale di Natale con protagonisti Gobo, Wembley, Mokey, Red e Boober: sono queste le novità in arrivo su Apple TV nel mese di dicembre. Nel frattempo prosegue la promozione che consente ai nuovi clienti di [affiliate_link link_id=”723″]attivare il servizio con una […] The post Apple TV, le…",
+   "link": "https://www.punto-informatico.it/apple-tv-novita-dicembre-2026/",
+   "pub_ts": 1796113753,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/apple-tv-novita-dicembre-2026/",
+     "title": "Apple TV, le novità in arrivo a dicembre 2026"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/01/peanuts-2026-dicembre-01/",
+     "title": "Peanuts 2026 dicembre 01"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/a-parigi-il-change-the-world-model-un-2026-7-dicembre-studenti-incontrano-leader-politica-e-diplomazia_1xchlRAOnufj0ZdK4NSEep",
+     "title": "A Parigi il 'Change The World Model Un 2026', 7 dicembre studenti incontrano leader politica e diplomazia"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "La super IA fa paura? OpenAI, 'poniamo limiti alle capacità che può raggiungere'",
+   "summary": "L'azienda risponde ad Anthropic chiedendo un coordinamento tra laboratori senza vincoli",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/01/la-super-ia-fa-paura-openai-poniamo-limiti-alle-capacita-che-puo-raggiungere_fe890e26-c9cf-40b7-9138-6bc974e7597b.html",
+   "pub_ts": 1796120690,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/01/la-super-ia-fa-paura-openai-poniamo-limiti-alle-capacita-che-puo-raggiungere_fe890e26-c9cf-40b7-9138-6bc974e7597b.html",
+     "title": "La super IA fa paura? OpenAI, 'poniamo limiti alle capacità che può raggiungere'"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/la-super-ia-fa-paura-openai-poniamo-limiti-alle-capacita-che-puo-raggiungere_bebc8c51-1a19-4a26-ad83-8b8d3b1a9396.html",
+     "title": "La super IA fa paura? OpenAI, 'poniamo limiti alle capacità che può raggiungere'"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Anthropic ritarda il lancio del suo prossimo modello IA per migliorare la sicurezza",
+   "summary": "I lavori posticipati di 'almeno sei settimane'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/30/anthropic-ritarda-il-lancio-del-suo-prossimo-modello-ia-per-migliorare-la-sicurezza_aa4a09d8-fe60-4ac8-8931-048096f7425c.html",
+   "pub_ts": 1796104014,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/30/anthropic-ritarda-il-lancio-del-suo-prossimo-modello-ia-per-migliorare-la-sicurezza_aa4a09d8-fe60-4ac8-8931-048096f7425c.html",
+     "title": "Anthropic ritarda il lancio del suo prossimo modello IA per migliorare la sicurezza"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/01/anthropic-rinvio-sviluppo-modelli-ai-sicurezza/",
+     "title": "Anthropic ha rinviato il suo prossimo modello di AI per ragioni di sicurezza"
+    }
+   ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala",
-   "summary": "Prima inaugurazione firmata Michieletto, incognita sciopero",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
-   "pub_ts": 1796059510,
+   "title": "Giornata mondiale contro l'Aids, in Italia 6 diagnosi di Hiv su 10 in ritardo",
+   "summary": "L'allarme degli infettivologi: 'No ai tagli alle risorse o si rischia la ripresa dell'epidemia'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+   "pub_ts": 1796120861,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+     "title": "Giornata mondiale contro l'Aids, in Italia 6 diagnosi di Hiv su 10 in ritardo"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/01/hiv-italia-diagnosi-tardive-over-50-manifesto-anlaids/",
+     "title": "Hiv, in Italia tra le 10 e le 15mila persone infette senza saperlo. E quasi 6 diagnosi su 10 arrivano in ritardo. Anlaids: «Raddoppiare i test»"
+    },
+    {
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/giornata-mondiale-aids-manifesto-linguaggio-anlaids/",
+     "title": "Giornata mondiale contro l’Aids: le parole giuste per fermare l’Hiv"
+    }
+   ],
+   "subtype": "scienza"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Raitre: programmi di martedì 1 dicembre",
+   "summary": "",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/30/raitre-programmi-di-martedi-1-dicembre_fbe85188-ba91-4f0c-82dd-e5db946bfa79.html",
+   "pub_ts": 1796109475,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
-     "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala"
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/30/raitre-programmi-di-martedi-1-dicembre_fbe85188-ba91-4f0c-82dd-e5db946bfa79.html",
+     "title": "Raitre: programmi di martedì 1 dicembre"
     },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/musica-teatro-alla-scala-il-7-dicembre-si-apre-con-otello-debutta-chung-288b627e-78f2-41ac-8e93-950259b971ff.html",
-     "title": "Teatro alla Scala, il 7 dicembre si apre con Otello: debutta Chung"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/11/30/prima-della-scala-2026-tutto-sullotello-di-verdi-che-inaugura-la-stagione-il-7-dicembre-il-cast-la-regia-di-damiano-michieletto-la-trama-e-dove-vedere-lopera-in-diretta-assenti-meloni-mattarella/8588775/",
-     "title": "Prima della Scala 2026, tutto sull’Otello di Verdi che inaugura la stagione il 7 dicembre: il cast, la regia di Damiano Michieletto, la trama e dove vedere l’opera in diretta. Assenti sia Meloni che Mattarella"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo",
-   "summary": "Una scena di un suo film contiene una battuta sul pene della statua che ne sminuirebbe il valore culturale",
-   "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
-   "pub_ts": 1796062644,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
-     "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo"
+     "link": "https://www.ilpost.it/2026/12/01/martedi-1-dicembre-3/",
+     "title": "Martedì 1 dicembre"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/11/battuta-sul-david-di-michelangelo-in-un-film-netflix-dovra-risarcire-il-ministero-della-cultura-8ac11a6e-531b-43f0-b2d1-1a72cd0577ca.html",
-     "title": "Battuta sul David di Michelangelo in un film: Netflix dovrà risarcire il Ministero della Cultura"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/genitali-david-multa-netflix-quanto-pagare_2niwfeHj1nfjin9aCWTryJ",
-     "title": "Battuta sui genitali del David di Michelangelo, Netflix condannata a pagare"
+     "link": "https://www.rainews.it/video/2026/12/le-previsioni-del-tempo-per-martedi-1-dicembre-il-meteo-57e3e420-4b86-465e-a92b-bb01848322e9.html",
+     "title": "Le previsioni del tempo per martedì 1 dicembre"
     }
    ],
    "subtype": "cultura"
@@ -487,25 +489,25 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste",
-   "summary": "Basate sul Dna, aprono a trattamenti più mirati",
-   "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
-   "pub_ts": 1796067981,
+   "title": "Ossessione di Samurai Jay è il brano più ascoltato su Apple Music in Italia nel 2026",
+   "summary": "Movin' To The Sun di Hugel, Imael Angel e Ultra Natè brano più cercato su Shazam",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/30/ossessione-di-samurai-jay-e-il-brano-piu-ascoltato-su-apple-music-in-italia-nel_b54f8131-a9d6-4672-b687-5e802afdff11.html",
+   "pub_ts": 1796120854,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
-     "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/30/ossessione-di-samurai-jay-e-il-brano-piu-ascoltato-su-apple-music-in-italia-nel_b54f8131-a9d6-4672-b687-5e802afdff11.html",
+     "title": "Ossessione di Samurai Jay è il brano più ascoltato su Apple Music in Italia nel 2026"
     },
     {
-     "name": "Media INAF",
-     "link": "https://www.media.inaf.it/2026/11/30/alzheimer-microgravita/",
-     "title": "L’Alzheimer visto dallo spazio"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/rubriche/tg2italia/video/2026/12/TG2-Italia-Europa-del-01122026-bd124a9b-6e97-48f0-a871-97e3fdc98165.html",
+     "title": "TG2 Italia Europa del 01/12/2026"
     }
    ],
-   "subtype": "scienza"
+   "subtype": "cultura"
   },
   {
    "category": "varia",
@@ -529,24 +531,38 @@
     }
    ],
    "subtype": "scienza"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Il Parco di Pompei apre al pubblico il cantiere della necropoli di Porta Nocera",
+   "summary": "Dal 3 dicembre i visitatori potranno seguire da vicino i lavori in corso",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/30/il-parco-di-pompei-apre-al-pubblico-il-cantiere-della-necropoli-di-porta-nocera_9f6eda91-fd96-4a0c-8317-521937226704.html",
+   "pub_ts": 1796049031,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/30/il-parco-di-pompei-apre-al-pubblico-il-cantiere-della-necropoli-di-porta-nocera_9f6eda91-fd96-4a0c-8317-521937226704.html",
+     "title": "Il Parco di Pompei apre al pubblico il cantiere della necropoli di Porta Nocera"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/pompei-svela-i-segreti-della-necropoli-di-porta-nocera_16ZvKWPxZd1ekN9TujlleZ",
+     "title": "Pompei svela i segreti della necropoli di Porta Nocera﻿"
+    }
+   ],
+   "subtype": "cultura"
   }
  ],
  "articles": [
   {
-   "title": "Sanchez si dimette da segretario del Partito socialista",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_fb27705d-7c88-400f-9d8f-815e374c78a0.html",
-   "description": "Dopo aver perso le elezioni e aver annunciato che continuerà alla guida dell'opposizione",
-   "pub_ts": 1796050243,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni a Feijóo e Abascal: 'Pronti a lavorare insieme'. Trump: 'La sconfitta di Sanchez una grande notizia'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-a-feijoo-e-abascal-pronti-a-lavorare-insieme.-trump-la-sconftta-di-sanchez-una_50f36b88-76c8-4ad4-9781-6d950d87bfc0.html",
-   "description": "Si congratulano con Pp e Vox anche Tajani, Salvini e Lupi. 'Bel segnale l'affluenza record'",
-   "pub_ts": 1796066580,
-   "source": "ANSA Politica",
+   "title": "Cisgiordania, i coloni mettono a ferro e fuoco i villaggi di Taybeh e Aboud: tre chiese attaccate",
+   "link": "https://www.repubblica.it/esteri/2026/12/01/news/cisgiordania_coloni_mettono_a_ferro_e_fuoco_villaggi_taybeh_aboud_tre_chiese_incendiate-425762523/?rss",
+   "description": "Ritrovate scritte in ebraico di incitamento all'odio. Il Patriarcato latino di Gerusalemme ha condannato gli attacchi definendoli “atti di terrore contro i luoghi sacri e le comunità che vivono in quelle aree”. Netanyahu: “Sconvolto”. Eisenkot: “Denigrano valori di Israele”",
+   "pub_ts": 1796120658,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -554,44 +570,35 @@
    "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'",
    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_88836b5a-0ace-4da9-8429-49c5aae9fc69.html",
    "description": "'Rinuncio anche alla presidenza dell'Internazionale socialista'",
-   "pub_ts": 1796037409,
+   "pub_ts": 1796119620,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Consiglio supremo di difesa: allarme per le operazioni nel Mediterraneo, scongiurare l'allargamento del conflitto",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/11/30/allarme-del-consiglio-supremo-di-difesa-per-le-operazioni-nel-mediterraneo_0d221aa7-d58d-435c-a736-a8b6366c6605.html",
-   "description": "Il Consiglio supremo di difesa: 'Contro le insidie ibride risorse e sinergia istituzionale'",
-   "pub_ts": 1796072160,
+   "title": "Fondi ad Hamas, rinviato a giudizio Mohammad Hannoun",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/fondi-ad-hamas-rinviato-a-giudizio-mohammad-hannoun-_a17def66-4069-47ca-b571-916c4c557d7b.html",
+   "description": "Processo al via il 25 febbraio",
+   "pub_ts": 1796120220,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, no all’unità nazionale: salta l’intesa Eisenkot-Netanyahu",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/israele_nuovo_governo_salta_l_intesa_eisenkot-netanyahu-425759299/?rss",
-   "description": "L’ex generale si prepara a chiedere la fiducia. Il governo autorizza l’ingresso della forza internazionale di stabilizzazione a Gaza",
-   "pub_ts": 1796029920,
+   "title": "Kim è arrivato in treno a Pechino, attesa per l’incontro con Xi. E’ la prima visita di Stato in Cina",
+   "link": "https://www.repubblica.it/esteri/2026/12/01/news/kim_jong_hun_arrivato_treno_pechino_attesa_per_incontro_con_xi_prima_visita_di_stato_cina-425762603/?rss",
+   "description": "Il leader nordcoreano nella capitale cinese su invito ufficiale del presidente che lo ha accolto con una cerimonia nella Grande sala del popolo. Con lui la moglie Ri Sol-ju e diversi alti funzionari del Partito e del governo",
+   "pub_ts": 1796116727,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "“La Cia insabbiò per anni le informazioni sul killer di Kennedy”: l’accusa in un nuovo rapporto del Congresso",
-   "link": "https://www.repubblica.it/esteri/2026/11/30/news/la_cia_insabbio_per_anni_informazioni_su_killer_kennedy_accusa_rapporto_congresso_usa-425761602/?rss",
-   "description": "Il dossier “What We Know Now”, redatto dalla commissione di vigilanza della Camera, è il primo che dal 1979 si focalizza sulla figura di Lee Harvey Oswald, che sparò a Jfk a Dallas nel ‘63",
-   "pub_ts": 1796065747,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Trump, 'è possibile che l'Iran abbia usato Starlink'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/29/trump-e-possibile-che-liran-abbia-usato-starlink_e837dcc9-4ff3-4b16-b58a-eed24e135be3.html",
-   "description": "\"Noi abbiamo accesso a tutto ciò a cui hanno accesso gli altri\"",
-   "pub_ts": 1795989734,
-   "source": "ANSA Mondo",
+   "title": "Estonia, scattata la chiusura del confine terrestre con la Russia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/estonia-scattata-la-chiusura-del-confine-terrestre-con-la-russia_3f316fa0-3156-4f8d-90fd-41b31acbe534.html",
+   "description": "Il ministro degli Esteri Tsahkna: 'La misura finché la minaccia non sarà cessata'",
+   "pub_ts": 1796120373,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -599,98 +606,107 @@
    "title": "Spagna, la mappa del voto: così la destra ha vinto alle elezioni",
    "link": "https://www.repubblica.it/esteri/2026/11/30/news/spagna_mappa_voto_dati_destra_elezioni_2026-425761093/?rss",
    "description": "Pp e Vox crescono di cinque punti e raccolgono 14 milioni di voti. A trainare l’avanzata soprattutto gli elettori più giovani",
-   "pub_ts": 1796066145,
+   "pub_ts": 1796079840,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Trump avverte Netanyahu: 'Non attacchi l'Iran prima del nuovo governo'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/trump-avverte-netanyahu-non-attacchi-liran-prima-del-nuovo-governo_77e4b56d-8a84-4ee4-8f0d-430c218dd2bb.html",
-   "description": "Frenetici negoziati Eisenkot-ultraortodossi. L'ok di Israele a Forza internazionale a Gaza",
-   "pub_ts": 1796064369,
+   "title": "Kyiv ha chiuso tutti i suoi ponti per alcune ore durante un raro attacco diurno della Russia",
+   "link": "https://www.ilpost.it/2026/12/01/kyiv-chiusura-ponti-dnipro/",
+   "description": "",
+   "pub_ts": 1796120768,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Il Cremlino accoglie 'con grande favore' le dichiarazioni di Meloni sui negoziati",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/il-cremlino-accoglie-con-grande-favore-le-dichiarazioni-di-meloni-sui-negoziati_434fc47e-d600-4377-bbab-c9aad9f0d496.html",
+   "description": "Peskov: 'Interessati ai leader europei che desiderano dialogare con noi'",
+   "pub_ts": 1796119822,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Salvini, 'maggioranza al Pe innaturale, Patrioti disponibili ma senza i Socialisti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/salvini-maggioranza-al-pe-innaturale-patrioti-disponibili-ma-senza-i-socialisti_c7d8a2c3-4bc0-42e5-adfd-28445258c6d9.html",
-   "description": "'Coalizione Ursula fuori dal tempo, serve politica economica totalmente diversa'",
-   "pub_ts": 1796060411,
+   "title": "Affondo della Bce sulla manovra: 'Con la stretta sulle banche rischi per l'economia'",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html",
+   "description": "Alert anche sullo spalma-crediti. Interlocuzioni in corso fra il governo e l'Abi",
+   "pub_ts": 1796112511,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Canada, 'siamo stati vittime di un cyberattacco con l'IA'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/01/canada-siamo-stati-vittime-di-un-cyberattacco-con-lia_c9f55a46-fd4e-477b-9eb2-28fb0bec8711.html",
+   "description": "'Colpito un sito federale che gestisce le licenza per l'export militare'",
+   "pub_ts": 1796108667,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Apple, in un libro 50 anni di storia dalla nascita ai fallimenti",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/29/apple-in-un-libro-50-anni-di-storia-dalla-nascita-ai-fallimenti_ec6c6544-0a2f-4d5f-80e6-433c0b485716.html",
-   "description": "Pioniere giornalismo tech racconta azienda simbolo co-fondata l'1 aprile '76 da Steve Jobs",
-   "pub_ts": 1796040773,
+   "title": "Oxford elegge 'slopaganda' parola del 2026, è la propaganda generata con l'IA",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/01/oxford-elegge-slopaganda-parola-del-2026-e-la-propaganda-generata-con-lia_c15fa2f0-0422-4e1f-bda4-916ceb64fc3a.html",
+   "description": "Balzo del 1.300% in un anno. Oxford Languages, 'influenza le nostre convinzioni di base'",
+   "pub_ts": 1796120571,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Apple TV, le novità in arrivo a dicembre 2026",
+   "link": "https://www.punto-informatico.it/apple-tv-novita-dicembre-2026/",
+   "description": "Il ritorno della commedia poliziesca Bad Monkey, il documentario sull’artista Justin Timberlake e lo speciale di Natale con protagonisti Gobo, Wembley, Mokey, Red e Boober: sono queste le novità in arrivo su Apple TV nel mese di dicembre. Nel frattempo prosegue la promozione che consente ai nuovi clienti di [affiliate_link link_id=”723″]attivare il servizio con una […] The post Apple TV, le…",
+   "pub_ts": 1796113753,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "La super IA fa paura? OpenAI, 'poniamo limiti alle capacità che può raggiungere'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/01/la-super-ia-fa-paura-openai-poniamo-limiti-alle-capacita-che-puo-raggiungere_fe890e26-c9cf-40b7-9138-6bc974e7597b.html",
+   "description": "L'azienda risponde ad Anthropic chiedendo un coordinamento tra laboratori senza vincoli",
+   "pub_ts": 1796120690,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Il 15% delle conversazioni con ChatGpt riguarda consigli di vita: cosa rischiano le nostre relazioni",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/chatgpt-consigli-di-vita-ia-rischi-relazioni-umane-425760946/?rss",
-   "description": "L’intelligenza artificiale sta diventando una confidente a cui affidiamo problemi sentimentali e decisioni personali. Con quali conseguenze? Ne abbiamo parlato con Simone Schnall, professoressa di psicologia sociale sperimentale all’Università di Cambridge, secondo cui alcuni...",
-   "pub_ts": 1796064128,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Apple si tinge di rosso: vent’anni di lotta all’AIDS e cinque nuovi prodotti (RED)",
-   "link": "https://www.repubblica.it/tecnologia/2026/11/30/news/apple_red_cinque_nuovi_prodotti_lotta_aids-425761551/?rss",
-   "description": "Dall’iPod nano lanciato nel 2006 a oggi, Apple e i suoi clienti hanno raccolto oltre 250 milioni di dollari per combattere l’AIDS. La nuova collezione comprende Apple Watch, AirPods, HomePod mini e AirTag",
-   "pub_ts": 1796063907,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Post social creati con l'IA, le interazioni in calo fino al 24%",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/11/25/post-social-creati-con-lia-le-interazioni-in-calo-fino-al-24_b5c2a26e-f7c0-4ed6-b301-d1b0c4f1ea7a.html",
-   "description": "Ricerca, il 78% degli utenti preferisce i contenuti reali",
-   "pub_ts": 1796060083,
+   "title": "Anthropic ritarda il lancio del suo prossimo modello IA per migliorare la sicurezza",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/11/30/anthropic-ritarda-il-lancio-del-suo-prossimo-modello-ia-per-migliorare-la-sicurezza_aa4a09d8-fe60-4ac8-8931-048096f7425c.html",
+   "description": "I lavori posticipati di 'almeno sei settimane'",
+   "pub_ts": 1796104014,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Treccani, è 'coraggio' la parola per il 2026",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
-   "description": "Mancuso: \"Una terapia per le ansie di oggi\"",
-   "pub_ts": 1796060214,
+   "title": "Giornata mondiale contro l'Aids, in Italia 6 diagnosi di Hiv su 10 in ritardo",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/in-italia-6-diagnosi-hiv-su-10-in-ritardo-e-150mila-con-virus-la-giornata-mondiale_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+   "description": "L'allarme degli infettivologi: 'No ai tagli alle risorse o si rischia la ripresa dell'epidemia'",
+   "pub_ts": 1796120861,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Raitre: programmi di martedì 1 dicembre",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/30/raitre-programmi-di-martedi-1-dicembre_fbe85188-ba91-4f0c-82dd-e5db946bfa79.html",
+   "description": "",
+   "pub_ts": 1796109475,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Il 7 dicembre si parte con Otello, al via l'era Chung alla Scala",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/30/scala-il-7-dicembre-si-apre-con-otello-lera-di-chung_87401454-50f1-4a45-b911-be2629cf859e.html",
-   "description": "Prima inaugurazione firmata Michieletto, incognita sciopero",
-   "pub_ts": 1796059510,
+   "title": "Ossessione di Samurai Jay è il brano più ascoltato su Apple Music in Italia nel 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/11/30/ossessione-di-samurai-jay-e-il-brano-piu-ascoltato-su-apple-music-in-italia-nel_b54f8131-a9d6-4672-b687-5e802afdff11.html",
+   "description": "Movin' To The Sun di Hugel, Imael Angel e Ultra Natè brano più cercato su Shazam",
+   "pub_ts": 1796120854,
    "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Netflix dovrà pagare per aver ridicolizzato il David di Michelangelo",
-   "link": "https://www.ilpost.it/2026/11/30/netflix-condanna-appello-david-michelangelo/",
-   "description": "Una scena di un suo film contiene una battuta sul pene della statua che ne sminuirebbe il valore culturale",
-   "pub_ts": 1796062644,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Alzheimer, test nello spazio mostrano alterazioni mai viste",
-   "link": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/11/30/alzheimer-test-nello-spazio-mostrano-alterazioni-mai-viste_4e235a90-db6b-4164-a4de-ba39d25b724b.html",
-   "description": "Basate sul Dna, aprono a trattamenti più mirati",
-   "pub_ts": 1796067981,
-   "source": "ANSA",
    "source_priority": 1,
    "section": "varia"
   },
@@ -700,6 +716,15 @@
    "description": "'Osservatorio permanente regionale per la sanità penitenziaria della Campania'",
    "pub_ts": 1796065493,
    "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Il Parco di Pompei apre al pubblico il cantiere della necropoli di Porta Nocera",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/11/30/il-parco-di-pompei-apre-al-pubblico-il-cantiere-della-necropoli-di-porta-nocera_9f6eda91-fd96-4a0c-8317-521937226704.html",
+   "description": "Dal 3 dicembre i visitatori potranno seguire da vicino i lavori in corso",
+   "pub_ts": 1796049031,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   }
