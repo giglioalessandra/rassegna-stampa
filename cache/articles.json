@@ -1,6 +1,6 @@
 {
- "generated_at": 1796296218,
- "updated_at": 1796296218,
+ "generated_at": 1796370071,
+ "updated_at": 1796370071,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,114 +9,213 @@
  "items": [
   {
    "category": "politica",
+   "area": "mondo",
+   "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici",
+   "summary": "Audizione rovente per il ceo, la difesa del presidente non convince nemmeno i suoi: “Jensen va a letto con la Cina”",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/nvidia_huang_senato_audizione-425770358/?rss",
+   "pub_ts": 1796341260,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/nvidia_huang_senato_audizione-425770358/?rss",
+     "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/02/ansa-newsroom-ritorno-a-nvidia-la-parabola-di-jensen-huang_8692a8b1-9914-4299-acee-7a9bc9717301.html",
+     "title": "ANSA Newsroom | Ritorno a Nvidia, la parabola di Jensen Huang"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/usa-audizione-fiume-al-senato-per-il-ceo-di-nvidia-jensen-huang-alcuni-chip-sono-finiti-in-cina-a9ab74ba-8928-4de0-8059-6cc7a50bd450.html",
+     "title": "Usa, audizione fiume al Senato per il ceo di Nvidia Jensen Huang"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/nvidia_huang_senato_audizione-425770358/",
+     "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/03/audizione-senato-huang/",
+     "title": "Al Senato Jensen Huang non ha avuto tregua"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/scandalo-nvidia-audizione-huang-senato-usa_22GmwVgJxqNKr3T1j061sS",
+     "title": "Scandalo Nvidia, Huang al Senato Usa: \"Consapevole volontà Cina di accedere a chip più sofisticati\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "area": "italia",
-   "title": "La Norvegia rimuove il presidente del Nobel per la Pace: polemica sulle pressioni politiche",
+   "title": "PRIME PAGINE | Meloni tiene il punto con von der Leyen, 'serve un bilancio Ue equilibrato'",
+   "summary": "",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/04/prime-pagine-meloni-tiene-il-punto-con-von-der-leyen-serve_08d068b2-de6c-4c63-bf31-9ef8274bec01.html",
+   "pub_ts": 1796367530,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/04/prime-pagine-meloni-tiene-il-punto-con-von-der-leyen-serve_08d068b2-de6c-4c63-bf31-9ef8274bec01.html",
+     "title": "PRIME PAGINE | Meloni tiene il punto con von der Leyen, 'serve un bilancio Ue equilibrato'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/fonti-chigi-meloni-a-von-der-leyen-serve-accordo-equilibrato-sul_3f0356f0-34d2-48fe-b7c6-68f364ce797b.html",
+     "title": "Fonti Chigi, Meloni a von der Leyen serve accordo equilibrato sul bilancio Ue"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/04/le-prime-pagine-di-oggi-4753/",
+     "title": "Le prime pagine di oggi"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/bilancio-ue-confronto-di-oltre-unora-tra-meloni-e-von-der-leyen-sul-nodo-dei-fondi-d23a7c17-5c12-42fa-9d89-8abc4364c068.html",
+     "title": "Bilancio Ue, confronto di oltre un'ora tra Meloni e von der Leyen sul nodo dei fondi"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/meloni-von-der-leyen-le-pen-cosa-hanno-deciso-c1wjqq8k",
+     "title": "Trattative «sul bilancio» tra Meloni e von der Leyen. Con Le Pen sullo sfondo"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Eisenkot e i partner 'pronti a formare nuovo governo il prima possibile'",
+   "summary": "Ma la nota di Yashar non è tuttavia arrivata ad annunciare formalmente una coalizione",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/03/eisenkot-e-i-partner-pronti-a-formare-nuovo-governo-il-prima-possibile_9535c622-4af7-491d-9247-d043322e154e.html",
+   "pub_ts": 1796364120,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/03/eisenkot-e-i-partner-pronti-a-formare-nuovo-governo-il-prima-possibile_9535c622-4af7-491d-9247-d043322e154e.html",
+     "title": "Eisenkot e i partner 'pronti a formare nuovo governo il prima possibile'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/israele_eisenkot_nuovo_governo_accordo-425770197/?rss",
+     "title": "Eisenkot, il governo è più vicino: Bennett scaricato dal suo partito, accordo con gli ortodossi"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-gaza-iran-israele-cisgiordania-coloni-incendiano-tre-chiese-condanna-eisenkot-accordo-governo-97b9b577-c64b-49b2-96d0-d10dbac07315.html",
+     "title": "Eisenkot serra le fila per il nuovo governo, Bennett scaricato dai suoi deputati"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/israele_eisenkot_nuovo_governo_accordo-425770197/",
+     "title": "Eisenkot, il governo è più vicino: Bennett scaricato dal suo partito, accordo con gli ortodossi"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-la-rivolta-dei-deputati-di-bennett-ora-diamo-la-spinta-al-governo-eisenkot-r9tncq4u",
+     "title": "Israele, la rivolta dei deputati di Bennett. «Ora diamo la spinta al governo Eisenkot»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "L’inviata Rai Battistini sequestrata per ore da una gang ad Haiti. In Russia è nella lista dei ricercati",
+   "summary": "La giornalista ha raccontato la notte e il rilascio: “Ci avevano scambiato per agenti delle forze speciali”",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/l_inviata_rai_battistini_sequestro_haiti-425770318/?rss",
+   "pub_ts": 1796329076,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/l_inviata_rai_battistini_sequestro_haiti-425770318/?rss",
+     "title": "L’inviata Rai Battistini sequestrata per ore da una gang ad Haiti. In Russia è nella lista dei ricercati"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/sequestrata-e-rilasciata-gang-haiti-l-inviata-rai-battistini-AJMmtZbC",
+     "title": "Sequestrata e rilasciata da gang a Haiti l’inviata Rai Battistini"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/03/stefania-battistini-tg1-sequestrata-gang-haiti-video/",
+     "title": "L’inviata Rai Stefania Battistini sequestrata da una gang ad Haiti. L’angoscia al Tg1 e la liberazione: cos’è successo – Il video"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/sequestrata-da-una-gang-armata-la-notte-da-incubo-dellinviata-rai/",
+     "title": "Sequestrata da una gang armata: la notte da incubo dell’inviata Rai"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/03/battistini-sequestrata-haiti-tg1-notizie/8592467/",
+     "title": "L’inviata del Tg1 Stefania Battistini sequestrata da una gang armata ad Haiti: rilasciata dopo diverse ore"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Norvegia rimuove presidente del Nobel per la Pace. Trump: “Politicizzato, per questo non ho vinto”",
    "summary": "Jorgen Frydnes non è stato confermato nell’incarico, che avrebbe lasciato alla fine dell’anno. Nei 125 anni di storia del comitato non era mai accaduto niente di simile. Vari parlamentari accusano il governo di avere interferito nella scelta",
    "link": "https://www.repubblica.it/esteri/2026/12/03/news/norvegia_rimuove_presidente_nobel_pace_polemica_pressioni_politiche-425768445/?rss",
-   "pub_ts": 1796295217,
-   "n_sources": 4,
+   "pub_ts": 1796322720,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/03/news/norvegia_rimuove_presidente_nobel_pace_polemica_pressioni_politiche-425768445/?rss",
-     "title": "La Norvegia rimuove il presidente del Nobel per la Pace: polemica sulle pressioni politiche"
+     "title": "Norvegia rimuove presidente del Nobel per la Pace. Trump: “Politicizzato, per questo non ho vinto”"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/02/partito-al-governo-in-norvegia-rimuove-presidente-del-comitato-del-nobel-per_ef7607c0-591a-44b3-bdbe-e545b5a670c2.html",
-     "title": "Partito al governo in Norvegia rimuove presidente del comitato del Nobel per la Pace"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/03/trump-comitato-per-il-nobel-politicizzato-per-questo-non-lho-vinto_351173cc-f03f-42b7-936f-5e72dfe6d5b3.html",
+     "title": "Trump, 'comitato per il Nobel politicizzato, per questo non l'ho vinto'"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/03/news/norvegia_rimuove_presidente_nobel_pace_polemica_pressioni_politiche-425768445/",
-     "title": "La Norvegia rimuove il presidente del Nobel per la Pace: polemica sulle pressioni politiche"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/03/nobel-pace-frydnes-rimosso-notizie/8591746/",
-     "title": "Nobel per la Pace, bufera politica a Oslo: silurato il presidente Frydnes. “Vittima di un gioco politico”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "'John Wayne razzista e omofobo', via il suo nome da aeroporto di Los Angeles",
-   "summary": "Nel mirino dell'Orange County alcune controverse affermazioni dell'attore di 'Ombre Rosse'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/laeroporto-john-wayne-cambia-nome-la-star-dei-film-western-era_38c7c89f-db28-4a5f-8d33-3cb465b8a13d.html",
-   "pub_ts": 1796292741,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/laeroporto-john-wayne-cambia-nome-la-star-dei-film-western-era_38c7c89f-db28-4a5f-8d33-3cb465b8a13d.html",
-     "title": "'John Wayne razzista e omofobo', via il suo nome da aeroporto di Los Angeles"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/norvegia-rimosso-da-incarico-il-presidente-del-comitato-che-assegna-nobel-per-la-pace-bbd1e313-e06d-446b-acd7-15686fce8ecd.html",
+     "title": "Norvegia, rimosso da incarico il presidente del comitato che assegna Nobel per la pace"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/john-wayne-aeroporto-orange-county-trump_39pPjI7scApQOMA2IPaQ26",
-     "title": "La California cancella John Wayne dall'aeroporto di Orange County e Trump si arrabbia: \"Ci penso io\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/nobel-pace-rimosso-presidente-jorgen-watne-frydnes_47CYreJZNBOoxLW4otuJyJ",
+     "title": "Nobel per la pace, la Norvegia rimuove dal suo incarico il presidente del Comitato﻿"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/02/john-wayne-aeroporto-california/",
-     "title": "L’aeroporto di Orange County, in California, non sarà più intitolato all’attore John Wayne per i commenti razzisti che fece in passato"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/03/john-wayne-razzista-cancellato-nome-aeroporto-orange-county-trump-infuriato/8591693/",
-     "title": "Cancellato il nome di John Wayne dall’aeroporto della Orange County: “Era razzista”. L’ira di Trump: “Agiremo”"
+     "link": "https://www.ilpost.it/2026/12/02/rinnovo-comitato-nobel-per-la-pace-parlamento-norveglia-non-rinnovato-presidente/",
+     "title": "Il mandato del capo del comitato del Nobel per la Pace non è stato rinnovato"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Riprogrammata per sabato l'esecuzione dell'autore della strage di Fort Hood",
-   "summary": "Previsto un plotone d'esecuzione per Nidal Hasan. E' la prima volta negli Usa dal 1945",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/riprogrammata-per-sabato-lesecuzione-dellautore-della-strage-di-fort-hood_0afe5e4f-7e59-4161-a7f5-7bb19370ea7e.html",
-   "pub_ts": 1796278768,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/riprogrammata-per-sabato-lesecuzione-dellautore-della-strage-di-fort-hood_0afe5e4f-7e59-4161-a7f5-7bb19370ea7e.html",
-     "title": "Riprogrammata per sabato l'esecuzione dell'autore della strage di Fort Hood"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/02/news/usa_via_libera_fucilazione_nidal_hasan_strage_fort_hood-425767818/?rss",
-     "title": "Usa, la corte d’appello dà il via libera alla fucilazione del killer di Fort Hood: oggi l’esecuzione"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/corte-dappello-usa-da-il-via-libera-alla-fucilazione-domani-del-killer_ccc3d5a0-7100-4063-b337-ada737845db6.html",
-     "title": "Corte d'appello Usa dà il via libera alla fucilazione domani del killer di Fort Hood"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/usa-prima-esecuzione-capitale-militare-1961-responsabile-strage-fort-hood-ricorre-corte-suprema-AJNMCVaC",
-     "title": "Usa, prima esecuzione capitale militare dal 1961: il responsabile della strage di Fort Hood ricorre alla Corte suprema"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Un bambino di 5 anni annega a Gaza nell'acqua alta per i temporali",
-   "summary": "E' successo nella zona orientale di Khan Yunis",
+   "title": "Shock a Gaza, 'un bimbo di 5 anni annegato per l'alluvione'",
+   "summary": "La Forza internazionale pronta a entrare, '500 soldati, armati per difendersi'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/un-bambino-di-5-anni-annega-a-gaza-nellacqua-alta-per-i-temporali_fa28c64e-de5e-4c44-9614-87c0d7b5e8ab.html",
-   "pub_ts": 1796292074,
-   "n_sources": 3,
+   "pub_ts": 1796325430,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/un-bambino-di-5-anni-annega-a-gaza-nellacqua-alta-per-i-temporali_fa28c64e-de5e-4c44-9614-87c0d7b5e8ab.html",
-     "title": "Un bambino di 5 anni annega a Gaza nell'acqua alta per i temporali"
+     "title": "Shock a Gaza, 'un bimbo di 5 anni annegato per l'alluvione'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/alluvione_gaza_bambino_muore-425769708/?rss",
+     "title": "Alluvione su Gaza, 20 mila tende allagate muore un bambino di 5 anni"
     },
     {
      "name": "ANSA Mondo",
@@ -124,151 +223,112 @@
      "title": "Un bambino di 5 anni annega a Gaza nell'acqua alta per i temporali"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/03/il-video-dei-nuovi-allagamenti-nella-striscia-di-gaza-si-ferma-lospedale-di-khan-younis-save-the-children-a-rischio-migliaia-di-bambini/8591672/",
-     "title": "Bambino di 5 anni muore a Gaza per gli allagamenti. Save the Children: “A rischio migliaia di minori”"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/gaza-si-sveglia-con-la-pioggia-che-da-solo-poche-ore-di-tregua-94e65200-8d89-4bf1-a924-14b1d0b2f4c4.html",
+     "title": "Alluvione tra gli sfollati, a Gaza annega un bimbo di 5 anni"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Rubio alla Nato: 'La Polonia può intercettare i missili russi sull'Ucraina'",
-   "summary": "Rutte frena: 'Non c'è ancora consenso'. Tajani: 'Molte perplessità'. Ancora fuoco su Kiev",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/ucraina-raid-a-kiev-almeno-8-morti.-attacchi-davanti-allambasciata-tedesca-e-vicino_6b45f750-3b68-468f-876a-edc09ac7c2e7.html",
-   "pub_ts": 1796279100,
+   "title": "La Germania fornirà altri missili per la difesa aerea all'Ucraina",
+   "summary": "Lo annuncia il ministero della Difesa guidato da Boris Pistorius",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/la-germania-fornira-altri-missili-per-la-difesa-aerea-allucraina_b5de8b21-a75f-45a9-b012-0aa17e6b261b.html",
+   "pub_ts": 1796367736,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/ucraina-raid-a-kiev-almeno-8-morti.-attacchi-davanti-allambasciata-tedesca-e-vicino_6b45f750-3b68-468f-876a-edc09ac7c2e7.html",
-     "title": "Rubio alla Nato: 'La Polonia può intercettare i missili russi sull'Ucraina'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/ucraina-rubio-nel-mondo-esaurite-le-scorte-di-missili-intercettori-lallarme-ecb84723-6017-40a3-9c76-146e24923372.html",
-     "title": "Ucraina, Rubio: nel mondo esaurite le scorte di missili intercettori"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/la-germania-fornira-altri-missili-per-la-difesa-aerea-allucraina_b5de8b21-a75f-45a9-b012-0aa17e6b261b.html",
+     "title": "La Germania fornirà altri missili per la difesa aerea all'Ucraina"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-bombardamento-kiev-polonia-abbattere-missili-russi-marco-rubio-g9cqlm8q",
-     "title": "La Polonia ha licenza di abbattere missili russi. Parola di Marco Rubio"
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-in-ucraina-la-polonia-alla-nato-piu-risorse-per-la-difesa-aerea-vb2gizq6",
+     "title": "Guerra in Ucraina, la Polonia alla Nato: «Più risorse per la difesa aerea»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/04/diretta/guerra_ucraina_russia_news_oggi-425770668/",
+     "title": "Guerra Ucraina - Russia, news di oggi. La Polonia alla Nato: “Difese aeree insufficienti, servono più risorse”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'",
-   "summary": "Operazione dell'Idf contro i coloni violenti, 8 arrestati e poi rilasciati su cauzione",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
-   "pub_ts": 1796266056,
+   "title": "“Trump ha discusso con gli alleati la sostituzione di Hegseth”. La rivelazione del Washington Post",
+   "summary": "Per alcuni funzionari citati l’addio del Segretario alla Difesa è ormai “inevitabile”. Tre i candidati principali per la successione",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/hegseth_trump_segretario_difesa-425767910/?rss",
+   "pub_ts": 1796307876,
    "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
-     "title": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'"
-    },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/02/news/papa_attacco_coloni_cisgiordania_garantire_liberta_religiosa_dignita_cristiani_palestinesi-425765777/?rss",
-     "title": "Attacco coloni Cisgiordania, Papa: “Garantire libertà religiosa e dignità a cristiani e palestinesi”"
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/hegseth_trump_segretario_difesa-425767910/?rss",
+     "title": "“Trump ha discusso con gli alleati la sostituzione di Hegseth”. La rivelazione del Washington Post"
     },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/trump-difende-hegseth-e-smentisce-le-voci-su-un-cambio-alla-difesa-sono-soddisfatto-del-suo-lavoro_3Q9Ruw147gkYmVchW1fYUq",
+     "title": "Trump difende Hegseth e smentisce le voci su un cambio alla Difesa: \"Sono soddisfatto del suo lavoro\""
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/trump-soddisfatto-hegseth-sua-sostituzione-e-fake-news-AJccm0aC",
+     "title": "Trump: «Soddisfatto di Hegseth, sua sostituzione è fake news»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "La mossa di Salvini: Giorgetti arruolato, Zaia balla da solo",
+   "summary": "Il segretario ha scelto la squadra. Esclusi i i ribelli. Fuori anche Fedriga, che coordinerà i governatori Durigon, Cisint e Sardone sono i vice. Cambia anche il simbolo: via il nome",
+   "link": "https://www.editorialedomani.it/politica/italia/lega-mossa-salvini-giorgetti-arruolato-zaia-solo-nuova-segreteria-politica-es461zhi",
+   "pub_ts": 1796329580,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/attacchi-cisgiordania-papa-israele-coloni-razzisti-anticristiani-pudv1gz6",
-     "title": "Il papa non tace su Israele: «In Cisgiordania attacchi razzisti e anticristiani»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Big tech Usa, 'adottare prima possibile sistemi crittografia avanzata'",
-   "summary": "Dopo l'allarme lanciato dall'Agenzia per la Sicurezza Nazionale degli Stati Uniti",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html",
-   "pub_ts": 1796294602,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html",
-     "title": "Big tech Usa, 'adottare prima possibile sistemi crittografia avanzata'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_0b037f46-ac14-471c-886f-5968a4a1c4bc.html",
-     "title": "Big tech Usa, 'adottare prima possibile sistemi crittografia avanzata'"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Mattarella: 'Inclusione piena ogni cittadino obiettivo irrinunciabile'",
-   "summary": "'Urgente sostegno a famiglie che fanno assistenza, essenziali per il welfare italiano'",
-   "link": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/03/mattarella-inclusione-piena-ogni-cittadino-obiettivo-irrinunciabile_b76a53e0-717d-4aee-ba2d-a49277b101c7.html",
-   "pub_ts": 1796293310,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/03/mattarella-inclusione-piena-ogni-cittadino-obiettivo-irrinunciabile_b76a53e0-717d-4aee-ba2d-a49277b101c7.html",
-     "title": "Mattarella: 'Inclusione piena ogni cittadino obiettivo irrinunciabile'"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/mattarella-linclusione-piena-di-ogni-cittadino-e-un-obiettivo-irrinunciabile_9b37a309-b4b8-424f-baaa-d0e798314b44.html",
-     "title": "Mattarella, l'inclusione piena di ogni cittadino è un obiettivo irrinunciabile"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "PRIME PAGINE | Manovra, intesa sul condono",
-   "summary": "",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/03/prime-pagine-manovra-intesa-sul-condono_1b0ab164-f3c4-4284-bce8-c47205437ab8.html",
-   "pub_ts": 1796281213,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/03/prime-pagine-manovra-intesa-sul-condono_1b0ab164-f3c4-4284-bce8-c47205437ab8.html",
-     "title": "PRIME PAGINE | Manovra, intesa sul condono"
+     "link": "https://www.editorialedomani.it/politica/italia/lega-mossa-salvini-giorgetti-arruolato-zaia-solo-nuova-segreteria-politica-es461zhi",
+     "title": "La mossa di Salvini: Giorgetti arruolato, Zaia balla da solo"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/03/le-prime-pagine-di-oggi-4752/",
-     "title": "Le prime pagine di oggi"
+     "link": "https://www.ilpost.it/2026/12/03/lega-salvini-segreteria-politica-vicesegretari/",
+     "title": "Salvini ha nominato la nuova “segreteria politica” e i nuovi vicesegretari della Lega"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/03/segreteria-lega-salvini-giorgetti-notizie/8592517/",
+     "title": "Salvini ha scelto la nuova segreteria: c’è il ministro Giorgetti (dopo il no di Zaia). Decisi anche i vicesegretari"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Eisenkot, 'prosegue dialogo per formare il nuovo governo, è il mio impegno'",
-   "summary": "Invito alla 'pazienza' dopo le parole di Bennett",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/eisenkot-prosegue-dialogo-per-formare-il-nuovo-governo-e-il-mio-impegno_28e2d17b-78aa-4228-be01-ef77a65edead.html",
-   "pub_ts": 1796248674,
+   "title": "Monito di Mattarella: 'Prima il fattore umano, non delegare le decisioni alle macchine'",
+   "summary": "'L'Intelligenza Artificiale pone interrogativi sulla capacità di governarne gli sviluppi'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/monito-di-mattarella-prima-il-fattore-umano-non-delegare-le-decisioni-alle-macchine_aab23eac-eb87-4a46-97cf-6a79dcf8f2a7.html",
+   "pub_ts": 1796327793,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/eisenkot-prosegue-dialogo-per-formare-il-nuovo-governo-e-il-mio-impegno_28e2d17b-78aa-4228-be01-ef77a65edead.html",
-     "title": "Eisenkot, 'prosegue dialogo per formare il nuovo governo, è il mio impegno'"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/monito-di-mattarella-prima-il-fattore-umano-non-delegare-le-decisioni-alle-macchine_aab23eac-eb87-4a46-97cf-6a79dcf8f2a7.html",
+     "title": "Monito di Mattarella: 'Prima il fattore umano, non delegare le decisioni alle macchine'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-trattative-nuovo-governo-a-che-punto-quando-netanyahu-implora-eisenkot-unita-nazionale-possibile-nypuask7",
-     "title": "Israele, corsa contro il tempo per il nuovo governo. Netanyahu implora Eisenkot: «L’unità ancora possibile»"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/03/mattarella-intelligenza-artificiale-decisioni-notizie/8592480/",
+     "title": "“L’intelligenza artificiale non sostituisca il coraggio delle scelte umane”, Mattarella ai premi Nobel per la pace: “Non delegare decisioni alle macchine”"
     }
    ]
   },
@@ -277,151 +337,118 @@
    "area": null,
    "title": "All'Aquila Film Festival arriva il primo premio assegnato da una giuria IA",
    "summary": "Sabato il verdetto del sistema tecnologico sviluppato da Google AI e Gemini",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_2ef1dc68-16bd-4ede-91ed-cdc5d70acafb.html",
-   "pub_ts": 1796295245,
-   "n_sources": 2,
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_9cf08e5e-b706-47a7-8f35-727a2c1b500f.html",
+   "pub_ts": 1796361780,
+   "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_9cf08e5e-b706-47a7-8f35-727a2c1b500f.html",
+     "title": "All'Aquila Film Festival arriva il primo premio assegnato da una giuria IA"
+    },
     {
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_2ef1dc68-16bd-4ede-91ed-cdc5d70acafb.html",
      "title": "All'Aquila Film Festival arriva il primo premio assegnato da una giuria IA"
     },
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_9cf08e5e-b706-47a7-8f35-727a2c1b500f.html",
-     "title": "All'Aquila Film Festival arriva il primo premio assegnato da una giuria IA"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Apple Music e YouTube lanciano il riepilogo di fine anno",
-   "summary": "Arriva 'Replay 2026' ed è disponbile anche YouTube Recap",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
-   "pub_ts": 1796287593,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
-     "title": "Apple Music e YouTube lanciano il riepilogo di fine anno"
-    },
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/02/news/apple_music_replay__26_novita_all_time-425767152/?rss",
-     "title": "Apple Music Replay ’26, il riepilogo di fine anno ora racconta tutta la nostra vita musicale"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Cina, stretta sull'export di robot a gambe e tecnologie a duplice uso civile e militare",
-   "summary": "Dal 29 dicembre Pechino richiederà licenze supplementari per le spedizioni di robotica e dispositivi usati negli umanoidi. Nel frattempo, accelera sulle applicazioni militari",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/02/news/cina_stretta_export_robot_legged_tecnologie_dual_use-425766573/?rss",
-   "pub_ts": 1796240591,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/02/news/cina_stretta_export_robot_legged_tecnologie_dual_use-425766573/?rss",
-     "title": "Cina, stretta sull'export di robot a gambe e tecnologie a duplice uso civile e militare"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/la-cina-introduce-controlli-all-export-robot-dual-use-AJslGVYC",
-     "title": "La Cina introduce controlli all’export di robot dual use"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Scure sui deepfake sessuali, l'Ue chiede informazioni alle Big Tech",
-   "summary": "Scatta il divieto, nel mirino della Commissione Google, Apple e Meta",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html",
-   "pub_ts": 1796237132,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html",
-     "title": "Scure sui deepfake sessuali, l'Ue chiede informazioni alle Big Tech"
-    },
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech_145122c0-be69-41b9-ba4a-87976c090e9c.html",
-     "title": "Scure sui deepfake sessuali, l'Ue chiede informazioni alle Big Tech"
-    }
-   ]
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson",
-   "summary": "L'annuncio durante la presentazione del suo ultimo libro a Gerusalemme",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_49bf2a98-bc9b-46b0-a34a-5dc1506ecff4.html",
-   "pub_ts": 1796295696,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_49bf2a98-bc9b-46b0-a34a-5dc1506ecff4.html",
-     "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson-bac8870d-b1f3-46e0-ab51-4e37c95299fc.html",
-     "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/03/david-grossman-malattia-parkinson/",
-     "title": "Lo scrittore israeliano David Grossman ha detto di essere malato di Parkinson"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cultura/2026/12/03/news/david_grossman_parkinson-425768226/",
-     "title": "David Grossman dichiarazione pubblica: “Sono malato di Parkinson”"
+     "link": "https://www.rainews.it/articoli/2026/12/al-festivcal-dellaquila-a-giudicare-i-film-e-lintelligenza-artificiale-66bc81cf-5f95-4f84-84ca-2fb315601141.html",
+     "title": "Al Festival dell'Aquila a giudicare i film è l'intelligenza artificiale"
     }
-   ],
-   "subtype": "cultura"
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "IA minaccia la crittografia post-quantistica, le Big Tech chiedono di aggiornare i sistemi",
+   "summary": "Otto colossi tecnologici chiedono di accelerare gli aggiornamenti dei sistemi di sicurezza. Le nuove scoperte matematiche, i rischi reali per i dati e i computer che servirebbero per violare le protezioni oggi in uso",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/03/news/intelligenze_artificiali_rischio_crittografia-425768928/?rss",
+   "pub_ts": 1796310632,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/03/news/intelligenze_artificiali_rischio_crittografia-425768928/?rss",
+     "title": "IA minaccia la crittografia post-quantistica, le Big Tech chiedono di aggiornare i sistemi"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_0b037f46-ac14-471c-886f-5968a4a1c4bc.html",
+     "title": "Big tech Usa, 'adottare prima possibile sistemi crittografia avanzata'"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/nordvpn-attiva-crittografia-post-quantistica-tutti-utenti/",
+     "title": "NordVPN attiva la crittografia post-quantistica per tutti gli utenti"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "L'Ue: 'Meta non protegge gli utenti dalle truffe su Facebook e Instagram'",
+   "summary": "L'azienda: 'Respingiamo le conclusioni preliminari, la questione riguarda l'intero settore'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_3bed08c1-1d30-49fd-8b72-0f32d21beab4.html",
+   "pub_ts": 1796321732,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_3bed08c1-1d30-49fd-8b72-0f32d21beab4.html",
+     "title": "L'Ue: 'Meta non protegge gli utenti dalle truffe su Facebook e Instagram'"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/facebook-instagram-poche-protezioni-contro-truffe/",
+     "title": "Facebook e Instagram: poche protezioni contro le truffe"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Anche uno smartphone Meta nella costellazione di dispositivi Muse",
+   "summary": "Dopo il lancio di Muse Charm, Meta potrebbe ampliare la sua gamma di prodotti AI con smartphone, smartwatch e dispositivi per la smart home. The post Anche uno smartphone Meta nella costellazione di dispositivi Muse appeared first on Punto Informatico .",
+   "link": "https://www.punto-informatico.it/smartphone-meta-costellazione-dispositivi-muse/",
+   "pub_ts": 1796367481,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/smartphone-meta-costellazione-dispositivi-muse/",
+     "title": "Anche uno smartphone Meta nella costellazione di dispositivi Muse"
+    }
+   ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "L’eredità verde di Warren Buffett",
-   "summary": "Dall'auto elettrica all'eolico dell'Iowa, dal litio geotermico all'atomo con Bill Gates: tutte le scommesse industriali dell'Oracolo di Omaha per accelerare la transizione climatica",
-   "link": "https://www.repubblica.it/green-and-blue/2026/12/02/news/l_eredita_verde_di_warren_buffett-425766486/?rss",
-   "pub_ts": 1796225430,
-   "n_sources": 4,
+   "title": "Tumore pancreas, Bertolaso 'bene Aifa su rimborsabilità del farmaco'",
+   "summary": "L'assessore: \"Jessica Scarpa ci ha ricordato che dietro ogni procedura c'è una persona\"",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/03/tumore-pancreas-bertolaso-bene-aifa-su-rimborsabilita-del-farmaco_03d0911f-8c9e-4403-9ac1-df64d1f8433e.html",
+   "pub_ts": 1796368684,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/2026/12/02/news/l_eredita_verde_di_warren_buffett-425766486/?rss",
-     "title": "L’eredità verde di Warren Buffett"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/03/tumore-pancreas-bertolaso-bene-aifa-su-rimborsabilita-del-farmaco_03d0911f-8c9e-4403-9ac1-df64d1f8433e.html",
+     "title": "Tumore pancreas, Bertolaso 'bene Aifa su rimborsabilità del farmaco'"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/12/03/news/menopausa_aifa_approva_farmaco_non_ormonale-425769483/?rss",
+     "title": "Menopausa, per le vampate Aifa approva la rimborsabilità per un farmaco non ormonale"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/economia/finanza-tangibile-buffett-investire-cose-noiose-yrah110m",
-     "title": "La finanza “tangibile” di Warren Buffett, l’ultimo a investire nelle cose noiose"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/omaggio-apple-morte-warren-buffett/",
-     "title": "L’homepage di Apple dedicata a Warren Buffett"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/morto-warren-buffett-lezione-oracolo-omaha/",
-     "title": "Morto Warren Buffett, la lezione dell’Oracolo che amava l’America"
+     "link": "https://www.editorialedomani.it/fatti/daraxonrasib-farmaco-tumore-al-pancreas-gratuito-aifa-erogabile-ssn-xznsr48g",
+     "title": "Aifa trova l’accordo sul farmaco contro il tumore al pancreas: sarà a carico del Ssn"
     }
    ],
    "subtype": "scienza"
@@ -429,73 +456,22 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Lo 'zellige' entra nel patrimonio immateriale dell'Unesco in nome dell'Algeria",
-   "summary": "Riconosciuta l'arte della decorazione architettonica, respinte le obiezioni del Marocco",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/03/lo-zellige-entra-nel-patrimonio-immateriale-dellunesco-in-nome-dellalgeria_099dd777-88b9-487a-8863-923711b59978.html",
-   "pub_ts": 1796294588,
+   "title": "Via libera dell'Aifa, il daraxonrasib per il tumore al pancreas sarà gratuito",
+   "summary": "Il farmaco sarà a carico del Servizio sanitario nazionale per i malati eleggibili. Schillaci: 'L'accesso sarà equo'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/via-libera-dellaifa-il-daraxonrasib-per-il-tumore-al-pancreas-sara-gratuito_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
+   "pub_ts": 1796327805,
    "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/03/lo-zellige-entra-nel-patrimonio-immateriale-dellunesco-in-nome-dellalgeria_099dd777-88b9-487a-8863-923711b59978.html",
-     "title": "Lo 'zellige' entra nel patrimonio immateriale dell'Unesco in nome dell'Algeria"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/02/brasile-il-maracatu-diventa-patrimonio-culturale-immateriale-dellumanita-unesco_ebf497b7-4b4e-459a-9ab3-6fddb7254537.html",
-     "title": "Brasile, il Maracatu diventa patrimonio culturale immateriale dell'umanità Unesco"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/unesco-larte-delle-infiorate-patrimonio-culturale-umanita-unpli-grande-orgoglio_D3LyHQdNEFMZDeMjZayv8",
-     "title": "Unesco, l'arte delle infiorate patrimonio culturale umanità: Unpli: \"Grande orgoglio\""
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Schlein: 'A Milano si faranno le primarie'. Candidati in pressing",
-   "summary": "La segretaria dem: 'Sbagliato calare le decisioni dall'alto'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/02/schlein-le-primarie-per-milano-si-fanno_835d267e-8de7-4276-80f6-ecd1fa7e1f70.html",
-   "pub_ts": 1796241568,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/02/schlein-le-primarie-per-milano-si-fanno_835d267e-8de7-4276-80f6-ecd1fa7e1f70.html",
-     "title": "Schlein: 'A Milano si faranno le primarie'. Candidati in pressing"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/02/a-milano-i-portraits-di-lee-jeffrey-fanno-emergere-dal-buio-gli-invisibili_f92ae135-4a03-42c2-bdee-68df084b9bc1.html",
-     "title": "A Milano i Portraits di Lee Jeffrey fanno emergere dal buio gli invisibili"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/milanoquotidiano/milano-2027-calabresi-candidato-sindaco-e-per-majorino-un-seggio-sicuro-in-parlamento-se-saltano-le-primarie-nazionali-inside/",
-     "title": "Milano 2027, Calabresi candidato sindaco e per Majorino un seggio sicuro in Parlamento se saltano le primarie nazionali. Inside"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Aifa, via libera a farmaco daraxonrasib per tumore pancreas a carico Sistema Sanitario Nazionale",
-   "summary": "Per tutti i pazienti eleggibili, indipendentemente dalla Regione di residenza",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
-   "pub_ts": 1796295957,
-   "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
-     "title": "Aifa, via libera a farmaco daraxonrasib per tumore pancreas a carico Sistema Sanitario Nazionale"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/via-libera-dellaifa-il-daraxonrasib-per-il-tumore-al-pancreas-sara-gratuito_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
+     "title": "Via libera dell'Aifa, il daraxonrasib per il tumore al pancreas sarà gratuito"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/la-mamma-con-il-tumore-al-pancreas-dallaifa-il-regalo-piu-bello_810797fb-ffec-4bf3-b814-ecc6585e3380.html",
+     "title": "La mamma con il tumore al pancreas: 'Dall'Aifa il regalo più bello'"
     },
     {
      "name": "Repubblica Salute",
@@ -506,259 +482,261 @@
    "subtype": "scienza"
   },
   {
-   "category": "cronaca",
+   "category": "varia",
    "area": null,
-   "title": "Kiev: 'Raid russo su centro commerciale della capitale, 4 morti'",
-   "summary": "Lo annuncia il sindaco della capitale. Colpite due navi militari ucraine vicino a Odessa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
-   "pub_ts": 1796295420,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
-     "title": "Kiev: 'Raid russo su centro commerciale della capitale, 4 morti'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_3b01be28-a770-4472-ab35-22dce643f72d.html",
-     "title": "Kiev, 'raid russo su centro commerciale della capitale, 4 morti'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/guerra-ucraina-raid-russi-24-morti-in-24-ore-kiev-sfiorata-ambasciata-tedesca-nato-nioente-accordo-missili-cieli-ucraini-d4fdf5d2-90e2-495a-9059-ef45a010f9c8.html",
-     "title": "Kiev: raid russo su centro commerciale, 4 morti'. Rubio: guerra si espande"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-3-dicembre_1USquCurEni0TCThCHxJzD",
-     "title": "Ucraina, raid russo su centro commerciale a Kiev: 4 morti. ﻿L'allarme di Rubio: \"La guerra rischia di estendersi\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/03/diretta/guerra_ucraina_russia_news_oggi-425767824/",
-     "title": "Guerra Ucraina – Russia. Raid su Kiev: 4 morti. Mosca a Varsavia: “Rappresaglia se colpiscono droni”"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "area": null,
-   "title": "In Nepal la stima dei morti nell’esondazione di agosto ha superato le 5mila persone",
-   "summary": "",
-   "link": "https://www.ilpost.it/2026/12/03/nepal-morti-esondazione-oltre-5mila/",
-   "pub_ts": 1796291984,
+   "title": "Milano rende omaggio a Oriana Fallaci, mostra a Palazzo Reale",
+   "summary": "A vent'anni dalla morte 'Oriana. Solo io posso raccontare la mia storia'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/milano-rende-omaggio-a-oriana-fallaci-mostra-a-palazzo-reale_24910019-49ed-48a4-b576-3a714e92cb67.html",
+   "pub_ts": 1796326525,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/03/nepal-morti-esondazione-oltre-5mila/",
-     "title": "In Nepal la stima dei morti nell’esondazione di agosto ha superato le 5mila persone"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/milano-rende-omaggio-a-oriana-fallaci-mostra-a-palazzo-reale_24910019-49ed-48a4-b576-3a714e92cb67.html",
+     "title": "Milano rende omaggio a Oriana Fallaci, mostra a Palazzo Reale"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/nepal-inondazione-himalaya-morti_3cD3zesQCyDP3KQteurWR",
-     "title": "Inondazione sull'Himalaya, il bilancio ufficiale in Nepal sale a 5.366 morti"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/milano-rende-omaggio-a-oriana-fallaci-mostra-a-palazzo-reale_94fdd9c0-a749-4fce-bca9-1abb311f6d03.html",
+     "title": "Milano rende omaggio a Oriana Fallaci, mostra a Palazzo Reale"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/inondazione-sull-himalaya-bilancio-ufficiale-nepal-sale-5366-morti-AJrf0VaC",
-     "title": "Inondazione sull’Himalaya, il bilancio ufficiale in Nepal sale a 5.366 morti"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/03/a-milano-inaugurata-la-mostra-dedicata-a-oriana-fallaci-sala-non-mettiamo-bandierine-salvini-lei-dalla-parte-giusta-della-storia/8592464/",
+     "title": "A Milano, inaugurata la mostra dedicata a Oriana Fallaci. Sala: “Non mettiamo bandierine”. Salvini: “Lei dalla parte giusta della storia”"
     }
-   ]
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson",
+   "summary": "L'annuncio durante la presentazione del suo ultimo libro a Gerusalemme",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_52c87ea8-c480-4e65-8fb4-75506a9fe043.html",
+   "pub_ts": 1796321949,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_52c87ea8-c480-4e65-8fb4-75506a9fe043.html",
+     "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/david-grossman-parkinson_7GAFYWZnopRVgjSmfWTNb7",
+     "title": "David Grossman rivela: \"Ho il Parkinson, la malattia mi è stata diagnosticata alcuni anni fa\""
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/03/david-grossman-malattia-parkinson/",
+     "title": "Lo scrittore israeliano David Grossman ha detto di essere malato di Parkinson"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Sospesa pubblicazione del libro di Houellebecq dopo denuncia per stupro con Depardieu",
+   "summary": "Lo scrittore, l'attore e il regista di un film in cui recitavano sono sotto inchiesta",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/sospesa-pubblicazione-del-libro-di-houellebecq-dopo-denuncia-per-stupro-con_312fc791-c30b-4c20-ae85-ee49630e1693.html",
+   "pub_ts": 1796321925,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/sospesa-pubblicazione-del-libro-di-houellebecq-dopo-denuncia-per-stupro-con_312fc791-c30b-4c20-ae85-ee49630e1693.html",
+     "title": "Sospesa pubblicazione del libro di Houellebecq dopo denuncia per stupro con Depardieu"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/03/news/houellebecq_stupro_sospeso_nuovo_libro-425769752/?rss",
+     "title": "Houellebecq, sospesa la pubblicazione del libro dopo le accuse di stupro di gruppo con Depardieu"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/03/flammarion-sospeso-pubblicazione-prossimo-libro-michel-houellebecq/",
+     "title": "La casa editrice francese Flammarion ha sospeso la pubblicazione del prossimo libro dello scrittore Michel Houellebecq"
+    }
+   ],
+   "subtype": "cultura"
   }
  ],
  "articles": [
   {
-   "title": "La Norvegia rimuove il presidente del Nobel per la Pace: polemica sulle pressioni politiche",
-   "link": "https://www.repubblica.it/esteri/2026/12/03/news/norvegia_rimuove_presidente_nobel_pace_polemica_pressioni_politiche-425768445/?rss",
-   "description": "Jorgen Frydnes non è stato confermato nell’incarico, che avrebbe lasciato alla fine dell’anno. Nei 125 anni di storia del comitato non era mai accaduto niente di simile. Vari parlamentari accusano il governo di avere interferito nella scelta",
-   "pub_ts": 1796295217,
+   "title": "Nvidia, Huang pressato in Senato ammette: “Chip finiti in Cina”. E anche i repubblicani sono scettici",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/nvidia_huang_senato_audizione-425770358/?rss",
+   "description": "Audizione rovente per il ceo, la difesa del presidente non convince nemmeno i suoi: “Jensen va a letto con la Cina”",
+   "pub_ts": 1796341260,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "'John Wayne razzista e omofobo', via il suo nome da aeroporto di Los Angeles",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/laeroporto-john-wayne-cambia-nome-la-star-dei-film-western-era_38c7c89f-db28-4a5f-8d33-3cb465b8a13d.html",
-   "description": "Nel mirino dell'Orange County alcune controverse affermazioni dell'attore di 'Ombre Rosse'",
-   "pub_ts": 1796292741,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Riprogrammata per sabato l'esecuzione dell'autore della strage di Fort Hood",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/riprogrammata-per-sabato-lesecuzione-dellautore-della-strage-di-fort-hood_0afe5e4f-7e59-4161-a7f5-7bb19370ea7e.html",
-   "description": "Previsto un plotone d'esecuzione per Nidal Hasan. E' la prima volta negli Usa dal 1945",
-   "pub_ts": 1796278768,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Un bambino di 5 anni annega a Gaza nell'acqua alta per i temporali",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/un-bambino-di-5-anni-annega-a-gaza-nellacqua-alta-per-i-temporali_fa28c64e-de5e-4c44-9614-87c0d7b5e8ab.html",
-   "description": "E' successo nella zona orientale di Khan Yunis",
-   "pub_ts": 1796292074,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Rubio alla Nato: 'La Polonia può intercettare i missili russi sull'Ucraina'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/ucraina-raid-a-kiev-almeno-8-morti.-attacchi-davanti-allambasciata-tedesca-e-vicino_6b45f750-3b68-468f-876a-edc09ac7c2e7.html",
-   "description": "Rutte frena: 'Non c'è ancora consenso'. Tajani: 'Molte perplessità'. Ancora fuoco su Kiev",
-   "pub_ts": 1796279100,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
-   "description": "Operazione dell'Idf contro i coloni violenti, 8 arrestati e poi rilasciati su cauzione",
-   "pub_ts": 1796266056,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Big tech Usa, 'adottare prima possibile sistemi crittografia avanzata'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/03/big-tech-usa-adottare-prima-possibile-sistemi-crittografia-avanzata_919446f2-7e6d-4933-b100-10390e0bf838.html",
-   "description": "Dopo l'allarme lanciato dall'Agenzia per la Sicurezza Nazionale degli Stati Uniti",
-   "pub_ts": 1796294602,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Mattarella: 'Inclusione piena ogni cittadino obiettivo irrinunciabile'",
-   "link": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/03/mattarella-inclusione-piena-ogni-cittadino-obiettivo-irrinunciabile_b76a53e0-717d-4aee-ba2d-a49277b101c7.html",
-   "description": "'Urgente sostegno a famiglie che fanno assistenza, essenziali per il welfare italiano'",
-   "pub_ts": 1796293310,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "PRIME PAGINE | Manovra, intesa sul condono",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/03/prime-pagine-manovra-intesa-sul-condono_1b0ab164-f3c4-4284-bce8-c47205437ab8.html",
+   "title": "PRIME PAGINE | Meloni tiene il punto con von der Leyen, 'serve un bilancio Ue equilibrato'",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/04/prime-pagine-meloni-tiene-il-punto-con-von-der-leyen-serve_08d068b2-de6c-4c63-bf31-9ef8274bec01.html",
    "description": "",
-   "pub_ts": 1796281213,
+   "pub_ts": 1796367530,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Eisenkot, 'prosegue dialogo per formare il nuovo governo, è il mio impegno'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/eisenkot-prosegue-dialogo-per-formare-il-nuovo-governo-e-il-mio-impegno_28e2d17b-78aa-4228-be01-ef77a65edead.html",
-   "description": "Invito alla 'pazienza' dopo le parole di Bennett",
-   "pub_ts": 1796248674,
+   "title": "Eisenkot e i partner 'pronti a formare nuovo governo il prima possibile'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/03/eisenkot-e-i-partner-pronti-a-formare-nuovo-governo-il-prima-possibile_9535c622-4af7-491d-9247-d043322e154e.html",
+   "description": "Ma la nota di Yashar non è tuttavia arrivata ad annunciare formalmente una coalizione",
+   "pub_ts": 1796364120,
    "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "L’inviata Rai Battistini sequestrata per ore da una gang ad Haiti. In Russia è nella lista dei ricercati",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/l_inviata_rai_battistini_sequestro_haiti-425770318/?rss",
+   "description": "La giornalista ha raccontato la notte e il rilascio: “Ci avevano scambiato per agenti delle forze speciali”",
+   "pub_ts": 1796329076,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Norvegia rimuove presidente del Nobel per la Pace. Trump: “Politicizzato, per questo non ho vinto”",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/norvegia_rimuove_presidente_nobel_pace_polemica_pressioni_politiche-425768445/?rss",
+   "description": "Jorgen Frydnes non è stato confermato nell’incarico, che avrebbe lasciato alla fine dell’anno. Nei 125 anni di storia del comitato non era mai accaduto niente di simile. Vari parlamentari accusano il governo di avere interferito nella scelta",
+   "pub_ts": 1796322720,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Shock a Gaza, 'un bimbo di 5 anni annegato per l'alluvione'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/un-bambino-di-5-anni-annega-a-gaza-nellacqua-alta-per-i-temporali_fa28c64e-de5e-4c44-9614-87c0d7b5e8ab.html",
+   "description": "La Forza internazionale pronta a entrare, '500 soldati, armati per difendersi'",
+   "pub_ts": 1796325430,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "La Germania fornirà altri missili per la difesa aerea all'Ucraina",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/la-germania-fornira-altri-missili-per-la-difesa-aerea-allucraina_b5de8b21-a75f-45a9-b012-0aa17e6b261b.html",
+   "description": "Lo annuncia il ministero della Difesa guidato da Boris Pistorius",
+   "pub_ts": 1796367736,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "“Trump ha discusso con gli alleati la sostituzione di Hegseth”. La rivelazione del Washington Post",
+   "link": "https://www.repubblica.it/esteri/2026/12/03/news/hegseth_trump_segretario_difesa-425767910/?rss",
+   "description": "Per alcuni funzionari citati l’addio del Segretario alla Difesa è ormai “inevitabile”. Tre i candidati principali per la successione",
+   "pub_ts": 1796307876,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "La mossa di Salvini: Giorgetti arruolato, Zaia balla da solo",
+   "link": "https://www.editorialedomani.it/politica/italia/lega-mossa-salvini-giorgetti-arruolato-zaia-solo-nuova-segreteria-politica-es461zhi",
+   "description": "Il segretario ha scelto la squadra. Esclusi i i ribelli. Fuori anche Fedriga, che coordinerà i governatori Durigon, Cisint e Sardone sono i vice. Cambia anche il simbolo: via il nome",
+   "pub_ts": 1796329580,
+   "source": "Domani",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Monito di Mattarella: 'Prima il fattore umano, non delegare le decisioni alle macchine'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/monito-di-mattarella-prima-il-fattore-umano-non-delegare-le-decisioni-alle-macchine_aab23eac-eb87-4a46-97cf-6a79dcf8f2a7.html",
+   "description": "'L'Intelligenza Artificiale pone interrogativi sulla capacità di governarne gli sviluppi'",
+   "pub_ts": 1796327793,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
    "title": "All'Aquila Film Festival arriva il primo premio assegnato da una giuria IA",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_2ef1dc68-16bd-4ede-91ed-cdc5d70acafb.html",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/allaquila-film-festival-arriva-il-primo-premio-assegnato-da-una-giuria-ia_9cf08e5e-b706-47a7-8f35-727a2c1b500f.html",
    "description": "Sabato il verdetto del sistema tecnologico sviluppato da Google AI e Gemini",
-   "pub_ts": 1796295245,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Apple Music e YouTube lanciano il riepilogo di fine anno",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
-   "description": "Arriva 'Replay 2026' ed è disponbile anche YouTube Recap",
-   "pub_ts": 1796287593,
+   "pub_ts": 1796361780,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Cina, stretta sull'export di robot a gambe e tecnologie a duplice uso civile e militare",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/02/news/cina_stretta_export_robot_legged_tecnologie_dual_use-425766573/?rss",
-   "description": "Dal 29 dicembre Pechino richiederà licenze supplementari per le spedizioni di robotica e dispositivi usati negli umanoidi. Nel frattempo, accelera sulle applicazioni militari",
-   "pub_ts": 1796240591,
+   "title": "IA minaccia la crittografia post-quantistica, le Big Tech chiedono di aggiornare i sistemi",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/03/news/intelligenze_artificiali_rischio_crittografia-425768928/?rss",
+   "description": "Otto colossi tecnologici chiedono di accelerare gli aggiornamenti dei sistemi di sicurezza. Le nuove scoperte matematiche, i rischi reali per i dati e i computer che servirebbero per violare le protezioni oggi in uso",
+   "pub_ts": 1796310632,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Scure sui deepfake sessuali, l'Ue chiede informazioni alle Big Tech",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/scure-sui-deepfake-sessuali-lue-chiede-informazioni-alle-big-tech-_7731c28b-a505-466b-818d-18f058d5d723.html",
-   "description": "Scatta il divieto, nel mirino della Commissione Google, Apple e Meta",
-   "pub_ts": 1796237132,
-   "source": "ANSA",
+   "title": "L'Ue: 'Meta non protegge gli utenti dalle truffe su Facebook e Instagram'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/03/ue-meta-non-protegge-gli-utenti-da-truffe-su-facebook-e-instagram_3bed08c1-1d30-49fd-8b72-0f32d21beab4.html",
+   "description": "L'azienda: 'Respingiamo le conclusioni preliminari, la questione riguarda l'intero settore'",
+   "pub_ts": 1796321732,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_49bf2a98-bc9b-46b0-a34a-5dc1506ecff4.html",
-   "description": "L'annuncio durante la presentazione del suo ultimo libro a Gerusalemme",
-   "pub_ts": 1796295696,
-   "source": "ANSA Cultura",
+   "title": "Anche uno smartphone Meta nella costellazione di dispositivi Muse",
+   "link": "https://www.punto-informatico.it/smartphone-meta-costellazione-dispositivi-muse/",
+   "description": "Dopo il lancio di Muse Charm, Meta potrebbe ampliare la sua gamma di prodotti AI con smartphone, smartwatch e dispositivi per la smart home. The post Anche uno smartphone Meta nella costellazione di dispositivi Muse appeared first on Punto Informatico .",
+   "pub_ts": 1796367481,
+   "source": "Punto Informatico",
    "source_priority": 1,
-   "section": "varia"
+   "section": "tech"
   },
   {
-   "title": "L’eredità verde di Warren Buffett",
-   "link": "https://www.repubblica.it/green-and-blue/2026/12/02/news/l_eredita_verde_di_warren_buffett-425766486/?rss",
-   "description": "Dall'auto elettrica all'eolico dell'Iowa, dal litio geotermico all'atomo con Bill Gates: tutte le scommesse industriali dell'Oracolo di Omaha per accelerare la transizione climatica",
-   "pub_ts": 1796225430,
-   "source": "Repubblica Ambiente",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Lo 'zellige' entra nel patrimonio immateriale dell'Unesco in nome dell'Algeria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/03/lo-zellige-entra-nel-patrimonio-immateriale-dellunesco-in-nome-dellalgeria_099dd777-88b9-487a-8863-923711b59978.html",
-   "description": "Riconosciuta l'arte della decorazione architettonica, respinte le obiezioni del Marocco",
-   "pub_ts": 1796294588,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Schlein: 'A Milano si faranno le primarie'. Candidati in pressing",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/02/schlein-le-primarie-per-milano-si-fanno_835d267e-8de7-4276-80f6-ecd1fa7e1f70.html",
-   "description": "La segretaria dem: 'Sbagliato calare le decisioni dall'alto'",
-   "pub_ts": 1796241568,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Aifa, via libera a farmaco daraxonrasib per tumore pancreas a carico Sistema Sanitario Nazionale",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/aifa-via-libera-a-farmaco-daraxonrasib-per-tumore-pancreas-a-carico-sistema_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
-   "description": "Per tutti i pazienti eleggibili, indipendentemente dalla Regione di residenza",
-   "pub_ts": 1796295957,
+   "title": "Tumore pancreas, Bertolaso 'bene Aifa su rimborsabilità del farmaco'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/03/tumore-pancreas-bertolaso-bene-aifa-su-rimborsabilita-del-farmaco_03d0911f-8c9e-4403-9ac1-df64d1f8433e.html",
+   "description": "L'assessore: \"Jessica Scarpa ci ha ricordato che dietro ogni procedura c'è una persona\"",
+   "pub_ts": 1796368684,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Kiev: 'Raid russo su centro commerciale della capitale, 4 morti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/03/kiev-raid-russo-su-centro-commerciale-della-capitale-4-morti_bf5952b3-aada-4317-88b0-9ca35ffd7e0c.html",
-   "description": "Lo annuncia il sindaco della capitale. Colpite due navi militari ucraine vicino a Odessa",
-   "pub_ts": 1796295420,
-   "source": "ANSA",
+   "title": "Via libera dell'Aifa, il daraxonrasib per il tumore al pancreas sarà gratuito",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/03/via-libera-dellaifa-il-daraxonrasib-per-il-tumore-al-pancreas-sara-gratuito_4855107c-d3c2-4da4-a7ab-2832e3cab7a5.html",
+   "description": "Il farmaco sarà a carico del Servizio sanitario nazionale per i malati eleggibili. Schillaci: 'L'accesso sarà equo'",
+   "pub_ts": 1796327805,
+   "source": "ANSA Salute",
    "source_priority": 1,
-   "section": "cronaca"
+   "section": "varia"
   },
   {
-   "title": "In Nepal la stima dei morti nell’esondazione di agosto ha superato le 5mila persone",
-   "link": "https://www.ilpost.it/2026/12/03/nepal-morti-esondazione-oltre-5mila/",
-   "description": "",
-   "pub_ts": 1796291984,
-   "source": "Il Post",
+   "title": "Milano rende omaggio a Oriana Fallaci, mostra a Palazzo Reale",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/03/milano-rende-omaggio-a-oriana-fallaci-mostra-a-palazzo-reale_24910019-49ed-48a4-b576-3a714e92cb67.html",
+   "description": "A vent'anni dalla morte 'Oriana. Solo io posso raccontare la mia storia'",
+   "pub_ts": 1796326525,
+   "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "cronaca"
+   "section": "varia"
+  },
+  {
+   "title": "Lo scrittore israeliano David Grossman rivela di avere il morbo di Parkinson",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/lo-scrittore-israeliano-david-grossman-rivela-di-avere-il-morbo-di-parkinson_52c87ea8-c480-4e65-8fb4-75506a9fe043.html",
+   "description": "L'annuncio durante la presentazione del suo ultimo libro a Gerusalemme",
+   "pub_ts": 1796321949,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Sospesa pubblicazione del libro di Houellebecq dopo denuncia per stupro con Depardieu",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/03/sospesa-pubblicazione-del-libro-di-houellebecq-dopo-denuncia-per-stupro-con_312fc791-c30b-4c20-ae85-ee49630e1693.html",
+   "description": "Lo scrittore, l'attore e il regista di un film in cui recitavano sono sotto inchiesta",
+   "pub_ts": 1796321925,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "varia"
   }
  ]
 }
