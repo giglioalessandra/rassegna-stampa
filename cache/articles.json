@@ -1,6 +1,6 @@
 {
- "generated_at": 1796489874,
- "updated_at": 1796489874,
+ "generated_at": 1796511824,
+ "updated_at": 1796511824,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,18 +9,137 @@
  "items": [
   {
    "category": "politica",
+   "area": "mondo",
+   "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
+   "summary": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia”",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
+   "pub_ts": 1796505859,
+   "n_sources": 11,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
+     "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
+     "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_0cdda5be-b8d6-477e-92de-22347f19d0fd.html",
+     "title": "Il killer di Fort Hood è stato fucilato"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/05/fucilazione-nidal-hasan-fort-hood/",
+     "title": "L’autore della strage di Fort Hood è stato fucilato"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-fucilazione-stati-uniti_1DZTPdsCEWHBdhxhcQebnL",
+     "title": "Nidal Hasan giustiziato, negli Usa torna la fucilazione: ucciso l'autore della strage nella base di Fort Hood"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/05/usa-nidal-hasan-fucilato-strage-fort-hood-chi-era/",
+     "title": "Usa, Nidal Hasan è stato fucilato: chi era il killer della strage di Fort Hood. Trump: «Un atto di giustizia, non c’è spazio per i terroristi»"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/giustiziato-il-killer-di-fort-hood-ixwbkh5p",
+     "title": "Pena di morte, giustiziato il killer di Fort Hood"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/",
+     "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/stati-uniti-nidal-hasan-pronto-a-morire-per-fucilazione-lesecuzione-stasera-alle-20-ore-italiane-b5bf87ef-42a1-4bfd-b0e5-66046fed4195.html",
+     "title": "Nidal Hasan morirà per fucilazione, l'esecuzione stasera alle 20 ora italiana"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/via-libera-corte-suprema-fucilazione-sabato-killer-fort-hood-AJS3hkcC",
+     "title": "Fucilato il killer di Fort Hood dopo il via libera della Corte Suprema"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/05/strage-fort-hood-hasan-plotone-esecuzione-fucilato/8594156/",
+     "title": "Usa, fucilato il killer della strage di Fort Hood: aveva presentato un nuovo appello per evitare la condanna a morte"
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "area": "italia",
-   "title": "L'intervento di Giorgia Meloni ad Atreju",
-   "summary": "La premier alle 18 alla kermesse di FdI al Circo Massimo",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/lintervento-di-giorgia-meloni-ad-atreju_63fc1262-30e8-41d0-922b-c41bb0a1a9f9.html",
-   "pub_ts": 1796489649,
-   "n_sources": 5,
+   "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
+   "summary": "Lungo discorso ad Atreju: 'Mi dipingono come un incrocio tra la bambola assassina e Hannibal, ma loro sono senza identità'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
+   "pub_ts": 1796503280,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
+     "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html",
+     "title": "Meloni, in arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-atreju-2026-campagna-elettorale-sinistra-attacco-patrimoniale-vn3y7g6l",
+     "title": "Meloni insulta il campo largo, inizia la campagna elettorale"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/giorgia-meloni-ad-atreju-annuncia-lunedi-miliardi-per-le-bollette-02e1c9bd-b313-45f3-99d6-6fa521a85870.html",
+     "title": "Giorgia Meloni ad Atreju annuncia: \"Lunedì 2,5 miliardi per le bollette\""
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/05/giorgia-meloni-atreju-2026-campagna-elettorale/",
+     "title": "Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/05/caro-bollette-meloni-miliardi-famiglie-notizie/8594157/",
+     "title": "L’annuncio di Meloni sul caro-bollette: “Nuovo intervento da 2,5 miliardi per aiutare le famiglie” – Video"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/meloni-apre-la-sfida-elettorale-non-mollo-e-affonda-il-campo-largo/",
+     "title": "Meloni apre la sfida elettorale: «Non mollo». E affonda il campo largo"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "L'intervento di Giorgia Meloni ad Atreju",
+   "summary": "La premier alle 18 alla kermesse di FdI al Circo Massimo",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/lintervento-di-giorgia-meloni-ad-atreju_63fc1262-30e8-41d0-922b-c41bb0a1a9f9.html",
+   "pub_ts": 1796510962,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/lintervento-di-giorgia-meloni-ad-atreju_63fc1262-30e8-41d0-922b-c41bb0a1a9f9.html",
      "title": "L'intervento di Giorgia Meloni ad Atreju"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/05/meloni-atreju-interrotta-attivista-queer-video/",
+     "title": "Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video"
     },
     {
      "name": "Domani",
@@ -33,64 +152,32 @@
      "title": "Meloni-Le Pen, nuova alleanza ad Atreju? Il Telegraph: \"Mettono da parte le differenze per ridisegnare l'Europa\""
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/04/meloni-le-pen-atreju/",
-     "title": "Giorgia Meloni e Marine Le Pen, amiche quando serve"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/mo-finisco-poi-ci-vediamo-imprevisto-meloni-ad-atreju-interrotta-da-viola/",
+     "title": "“Mo finisco, poi ci vediamo”. Imprevisto Meloni ad Atreju: interrotta da “Viola”"
     },
     {
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/12/05/atreju-2026-lintervento-di-giorgia-meloni-in-diretta/8594088/",
-     "title": "Atreju 2026, l’intervento di Giorgia Meloni in diretta"
+     "title": "Atreju 2026, rivedi l’intervento di Giorgia Meloni in diretta"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Via libera della Corte Suprema alla fucilazione del killer di Fort Hood",
-   "summary": "L'esecuzione è in programma domani",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/04/via-libera-della-corte-suprema-alla-fucilazione-del-killer-di-fort_59412e02-975e-45b7-9d3a-091b214c5000.html",
-   "pub_ts": 1796487120,
-   "n_sources": 5,
+   "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce",
+   "summary": "Dal Signalgate all'Onu, il tycoon richiama alla Casa Bianca il controverso consigliere",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
+   "pub_ts": 1796491046,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/04/via-libera-della-corte-suprema-alla-fucilazione-del-killer-di-fort_59412e02-975e-45b7-9d3a-091b214c5000.html",
-     "title": "Via libera della Corte Suprema alla fucilazione del killer di Fort Hood"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
+     "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce"
     },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/fucilazione-del-killer-di-fort-hood-nidal-malik-hasan-corte-suprema-via-libera-esecuzione-oggi-44099e0f-4575-45b4-99cd-888227baaebb.html",
-     "title": "Fucilazione del killer di Fort Hood, la Corte Suprema dà il via libera: stasera l'esecuzione"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/fucilazione-nidal-hasan-oggi-fort-hood-reverendo-opyymba0",
-     "title": "La fucilazione di Nidal Hasan a Fort Hood: «Ho visto il supplizio dei condannati»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-corte-suprema-ok-fucilazione-killer-fort-hood_2z3lYfVvczbG8JiCqEVpvv",
-     "title": "Nidal Hasan, la Corte suprema Usa autorizza la fucilazione del killer di Fort Hood"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/via-libera-corte-suprema-fucilazione-sabato-killer-fort-hood-AJS3hkcC",
-     "title": "Via libera della Corte Suprema alla fucilazione di sabato del killer di Fort Hood"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Mike Waltz nuovo portavoce della Casa Bianca. Succede a Zacharia, in carica per soli 5 giorni",
-   "summary": "L’annuncio di Trump via Truth, che per i rapporti con la stampa ha scelto l’ambasciatore Usa alle Nazioni Unite. Il ruolo era scoperto da metà ottobre",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/mike_waltz_nuovo_portavoce_casa_bianca-425773735/?rss",
-   "pub_ts": 1796485445,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/05/news/mike_waltz_nuovo_portavoce_casa_bianca-425773735/?rss",
@@ -121,22 +208,49 @@
   {
    "category": "politica",
    "area": "mondo",
+   "title": "A Gaza alluvioni e malattie. “La Striscia è zona disastrata”",
+   "summary": "Dieci campi di rifugiati sono stati completamente sommersi. L’Unione dei Comuni: “Striscia zona disastrata. Catastrofe senza precedenti”",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/gaza_maltempo_crisi_umanitaria_unione_comuni_zona_disastrata-425775193/?rss",
+   "pub_ts": 1796500800,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/05/news/gaza_maltempo_crisi_umanitaria_unione_comuni_zona_disastrata-425775193/?rss",
+     "title": "A Gaza alluvioni e malattie. “La Striscia è zona disastrata”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html",
+     "title": "Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/05/gaza-piogge-zona-disastrata-board-of-peace/",
+     "title": "Gaza sotto le piogge, i Comuni dichiarano la Striscia zona disastrata: «Crisi senza precedenti». L’emergenza aiuti e le accuse del Board of Peace"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/gaza-affondando-striscia-travolta-fango-malattie-pioggia-vento-crisi-umanitaria-ncswghw5",
+     "title": "«Gaza sta affondando», la Striscia travolta dal fango e dalle malattie"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
    "title": "John Bolton, ex consigliere di Trump, condannato a 6 mesi di carcere: diffuse informazioni riservate",
    "summary": "Aveva inviato informazioni classificate a dei familiari, un reato che i procuratori hanno definito una minaccia sconsiderata alla sicurezza nazionale degli Stati Uniti. Trump: “Non ha servito bene il Paese, e quando non lo si fa è giusto che accada questo”",
    "link": "https://www.repubblica.it/esteri/2026/12/04/news/ex_consigliere_trump_john_bolton_condannato_6_mesi_diffusione_informazioni_riservate-425773147/?rss",
    "pub_ts": 1796413114,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/04/news/ex_consigliere_trump_john_bolton_condannato_6_mesi_diffusione_informazioni_riservate-425773147/?rss",
      "title": "John Bolton, ex consigliere di Trump, condannato a 6 mesi di carcere: diffuse informazioni riservate"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/04/ex-consigliere-alla-sicurezza-di-trump-condannato-a-6-mesi-di-carcere_80497332-fceb-4295-aad4-4e416d0b31d0.html",
-     "title": "Ex consigliere alla sicurezza di Trump condannato a 6 mesi di carcere"
     },
     {
      "name": "Adnkronos Esteri",
@@ -158,43 +272,11 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina",
-   "summary": "Il questore: 'Matrice anarchica'. Intensificata la vigilanza sui luoghi di culto",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-   "pub_ts": 1796487885,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-     "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_147eafbe-5e0d-4e05-adc8-c3c915f647f7.html",
-     "title": "Sabotati e imbrattati albero di Natale e presepe a Padova, scritte per Gaza"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/padova-danneggiati-albero-natale-presepe-basilica-sant-antonio-scritte-sui-bambini-uccisi-in-palestina-67c0066c-84b4-4a88-845c-8aa6e2ae5b3c.html",
-     "title": "Padova, danneggiati l’albero e il presepe di Sant’Antonio: scritte sui bambini uccisi in Palestina"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/05/padova-imbrattati-lalbero-di-natale-e-il-presepe-21mila-bambini-uccisi-in-palestina-video/8593937/",
-     "title": "Padova, imbrattati l’albero di Natale e il presepe: “21mila bambini uccisi in Palestina” – Video"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
    "title": "Huang al Congresso fa il pieno di 'non ricordo, non so'",
    "summary": "Oltre 250 le domande a cui non ha risposto. 'Con Alice 3-4 rapporti sessuali'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/huang-ha-detto-138-volte-non-ricordo-e-122-non-so-nellaudizione-a-porte_312cd0b1-62f9-49f0-b8ad-030c8851d5a2.html",
    "pub_ts": 1796485766,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -208,11 +290,6 @@
      "title": "Huang ha detto 138 volte 'non ricordo' e 122 'non so' nell'audizione a porte chiuse"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/non-ricordo-per-138-volte-ludienza-di-huang-al-congresso-al-setaccio-si-ripete-il-10-dicembre-4ea33bac-9d48-4175-8d80-371c3c374ba3.html",
-     "title": "\"Non ricordo\" per 138 volte: al setaccio l'udienza di Huang al congresso. Si ripete il 10 dicembre"
-    },
-    {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/nvidia-260-non-so-e-non-ricordo-huang-al-congresso-AJz8E8cC",
      "title": "Nvidia, i 260 «non so» e «non ricordo» di Huang davanti al Congresso"
@@ -221,104 +298,94 @@
   },
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Caos Manchester United: tifosi bloccano il pullman, slitta la gara col Coventry",
-   "summary": "Red Devils in zona retrocessione, scatta la protesta dei sostenitori davanti al centro sportivo di Carrington. Necessario l'intervento della polizia",
-   "link": "https://www.rainews.it/articoli/2026/12/calcio-premier-league-caos-manchester-united-tifosi-bloccano-il-pullman-slitta-la-gara-col-coventry-67469d78-b74f-43a1-b78d-8e52e04443ee.html",
-   "pub_ts": 1796485380,
-   "n_sources": 4,
+   "area": "mondo",
+   "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
+   "summary": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
+   "pub_ts": 1796501234,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/calcio-premier-league-caos-manchester-united-tifosi-bloccano-il-pullman-slitta-la-gara-col-coventry-67469d78-b74f-43a1-b78d-8e52e04443ee.html",
-     "title": "Caos Manchester United: tifosi bloccano il pullman, slitta la gara col Coventry"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
+     "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/sport/calcio/2026/12/05/news/manchester_united_tifosi_bloccano_pullman_gara_coventry-425774569/",
-     "title": "Manchester United, i tifosi bloccano il pullman: rischia di saltare la partita con il Coventry"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/04/manchester-united-rischia-davvero-la-retrocessione-championship/",
-     "title": "Il Manchester United rischia di retrocedere"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/05/manchester-united-protesta-pullman-carrington-tifosi-squadra-barricati/8593908/",
-     "title": "Caos Manchester United, tifosi bloccano il pullman: squadra barricata per ore a Carrington, poi l’arrivo a Old Trafford. Match posticipato"
+     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/",
+     "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)"
     }
    ]
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "I municipi di Gaza dichiarano lo stato di disastro: 'Crisi senza precedenti'",
-   "summary": "Appello all'Onu dopo le forti piogge, 'soccorsi dai Paesi confinanti, aprire i valichi'. Il Board of Peace: 'Accuse ad Hamas di sfruttare le sofferenze, inaccettabile'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_06ee9f2d-113a-4bd1-85bb-7c134ab4e027.html",
-   "pub_ts": 1796489837,
+   "area": "italia",
+   "title": "L'allarme dei servizi segreti britannici sull'IA: \"Rischi potenzialmente catastrofici\"",
+   "summary": "Le parole di Blaise Metreweli, capa dell'MI6, seguono gli avvertimenti del settore dell’IA e dell’Agenzia per la Sicurezza Nazionale degli Usa (NSA)",
+   "link": "https://www.rainews.it/video/2026/12/lallarme-dei-servizi-segreti-britannici-sullia-rischi-potenzialmente-catastrofici-d670adca-bc96-42bc-9c2c-3380a5eb5811.html",
+   "pub_ts": 1796495580,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/lallarme-dei-servizi-segreti-britannici-sullia-rischi-potenzialmente-catastrofici-d670adca-bc96-42bc-9c2c-3380a5eb5811.html",
+     "title": "L'allarme dei servizi segreti britannici sull'IA: \"Rischi potenzialmente catastrofici\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/05/news/ia_blaise_metreweli_mi6_telefono_rosso_usa_cina_rischi-425774729/",
+     "title": "IA, l’allarme dei servizi segreti britannici: “Pericolo reale, serve un telefono rosso Occidente-Cina”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Nordio ai magistrati: «É più difficile fare il pm che il ministro»",
+   "summary": "Ospite di La Mag Talk, il podcast della rivista La Magistratura dell'Anm, il ministro ha teso la mano per lavorare a una depenalizzazione",
+   "link": "https://www.editorialedomani.it/giustizia/nordio-ai-magistrati-e-piu-difficile-fare-il-pm-che-il-ministro-itbd2xpg",
+   "pub_ts": 1796394817,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/giustizia/nordio-ai-magistrati-e-piu-difficile-fare-il-pm-che-il-ministro-itbd2xpg",
+     "title": "Nordio ai magistrati: «É più difficile fare il pm che il ministro»"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/04/speculum-nuovi-design/",
+     "title": "Fare uno speculum migliore è difficile"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
+   "summary": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+   "pub_ts": 1796495160,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_06ee9f2d-113a-4bd1-85bb-7c134ab4e027.html",
-     "title": "I municipi di Gaza dichiarano lo stato di disastro: 'Crisi senza precedenti'"
-    },
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html",
-     "title": "Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+     "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/05/gaza-piogge-zona-disastrata-board-of-peace/",
-     "title": "Gaza sotto le piogge, i Comuni dichiarano la Striscia zona disastrata: «Crisi senza precedenti». L’emergenza aiuti e le accuse del Board of Peace"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Italia d'argento con la 4x100 mista: solo gli Usa battono gli azzurri",
-   "summary": "Sara Curtis, Nicolò Martinenghi, Simone Stefanì e Silvia Di Pietro chiudono in 3'30\"39, firmando il nuovo record europeo",
-   "link": "https://www.rainews.it/video/2026/12/nuoto-mondiali-vasca-corta-pechino-medaglia-argento-staffetta-4x100-mista-la-gara-video-7b80e1fa-dc63-4221-9586-40d8435f0e56.html",
-   "pub_ts": 1796477100,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/nuoto-mondiali-vasca-corta-pechino-medaglia-argento-staffetta-4x100-mista-la-gara-video-7b80e1fa-dc63-4221-9586-40d8435f0e56.html",
-     "title": "Italia d'argento con la 4x100 mista: solo gli Usa battono gli azzurri"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/04/ft-progressi-openai-e-anthropic-dietro-lallerta-nsa-e-big-tech-sulla-crittografia_460d6db6-735a-4318-bc24-a85b52d89753.html",
+     "title": "Ft, 'progressi OpenAI e Anthropic dietro l'allerta Nsa e big tech sulla crittografia'"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/sport/vari/2026/12/05/diretta/diretta_mondiali_nuoto_sara_curtis_pilato_razzetti-425773994/",
-     "title": "Mondiali nuoto vc: Italia argento nella 4x100 mista mixed, Razzetti bronzo nei 400 misti"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza",
-   "summary": "Il leader di Yashar vede Herzog e respinge un nuovo invito all'unità di Netanyahu",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html",
-   "pub_ts": 1796410189,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html",
-     "title": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/04/news/israele_eisenkot_governo_voto_accordo_ultraortodossi-425773043/?rss",
-     "title": "Israele, Eisenkot accelera: governo la prossima settimana anche senza gli ultraortodossi"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/openai-e-anthropic-scoprono-vulnerabilita-crittografia-scatta-corsa-nuovi-sistemi-sicurezza-AJRqBOdC",
+     "title": "OpenAI e Anthropic scoprono vulnerabilità nella crittografia. Scatta la corsa a nuovi sistemi di sicurezza"
     }
    ]
   },
@@ -380,23 +447,6 @@
      "name": "Repubblica Tecnologia",
      "link": "https://www.repubblica.it/tecnologia/2026/12/05/news/e-commerce_libri_intelligenza_artificiale_dati_2026-425774125/?rss",
      "title": "E-commerce, le librerie vincono sull’acquisto online. IA e pirateria danneggiano la manualistica"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "YouTube: niente soldi per i brani generati dall’AI",
-   "summary": "YouTube rileva ora deepfake vocali e non verserà una quota degli abbonamenti agli utenti che pubblicano brani generati interamente con l'AI. The post YouTube: niente soldi per i brani generati dall’AI appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-   "pub_ts": 1796484615,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-     "title": "YouTube: niente soldi per i brani generati dall’AI"
     }
    ]
   },
@@ -495,17 +545,17 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Ovazioni per il dittico \"A Giacomo Leopardi-Cavalleria Rusticana\" di Mascagni",
-   "summary": "Ancona, videoproiezioni e cast di livello per debutto alle Muse diretto da Enrico Lombardi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/05/ovazioni-per-il-dittico-a-giacomo-leopardi-cavalleria-rusticana-di-mascagni_20a7e1ed-8e7d-42a6-857a-4b71d707a43e.html",
-   "pub_ts": 1796488267,
+   "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana",
+   "summary": "L'eccezionale diamante grezzo farà il giro del mondo prima di essere tagliato",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
+   "pub_ts": 1796502026,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/05/ovazioni-per-il-dittico-a-giacomo-leopardi-cavalleria-rusticana-di-mascagni_20a7e1ed-8e7d-42a6-857a-4b71d707a43e.html",
-     "title": "Ovazioni per il dittico \"A Giacomo Leopardi-Cavalleria Rusticana\" di Mascagni"
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
+     "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana"
     }
    ],
    "subtype": "cultura"
@@ -513,60 +563,73 @@
   {
    "category": "cronaca",
    "area": null,
-   "title": "Ue: 'Attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra'",
-   "summary": "Kiev: 'Almeno 2 morti e 17 feriti nei raid notturni russi sulla capitale'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html",
-   "pub_ts": 1796487240,
-   "n_sources": 4,
+   "title": "Pakistan, '8 ostaggi uccisi dopo attacco a miniera, morti pure 7 miliziani'",
+   "summary": "'Ha perso la vita anche un soldato'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html",
+   "pub_ts": 1796496720,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html",
-     "title": "Ue: 'Attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra'"
-    },
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_88383b7a-8fe6-4018-af02-704750951f89.html",
-     "title": "Ue, attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra"
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html",
+     "title": "Pakistan, '8 ostaggi uccisi dopo attacco a miniera, morti pure 7 miliziani'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/ue-gb-e-nato-esortano-mosca-ad-avviare-colloqui-sullucraina-raid-su-kiev-45d0470d-e043-4301-b4d2-dc3b3d557e9d.html",
-     "title": "UE e Nato con Londra esortano Mosca ai negoziati. Gli ultimi raid russi sull'Ucraina fanno 8 morti"
+     "link": "https://www.rainews.it/video/2026/12/il-video-sembra-mostrare-gli-ostaggi-presi-durante-lattacco-alla-miniera-doro-del-pakistan-b53c94aa-46df-4311-b793-97a0c549e1a9.html",
+     "title": "Belucistan, gli ostaggi presi durante l'attacco alla miniera d'oro"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-5-dicembre-2026_bSWbKrrcpJOj4XSEjf353",
-     "title": "Ucraina, nuova ondata di attacchi russi contro Kiev: pioggia di missili e droni sulla capitale"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/attaccata-miniera-pakistan-due-australiani-la-trentina-ostaggi-AJ0181cC",
+     "title": "Pakistan, morti tutti gli assalitori della miniera in Balochistan. Uccisi anche otto ostaggi"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "L'intervento di Giorgia Meloni ad Atreju",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/lintervento-di-giorgia-meloni-ad-atreju_63fc1262-30e8-41d0-922b-c41bb0a1a9f9.html",
-   "description": "La premier alle 18 alla kermesse di FdI al Circo Massimo",
-   "pub_ts": 1796489649,
+   "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
+   "description": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia”",
+   "pub_ts": 1796505859,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
+   "description": "Lungo discorso ad Atreju: 'Mi dipingono come un incrocio tra la bambola assassina e Hannibal, ma loro sono senza identità'",
+   "pub_ts": 1796503280,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Via libera della Corte Suprema alla fucilazione del killer di Fort Hood",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/04/via-libera-della-corte-suprema-alla-fucilazione-del-killer-di-fort_59412e02-975e-45b7-9d3a-091b214c5000.html",
-   "description": "L'esecuzione è in programma domani",
-   "pub_ts": 1796487120,
-   "source": "ANSA Mondo",
+   "title": "L'intervento di Giorgia Meloni ad Atreju",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/lintervento-di-giorgia-meloni-ad-atreju_63fc1262-30e8-41d0-922b-c41bb0a1a9f9.html",
+   "description": "La premier alle 18 alla kermesse di FdI al Circo Massimo",
+   "pub_ts": 1796510962,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Mike Waltz nuovo portavoce della Casa Bianca. Succede a Zacharia, in carica per soli 5 giorni",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/mike_waltz_nuovo_portavoce_casa_bianca-425773735/?rss",
-   "description": "L’annuncio di Trump via Truth, che per i rapporti con la stampa ha scelto l’ambasciatore Usa alle Nazioni Unite. Il ruolo era scoperto da metà ottobre",
-   "pub_ts": 1796485445,
+   "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
+   "description": "Dal Signalgate all'Onu, il tycoon richiama alla Casa Bianca il controverso consigliere",
+   "pub_ts": 1796491046,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "A Gaza alluvioni e malattie. “La Striscia è zona disastrata”",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/gaza_maltempo_crisi_umanitaria_unione_comuni_zona_disastrata-425775193/?rss",
+   "description": "Dieci campi di rifugiati sono stati completamente sommersi. L’Unione dei Comuni: “Striscia zona disastrata. Catastrofe senza precedenti”",
+   "pub_ts": 1796500800,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
@@ -581,15 +644,6 @@
    "section": "politica"
   },
   {
-   "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-   "description": "Il questore: 'Matrice anarchica'. Intensificata la vigilanza sui luoghi di culto",
-   "pub_ts": 1796487885,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Huang al Congresso fa il pieno di 'non ricordo, non so'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/huang-ha-detto-138-volte-non-ricordo-e-122-non-so-nellaudizione-a-porte_312cd0b1-62f9-49f0-b8ad-030c8851d5a2.html",
    "description": "Oltre 250 le domande a cui non ha risposto. 'Con Alice 3-4 rapporti sessuali'",
@@ -599,40 +653,40 @@
    "section": "politica"
   },
   {
-   "title": "Caos Manchester United: tifosi bloccano il pullman, slitta la gara col Coventry",
-   "link": "https://www.rainews.it/articoli/2026/12/calcio-premier-league-caos-manchester-united-tifosi-bloccano-il-pullman-slitta-la-gara-col-coventry-67469d78-b74f-43a1-b78d-8e52e04443ee.html",
-   "description": "Red Devils in zona retrocessione, scatta la protesta dei sostenitori davanti al centro sportivo di Carrington. Necessario l'intervento della polizia",
-   "pub_ts": 1796485380,
+   "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
+   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
+   "description": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
+   "pub_ts": 1796501234,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "L'allarme dei servizi segreti britannici sull'IA: \"Rischi potenzialmente catastrofici\"",
+   "link": "https://www.rainews.it/video/2026/12/lallarme-dei-servizi-segreti-britannici-sullia-rischi-potenzialmente-catastrofici-d670adca-bc96-42bc-9c2c-3380a5eb5811.html",
+   "description": "Le parole di Blaise Metreweli, capa dell'MI6, seguono gli avvertimenti del settore dell’IA e dell’Agenzia per la Sicurezza Nazionale degli Usa (NSA)",
+   "pub_ts": 1796495580,
    "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "I municipi di Gaza dichiarano lo stato di disastro: 'Crisi senza precedenti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_06ee9f2d-113a-4bd1-85bb-7c134ab4e027.html",
-   "description": "Appello all'Onu dopo le forti piogge, 'soccorsi dai Paesi confinanti, aprire i valichi'. Il Board of Peace: 'Accuse ad Hamas di sfruttare le sofferenze, inaccettabile'",
-   "pub_ts": 1796489837,
-   "source": "ANSA",
+   "title": "Nordio ai magistrati: «É più difficile fare il pm che il ministro»",
+   "link": "https://www.editorialedomani.it/giustizia/nordio-ai-magistrati-e-piu-difficile-fare-il-pm-che-il-ministro-itbd2xpg",
+   "description": "Ospite di La Mag Talk, il podcast della rivista La Magistratura dell'Anm, il ministro ha teso la mano per lavorare a una depenalizzazione",
+   "pub_ts": 1796394817,
+   "source": "Domani",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Italia d'argento con la 4x100 mista: solo gli Usa battono gli azzurri",
-   "link": "https://www.rainews.it/video/2026/12/nuoto-mondiali-vasca-corta-pechino-medaglia-argento-staffetta-4x100-mista-la-gara-video-7b80e1fa-dc63-4221-9586-40d8435f0e56.html",
-   "description": "Sara Curtis, Nicolò Martinenghi, Simone Stefanì e Silvia Di Pietro chiudono in 3'30\"39, firmando il nuovo record europeo",
-   "pub_ts": 1796477100,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Eisenkot attende gli ultraortodossi, ma pronto a un governo di minoranza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/04/eisenkot-attende-gli-ultraortodossi-ma-pronto-a-un-governo-di-minoranza_50041756-10eb-43ed-b66c-2f2e2e6813e6.html",
-   "description": "Il leader di Yashar vede Herzog e respinge un nuovo invito all'unità di Netanyahu",
-   "pub_ts": 1796410189,
+   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+   "description": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+   "pub_ts": 1796495160,
    "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
   },
   {
    "title": "Cloudflare anticipa al 2027 il passaggio alla crittografia 'post-quantistica'",
@@ -658,15 +712,6 @@
    "description": "Il 57% del mercato dei libri appartiene ancora al negozio fisico e nell’ultimo anno c’è stato addirittura un incremento. L’allarme, lato editori, è per più regolamentazione e controllo sui dati elaborati da Big Tech",
    "pub_ts": 1796463690,
    "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "YouTube: niente soldi per i brani generati dall’AI",
-   "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-   "description": "YouTube rileva ora deepfake vocali e non verserà una quota degli abbonamenti agli utenti che pubblicano brani generati interamente con l'AI. The post YouTube: niente soldi per i brani generati dall’AI appeared first on Punto Informatico .",
-   "pub_ts": 1796484615,
-   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
@@ -707,20 +752,20 @@
    "section": "varia"
   },
   {
-   "title": "Ovazioni per il dittico \"A Giacomo Leopardi-Cavalleria Rusticana\" di Mascagni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/05/ovazioni-per-il-dittico-a-giacomo-leopardi-cavalleria-rusticana-di-mascagni_20a7e1ed-8e7d-42a6-857a-4b71d707a43e.html",
-   "description": "Ancona, videoproiezioni e cast di livello per debutto alle Muse diretto da Enrico Lombardi",
-   "pub_ts": 1796488267,
+   "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
+   "description": "L'eccezionale diamante grezzo farà il giro del mondo prima di essere tagliato",
+   "pub_ts": 1796502026,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Ue: 'Attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_06eb4684-3b3f-4987-85c2-8565bc9faaf9.html",
-   "description": "Kiev: 'Almeno 2 morti e 17 feriti nei raid notturni russi sulla capitale'",
-   "pub_ts": 1796487240,
-   "source": "ANSA",
+   "title": "Pakistan, '8 ostaggi uccisi dopo attacco a miniera, morti pure 7 miliziani'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_0da21cc8-7c2c-4fc4-9037-7013710ac5eb.html",
+   "description": "'Ha perso la vita anche un soldato'",
+   "pub_ts": 1796496720,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   }
