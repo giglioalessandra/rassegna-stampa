@@ -1,6 +1,6 @@
 {
- "generated_at": 1796540299,
- "updated_at": 1796540299,
+ "generated_at": 1796573856,
+ "updated_at": 1796573856,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,19 +9,88 @@
  "items": [
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
-   "summary": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia”",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
-   "pub_ts": 1796517902,
-   "n_sources": 10,
+   "area": "italia",
+   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
+   "summary": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+   "pub_ts": 1796573279,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
-     "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+     "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'"
     },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-chi-la-rappresenta-oggi-mi-fa-vergognare_86ca7c9c-4f10-4900-ab87-b8bbc0eb3714.html",
+     "title": "Francesca Pascale, 'lascio FI, chi la rappresenta oggi mi fa vergognare'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/06/news/francesca_pascale_radicali_forza_italia_giorgia_meloni-425776595/",
+     "title": "Pascale con i Radicali: \"FI mi fa vergognare\". E parafrasa Meloni: Io bisessuale e madre di 11 cani"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/06/francesca-pascale-addio-forza-italia-attacca-tajani/",
+     "title": "Francesca Pascale dopo l’addio a Forza Italia: «Tajani? Il peggior ministro della storia, un abusivo». Perché ha scelto i Radicali"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/francesca-pascale-radicali-italiani-tajani-notizie/8594661/",
+     "title": "Pascale al congresso dei Radicali attacca Tajani: “Forza Italia oggi mi fa vergognare”. E fa il verso a Meloni: “Sono una donna, sono bisessuale”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'",
+   "summary": "Nuovi raid russi su Zaporizhzhia, almeno 23 feriti. Von der Leyen: 'L'imperialismo di Putin non si ferma a Kiev'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
+   "pub_ts": 1796572890,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
+     "title": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_453fa3b9-7df2-4bb4-a3fa-756385e0de9c.html",
+     "title": "Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/06/zelensky-contro-usa-mancato-invito-g20-miami-errore-mosca/",
+     "title": "L’ira di Zelensky con gli Usa per il mancato invito al G20 di Miami: «Trump ha invitato Putin e non me. Chi comanda tra i due?»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/diretta/guerra_ucraina_russia_news_oggi-425775708/",
+     "title": "Guerra Ucraina - Russia. Zelensky: “Io non invitato al G20; chi comanda, Trump o Putin?”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/g20-miami-trump-zelensky-putin-notizie/8594687/",
+     "title": "Trump non invita Zelensky al G20 di Miami e lui lo critica: “Putin sta dimostrando chi decide la politica”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood",
+   "summary": "E' la prima volta dal 1945. Presenti 55 fra sopravvissuti e familiari. America divisa",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
+   "pub_ts": 1796546220,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
@@ -33,113 +102,19 @@
      "title": "Il killer di Fort Hood è stato fucilato"
     },
     {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-esecuzione-plotone-testimonianza_6pj14ViBO9jDTOgSs5G6FI",
+     "title": "\"Hasan legato, immobile e con gli occhi aperti\": l'esecuzione del killer di Fort Hood raccontata dai cronisti"
+    },
+    {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/05/fucilazione-nidal-hasan-fort-hood/",
      "title": "L’autore della strage di Fort Hood è stato fucilato"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-fucilazione-stati-uniti_1DZTPdsCEWHBdhxhcQebnL",
-     "title": "Nidal Hasan giustiziato, negli Usa torna la fucilazione: ucciso l'autore della strage nella base di Fort Hood"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/05/usa-nidal-hasan-fucilato-strage-fort-hood-chi-era/",
-     "title": "Usa, Nidal Hasan è stato fucilato: chi era il killer della strage di Fort Hood. Trump: «Un atto di giustizia, non c’è spazio per i terroristi»"
-    },
-    {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/giustiziato-il-killer-di-fort-hood-ixwbkh5p",
      "title": "Pena di morte, giustiziato il killer di Fort Hood"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/",
-     "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/via-libera-corte-suprema-fucilazione-sabato-killer-fort-hood-AJS3hkcC",
-     "title": "Fucilato il killer di Fort Hood dopo il via libera della Corte Suprema"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/05/strage-fort-hood-hasan-plotone-esecuzione-fucilato/8594156/",
-     "title": "Usa, fucilato il killer della strage di Fort Hood: aveva presentato un nuovo appello per evitare la condanna a morte"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
-   "summary": "Operazione notturna Idf. Ufficio Netanyahu: 'Sabih è quinto capo conlpito dal 7 ottobre'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
-   "pub_ts": 1796539560,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
-     "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-ucciso-il-capo-militare-di-hamas-a-gaza_9fac4e4f-ca9b-473c-837c-a72719d981b0.html",
-     "title": "Israele: 'Ucciso il capo militare di Hamas a Gaza'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
-     "title": "Israele, l’Idf uccide Nafez Sabih, capo dell’ala militare di Hamas"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/wsj-usa-indagano-sullipotesi-che-sia-stato-il-fuoco-amico-ad-abbattere-lf-16-084506c5-b45a-4960-a65d-2d84a7a3b2f1.html",
-     "title": "Netanyahu, colpito capo ala militare di Hamas. Sei deputati lasciano Bennett e passano a Eisenkot"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/",
-     "title": "Israele, l’Idf uccide Nafez Sabih, capo dell’ala militare di Hamas"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
-   "summary": "Lungo discorso ad Atreju: 'Mi dipingono come un incrocio tra la bambola assassina e Hannibal, ma loro sono senza identità'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
-   "pub_ts": 1796537411,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
-     "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html",
-     "title": "Meloni, in arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-atreju-2026-campagna-elettorale-sinistra-attacco-patrimoniale-vn3y7g6l",
-     "title": "Meloni insulta il campo largo, inizia la campagna elettorale"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/05/caro-bollette-meloni-miliardi-famiglie-notizie/8594157/",
-     "title": "L’annuncio di Meloni sul caro-bollette: “Nuovo intervento da 2,5 miliardi per aiutare le famiglie” – Video"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/meloni-apre-la-sfida-elettorale-non-mollo-e-affonda-il-campo-largo/",
-     "title": "Meloni apre la sfida elettorale: «Non mollo». E affonda il campo largo"
     }
    ]
   },
@@ -182,267 +157,329 @@
   },
   {
    "category": "politica",
+   "area": "italia",
+   "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea",
+   "summary": "Salvini ha introdotta l'esponente della destra francese con un breve intervento",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+   "pub_ts": 1796572965,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+     "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
+     "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/luiss-versione-atreju-ecco-master-targato-meloni-progetto-x5zk4fjc",
+     "title": "La Luiss in versione Atreju, ecco il master targato Meloni"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/le-3-cose-davvero-importanti-del-discorso-di-meloni-ad-atreju/",
+     "title": "Le 3 cose davvero importanti del discorso di Meloni ad Atreju"
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "area": "mondo",
-   "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
-   "summary": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
-   "pub_ts": 1796501234,
-   "n_sources": 2,
+   "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas",
+   "summary": "L’annuncio del premier Netanyahu e del ministro della Difesa Katz. Aveva assunto il comando dopo l’uccisione di Mohammed Odeh, il 26 maggio scorso",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
+   "pub_ts": 1796571163,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
-     "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)"
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
+     "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/",
-     "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
+     "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-guerra-news-oggi-6-dicembre-2026_3VNAoIXO5ttFWhVe2c3txz",
+     "title": "Israele, media, Eisenkot valuta di chiedere altri giorni a Herzog. Hamas: \"E' stato ucciso il nostro capo dell'ala militare\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/hamas-raid-israeliano-sabih-brigate-qassam-notizie/8594645/",
+     "title": "Gaza, l’esercito israeliano uccide il capo militare di Hamas Nafez Sabih: è il quinto in tre anni"
     }
    ]
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Esercito Iran, 'l'F-16 Usa è stato abbattuto da fuoco amico, da un altro F-16'",
-   "summary": "Dopo che il Pentagono aveva parlato di probabile abbattimento da parte di Teheran",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/esercito-iran-lf-16-usa-e-stato-abbattuto-da-fuoco-amico-da-un-altro-f-16_08543863-cae5-4c5c-a421-4a36167b16ca.html",
-   "pub_ts": 1796497083,
-   "n_sources": 2,
+   "area": "italia",
+   "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'",
+   "summary": "'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
+   "pub_ts": 1796569902,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/esercito-iran-lf-16-usa-e-stato-abbattuto-da-fuoco-amico-da-un-altro-f-16_08543863-cae5-4c5c-a421-4a36167b16ca.html",
-     "title": "Esercito Iran, 'l'F-16 Usa è stato abbattuto da fuoco amico, da un altro F-16'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
+     "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
+     "title": "Draghi: 'La debolezza dei governi europei è figlia dell'inazione'"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/hormuz-la-guerra-infinita-precipita-un-jet-americano-liran-colpa-del-fuoco-amico-vjsh6whl",
-     "title": "Hormuz, la guerra infinita: precipita un jet americano. L’Iran: «Colpa del fuoco amico»"
+     "link": "https://www.editorialedomani.it/politica/europa/draghi-europa-inazione-marion-donhoff-p0c02wmt",
+     "title": "Draghi sui governi europei: «La nostra incapacità di agire ha un prezzo»"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina",
-   "summary": "Il questore: 'Matrice anarchica'. Intensificata la vigilanza sui luoghi di culto",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-   "pub_ts": 1796487885,
-   "n_sources": 2,
+   "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'",
+   "summary": "Leone all'Angelus, \"rinnovo il mio accorato appello a porre fine a questo conflitto\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
+   "pub_ts": 1796565360,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-     "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
+     "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_147eafbe-5e0d-4e05-adc8-c3c915f647f7.html",
-     "title": "Sabotati e imbrattati albero di Natale e presepe a Padova, scritte per Gaza"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/vaticano/notizie/2026/12/06/il-papa-nessuna-ragione-giustifica-attacchi-contro-civili-in-ucraina-_097a5133-ca23-4818-8cdb-ed1d15492ad5.html",
+     "title": "Il Papa: 'Nessuna ragione giustifica attacchi contro civili in Ucraina'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/missili-e-droni-contro-impianto-chimico-russo-a-redkino-cdba199b-a8ef-4f4f-87a9-b27ae657d563.html",
+     "title": "Raid russi su Zaporizhzhia, almeno 23 feriti. Il Papa: \"Nulla giustifica attacco contro i civili\""
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video",
-   "summary": "Si chiama Viola Mercurio e ha attirato l'attenzione della premier durante il comizio. Meloni le ha promesso di parlarle al termine del discorso. Poi la spiegazione dell'attivista sui social L'articolo Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video proviene da Open.",
-   "link": "https://www.open.online/2026/12/05/meloni-atreju-interrotta-attivista-queer-video/",
-   "pub_ts": 1796510962,
-   "n_sources": 2,
+   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
+   "summary": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
+   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+   "pub_ts": 1796570580,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/05/meloni-atreju-interrotta-attivista-queer-video/",
-     "title": "Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+     "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/06/news/ue_draghi_uscire_da_immobilismo_vecchio_mondo_e_scomparso_ma_la_partita_e_ancora_aperta-425776315/",
+     "title": "Ue, Draghi: “Uscire da immobilismo, vecchio mondo è scomparso ma la partita è ancora aperta”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/05/vincitore-premio-vero-2026/",
+     "title": "Il vincitore del Premio Vero 2026"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Campo largo, corsa per l’intesa su Kiev prima di Meloni in aula giovedì. Distanze sul Ponte",
+   "summary": "Nuova riunione dei capigruppo: \"Avanti uniti per il programma. Accordi su democrazia, legalità, sicurezza, immigrazione, energia, ambiente e clima, agricoltura, Sud e aree interne\". Discussione tra 5s e centristi sull’opera sullo Stretto",
+   "link": "https://www.repubblica.it/politica/2026/12/06/news/campo_largo_ucraina_tavolo_ponte_stretto-425776529/",
+   "pub_ts": 1796566549,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/06/news/campo_largo_ucraina_tavolo_ponte_stretto-425776529/",
+     "title": "Campo largo, corsa per l’intesa su Kiev prima di Meloni in aula giovedì. Distanze sul Ponte"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-atreju-2026-campagna-elettorale-sinistra-attacco-patrimoniale-vn3y7g6l",
+     "title": "Meloni insulta il campo largo, inizia la campagna elettorale"
     },
     {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/mo-finisco-poi-ci-vediamo-imprevisto-meloni-ad-atreju-interrotta-da-viola/",
-     "title": "“Mo finisco, poi ci vediamo”. Imprevisto Meloni ad Atreju: interrotta da “Viola”"
+     "link": "https://www.nicolaporro.it/politicoquotidiano/meloni-apre-la-sfida-elettorale-non-mollo-e-affonda-il-campo-largo/",
+     "title": "Meloni apre la sfida elettorale: «Non mollo». E affonda il campo largo"
     }
    ]
   },
   {
-   "category": "politica",
-   "area": "italia",
-   "title": "Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»",
-   "summary": "La presidente del Consiglio all'evento di partito al Circo Massimo di Roma traccia un bilancio del governo e lancia la propria campagna elettorale con i risultati raggiunti anche all'estero. «Il Campo largo ha un nome che è una questione seria. fa capire quanto non abbiano un'identità» L'articolo Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»…",
-   "link": "https://www.open.online/2026/12/05/giorgia-meloni-atreju-2026-campagna-elettorale/",
-   "pub_ts": 1796492244,
+   "category": "tech",
+   "area": null,
+   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
+   "summary": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+   "pub_ts": 1796550022,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+     "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+     "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/06/openai-anthropic-crittografia-impegno/",
+     "title": "OpenAI e Anthropic hanno molto accelerato sulla crittografia"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/openai-e-anthropic-scoprono-vulnerabilita-crittografia-scatta-corsa-nuovi-sistemi-sicurezza-AJRqBOdC",
+     "title": "OpenAI e Anthropic scoprono vulnerabilità nella crittografia. Scatta la corsa a nuovi sistemi di sicurezza"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "ChatGpt crea false prime pagine dei giornali, Repubblica è la testata più imitata",
+   "summary": "NewsGuard ha sottoposto al generatore di immagini di OpenAI 36 richieste basate su notizie false riguardanti politici europei. In 33 casi ha ottenuto false pagine di testate reali, alcune con firme e pubblicità inventate",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/04/news/chatgpt_false_pagine_giornali_repubblica_imitata-425772784/?rss",
+   "pub_ts": 1796559092,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/05/giorgia-meloni-atreju-2026-campagna-elettorale/",
-     "title": "Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/04/news/chatgpt_false_pagine_giornali_repubblica_imitata-425772784/?rss",
+     "title": "ChatGpt crea false prime pagine dei giornali, Repubblica è la testata più imitata"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/05/atreju-2026-lintervento-di-giorgia-meloni-in-diretta/8594088/",
-     "title": "Atreju 2026, rivedi l’intervento di Giorgia Meloni in diretta"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "L'affondo del centrosinistra: 'Meloni lontana dal Paese dice solo bugie'",
-   "summary": "Conte: Risponderò dal palco di Atreju'. I leader insieme nelle piazze su clima e sanità",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html",
-   "pub_ts": 1796537398,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html",
-     "title": "L'affondo del centrosinistra: 'Meloni lontana dal Paese dice solo bugie'"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/06/le-prime-pagine-di-oggi-4755/",
+     "title": "Le prime pagine di oggi"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "E-commerce, le librerie vincono sull’acquisto online. IA e pirateria danneggiano la manualistica",
-   "summary": "Il 57% del mercato dei libri appartiene ancora al negozio fisico e nell’ultimo anno c’è stato addirittura un incremento. L’allarme, lato editori, è per più regolamentazione e controllo sui dati elaborati da Big Tech",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/05/news/e-commerce_libri_intelligenza_artificiale_dati_2026-425774125/?rss",
-   "pub_ts": 1796463690,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/05/news/e-commerce_libri_intelligenza_artificiale_dati_2026-425774125/?rss",
-     "title": "E-commerce, le librerie vincono sull’acquisto online. IA e pirateria danneggiano la manualistica"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Avviso ACN: passare subito alla crittografia post-quantistica",
-   "summary": "L'Agenzia per la Cybersicurezza Nazionale consiglia a pubbliche amministrazioni e aziende di accelerare il passaggio alla crittografia post-quantistica. The post Avviso ACN: passare subito alla crittografia post-quantistica appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/avviso-acn-passare-subito-crittografia-post-quantistica/",
-   "pub_ts": 1796488627,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/avviso-acn-passare-subito-crittografia-post-quantistica/",
-     "title": "Avviso ACN: passare subito alla crittografia post-quantistica"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "YouTube: niente soldi per i brani generati dall’AI",
-   "summary": "YouTube rileva ora deepfake vocali e non verserà una quota degli abbonamenti agli utenti che pubblicano brani generati interamente con l'AI. The post YouTube: niente soldi per i brani generati dall’AI appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-   "pub_ts": 1796484615,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-     "title": "YouTube: niente soldi per i brani generati dall’AI"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert",
-   "summary": "Il Caps Lock torna sui Googlebook. Big G permette di riassegnare Quick Insert. L'update porta anche un selettore di desktop e la GPU per Linux. The post Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/googlebook-torna-tasto-caps-lockpersonalizzare-quick-insert/",
-   "pub_ts": 1796472558,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/googlebook-torna-tasto-caps-lockpersonalizzare-quick-insert/",
-     "title": "Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert"
-    }
-   ]
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana",
-   "summary": "L'eccezionale diamante grezzo farà il giro del mondo prima di essere tagliato",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
-   "pub_ts": 1796502026,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
-     "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Bartlett, la mia ispettrice Petra è furiosa e potrebbe farsi suora",
-   "summary": "La scrittrice a Più Libri, 'mi preoccupa l'estrema destra perché è franchista'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/bartlett-la-mia-ispettrice-petra-e-furiosa-e-potrebbe-farsi-suora_0c028da7-ab03-4afb-8588-c8079683dfa4.html",
-   "pub_ts": 1796499583,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/bartlett-la-mia-ispettrice-petra-e-furiosa-e-potrebbe-farsi-suora_0c028da7-ab03-4afb-8588-c8079683dfa4.html",
-     "title": "Bartlett, la mia ispettrice Petra è furiosa e potrebbe farsi suora"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Beatrice Venezi, 'guardo avanti, a guardare indietro ci pensano i mie avvocati'",
-   "summary": "Esce il 7 dicembre 'Il Paese che canta', \"Lo avevo pensato come programma tv\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/beatrice-venezi-guardo-avanti-a-guardare-indietro-ci-pensano-i-mie-avvocati_b339931e-b273-4cd7-a479-c4ca8c0cda95.html",
-   "pub_ts": 1796499269,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/beatrice-venezi-guardo-avanti-a-guardare-indietro-ci-pensano-i-mie-avvocati_b339931e-b273-4cd7-a479-c4ca8c0cda95.html",
-     "title": "Beatrice Venezi, 'guardo avanti, a guardare indietro ci pensano i mie avvocati'"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Aurora Ramazzotti in lacrime a Ballando, papà Eros con mamma Michelle a sorpresa: \"Fiero di te\"",
-   "summary": "La figlia del cantante ha scelto di esibirsi con il brano 'Per me per sempre', al quale è da sempre molto legata",
-   "link": "https://www.rainews.it/video/2026/12/aurora-ramazzotti-in-lacrime-a-ballando-papa-eros-e-mamma-michelle-a-sorpresa-fieri-di-te-fc68fc0f-31f1-473f-bd20-26e7360f3cc5.html",
-   "pub_ts": 1796538900,
+   "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon",
+   "summary": "Il felino ha viaggiato per quasi mille km e 24 ore, è stato scoperto dai trasportatori ed era illeso. Grazie a una catena di volontari è tornato a casa dalla sua proprietaria",
+   "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
+   "pub_ts": 1796572920,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/aurora-ramazzotti-in-lacrime-a-ballando-papa-eros-e-mamma-michelle-a-sorpresa-fieri-di-te-fc68fc0f-31f1-473f-bd20-26e7360f3cc5.html",
-     "title": "Aurora Ramazzotti in lacrime a Ballando, papà Eros con mamma Michelle a sorpresa: \"Fiero di te\""
+     "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
+     "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "False app di Meta usate per rubare gli account Facebook",
+   "summary": "A fine novembre sono apparse 19 app sullo store di Apple che permettevano di rubare gli account usati per le campagne pubblicitarie su Facebook. The post False app di Meta usate per rubare gli account Facebook appeared first on Punto Informatico .",
+   "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
+   "pub_ts": 1796570973,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
+     "title": "False app di Meta usate per rubare gli account Facebook"
+    }
+   ]
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Ragazzi questo Robinson è tutto per voi",
+   "summary": "In occasione del Natale abbiamo pensato un numero speciale dedicato ai più giovani e ai loro eroi. Ma anche a chi ha tanta voglia di fantasy. In edicola da domenica 6 dicembre",
+   "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
+   "pub_ts": 1796570584,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Cultura",
+     "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
+     "title": "Ragazzi questo Robinson è tutto per voi"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/non-riesce-a-credere-che-sia-finalmente-qui-desiderava-tutto-questo-da-tantissimo-tempo-ed-e-davvero-immensamente-grata-come-lena-dunham-sta-vivendo-la-sua-maternita/8594649/",
+     "title": "“Non riesce a credere che sia finalmente qui. Desiderava tutto questo da tantissimo tempo ed è davvero immensamente grata”: come Lena Dunham sta vivendo la sua maternità"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
+   "summary": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
+   "pub_ts": 1796563285,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
+     "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/spoleto-mari-crepet-del-debbio-e-oliva-inaugurano-gli-incontri-al-festival-dei-due-mondi_4ehT4fbOzUoc3IJjlILOGx",
+     "title": "Spoleto: Mari, Crepet, Del Debbio e Oliva inaugurano gli Incontri al Festival dei Due Mondi"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'",
+   "summary": "'Investimenti adeguati per tutti, nessuna professione venga lasciata indietro'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
+   "pub_ts": 1796466578,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
+     "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/medici-infermieri-sciopero-sanita-pubblica-governo-manovra-evhxv2j0",
+     "title": "Medici e infermieri scendono in piazza: «Il governo smantella la sanità pubblica»"
     }
    ],
    "subtype": "scienza"
@@ -450,17 +487,35 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'",
-   "summary": "\"Apertura immediata di un tavolo di confronto sul nuovo Piano sanitario nazionale\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
-   "pub_ts": 1796470619,
+   "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche",
+   "summary": "Un'ora e mezzo di concerto per la sacerdotessa del rock, tra musica e letture poetiche",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
+   "pub_ts": 1796569562,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
-     "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
+     "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Libri, cresce la spesa degli italiani: +2,5% nei primi dieci mesi dell'anno",
+   "summary": "Nel giorni di \"Più libri più liberi\", un punto sulle abitudini dei lettori italiani: bene narrativa, libri per bambini e ragazzi e fumetti. Tornano a crescere le librerie fisiche, mentre rallentano gli acquisti online",
+   "link": "https://www.rainews.it/video/2026/12/libri-cresce-la-spesa-degli-italiani-25-nei-primi-dieci-mesi-dellanno-5ae5d824-2921-40fc-92e7-4299776f797d.html",
+   "pub_ts": 1796561700,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/libri-cresce-la-spesa-degli-italiani-25-nei-primi-dieci-mesi-dellanno-5ae5d824-2921-40fc-92e7-4299776f797d.html",
+     "title": "Libri, cresce la spesa degli italiani: +2,5% nei primi dieci mesi dell'anno"
     }
    ],
    "subtype": "scienza"
@@ -468,28 +523,28 @@
  ],
  "articles": [
   {
-   "title": "Fucilato Nidal Hasan, condannato per la strage di Fort Hood: aveva il viso coperto e un bersaglio sul cuore",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_condanna_morte_hasan_killer_fort_hood-425775300/?rss",
-   "description": "Eseguita la condanna a morte per l’ex psichiatra dell’esercito. Il plotone d'esecuzione era composto da 14 militari, tra cui una donna: quattro con munizioni vere, nove con munizioni a salve. Trump: “Un atto di giustizia”",
-   "pub_ts": 1796517902,
-   "source": "Repubblica Esteri",
+   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+   "description": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
+   "pub_ts": 1796573279,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
-   "description": "Operazione notturna Idf. Ufficio Netanyahu: 'Sabih è quinto capo conlpito dal 7 ottobre'",
-   "pub_ts": 1796539560,
-   "source": "ANSA Mondo",
+   "title": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
+   "description": "Nuovi raid russi su Zaporizhzhia, almeno 23 feriti. Von der Leyen: 'L'imperialismo di Putin non si ferma a Kiev'",
+   "pub_ts": 1796572890,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
-   "description": "Lungo discorso ad Atreju: 'Mi dipingono come un incrocio tra la bambola assassina e Hannibal, ma loro sono senza identità'",
-   "pub_ts": 1796537411,
+   "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
+   "description": "E' la prima volta dal 1945. Presenti 55 fra sopravvissuti e familiari. America divisa",
+   "pub_ts": 1796546220,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -504,137 +559,137 @@
    "section": "politica"
   },
   {
-   "title": "Slovik, il disertore che ispirò Sinatra, film e libri è l’ultimo militare Usa fucilato (nel ‘45)",
-   "link": "https://www.repubblica.it/esteri/2026/12/05/news/fucilazione_storia_hasan_slovik_sinatra_film-425775445/?rss",
-   "description": "Ottantuno anni fa il soldato si era rifiutato di combattere in Francia: ignaro firmò la confessione sul modulo della mensa",
-   "pub_ts": 1796501234,
+   "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
+   "description": "Salvini ha introdotta l'esponente della destra francese con un breve intervento",
+   "pub_ts": 1796572965,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
+   "description": "L’annuncio del premier Netanyahu e del ministro della Difesa Katz. Aveva assunto il comando dopo l’uccisione di Mohammed Odeh, il 26 maggio scorso",
+   "pub_ts": 1796571163,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Esercito Iran, 'l'F-16 Usa è stato abbattuto da fuoco amico, da un altro F-16'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/esercito-iran-lf-16-usa-e-stato-abbattuto-da-fuoco-amico-da-un-altro-f-16_08543863-cae5-4c5c-a421-4a36167b16ca.html",
-   "description": "Dopo che il Pentagono aveva parlato di probabile abbattimento da parte di Teheran",
-   "pub_ts": 1796497083,
+   "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
+   "description": "'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'",
+   "pub_ts": 1796569902,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Danneggiati l'albero e il presepe a Padova, scritte per la Palestina",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/sabotati-e-imbrattati-albero-di-natale-e-presepe-a-padova-scritte-per-gaza_1f5916df-1e87-4e28-89a0-de907a34631e.html",
-   "description": "Il questore: 'Matrice anarchica'. Intensificata la vigilanza sui luoghi di culto",
-   "pub_ts": 1796487885,
-   "source": "ANSA",
+   "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
+   "description": "Leone all'Angelus, \"rinnovo il mio accorato appello a porre fine a questo conflitto\"",
+   "pub_ts": 1796565360,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video",
-   "link": "https://www.open.online/2026/12/05/meloni-atreju-interrotta-attivista-queer-video/",
-   "description": "Si chiama Viola Mercurio e ha attirato l'attenzione della premier durante il comizio. Meloni le ha promesso di parlarle al termine del discorso. Poi la spiegazione dell'attivista sui social L'articolo Meloni interrotta ad Atreju da un’attivista lgbt, il botta e risposta dal palco: «Sì, faccio qualcosa anche per te…». Cosa si sono dette – Il video proviene da Open.",
-   "pub_ts": 1796510962,
-   "source": "Open",
+   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
+   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+   "description": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
+   "pub_ts": 1796570580,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»",
-   "link": "https://www.open.online/2026/12/05/giorgia-meloni-atreju-2026-campagna-elettorale/",
-   "description": "La presidente del Consiglio all'evento di partito al Circo Massimo di Roma traccia un bilancio del governo e lancia la propria campagna elettorale con i risultati raggiunti anche all'estero. «Il Campo largo ha un nome che è una questione seria. fa capire quanto non abbiano un'identità» L'articolo Giorgia Meloni ad Atreju rivendica l’azione di governo: «Io non mollo ma non fatelo neanche voi»…",
-   "pub_ts": 1796492244,
-   "source": "Open",
+   "title": "Campo largo, corsa per l’intesa su Kiev prima di Meloni in aula giovedì. Distanze sul Ponte",
+   "link": "https://www.repubblica.it/politica/2026/12/06/news/campo_largo_ucraina_tavolo_ponte_stretto-425776529/",
+   "description": "Nuova riunione dei capigruppo: \"Avanti uniti per il programma. Accordi su democrazia, legalità, sicurezza, immigrazione, energia, ambiente e clima, agricoltura, Sud e aree interne\". Discussione tra 5s e centristi sull’opera sullo Stretto",
+   "pub_ts": 1796566549,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "L'affondo del centrosinistra: 'Meloni lontana dal Paese dice solo bugie'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html",
-   "description": "Conte: Risponderò dal palco di Atreju'. I leader insieme nelle piazze su clima e sanità",
-   "pub_ts": 1796537398,
-   "source": "ANSA",
+   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+   "description": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+   "pub_ts": 1796550022,
+   "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
   },
   {
-   "title": "E-commerce, le librerie vincono sull’acquisto online. IA e pirateria danneggiano la manualistica",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/05/news/e-commerce_libri_intelligenza_artificiale_dati_2026-425774125/?rss",
-   "description": "Il 57% del mercato dei libri appartiene ancora al negozio fisico e nell’ultimo anno c’è stato addirittura un incremento. L’allarme, lato editori, è per più regolamentazione e controllo sui dati elaborati da Big Tech",
-   "pub_ts": 1796463690,
+   "title": "ChatGpt crea false prime pagine dei giornali, Repubblica è la testata più imitata",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/04/news/chatgpt_false_pagine_giornali_repubblica_imitata-425772784/?rss",
+   "description": "NewsGuard ha sottoposto al generatore di immagini di OpenAI 36 richieste basate su notizie false riguardanti politici europei. In 33 casi ha ottenuto false pagine di testate reali, alcune con firme e pubblicità inventate",
+   "pub_ts": 1796559092,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Avviso ACN: passare subito alla crittografia post-quantistica",
-   "link": "https://www.punto-informatico.it/avviso-acn-passare-subito-crittografia-post-quantistica/",
-   "description": "L'Agenzia per la Cybersicurezza Nazionale consiglia a pubbliche amministrazioni e aziende di accelerare il passaggio alla crittografia post-quantistica. The post Avviso ACN: passare subito alla crittografia post-quantistica appeared first on Punto Informatico .",
-   "pub_ts": 1796488627,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "YouTube: niente soldi per i brani generati dall’AI",
-   "link": "https://www.punto-informatico.it/youtube-niente-soldi-brani-generati-ai/",
-   "description": "YouTube rileva ora deepfake vocali e non verserà una quota degli abbonamenti agli utenti che pubblicano brani generati interamente con l'AI. The post YouTube: niente soldi per i brani generati dall’AI appeared first on Punto Informatico .",
-   "pub_ts": 1796484615,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert",
-   "link": "https://www.punto-informatico.it/googlebook-torna-tasto-caps-lockpersonalizzare-quick-insert/",
-   "description": "Il Caps Lock torna sui Googlebook. Big G permette di riassegnare Quick Insert. L'update porta anche un selettore di desktop e la GPU per Linux. The post Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert appeared first on Punto Informatico .",
-   "pub_ts": 1796472558,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Da Christie's in mostra un miracolo della natura, la Stella del Botswana",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/da-christies-in-mostra-un-miracolo-della-natura-la-stella-del-botswana_ea218811-cafa-409e-8a30-7a960328ea79.html",
-   "description": "L'eccezionale diamante grezzo farà il giro del mondo prima di essere tagliato",
-   "pub_ts": 1796502026,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Bartlett, la mia ispettrice Petra è furiosa e potrebbe farsi suora",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/bartlett-la-mia-ispettrice-petra-e-furiosa-e-potrebbe-farsi-suora_0c028da7-ab03-4afb-8588-c8079683dfa4.html",
-   "description": "La scrittrice a Più Libri, 'mi preoccupa l'estrema destra perché è franchista'",
-   "pub_ts": 1796499583,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Beatrice Venezi, 'guardo avanti, a guardare indietro ci pensano i mie avvocati'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/intervista/2026/12/05/beatrice-venezi-guardo-avanti-a-guardare-indietro-ci-pensano-i-mie-avvocati_b339931e-b273-4cd7-a479-c4ca8c0cda95.html",
-   "description": "Esce il 7 dicembre 'Il Paese che canta', \"Lo avevo pensato come programma tv\"",
-   "pub_ts": 1796499269,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Aurora Ramazzotti in lacrime a Ballando, papà Eros con mamma Michelle a sorpresa: \"Fiero di te\"",
-   "link": "https://www.rainews.it/video/2026/12/aurora-ramazzotti-in-lacrime-a-ballando-papa-eros-e-mamma-michelle-a-sorpresa-fieri-di-te-fc68fc0f-31f1-473f-bd20-26e7360f3cc5.html",
-   "description": "La figlia del cantante ha scelto di esibirsi con il brano 'Per me per sempre', al quale è da sempre molto legata",
-   "pub_ts": 1796538900,
+   "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon",
+   "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
+   "description": "Il felino ha viaggiato per quasi mille km e 24 ore, è stato scoperto dai trasportatori ed era illeso. Grazie a una catena di volontari è tornato a casa dalla sua proprietaria",
+   "pub_ts": 1796572920,
    "source": "Rai News",
    "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "False app di Meta usate per rubare gli account Facebook",
+   "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
+   "description": "A fine novembre sono apparse 19 app sullo store di Apple che permettevano di rubare gli account usati per le campagne pubblicitarie su Facebook. The post False app di Meta usate per rubare gli account Facebook appeared first on Punto Informatico .",
+   "pub_ts": 1796570973,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Ragazzi questo Robinson è tutto per voi",
+   "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
+   "description": "In occasione del Natale abbiamo pensato un numero speciale dedicato ai più giovani e ai loro eroi. Ma anche a chi ha tanta voglia di fantasy. In edicola da domenica 6 dicembre",
+   "pub_ts": 1796570584,
+   "source": "Repubblica Cultura",
+   "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
-   "description": "\"Apertura immediata di un tavolo di confronto sul nuovo Piano sanitario nazionale\"",
-   "pub_ts": 1796470619,
+   "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
+   "description": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
+   "pub_ts": 1796563285,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
+   "description": "'Investimenti adeguati per tutti, nessuna professione venga lasciata indietro'",
+   "pub_ts": 1796466578,
    "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
+   "description": "Un'ora e mezzo di concerto per la sacerdotessa del rock, tra musica e letture poetiche",
+   "pub_ts": 1796569562,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Libri, cresce la spesa degli italiani: +2,5% nei primi dieci mesi dell'anno",
+   "link": "https://www.rainews.it/video/2026/12/libri-cresce-la-spesa-degli-italiani-25-nei-primi-dieci-mesi-dellanno-5ae5d824-2921-40fc-92e7-4299776f797d.html",
+   "description": "Nel giorni di \"Più libri più liberi\", un punto sulle abitudini dei lettori italiani: bene narrativa, libri per bambini e ragazzi e fumetti. Tornano a crescere le librerie fisiche, mentre rallentano gli acquisti online",
+   "pub_ts": 1796561700,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "varia"
   }
