@@ -1,6 +1,6 @@
 {
- "generated_at": 1796573856,
- "updated_at": 1796573856,
+ "generated_at": 1796598568,
+ "updated_at": 1796598568,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -10,50 +10,70 @@
   {
    "category": "politica",
    "area": "italia",
-   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
-   "summary": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
-   "pub_ts": 1796573279,
-   "n_sources": 5,
+   "title": "Israele, Eisenkot forma il nuovo governo",
+   "summary": "L’ex capo di Stato maggiore ha comunicato la decisione al presidente della Repubblica Isaac Herzog nell’ultimo giorno del mandato che gli era stato conferito",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss",
+   "pub_ts": 1796590854,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
-     "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss",
+     "title": "Israele, Eisenkot forma il nuovo governo"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-chi-la-rappresenta-oggi-mi-fa-vergognare_86ca7c9c-4f10-4900-ab87-b8bbc0eb3714.html",
-     "title": "Francesca Pascale, 'lascio FI, chi la rappresenta oggi mi fa vergognare'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/eisenkot-annuncia-a-herzog-il-nuovo-governo_7807d720-23f4-4a1e-980d-de728f70dc14.html",
+     "title": "Eisenkot annuncia a Herzog il nuovo governo"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/06/news/francesca_pascale_radicali_forza_italia_giorgia_meloni-425776595/",
-     "title": "Pascale con i Radicali: \"FI mi fa vergognare\". E parafrasa Meloni: Io bisessuale e madre di 11 cani"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-annunciato-governo-minoranza-eisenkot-congeda-netanyahu-arabi-j9n1ln6k",
+     "title": "Israele, annunciato il governo di minoranza: Eisenkot congeda Netanyahu"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/06/francesca-pascale-addio-forza-italia-attacca-tajani/",
-     "title": "Francesca Pascale dopo l’addio a Forza Italia: «Tajani? Il peggior ministro della storia, un abusivo». Perché ha scelto i Radicali"
+     "link": "https://www.open.online/2026/12/06/guerra-usa-israele-iran-hamas-6-dic-26-diretta/",
+     "title": "Eisenkot annuncia a Herzog il nuovo governo. Israele: «Ucciso capo militare di Hamas» – La diretta"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/",
+     "title": "Israele, Eisenkot forma il nuovo governo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/israele-i-passi-dal-annuncio-al-giuramento-di-un-nuovo-governo-cd7e8581-9f7a-43ac-9830-4db497fe7fc9.html",
+     "title": "Israele: i passi dall'annuncio al giuramento di un nuovo governo"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-guerra-news-oggi-6-dicembre-2026-ultime-notizie_3VNAoIXO5ttFWhVe2c3txz",
+     "title": "Israele, Eisenkot annuncia il \"nuovo governo di minoranza in emergenza\". Voto di fiducia in settimana"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/francesca-pascale-radicali-italiani-tajani-notizie/8594661/",
-     "title": "Pascale al congresso dei Radicali attacca Tajani: “Forza Italia oggi mi fa vergognare”. E fa il verso a Meloni: “Sono una donna, sono bisessuale”"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/governo-israele-eisenkot-knesset-notizie/8594923/",
+     "title": "Israele, Eisenkot al presidente Herzog: “Sono riuscito a formare il governo”. Fuori il Likud di Netanyahu"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'",
-   "summary": "Nuovi raid russi su Zaporizhzhia, almeno 23 feriti. Von der Leyen: 'L'imperialismo di Putin non si ferma a Kiev'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
-   "pub_ts": 1796572890,
-   "n_sources": 5,
+   "title": "Zelensky accusa Trump. “Non mi vuole al G20”",
+   "summary": "Il capo del Cremlino: “Stiamo affrontando sfide difficili, non solo sul campo di battaglia, ma andremo avanti e otterremo tutti i risultati”. Secondo Politico gli europei avrebbero concordato un quadro negoziale che prevede anche la graduale revoca delle sanzioni",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
+   "pub_ts": 1796586015,
+   "n_sources": 6,
    "documented": true,
    "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
+     "title": "Zelensky accusa Trump. “Non mi vuole al G20”"
+    },
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
@@ -65,19 +85,56 @@
      "title": "Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'"
     },
     {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-comanda-trump-o-putin-zelensky-inchioda-gli-usa-ufsd6hod",
+     "title": "«Comanda Trump o Putin?». Zelensky inchioda gli Usa"
+    },
+    {
      "name": "Open",
      "link": "https://www.open.online/2026/12/06/zelensky-contro-usa-mancato-invito-g20-miami-errore-mosca/",
      "title": "L’ira di Zelensky con gli Usa per il mancato invito al G20 di Miami: «Trump ha invitato Putin e non me. Chi comanda tra i due?»"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/diretta/guerra_ucraina_russia_news_oggi-425775708/",
-     "title": "Guerra Ucraina - Russia. Zelensky: “Io non invitato al G20; chi comanda, Trump o Putin?”"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/g20-miami-trump-zelensky-putin-notizie/8594687/",
+     "title": "Trump non invita Zelensky al G20 di Miami e lui lo critica: “Ha chiamato Putin e me no. Mosca dimostra chi è che decide”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju",
+   "summary": "La premier sarà alla festa di FdI ad ascoltare la leader francese",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
+   "pub_ts": 1796582941,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
+     "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/le-pen-atreju-meloni-salvini-incontro-ucraina-alleanza-europa-presidenziali-francia-qdljbksy",
+     "title": "Una marcia su Bruxelles: l’alleanza Meloni-Le Pen"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/06/le-pen-atreju-standing-ovation-meloni-attacco-von-der-leyen/",
+     "title": "Le Pen ad Atreju, la standing ovation e il saluto a Meloni: «La crisi dell’Ue è l’inizio di una nuova storia». Poi l’attacco a Von der Leyen sulla «follia green»"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/g20-miami-trump-zelensky-putin-notizie/8594687/",
-     "title": "Trump non invita Zelensky al G20 di Miami e lui lo critica: “Putin sta dimostrando chi decide la politica”"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/le-pen-atreju-meloni-follia-green-maggioranza-bruxelles-notizie/8594758/",
+     "title": "Le Pen da Meloni ad Atreju: “Decrescita Ue causata dalla follia green”. Ed evoca “una nuova maggioranza a Bruxelles”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/le-3-cose-davvero-importanti-del-discorso-di-meloni-ad-atreju/",
+     "title": "Le 3 cose davvero importanti del discorso di Meloni ad Atreju"
     }
    ]
   },
@@ -88,18 +145,13 @@
    "summary": "E' la prima volta dal 1945. Presenti 55 fra sopravvissuti e familiari. America divisa",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
    "pub_ts": 1796546220,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
      "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_0cdda5be-b8d6-477e-92de-22347f19d0fd.html",
-     "title": "Il killer di Fort Hood è stato fucilato"
     },
     {
      "name": "Adnkronos Esteri",
@@ -121,182 +173,135 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce",
-   "summary": "Dal Signalgate all'Onu, il tycoon richiama alla Casa Bianca il controverso consigliere",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
-   "pub_ts": 1796491046,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
-     "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/05/news/mike_waltz_nuovo_portavoce_casa_bianca-425773735/?rss",
-     "title": "Mike Waltz nuovo portavoce della Casa Bianca. Succede a Zacharia, in carica per soli 5 giorni"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/mike-waltz-ritorno-berretto-verde-casa-bianca-chi-e-nuovo-portavoce-trump-AJR1uGdC",
-     "title": "Mike Waltz, il ritorno del Berretto Verde alla Casa Bianca: chi è il nuovo portavoce di Trump"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/mike-waltz-chi-e-nuovo-portavoce-casa-bianca_6yO0JLpFwiSnXco7ONgret",
-     "title": "Mike Waltz, dall'Afghanistan al 'Signalgate': chi è il nuovo portavoce della Casa Bianca"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/05/michael-waltz-portavoce-casa-bianca/",
-     "title": "Trump ha scelto Michael Waltz come nuovo portavoce della Casa Bianca"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea",
-   "summary": "Salvini ha introdotta l'esponente della destra francese con un breve intervento",
+   "title": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'",
+   "summary": "La passeggiata con Salvini e il pranzo con la premier, 'io e Meloni guardiane della luce'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-   "pub_ts": 1796572965,
-   "n_sources": 4,
+   "pub_ts": 1796587201,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-     "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea"
+     "title": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
-     "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/politica-le-pen-ad-atreju-identita-radici-leuropa-delle-nazioni-contro-i-burocrati-4b8d5197-6914-4144-869c-ccd9feca8cc2.html",
+     "title": "Le Pen ad Atreju: identità, radici, l'Europa delle nazioni contro i burocrati"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/luiss-versione-atreju-ecco-master-targato-meloni-progetto-x5zk4fjc",
-     "title": "La Luiss in versione Atreju, ecco il master targato Meloni"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/le-3-cose-davvero-importanti-del-discorso-di-meloni-ad-atreju/",
-     "title": "Le 3 cose davvero importanti del discorso di Meloni ad Atreju"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/le-pen-atreju-rinascimento-europeo-notizie/8594870/",
+     "title": "Le Pen ad Atreju: “In Europa serve un nuovo Rinascimento contro le follie Green e l’oscurantismo islamista”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas",
-   "summary": "L’annuncio del premier Netanyahu e del ministro della Difesa Katz. Aveva assunto il comando dopo l’uccisione di Mohammed Odeh, il 26 maggio scorso",
-   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
-   "pub_ts": 1796571163,
-   "n_sources": 4,
+   "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
+   "summary": "Dopo Pelosi esce di scena anche lo storico leader del Senato: 'È ora di passare la torcia'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
+   "pub_ts": 1796583857,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
-     "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
+     "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
-     "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/schumer-non-si-ricandidera-2028-futuro-democratici-e-bivio-ocasio-cortez-AJkkrtdC",
+     "title": "Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-guerra-news-oggi-6-dicembre-2026_3VNAoIXO5ttFWhVe2c3txz",
-     "title": "Israele, media, Eisenkot valuta di chiedere altri giorni a Herzog. Hamas: \"E' stato ucciso il nostro capo dell'ala militare\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/hamas-raid-israeliano-sabih-brigate-qassam-notizie/8594645/",
-     "title": "Gaza, l’esercito israeliano uccide il capo militare di Hamas Nafez Sabih: è il quinto in tre anni"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/06/chuck-schumer-capogruppo-democratici-senato-si-ritira-2028/",
+     "title": "Chuck Schumer, leader dei Democratici al Senato degli Stati Uniti e in politica da oltre cinquant’anni, non si ricandiderà nel 2028"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'",
-   "summary": "'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
-   "pub_ts": 1796569902,
+   "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'",
+   "summary": "Troppi silenzi sui bisogni delle persone. I nostri valori sono un progetto da realizzare'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
+   "pub_ts": 1796578631,
    "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
+     "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'"
+    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
      "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
-     "title": "Draghi: 'La debolezza dei governi europei è figlia dell'inazione'"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/draghi-europa-inazione-marion-donhoff-p0c02wmt",
-     "title": "Draghi sui governi europei: «La nostra incapacità di agire ha un prezzo»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'",
-   "summary": "Leone all'Angelus, \"rinnovo il mio accorato appello a porre fine a questo conflitto\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
-   "pub_ts": 1796565360,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
-     "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/vaticano/notizie/2026/12/06/il-papa-nessuna-ragione-giustifica-attacchi-contro-civili-in-ucraina-_097a5133-ca23-4818-8cdb-ed1d15492ad5.html",
-     "title": "Il Papa: 'Nessuna ragione giustifica attacchi contro civili in Ucraina'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/missili-e-droni-contro-impianto-chimico-russo-a-redkino-cdba199b-a8ef-4f4f-87a9-b27ae657d563.html",
-     "title": "Raid russi su Zaporizhzhia, almeno 23 feriti. Il Papa: \"Nulla giustifica attacco contro i civili\""
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/draghi-europa-discorso-amburgo-notizie/8594760/",
+     "title": "Draghi: “Il vecchio mondo non esiste più, non possiamo stare a guardare. La debolezza dei governi Ue figlia dell’inazione”"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
-   "summary": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
-   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
-   "pub_ts": 1796570580,
+   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
+   "summary": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+   "pub_ts": 1796573279,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+     "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/06/francesca-pascale-addio-forza-italia-attacca-tajani/",
+     "title": "Francesca Pascale dopo l’addio a Forza Italia: «Tajani? Il peggior ministro della storia, un abusivo». Perché ha scelto i Radicali"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/francesca-pascale-radicali-italiani-tajani-notizie/8594661/",
+     "title": "Pascale al congresso dei Radicali attacca Tajani: “Forza Italia oggi mi fa vergognare”. E fa il verso a Meloni: “Sono una donna, sono bisessuale”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Le Pen ad Atreju: \"Italia, Francia e ora la Spagna, tutti insieme faremo una nuova Europa\"",
+   "summary": "La leader di 'Rassemblement national' Marine Le Pen, candidata alle presidenziali francesi del 2027, è stata sul palco di 'Atreju', la kermesse politica di Fratelli d'Italia in corso al Circo Massimo fino al 13 dicembre",
+   "link": "https://www.rainews.it/video/2026/12/le-pen-ad-atreju-italia-francia-e-ora-la-spagna-tutti-insieme-faremo-una-nuova-europa-d115fe83-b3f4-45ac-9526-a7823cc61f4d.html",
+   "pub_ts": 1796574480,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
-     "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026"
+     "link": "https://www.rainews.it/video/2026/12/le-pen-ad-atreju-italia-francia-e-ora-la-spagna-tutti-insieme-faremo-una-nuova-europa-d115fe83-b3f4-45ac-9526-a7823cc61f4d.html",
+     "title": "Le Pen ad Atreju: \"Italia, Francia e ora la Spagna, tutti insieme faremo una nuova Europa\""
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/06/news/ue_draghi_uscire_da_immobilismo_vecchio_mondo_e_scomparso_ma_la_partita_e_ancora_aperta-425776315/",
-     "title": "Ue, Draghi: “Uscire da immobilismo, vecchio mondo è scomparso ma la partita è ancora aperta”"
+     "link": "https://www.repubblica.it/politica/2026/12/06/news/tajan_politiche_2027_voto_autunno_le_pen_ue-425776235/",
+     "title": "Le Pen a Atreju: “Cara Giorgia porto speranza. Rinascita Ue con un’alleanza Italia-Francia-Spagna”"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/05/vincitore-premio-vero-2026/",
-     "title": "Il vincitore del Premio Vero 2026"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/marine-le-pen-a-atreju-per-leuropa-e-linizio-di-una-nuova-era/",
+     "title": "Marine Le Pen a Atreju: “Per l’Europa è l’inizio di una nuova era”"
     }
    ]
   },
@@ -330,18 +335,13 @@
   {
    "category": "tech",
    "area": null,
-   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
-   "summary": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
+   "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+   "summary": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on Punto Informatico .",
+   "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
    "pub_ts": 1796550022,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
-     "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet"
-    },
     {
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
@@ -384,59 +384,36 @@
   {
    "category": "tech",
    "area": null,
-   "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon",
-   "summary": "Il felino ha viaggiato per quasi mille km e 24 ore, è stato scoperto dai trasportatori ed era illeso. Grazie a una catena di volontari è tornato a casa dalla sua proprietaria",
-   "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
-   "pub_ts": 1796572920,
+   "title": "Apple Music e YouTube lanciano il riepilogo di fine anno",
+   "summary": "Arriva 'Replay 2026' ed è disponbile anche YouTube Recap",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
+   "pub_ts": 1796578522,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
-     "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
+     "title": "Apple Music e YouTube lanciano il riepilogo di fine anno"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "False app di Meta usate per rubare gli account Facebook",
-   "summary": "A fine novembre sono apparse 19 app sullo store di Apple che permettevano di rubare gli account usati per le campagne pubblicitarie su Facebook. The post False app di Meta usate per rubare gli account Facebook appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
-   "pub_ts": 1796570973,
+   "title": "Italia ai Mondiali. Il ct Andrea Soncin: il sogno è diventato realtà",
+   "summary": "In Brasile ci giocheremo tutte le partite a viso aperto, ha detto alla Domenica Sportiva",
+   "link": "https://www.rainews.it/video/2026/12/calcio-mondiali-2027-brasile-italia-femminile-ct-andrea-soncin-intervista-video-9e153ab4-1e6e-480b-807a-6d73c18e8efd.html",
+   "pub_ts": 1796594580,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
-     "title": "False app di Meta usate per rubare gli account Facebook"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/calcio-mondiali-2027-brasile-italia-femminile-ct-andrea-soncin-intervista-video-9e153ab4-1e6e-480b-807a-6d73c18e8efd.html",
+     "title": "Italia ai Mondiali. Il ct Andrea Soncin: il sogno è diventato realtà"
     }
    ]
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Ragazzi questo Robinson è tutto per voi",
-   "summary": "In occasione del Natale abbiamo pensato un numero speciale dedicato ai più giovani e ai loro eroi. Ma anche a chi ha tanta voglia di fantasy. In edicola da domenica 6 dicembre",
-   "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
-   "pub_ts": 1796570584,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Cultura",
-     "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
-     "title": "Ragazzi questo Robinson è tutto per voi"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/non-riesce-a-credere-che-sia-finalmente-qui-desiderava-tutto-questo-da-tantissimo-tempo-ed-e-davvero-immensamente-grata-come-lena-dunham-sta-vivendo-la-sua-maternita/8594649/",
-     "title": "“Non riesce a credere che sia finalmente qui. Desiderava tutto questo da tantissimo tempo ed è davvero immensamente grata”: come Lena Dunham sta vivendo la sua maternità"
-    }
-   ],
-   "subtype": "cultura"
   },
   {
    "category": "varia",
@@ -444,7 +421,7 @@
    "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
    "summary": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
-   "pub_ts": 1796563285,
+   "pub_ts": 1796590114,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -464,40 +441,40 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'",
-   "summary": "'Investimenti adeguati per tutti, nessuna professione venga lasciata indietro'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
-   "pub_ts": 1796466578,
+   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
+   "summary": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
+   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+   "pub_ts": 1796570580,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
-     "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+     "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/medici-infermieri-sciopero-sanita-pubblica-governo-manovra-evhxv2j0",
-     "title": "Medici e infermieri scendono in piazza: «Il governo smantella la sanità pubblica»"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/05/vincitore-premio-vero-2026/",
+     "title": "Il vincitore del Premio Vero 2026"
     }
    ],
-   "subtype": "scienza"
+   "subtype": "cultura"
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche",
-   "summary": "Un'ora e mezzo di concerto per la sacerdotessa del rock, tra musica e letture poetiche",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
-   "pub_ts": 1796569562,
+   "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori",
+   "summary": "Ricerca Netflix-NielsenIQ a Più libri, sul genere romance il maggior impatto",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
+   "pub_ts": 1796590059,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
-     "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
+     "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori"
     }
    ],
    "subtype": "cultura"
@@ -519,24 +496,51 @@
     }
    ],
    "subtype": "scienza"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'",
+   "summary": "\"Apertura immediata di un tavolo di confronto sul nuovo Piano sanitario nazionale\"",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
+   "pub_ts": 1796470619,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
+     "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'"
+    }
+   ],
+   "subtype": "scienza"
   }
  ],
  "articles": [
   {
-   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
-   "description": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
-   "pub_ts": 1796573279,
-   "source": "ANSA",
+   "title": "Israele, Eisenkot forma il nuovo governo",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss",
+   "description": "L’ex capo di Stato maggiore ha comunicato la decisione al presidente della Repubblica Isaac Herzog nell’ultimo giorno del mandato che gli era stato conferito",
+   "pub_ts": 1796590854,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Zelensky: 'Gli Usa non mi hanno invitato al G20, è un errore'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_88003b71-8221-48d7-ab3c-16fd228a0aad.html",
-   "description": "Nuovi raid russi su Zaporizhzhia, almeno 23 feriti. Von der Leyen: 'L'imperialismo di Putin non si ferma a Kiev'",
-   "pub_ts": 1796572890,
-   "source": "ANSA",
+   "title": "Zelensky accusa Trump. “Non mi vuole al G20”",
+   "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
+   "description": "Il capo del Cremlino: “Stiamo affrontando sfide difficili, non solo sul campo di battaglia, ma andremo avanti e otterremo tutti i risultati”. Secondo Politico gli europei avrebbero concordato un quadro negoziale che prevede anche la graduale revoca delle sanzioni",
+   "pub_ts": 1796586015,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
+   "description": "La premier sarà alla festa di FdI ad ascoltare la leader francese",
+   "pub_ts": 1796582941,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
@@ -550,55 +554,46 @@
    "section": "politica"
   },
   {
-   "title": "Trump sceglie Mike Waltz, un ex berretto verde sul podio del portavoce",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/trump-nomina-mike-waltz-nuovo-portavoce-della-casa-bianca_7c5b7588-3dff-4775-865c-cd6d891d072e.html",
-   "description": "Dal Signalgate all'Onu, il tycoon richiama alla Casa Bianca il controverso consigliere",
-   "pub_ts": 1796491046,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Standing ovation per Le Pen sul palco di Atreju, Meloni in platea",
+   "title": "Ad Atreju è il giorno di Le Pen, 'con Giorgia contro le follie Ue'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/standing-ovation-per-le-pen-sul-palco-di-atreju-meloni-in-platea_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-   "description": "Salvini ha introdotta l'esponente della destra francese con un breve intervento",
-   "pub_ts": 1796572965,
+   "description": "La passeggiata con Salvini e il pranzo con la premier, 'io e Meloni guardiane della luce'",
+   "pub_ts": 1796587201,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, l’Idf uccide Nafez Sabih: era il capo dell’ala militare di Hamas",
-   "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nafez_sabih_capo_militare_hamas-425775832/?rss",
-   "description": "L’annuncio del premier Netanyahu e del ministro della Difesa Katz. Aveva assunto il comando dopo l’uccisione di Mohammed Odeh, il 26 maggio scorso",
-   "pub_ts": 1796571163,
-   "source": "Repubblica Esteri",
+   "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
+   "description": "Dopo Pelosi esce di scena anche lo storico leader del Senato: 'È ora di passare la torcia'",
+   "pub_ts": 1796583857,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
-   "description": "'Populismi di segno opposto usano paura e speranza per giungere a conclusioni simili'",
-   "pub_ts": 1796569902,
-   "source": "ANSA Mondo",
+   "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
+   "description": "Troppi silenzi sui bisogni delle persone. I nostri valori sono un progetto da realizzare'",
+   "pub_ts": 1796578631,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il Papa: 'Nessuna ragione giustifica gli attacchi contro civili in Ucraina'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/il-papa-nessuna-ragione-giustifica-gli-attacchi-contro-civili-in-ucraina_360c829e-8808-4a50-a100-1abe566f201c.html",
-   "description": "Leone all'Angelus, \"rinnovo il mio accorato appello a porre fine a questo conflitto\"",
-   "pub_ts": 1796565360,
-   "source": "ANSA Cronaca",
+   "title": "Francesca Pascale lascia Forza Italia: 'Ormai mi fa vergognare'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/francesca-pascale-lascio-fi-non-e-stata-una-scelta-facile-ma-io-ci-sono_b18fc218-1c9a-45df-b71f-9f314b59a479.html",
+   "description": "L'esordio nei Radicali italiani. E parafrasa Meloni: 'Sono bisessuale e madre di 11 cani'",
+   "pub_ts": 1796573279,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
-   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
-   "description": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
-   "pub_ts": 1796570580,
+   "title": "Le Pen ad Atreju: \"Italia, Francia e ora la Spagna, tutti insieme faremo una nuova Europa\"",
+   "link": "https://www.rainews.it/video/2026/12/le-pen-ad-atreju-italia-francia-e-ora-la-spagna-tutti-insieme-faremo-una-nuova-europa-d115fe83-b3f4-45ac-9526-a7823cc61f4d.html",
+   "description": "La leader di 'Rassemblement national' Marine Le Pen, candidata alle presidenziali francesi del 2027, è stata sul palco di 'Atreju', la kermesse politica di Fratelli d'Italia in corso al Circo Massimo fino al 13 dicembre",
+   "pub_ts": 1796574480,
    "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
@@ -613,11 +608,11 @@
    "section": "politica"
   },
   {
-   "title": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
-   "description": "Nota congiunta, da questo l'allarme della Nsa. 'Acceleriamo la nostra migrazione al 2027'",
+   "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+   "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+   "description": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on Punto Informatico .",
    "pub_ts": 1796550022,
-   "source": "ANSA Mondo",
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
@@ -631,55 +626,46 @@
    "section": "tech"
   },
   {
-   "title": "L'incredibile viaggio del gatto Blueberry, finito per errore in un pacco di reso Amazon",
-   "link": "https://www.rainews.it/articoli/2026/12/lincredibile-viaggio-del-gatto-blueberry-finito-per-errore-in-un-pacco-di-reso-amazon-6804df25-4012-4210-890a-cdc9e3bfa940.html",
-   "description": "Il felino ha viaggiato per quasi mille km e 24 ore, è stato scoperto dai trasportatori ed era illeso. Grazie a una catena di volontari è tornato a casa dalla sua proprietaria",
-   "pub_ts": 1796572920,
+   "title": "Apple Music e YouTube lanciano il riepilogo di fine anno",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/01/apple-music-lancia-il-riepilogo-di-fine-anno-arriva-replay-2026_5ea13289-92ae-4f89-91f3-b3ffd7aeab2b.html",
+   "description": "Arriva 'Replay 2026' ed è disponbile anche YouTube Recap",
+   "pub_ts": 1796578522,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Italia ai Mondiali. Il ct Andrea Soncin: il sogno è diventato realtà",
+   "link": "https://www.rainews.it/video/2026/12/calcio-mondiali-2027-brasile-italia-femminile-ct-andrea-soncin-intervista-video-9e153ab4-1e6e-480b-807a-6d73c18e8efd.html",
+   "description": "In Brasile ci giocheremo tutte le partite a viso aperto, ha detto alla Domenica Sportiva",
+   "pub_ts": 1796594580,
    "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "False app di Meta usate per rubare gli account Facebook",
-   "link": "https://www.punto-informatico.it/false-app-meta-usate-rubare-account-facebook/",
-   "description": "A fine novembre sono apparse 19 app sullo store di Apple che permettevano di rubare gli account usati per le campagne pubblicitarie su Facebook. The post False app di Meta usate per rubare gli account Facebook appeared first on Punto Informatico .",
-   "pub_ts": 1796570973,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Ragazzi questo Robinson è tutto per voi",
-   "link": "https://www.repubblica.it/robinson/2026/12/05/news/ragazzi_questo_robinson_e_tutto_per_voi-425774134/?rss",
-   "description": "In occasione del Natale abbiamo pensato un numero speciale dedicato ai più giovani e ai loro eroi. Ma anche a chi ha tanta voglia di fantasy. In edicola da domenica 6 dicembre",
-   "pub_ts": 1796570584,
-   "source": "Repubblica Cultura",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
    "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
    "description": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
-   "pub_ts": 1796563285,
+   "pub_ts": 1796590114,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Infermieri Nursing Up, 'oggi in piazza per difendere la sanità pubblica'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/infermieri-nursing-up-oggi-in-piazza-per-difendere-la-sanita-pubblica_f4c4cb43-a521-4422-8d33-179c5ff3d84f.html",
-   "description": "'Investimenti adeguati per tutti, nessuna professione venga lasciata indietro'",
-   "pub_ts": 1796466578,
-   "source": "ANSA Salute",
+   "title": "Mario Draghi riceve a Amburgo il premio Marion Doenhoff 2026",
+   "link": "https://www.rainews.it/video/2026/12/mario-draghi-riceve-a-amburgo-il-premio-marion-doenhoff-2026--012c9d16-99b8-46e3-a195-633ed3d8aabb.html",
+   "description": "Intitolato alla giornalista ed editrice tedesca Marion Graefin Doenhoff, il premio è conferito alle personalità che si contraddistinguono per il loro impegno nella promozione della comprensione reciproca e della pace.",
+   "pub_ts": 1796570580,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Patti Smith incanta il Feronia, ora è cittadina onoraria di San Severino Marche",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/06/patti-smith-incanta-il-feronia-ora-e-cittadina-onoraria-di-san-severino-marche_8b9154b9-9e98-4d3b-be70-40346d3a6ca5.html",
-   "description": "Un'ora e mezzo di concerto per la sacerdotessa del rock, tra musica e letture poetiche",
-   "pub_ts": 1796569562,
+   "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
+   "description": "Ricerca Netflix-NielsenIQ a Più libri, sul genere romance il maggior impatto",
+   "pub_ts": 1796590059,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
@@ -690,6 +676,15 @@
    "description": "Nel giorni di \"Più libri più liberi\", un punto sulle abitudini dei lettori italiani: bene narrativa, libri per bambini e ragazzi e fumetti. Tornano a crescere le librerie fisiche, mentre rallentano gli acquisti online",
    "pub_ts": 1796561700,
    "source": "Rai News",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Manovra: ordini professioni sanitarie 'scelte siano guidate da Costituzione'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/05/manovra-ordini-professioni-sanitarie-scelte-siano-guidate-da-costituzione_15a98db8-c318-42d3-ae2b-3530481a0a3e.html",
+   "description": "\"Apertura immediata di un tavolo di confronto sul nuovo Piano sanitario nazionale\"",
+   "pub_ts": 1796470619,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   }
