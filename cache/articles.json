@@ -1,6 +1,6 @@
 {
- "generated_at": 1796628845,
- "updated_at": 1796628845,
+ "generated_at": 1796679508,
+ "updated_at": 1796679508,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,65 +9,28 @@
  "items": [
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju",
-   "summary": "La premier sarà alla festa di FdI ad ascoltare la leader francese",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
-   "pub_ts": 1796601600,
+   "area": "mondo",
+   "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'",
+   "summary": "Dopo che l'F 16 precipitato a Hormuz è stato colpito da un altro velivolo Usa",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
+   "pub_ts": 1796657664,
    "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
-     "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/07/news/pranzo_roma_le_pen_meloni_kiev_conti_ue-425777328/",
-     "title": "A tavola le spine dell’alleanza: Le Pen apre su Kiev, Meloni si smarca sui conti Ue"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/le-pen-atreju-meloni-salvini-incontro-ucraina-alleanza-europa-presidenziali-francia-qdljbksy",
-     "title": "Una marcia su Bruxelles: l’alleanza Meloni-Le Pen"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/06/le-pen-atreju-standing-ovation-meloni-attacco-von-der-leyen/",
-     "title": "Le Pen ad Atreju, la standing ovation e il saluto a Meloni: «La crisi dell’Ue è l’inizio di una nuova storia». Poi l’attacco a Von der Leyen sulla «follia green»"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/le-pen-atreju-meloni-follia-green-maggioranza-bruxelles-notizie/8594758/",
-     "title": "Le Pen da Meloni ad Atreju: “Decrescita Ue causata dalla follia green”. Ed evoca “una nuova maggioranza a Bruxelles”"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/le-3-cose-davvero-importanti-del-discorso-di-meloni-ad-atreju/",
-     "title": "Le 3 cose davvero importanti del discorso di Meloni ad Atreju"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Gli Usa confermano: l'F-16 precipitato a Hormuz è stato colpito da fuoco amico",
-   "summary": "'Puntamento errato in un contesto operativo dinamico a seguito di minacce'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html",
-   "pub_ts": 1796627706,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html",
-     "title": "Gli Usa confermano: l'F-16 precipitato a Hormuz è stato colpito da fuoco amico"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
+     "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'"
     },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/06/news/hormuz_f16_abbattuto_fuoco_amico_usa_guerra_iran-425777388/?rss",
      "title": "Hormuz, l’F16 precipitato è stato colpito da fuoco amico. Usa: “Errore di puntamento”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/hormuz-f16-americano-colpito-da-fuoco-amico-cosi-gli-usa-cambiano-la-terminologia-xnerufmh",
+     "title": "Hormuz, F16 americano colpito da «fuoco amico». Così gli Usa cambiano la terminologia"
     },
     {
      "name": "Sole 24 Ore Mondo",
@@ -89,55 +52,266 @@
   {
    "category": "politica",
    "area": "mondo",
-   "title": "Zelensky accusa Trump. “Non mi vuole al G20”",
-   "summary": "Il capo del Cremlino: “Stiamo affrontando sfide difficili, non solo sul campo di battaglia, ma andremo avanti e otterremo tutti i risultati”. Secondo Politico gli europei avrebbero concordato un quadro negoziale che prevede anche la graduale revoca delle sanzioni",
-   "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
-   "pub_ts": 1796625840,
-   "n_sources": 5,
+   "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York",
+   "summary": "Trump: 'Pronti ad aiutare la Grande Mela a combattere la criminalità'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
+   "pub_ts": 1796676508,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
+     "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/chef_cinese_ucciso_metro_new_york_proteste_trump_vuole_inviare_esercito-425779091/?rss",
+     "title": "Chef cinese ucciso in metro a New York, le proteste: “Trasporti più sicuri”. Trump rilancia l’idea di inviare l’esercito"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/chef-ucciso-nella-metro-di-brooklyn-trump-offre-supporto-federale-e-visti-ai-familiari-0b38d415-7aab-41e1-a449-5cd7d8a2263d.html",
+     "title": "Chef ucciso nella metro di Brooklyn, Trump offre supporto federale e visti ai familiari"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/chef_cinese_ucciso_metro_new_york_proteste_trump_vuole_inviare_esercito-425779091/",
+     "title": "Chef cinese ucciso in metro a New York, le proteste: “Trasporti più sicuri”. Trump rilancia l’idea di inviare l’esercito"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
+   "summary": "I sindacati, 'la notizia peggiore'. Alla Mercedes più ore di lavoro per non chiudere siti",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
+   "pub_ts": 1796674560,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
+     "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/nuova-frenata-a-mirafiori-330-contratti-non-rinnovati-la-protesta-dei-sindacati-406e11cd-0745-46a2-a426-0b3a0f5e963f.html",
+     "title": "Nuova frenata a Mirafiori: 330 contratti non rinnovati, la protesta dei sindacati"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/07/stellantis-taglio-operai-interinali-mirafiori/",
+     "title": "Stellantis, nuova doccia fredda a Mirafiori: via gli operai più giovani. Sindacati e opposizioni: «Il governo faccia qualcosa»"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/07/stellantis-mirafiori-produzione-2027/",
+     "title": "Stellantis ha annunciato una nuova riduzione della produzione a Mirafiori"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”",
+   "summary": "Il leader di Kiev a Londra incontra William in un bilaterale, poi va a Downing Street e si dice preoccupato dell’avanzata di Marine Le Pen in Francia. Il Cremlino: no a colloqui",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
+   "pub_ts": 1796671447,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
-     "title": "Zelensky accusa Trump. “Non mi vuole al G20”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_453fa3b9-7df2-4bb4-a3fa-756385e0de9c.html",
-     "title": "Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-al-g20-hanno-invitato-putin-e-non-me-kallas-contro-kushner-81cca428-6c7b-4159-978e-416bfc2f8b44.html",
-     "title": "Zelensky: “Al G20 hanno invitato Putin e non me, Trump cambi approccio”"
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
+     "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-comanda-trump-o-putin-zelensky-inchioda-gli-usa-ufsd6hod",
-     "title": "«Comanda Trump o Putin?». Zelensky inchioda gli Usa"
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-offensiva-zelensky-raid-navi-di-putin-g20-miami-wulqg7pi",
+     "title": "L’offensiva di Zelensky: Kiev non fermerà i raid sulle navi di Putin"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/06/zelensky-contro-usa-mancato-invito-g20-miami-errore-mosca/",
-     "title": "L’ira di Zelensky con gli Usa per il mancato invito al G20 di Miami: «Trump ha invitato Putin e non me. Chi comanda tra i due?»"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/",
+     "title": "Zelensky: “Giorgia un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-cosa-ha-detto-oggi-zelensky_3tmnAVmRg1Qx62HdUKKZ92",
+     "title": "Zelensky: \"Meloni grande amica ma se vediamo navi russe in acque neutrali le attacchiamo\". Mosca: \"No nuovo round di negoziati entro l'anno\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
+   "summary": "Prosegue a ritmo serrato il negoziato con gli ultraortodossi. Il rischio di nuove elezioni",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
+   "pub_ts": 1796671091,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
+     "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss",
+     "title": "Israele, Eisenkot forma il nuovo governo"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-governo-eisenkot-fiducia-ultime-notizie-oggi-7-dicembre-i61dopcn",
+     "title": "Israele, Eisenkot notifica alla Knesset di aver formato il governo. Atteso il voto di fiducia entro il 14 dicembre"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/06/gadi-eisenkot-governo-israele/",
+     "title": "In Israele Gadi Eisenkot ha infine formato una coalizione per governare"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "'Gli Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
-   "summary": "La Cbs: forse commessi reati per aver agito come agente di un governo straniero",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/gli-usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_2aac3d25-23ba-420a-b0ef-1f36615b6ff3.html",
-   "pub_ts": 1796627200,
-   "n_sources": 4,
+   "title": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo",
+   "summary": "Il presidente Usa cerca di evitare che l’opposizione gli neghi i finanziamenti per la guerra in Iran",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/?rss",
+   "pub_ts": 1796673079,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/?rss",
+     "title": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/",
+     "title": "Il ricatto di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/07/trump-minaccia-europa-ritiro-truppe-shutdown/",
+     "title": "Trump minaccia l’Europa: «Via le truppe Usa in caso di shutdown». A rischio anche gli aiuti all’Ucraina"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
+   "summary": "Conferenza 'Humanit in war'. Anche il papa interviene: 'Tutti fratelli sia la regola'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+   "pub_ts": 1796671770,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/gli-usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_2aac3d25-23ba-420a-b0ef-1f36615b6ff3.html",
-     "title": "'Gli Usa indagano su Alice Huang, possibili violazioni da agente straniero'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+     "title": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'"
     },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-ucraina-e-sudan-ormai-si-aggrediscono-i-popoli_a958ee96-c3cf-4008-bbd8-f4799aa1e801.html",
+     "title": "Mattarella, tra Gaza, Ucraina e Sudan ormai si aggrediscono i popoli"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/07/news/mattarella_gaza_ucraina_popoli_tutti_fratelli_giordania-425778114/",
+     "title": "Mattarella: “Tra Gaza e Ucraina si aggrediscono i popoli. Tutti fratelli, sia la regola”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Marine Le Pen ad Atreju, il freno di Tajani: “Se vince lei è a rischio la tenuta dell'Europa\"",
+   "summary": "Dopo la passerella sovranista ad Atreju, Tajani si oppone al progetto di Meloni e Salvini: “Certamente non ci si può alleare con l'estrema destra nel Parlamento europeo”",
+   "link": "https://www.rainews.it/articoli/2026/12/marine-le-pen-ad-atreju-il-freno-di-tajani-se-vince-lei-e-a-rischio-la-tenuta-delleuropa-11b2c7d3-d6f7-4591-93e7-03e29c103901.html",
+   "pub_ts": 1796660220,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/marine-le-pen-ad-atreju-il-freno-di-tajani-se-vince-lei-e-a-rischio-la-tenuta-delleuropa-11b2c7d3-d6f7-4591-93e7-03e29c103901.html",
+     "title": "Marine Le Pen ad Atreju, il freno di Tajani: “Se vince lei è a rischio la tenuta dell'Europa\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/elezioni-francia-tajani-le-pen-ue_6YmS00jbk0CbIaUVtCR48g",
+     "title": "Elezioni Francia, Tajani: \"Se vince Le Pen preoccupazione per tenuta Ue\""
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/marine-le-pen-a-atreju-per-leuropa-e-linizio-di-una-nuova-era/",
+     "title": "Marine Le Pen a Atreju: “Per l’Europa è l’inizio di una nuova era”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Brasile, governo Lula propone una tassa sulle grandi aziende tecnologiche",
+   "summary": "Il prelievo rientra nel pacchetto di riforma fiscale per contenere la spesa pubblica",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_ce6c4f98-36c2-4de0-8d3d-08a739d438cf.html",
+   "pub_ts": 1796673404,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_ce6c4f98-36c2-4de0-8d3d-08a739d438cf.html",
+     "title": "Brasile, governo Lula propone una tassa sulle grandi aziende tecnologiche"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/brasile-governo-lula-propone-tassa-grandi-aziende-tecnologiche-AJ0Je0eC",
+     "title": "Brasile, il governo Lula propone una tassa sulle grandi aziende tecnologiche"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Zelensky si aggrappa a Londra: 'Mosca ci odia e vuole colpire la City'",
+   "summary": "'Meloni un'amica, ma continueremo ad attaccare le navi russe'. Rutte: 'Putin non ci risponde'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
+   "pub_ts": 1796670582,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
+     "title": "Zelensky si aggrappa a Londra: 'Mosca ci odia e vuole colpire la City'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
+     "title": "Zelensky accusa Trump. “Non mi vuole al G20”"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+   "summary": "Cbs: forse commessi reati per aver agito come agente di un governo straniero",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_5adcf86e-18c2-4b5d-944d-456a255bc32b.html",
+   "pub_ts": 1796641054,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_5adcf86e-18c2-4b5d-944d-456a255bc32b.html",
@@ -149,6 +323,11 @@
      "title": "Usa indagano su Alice Huang: “possibili violazioni da agente straniero”"
     },
     {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/agente-governativo-straniero-indagine-alice-huang/",
+     "title": "Agente governativo straniero: indagine su Alice Huang"
+    },
+    {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/scandalo-nvidia-usa-indagano-alice-huang-possibili-violazioni-agente-straniero-AJ3L3BeC",
      "title": "Scandalo Nvidia, Usa indagano su Alice Huang per possibili violazioni da agente straniero"
@@ -156,309 +335,158 @@
    ]
   },
   {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood",
-   "summary": "E' la prima volta dal 1945. Presenti 55 fra sopravvissuti e familiari. America divisa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
-   "pub_ts": 1796546220,
+   "category": "tech",
+   "area": null,
+   "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX",
+   "summary": "Collassa la trattativa per unire i due colossi, il titolo perde l’11 per cento Intanto il mondo trumpiano trema per il tracollo dei bitcoin: è crisi di liquidità",
+   "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
+   "pub_ts": 1796671052,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
-     "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
+     "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/nidal-hasan-esecuzione-plotone-testimonianza_6pj14ViBO9jDTOgSs5G6FI",
-     "title": "\"Hasan legato, immobile e con gli occhi aperti\": l'esecuzione del killer di Fort Hood raccontata dai cronisti"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/tesla-spacex-nessun-accordo-addio-fusione/",
+     "title": "Tesla-SpaceX: nessun accordo, addio alla fusione"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/05/fucilazione-nidal-hasan-fort-hood/",
-     "title": "L’autore della strage di Fort Hood è stato fucilato"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/giustiziato-il-killer-di-fort-hood-ixwbkh5p",
-     "title": "Pena di morte, giustiziato il killer di Fort Hood"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Media: 'Aereo governativo Usa arriva a Mosca e riparte dopo un'ora'",
-   "summary": "Proveniente da Riga. Nessuna notizia su chi fosse a bordo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-   "pub_ts": 1796628504,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-     "title": "Media: 'Aereo governativo Usa arriva a Mosca e riparte dopo un'ora'"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/zelensky-a-londra-oggi-lincontro-con-burnham-aereo-governativo-usa-a-mosca-c8363f3u",
-     "title": "Zelensky a Londra, oggi l’incontro con Burnham. Aereo governativo Usa a Mosca"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/07/aereo-usa-mosca-dipartimento-giustizia-notizie/8595066/",
-     "title": "Russia, il mistero dell’aereo governativo Usa a Mosca: atterra e riparte dopo un’ora"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Ad Atreju il giorno di Le Pen: 'Con Giorgia contro le follie Ue'",
-   "summary": "La passeggiata con Salvini e il pranzo con la premier, 'io e Meloni guardiane della luce'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/ad-atreju-il-giorno-di-le-pen-con-giorgia-contro-le-follie-ue_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-   "pub_ts": 1796623384,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/ad-atreju-il-giorno-di-le-pen-con-giorgia-contro-le-follie-ue_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-     "title": "Ad Atreju il giorno di Le Pen: 'Con Giorgia contro le follie Ue'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/politica-le-pen-ad-atreju-identita-radici-leuropa-delle-nazioni-contro-i-burocrati-4b8d5197-6914-4144-869c-ccd9feca8cc2.html",
-     "title": "Le Pen ad Atreju: identità, radici, l'Europa delle nazioni contro i burocrati"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/le-pen-atreju-rinascimento-europeo-notizie/8594870/",
-     "title": "Le Pen ad Atreju: “In Europa serve un nuovo Rinascimento contro le follie Green e l’oscurantismo islamista”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
-   "summary": "Dopo Pelosi esce di scena anche lo storico leader del Senato: 'È ora di passare la torcia'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
-   "pub_ts": 1796583857,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
-     "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/schumer-non-si-ricandidera-2028-futuro-democratici-e-bivio-ocasio-cortez-AJkkrtdC",
-     "title": "Usa, Schumer non si ricandiderà nel 2028: il futuro dei democratici e il bivio di Ocasio-Cortez"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/06/chuck-schumer-capogruppo-democratici-senato-si-ritira-2028/",
-     "title": "Chuck Schumer, leader dei Democratici al Senato degli Stati Uniti e in politica da oltre cinquant’anni, non si ricandiderà nel 2028"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'",
-   "summary": "Troppi silenzi sui bisogni delle persone. I nostri valori sono un progetto da realizzare'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
-   "pub_ts": 1796578631,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
-     "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_f9183c69-6433-4151-9e6b-aba23ed79017.html",
-     "title": "Draghi, 'la debolezza dei governi europei è figlia dell'inazione'"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/draghi-europa-discorso-amburgo-notizie/8594760/",
-     "title": "Draghi: “Il vecchio mondo non esiste più, non possiamo stare a guardare. La debolezza dei governi Ue figlia dell’inazione”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Salvini ad Atreju, 'serve una santa alleanza contro il fanatismo islamico'",
-   "summary": "'Italia,Francia,Spagna,Polonia hanno il dovere di rispedire indietro chi è un pericolo'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-ad-atreju-serve-una-santa-alleanza-contro-il-fanatismo-islamico_9a50755b-8784-48ba-bd74-5a10c26797ad.html",
-   "pub_ts": 1796582893,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-ad-atreju-serve-una-santa-alleanza-contro-il-fanatismo-islamico_9a50755b-8784-48ba-bd74-5a10c26797ad.html",
-     "title": "Salvini ad Atreju, 'serve una santa alleanza contro il fanatismo islamico'"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/salvini-fissa-le-priorita-delleuropa-con-francia-e-spagna-serve-una-santa-alleanza-come-quella-di-lepanto-contro-il-fanatismo-islamico/8594772/",
-     "title": "Salvini fissa le priorità dell’Europa: “Con Francia e Spagna serve una santa alleanza come quella di Lepanto contro il fanatismo islamico”"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
-   "summary": "'Nessuna chance per un esecutivo di unità'. Negoziato con religiosi prosegue, a breve il voto",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html",
-   "pub_ts": 1796627880,
-   "n_sources": 11,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html",
-     "title": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/?rss",
-     "title": "Israele, Eisenkot forma il nuovo governo"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/eisenkot-annuncia-a-herzog-il-nuovo-governo_7807d720-23f4-4a1e-980d-de728f70dc14.html",
-     "title": "Eisenkot annuncia a Herzog il nuovo governo"
-    },
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/04/news/chatgpt_false_pagine_giornali_repubblica_imitata-425772784/?rss",
-     "title": "ChatGpt crea false prime pagine dei giornali, Repubblica è la testata più imitata"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-gaza-eisenkot-annuncia-governo-minoranza-emergenza-netanyahu-e-fuori-amici-dei-terroristi-47a60707-fe3b-4417-9d9b-b3bf91678864.html",
-     "title": "Israele, Eisenkot annuncia il suo governo \"di minoranza e di emergenza\". Netanyahu è fuori"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/07/le-prime-pagine-di-oggi-4756/",
-     "title": "Le prime pagine di oggi"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-annunciato-governo-minoranza-eisenkot-congeda-netanyahu-arabi-j9n1ln6k",
-     "title": "Israele, annunciato il governo di minoranza: Eisenkot congeda Netanyahu"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/06/guerra-usa-israele-iran-hamas-6-dic-26-diretta/",
-     "title": "Eisenkot annuncia a Herzog il nuovo governo. Israele: «Ucciso capo militare di Hamas» – La diretta"
+     "link": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/",
+     "title": "Tesla e SpaceX non sono riuscite a mettersi d’accordo per una fusione"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/israele_eisenkot_forma_il_nuovo_governo-425777048/",
-     "title": "Israele, Eisenkot forma il nuovo governo"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gaza-hamas-guerra-news-oggi-6-dicembre-2026-ultime-notizie_3VNAoIXO5ttFWhVe2c3txz",
-     "title": "Israele, Eisenkot annuncia il \"nuovo governo di minoranza in emergenza\". Voto di fiducia in settimana"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/06/governo-israele-eisenkot-knesset-notizie/8594923/",
-     "title": "Israele, Eisenkot al presidente Herzog: “Sono riuscito a formare il governo”. Fuori il Likud di Netanyahu"
+     "link": "https://www.repubblica.it/economia/2026/12/07/news/spacex_e_tesla_salta_fusione_musk-425778391/",
+     "title": "Niente accordo tra SpaceX e Tesla: salta la fusione in casa Musk"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
-   "summary": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
-   "pub_ts": 1796550022,
+   "title": "Arriva in Italia Muse, l'agente IA personale di Meta",
+   "summary": "Solo per gli 'over 18', compie azioni con il controllo dell'utente",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
+   "pub_ts": 1796659719,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
+     "title": "Arriva in Italia Muse, l'agente IA personale di Meta"
+    },
+    {
      "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
-     "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia"
+     "link": "https://www.punto-informatico.it/muse-disponibile-italia-whatsapp-web/",
+     "title": "Muse disponibile in Italia anche su WhatsApp e web"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'",
+   "summary": "Nei documentari giuria sceglie 'Il castello indistruttibile', pubblico 'The Madmen Coach'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/laquila-film-festival-lia-premia-lanno-nuovo-che-non-arriva_88aff03f-703e-4bd5-888d-69b16cb24383.html",
+   "pub_ts": 1796650432,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/laquila-film-festival-lia-premia-lanno-nuovo-che-non-arriva_88aff03f-703e-4bd5-888d-69b16cb24383.html",
+     "title": "L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/07/laquila-film-festival-lia-premia-lanno-nuovo-che-non-arriva_c82de1c7-54f1-4843-af2e-722cdc4d2a82.html",
+     "title": "L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'"
+    }
+   ]
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Enrico Mentana ha deciso: 'Vado a Tv8'",
+   "summary": "Al via progetto informativo in chiaro Il tg delle 20 per il canale Sky e maratone di approfondimento verso le elezioni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
+   "pub_ts": 1796668080,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
+     "title": "Enrico Mentana ha deciso: 'Vado a Tv8'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/enrico-mentana-lascia-la7-sono-il-nuovo-direttore-tg-tv8-f662eb13-83bc-43fa-a5b6-c26b5b379270.html",
+     "title": "Enrico Mentana lascia La7: \"Sono il nuovo direttore del tg di Tv8\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/mentana-sbarca-sky-nuovo-direttore-telegiornale-tv8-dthk44nq",
+     "title": "Mentana sbarca su Sky: sarà il nuovo direttore del telegiornale di Tv8"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/06/openai-anthropic-crittografia-impegno/",
-     "title": "OpenAI e Anthropic hanno molto accelerato sulla crittografia"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Apple Music oggi regala fino a 3 mesi gratis: scopri come ottenerli",
-   "summary": "Oggi Apple Music regala fino a 3 mesi gratis di accesso ai suoi oltre 100 milioni di brani, con tantissima nuova musica e zero pubblicità. The post Apple Music oggi regala fino a 3 mesi gratis: scopri come ottenerli appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/apple-music-oggi-regala-fino-3-mesi-gratis-scopri-come-ottenerli/",
-   "pub_ts": 1796628382,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "link": "https://www.ilpost.it/2026/12/07/enrico-mentana-tv8/",
+     "title": "Enrico Mentana andrà a TV8"
+    },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/apple-music-oggi-regala-fino-3-mesi-gratis-scopri-come-ottenerli/",
-     "title": "Apple Music oggi regala fino a 3 mesi gratis: scopri come ottenerli"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Crisi delle memorie: Micron punta tutto sull’AI, i big money sono lì",
-   "summary": "Micron conferma l'addio progressivo al mercato consumer, la priorità sono i componenti hardware da destinare ai data center dell'AI. The post Crisi delle memorie: Micron punta tutto sull’AI, i big money sono lì appeared first on Punto Informatico .",
-   "link": "https://www.punto-informatico.it/crisi-memorie-micron-punta-tutto-ai/",
-   "pub_ts": 1796626877,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/07/news/enrico_mentana_arrivo_sky_direttore_tv8-425778434/",
+     "title": "Enrico Mentana: “Ho scelto Sky. Mi sposto di un solo canale e arrivo a TV8”"
+    },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/crisi-memorie-micron-punta-tutto-ai/",
-     "title": "Crisi delle memorie: Micron punta tutto sull’AI, i big money sono lì"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/giovanni-floris-e-il-nuovo-direttore-del-tg-la7/",
+     "title": "Giovanni Floris è il nuovo direttore del Tg La7"
     }
-   ]
+   ],
+   "subtype": "cultura"
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
-   "summary": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
-   "pub_ts": 1796590114,
-   "n_sources": 2,
+   "title": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
+   "summary": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
+   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
+   "pub_ts": 1796678593,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
-     "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto"
+     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
+     "title": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia"
     },
     {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/spoleto-mari-crepet-del-debbio-e-oliva-inaugurano-gli-incontri-al-festival-dei-due-mondi_4ehT4fbOzUoc3IJjlILOGx",
-     "title": "Spoleto: Mari, Crepet, Del Debbio e Oliva inaugurano gli Incontri al Festival dei Due Mondi"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/prima-alla-scala-lotello-di-chung-e-michieletto-conquista-il-pubblico-oltre-10-minuti-di-applausi-2c4e476d-8cf7-46cb-8dd7-ac5edb5a27e9.html",
+     "title": "Prima alla Scala, l'Otello di Chung e Michieletto conquista il pubblico: oltre 10 minuti di applausi"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/07/news/prima_scala_otello_2026_recensione-425779504/",
+     "title": "Alla Scala un Otello senza erotismo tra “buu” e applausi"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/07/prima-teatro-scala-milano-otello-protesta/",
+     "title": "Dieci minuti di applausi (e qualche fischio) alla Prima della Scala. Presidio in piazza «contro la sfilata del lusso»: contestata anche Liliana Segre"
+    },
+    {
+     "name": "Sole 24 Ore Cultura",
+     "link": "https://www.ilsole24ore.com/art/prima-sant-ambrogio-cresce-l-attesa-l-otello-AJGDAbeC",
+     "title": "Prima della Scala, 10 minuti di applausi per l’Otello"
     }
    ],
    "subtype": "cultura"
@@ -466,17 +494,27 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori",
-   "summary": "Ricerca Netflix-NielsenIQ a Più libri, sul genere romance il maggior impatto",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
-   "pub_ts": 1796590059,
-   "n_sources": 1,
-   "documented": false,
+   "title": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre",
+   "summary": "Pochi politici a vedere l'Otello. Attilio Fontana: \"Ne facciamo anche a meno\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html",
+   "pub_ts": 1796677318,
+   "n_sources": 3,
+   "documented": true,
    "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html",
+     "title": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre"
+    },
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
-     "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori"
+     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/sala-alla-sua-ultima-prima-della-scala-sono-un-po-piu-emozionato_a53b8c25-6996-409e-ad3f-6b2fa4685eef.html",
+     "title": "Sala alla sua ultima Prima della Scala, 'sono un po' più emozionato del solito'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://milano.repubblica.it/cronaca/2026/12/07/diretta/prima_scala_2026_milano_oggi_news_diretta-425778835/",
+     "title": "Prima Scala, proPal contestano Segre (applaudita in teatro). Fontana: “Facciamo a meno dei politici”"
     }
    ],
    "subtype": "cultura"
@@ -484,35 +522,22 @@
   {
    "category": "varia",
    "area": null,
-   "title": "A Libro Aperto, Book Party silenzioso Circolo Lettori arriva a Più Libri",
-   "summary": "Un po' Tempesta silenziosa in Fiera. Culicchia, leggere insegna a guardare e vedere meglio",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/06/a-libro-aperto-book-party-silenzioso-circolo-lettori-arriva-a-piu-libri_bd99506a-dd1e-4d65-aaef-cd83aa76c7e7.html",
-   "pub_ts": 1796590018,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Scienza, Nature pubblica i 10 nomi protagonisti nel 2026: tre riguardano la salute",
+   "summary": "In ambito medico, Brian Wolpin ha sperimentato la terapia daraxonrasib raddoppiando la sopravvivenza nel tumore al pancreas, Marie-Roseline Bèlizaire, dell'Oms, ha affrontato l'Ebola in Congo, mentre Michael Osterholm, dell'Università del Minnesota, ha riorganizzato la...",
+   "link": "https://www.repubblica.it/salute/2026/12/07/news/scienza_nature_pubblica_i_10_nomi_protagonisti_nel_2026_due_riguardano_la_salute-425778800/?rss",
+   "pub_ts": 1796659200,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/06/a-libro-aperto-book-party-silenzioso-circolo-lettori-arriva-a-piu-libri_bd99506a-dd1e-4d65-aaef-cd83aa76c7e7.html",
-     "title": "A Libro Aperto, Book Party silenzioso Circolo Lettori arriva a Più Libri"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Gravità repulsiva, l’ipotesi della fisica quantistica",
-   "summary": "La gravità repulsiva è matematicamente possibile: due studi di fisica quantistica sfidano la relatività di Einstein L'articolo Gravità repulsiva, l’ipotesi della fisica quantistica sembra essere il primo su Galileo .",
-   "link": "https://www.galileonet.it/gravita-repulsiva-quantistica-relativita-einstein/",
-   "pub_ts": 1796626669,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/12/07/news/scienza_nature_pubblica_i_10_nomi_protagonisti_nel_2026_due_riguardano_la_salute-425778800/?rss",
+     "title": "Scienza, Nature pubblica i 10 nomi protagonisti nel 2026: tre riguardano la salute"
+    },
     {
-     "name": "Galileo",
-     "link": "https://www.galileonet.it/gravita-repulsiva-quantistica-relativita-einstein/",
-     "title": "Gravità repulsiva, l’ipotesi della fisica quantistica"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/i-dieci-nomi-della-scienza-2006-per-nature-ce-il-matematico-che-ha-sfidato-lia-ff46e7a2-bcb6-43c7-8b38-3921004cb1c3.html",
+     "title": "I \"dieci nomi\" della scienza 2006 per Nature: c'è il matematico che ha sfidato l'IA"
     }
    ],
    "subtype": "scienza"
@@ -520,193 +545,244 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Il mondo della sanità in corteo, 'salviamo quella pubblica'",
-   "summary": "Migliaia a Roma, con loro anche Schlein, Conte, Landini. Schillaci: 'Il governo è attento'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html",
-   "pub_ts": 1796499537,
+   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
+   "summary": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+   "pub_ts": 1796669626,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html",
-     "title": "Il mondo della sanità in corteo, 'salviamo quella pubblica'"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+     "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne"
     }
    ],
    "subtype": "scienza"
+  },
+  {
+   "category": "cronaca",
+   "area": null,
+   "title": "È morto Franco Freda, l'ideologo nero di Piazza Fontana",
+   "summary": "Condannato e poi assolto. Ma per la Cassazione era il responsabile dell'organizzazione della strage",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
+   "pub_ts": 1796668920,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
+     "title": "È morto Franco Freda, l'ideologo nero di Piazza Fontana"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/morto-franco-freda-lestremista-nero-di-piazza-fontana_4a7c65ff-4aa6-4d6b-b247-98ef7d814c31.html",
+     "title": "Morto Franco Freda, l'estremista nero di piazza Fontana"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/muore-a-85-anni-franco-freda-lideologo-nero-della-strategia-della-tensione-f401f56f-3e98-4585-917d-e309a4b34580.html",
+     "title": "Muore a 85 anni Franco Freda, l'ideologo \"nero\" della strategia della tensione"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/franco-freda-morte-neofascista-strage-piazza-fontana-casa-editrice-ar-chi-era-iv74zdkg",
+     "title": "Morto il neofascista Franco Freda, dall’Msi a Ordine nuovo fino al processo per piazza Fontana"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/07/franco-freda-morto/",
+     "title": "È morto il neofascista Franco Freda, uno dei responsabili della strage di piazza Fontana"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://milano.repubblica.it/cronaca/2026/12/07/news/morto_franco_freda_estremista_destra_85_anni_strage_piazza_fontana-425778520/",
+     "title": "Morto il neofascista Franco Freda, processato e assolto per piazza Fontana: aveva 85 anni"
+    }
+   ]
   }
  ],
  "articles": [
   {
-   "title": "Pranzo Meloni-Le Pen, poi il palco di Atreju",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/pranzo-meloni-le-pen-poi-il-palco-di-atreju_b32b6bd9-23bc-4f5e-861f-a66f8d7554df.html",
-   "description": "La premier sarà alla festa di FdI ad ascoltare la leader francese",
-   "pub_ts": 1796601600,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Gli Usa confermano: l'F-16 precipitato a Hormuz è stato colpito da fuoco amico",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/gli-usa-confermano-lf-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_9201064c-5a15-41a7-8a08-a72c4db4f928.html",
-   "description": "'Puntamento errato in un contesto operativo dinamico a seguito di minacce'",
-   "pub_ts": 1796627706,
+   "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
+   "description": "Dopo che l'F 16 precipitato a Hormuz è stato colpito da un altro velivolo Usa",
+   "pub_ts": 1796657664,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Zelensky accusa Trump. “Non mi vuole al G20”",
-   "link": "https://www.repubblica.it/esteri/2026/12/06/news/zelensky_accusa_trump_g20_putin_guerra_continua-425776833/?rss",
-   "description": "Il capo del Cremlino: “Stiamo affrontando sfide difficili, non solo sul campo di battaglia, ma andremo avanti e otterremo tutti i risultati”. Secondo Politico gli europei avrebbero concordato un quadro negoziale che prevede anche la graduale revoca delle sanzioni",
-   "pub_ts": 1796625840,
+   "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
+   "description": "Trump: 'Pronti ad aiutare la Grande Mela a combattere la criminalità'",
+   "pub_ts": 1796676508,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
+   "description": "I sindacati, 'la notizia peggiore'. Alla Mercedes più ore di lavoro per non chiudere siti",
+   "pub_ts": 1796674560,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
+   "description": "Il leader di Kiev a Londra incontra William in un bilaterale, poi va a Downing Street e si dice preoccupato dell’avanzata di Marine Le Pen in Francia. Il Cremlino: no a colloqui",
+   "pub_ts": 1796671447,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "'Gli Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/gli-usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_2aac3d25-23ba-420a-b0ef-1f36615b6ff3.html",
-   "description": "La Cbs: forse commessi reati per aver agito come agente di un governo straniero",
-   "pub_ts": 1796627200,
+   "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
+   "description": "Prosegue a ritmo serrato il negoziato con gli ultraortodossi. Il rischio di nuove elezioni",
+   "pub_ts": 1796671091,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/?rss",
+   "description": "Il presidente Usa cerca di evitare che l’opposizione gli neghi i finanziamenti per la guerra in Iran",
+   "pub_ts": 1796673079,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+   "description": "Conferenza 'Humanit in war'. Anche il papa interviene: 'Tutti fratelli sia la regola'",
+   "pub_ts": 1796671770,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Torna il plotone di esecuzione in Usa, fucilato il killer di Fort Hood",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato-la-corte-suprema-degli-stati-uniti_b75f49dc-94a5-4210-ac6b-aeb5cbede689.html",
-   "description": "E' la prima volta dal 1945. Presenti 55 fra sopravvissuti e familiari. America divisa",
-   "pub_ts": 1796546220,
-   "source": "ANSA",
+   "title": "Marine Le Pen ad Atreju, il freno di Tajani: “Se vince lei è a rischio la tenuta dell'Europa\"",
+   "link": "https://www.rainews.it/articoli/2026/12/marine-le-pen-ad-atreju-il-freno-di-tajani-se-vince-lei-e-a-rischio-la-tenuta-delleuropa-11b2c7d3-d6f7-4591-93e7-03e29c103901.html",
+   "description": "Dopo la passerella sovranista ad Atreju, Tajani si oppone al progetto di Meloni e Salvini: “Certamente non ci si può alleare con l'estrema destra nel Parlamento europeo”",
+   "pub_ts": 1796660220,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Media: 'Aereo governativo Usa arriva a Mosca e riparte dopo un'ora'",
+   "title": "Brasile, governo Lula propone una tassa sulle grandi aziende tecnologiche",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/07/brasile-governo-lula-propone-una-tassa-sulle-grandi-aziende-tecnologiche_ce6c4f98-36c2-4de0-8d3d-08a739d438cf.html",
+   "description": "Il prelievo rientra nel pacchetto di riforma fiscale per contenere la spesa pubblica",
+   "pub_ts": 1796673404,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky si aggrappa a Londra: 'Mosca ci odia e vuole colpire la City'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/media-aereo-governativo-usa-arriva-a-mosca-e-riparte-dopo-unora_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-   "description": "Proveniente da Riga. Nessuna notizia su chi fosse a bordo",
-   "pub_ts": 1796628504,
+   "description": "'Meloni un'amica, ma continueremo ad attaccare le navi russe'. Rutte: 'Putin non ci risponde'",
+   "pub_ts": 1796670582,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Ad Atreju il giorno di Le Pen: 'Con Giorgia contro le follie Ue'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/ad-atreju-il-giorno-di-le-pen-con-giorgia-contro-le-follie-ue_e13ba98a-4678-496d-a465-a6d583ee4432.html",
-   "description": "La passeggiata con Salvini e il pranzo con la premier, 'io e Meloni guardiane della luce'",
-   "pub_ts": 1796623384,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Schumer non corre nel 2028 e apre la strada a Ocasio-Cortez",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/schumer-non-corre-nel-2028-e-apre-la-strada-a-ocasio-cortez_559bcc93-ef04-473e-8fc8-4343ef00e039.html",
-   "description": "Dopo Pelosi esce di scena anche lo storico leader del Senato: 'È ora di passare la torcia'",
-   "pub_ts": 1796583857,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Il monito di Draghi, 'europei deboli per colpa dell'inazione'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/draghi-la-debolezza-dei-governi-europei-e-figlia-dellinazione_50f8d5bc-e73b-4857-b9ea-3099f7267b12.html",
-   "description": "Troppi silenzi sui bisogni delle persone. I nostri valori sono un progetto da realizzare'",
-   "pub_ts": 1796578631,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Salvini ad Atreju, 'serve una santa alleanza contro il fanatismo islamico'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-ad-atreju-serve-una-santa-alleanza-contro-il-fanatismo-islamico_9a50755b-8784-48ba-bd74-5a10c26797ad.html",
-   "description": "'Italia,Francia,Spagna,Polonia hanno il dovere di rispedire indietro chi è un pericolo'",
-   "pub_ts": 1796582893,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html",
-   "description": "'Nessuna chance per un esecutivo di unità'. Negoziato con religiosi prosegue, a breve il voto",
-   "pub_ts": 1796627880,
-   "source": "ANSA",
+   "title": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_5adcf86e-18c2-4b5d-944d-456a255bc32b.html",
+   "description": "Cbs: forse commessi reati per aver agito come agente di un governo straniero",
+   "pub_ts": 1796641054,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
-   "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
-   "description": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia appeared first on Punto Informatico .",
-   "pub_ts": 1796550022,
-   "source": "Punto Informatico",
+   "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX",
+   "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
+   "description": "Collassa la trattativa per unire i due colossi, il titolo perde l’11 per cento Intanto il mondo trumpiano trema per il tracollo dei bitcoin: è crisi di liquidità",
+   "pub_ts": 1796671052,
+   "source": "Domani",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Apple Music oggi regala fino a 3 mesi gratis: scopri come ottenerli",
-   "link": "https://www.punto-informatico.it/apple-music-oggi-regala-fino-3-mesi-gratis-scopri-come-ottenerli/",
-   "description": "Oggi Apple Music regala fino a 3 mesi gratis di accesso ai suoi oltre 100 milioni di brani, con tantissima nuova musica e zero pubblicità. The post Apple Music oggi regala fino a 3 mesi gratis: scopri come ottenerli appeared first on Punto Informatico .",
-   "pub_ts": 1796628382,
-   "source": "Punto Informatico",
+   "title": "Arriva in Italia Muse, l'agente IA personale di Meta",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
+   "description": "Solo per gli 'over 18', compie azioni con il controllo dell'utente",
+   "pub_ts": 1796659719,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Crisi delle memorie: Micron punta tutto sull’AI, i big money sono lì",
-   "link": "https://www.punto-informatico.it/crisi-memorie-micron-punta-tutto-ai/",
-   "description": "Micron conferma l'addio progressivo al mercato consumer, la priorità sono i componenti hardware da destinare ai data center dell'AI. The post Crisi delle memorie: Micron punta tutto sull’AI, i big money sono lì appeared first on Punto Informatico .",
-   "pub_ts": 1796626877,
-   "source": "Punto Informatico",
+   "title": "L'Aquila Film Festival, l'IA premia 'L'anno nuovo che non arriva'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/laquila-film-festival-lia-premia-lanno-nuovo-che-non-arriva_88aff03f-703e-4bd5-888d-69b16cb24383.html",
+   "description": "Nei documentari giuria sceglie 'Il castello indistruttibile', pubblico 'The Madmen Coach'",
+   "pub_ts": 1796650432,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Da Mari a Crepet, la sfida della complessità agli Incontri a Spoleto",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/06/da-mari-a-crepet-la-sfida-della-complessita-agli-incontri-a-spoleto_8c0cda9d-6cc3-4b4e-86a2-168d51abfc02.html",
-   "description": "Con Del Debbio e Oliva inaugurano il format al Festival dei Due Mondi",
-   "pub_ts": 1796590114,
+   "title": "Enrico Mentana ha deciso: 'Vado a Tv8'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
+   "description": "Al via progetto informativo in chiaro Il tg delle 20 per il canale Sky e maratone di approfondimento verso le elezioni",
+   "pub_ts": 1796668080,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Film e serie tv tratte da libri fanno raddoppiare vendite piccoli editori",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libri_film/2026/12/06/film-e-serie-tv-tratte-da-libri-fanno-raddoppiare-vendite-piccoli-editori_458d2f66-8207-44c1-a2bf-9324ee5f066c.html",
-   "description": "Ricerca Netflix-NielsenIQ a Più libri, sul genere romance il maggior impatto",
-   "pub_ts": 1796590059,
+   "title": "Alla Scala dieci minuti di applausi e qualche buu a Otello e regia",
+   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
+   "description": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
+   "pub_ts": 1796678593,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "A Libro Aperto, Book Party silenzioso Circolo Lettori arriva a Più Libri",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/06/a-libro-aperto-book-party-silenzioso-circolo-lettori-arriva-a-piu-libri_bd99506a-dd1e-4d65-aaef-cd83aa76c7e7.html",
-   "description": "Un po' Tempesta silenziosa in Fiera. Culicchia, leggere insegna a guardare e vedere meglio",
-   "pub_ts": 1796590018,
-   "source": "ANSA Cultura",
+   "title": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html",
+   "description": "Pochi politici a vedere l'Otello. Attilio Fontana: \"Ne facciamo anche a meno\"",
+   "pub_ts": 1796677318,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Gravità repulsiva, l’ipotesi della fisica quantistica",
-   "link": "https://www.galileonet.it/gravita-repulsiva-quantistica-relativita-einstein/",
-   "description": "La gravità repulsiva è matematicamente possibile: due studi di fisica quantistica sfidano la relatività di Einstein L'articolo Gravità repulsiva, l’ipotesi della fisica quantistica sembra essere il primo su Galileo .",
-   "pub_ts": 1796626669,
-   "source": "Galileo",
+   "title": "Scienza, Nature pubblica i 10 nomi protagonisti nel 2026: tre riguardano la salute",
+   "link": "https://www.repubblica.it/salute/2026/12/07/news/scienza_nature_pubblica_i_10_nomi_protagonisti_nel_2026_due_riguardano_la_salute-425778800/?rss",
+   "description": "In ambito medico, Brian Wolpin ha sperimentato la terapia daraxonrasib raddoppiando la sopravvivenza nel tumore al pancreas, Marie-Roseline Bèlizaire, dell'Oms, ha affrontato l'Ebola in Congo, mentre Michael Osterholm, dell'Università del Minnesota, ha riorganizzato la...",
+   "pub_ts": 1796659200,
+   "source": "Repubblica Salute",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Il mondo della sanità in corteo, 'salviamo quella pubblica'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html",
-   "description": "Migliaia a Roma, con loro anche Schlein, Conte, Landini. Schillaci: 'Il governo è attento'",
-   "pub_ts": 1796499537,
+   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+   "description": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
+   "pub_ts": 1796669626,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
+  },
+  {
+   "title": "È morto Franco Freda, l'ideologo nero di Piazza Fontana",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
+   "description": "Condannato e poi assolto. Ma per la Cassazione era il responsabile dell'organizzazione della strage",
+   "pub_ts": 1796668920,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cronaca"
   }
  ]
 }
