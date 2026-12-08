@@ -1,6 +1,6 @@
 {
- "generated_at": 1796714996,
- "updated_at": 1796714996,
+ "generated_at": 1796760681,
+ "updated_at": 1796760681,
  "quotas": {
   "politica": 10,
   "tech": 4,
@@ -9,14 +9,133 @@
  "items": [
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "'Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown'",
-   "summary": "Wsj: l'amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
-   "pub_ts": 1796712247,
-   "n_sources": 6,
+   "area": "italia",
+   "title": "La Lega plaude alla vittoria di Siegmund in Sassonia-Anhalt. Fdi prende le distanze",
+   "summary": "Fazzolari: 'Fenomeno circoscritto ad alcuni lander'. L'opposizione: 'Meloni ci dica con chi sta'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html",
+   "pub_ts": 1796759929,
+   "n_sources": 9,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html",
+     "title": "La Lega plaude alla vittoria di Siegmund in Sassonia-Anhalt. Fdi prende le distanze"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/siegmund-presidente-della-sassonia-anhalt-il-primo-dellultradestra-dal-dopoguerra_3a6ae48d-1eaf-451c-811c-038273632965.html",
+     "title": "Siegmund presidente della Sassonia-Anhalt, il primo dell'ultradestra dal dopoguerra"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/afd-elegge-suo-primo-governatore-sassonia-anhalt-passa-siegmund-AJIGBOfC",
+     "title": "Afd elegge il suo primo governatore: in Sassonia-Anhalt passa Siegmund"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/germania-voto-sassonia-anhalt-siegmund_41d8HBIGPUF1nIZh6jkAG8",
+     "title": "Germania, Ulrich Siegmund è il nuovo presidente della Sassonia-Anhalt: prima volta per un candidato dell'ultradestra"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/sassonia-anhalt-afd-primo-governatore-germania-weidel-aygcx15j",
+     "title": "AfD elegge il primo governatore regionale d’estrema destra dal 1945. Il presidente federale: «Rispetti la legge fondamentale»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/",
+     "title": "La Sassonia-Anhalt elegge Siegmund governatore: è il primo di ultradestra in Germania dai tempi del nazismo"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/",
+     "title": "Ora AfD governa la Sassonia-Anhalt"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/08/afd-sassonia-anhalt-centrodestra-italiano-notizie/8596539/",
+     "title": "Afd conquista la Sassonia-Anhalt, festeggiano Lega e Vannacci. Fdi prende le distanze, Fazzolari: “Fenomeno circoscritto”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/il-muro-anti-afd-e-crollato-siegmund-conquista-la-sassonia-anhalt/",
+     "title": "Il muro anti-Afd è crollato: Siegmund conquista la Sassonia-Anhalt"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
+   "summary": "I progressisti guardano a El-Sayed per il 2028. Mamdani vuole più tasse per ricchi e aziende",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
+   "pub_ts": 1796753490,
+   "n_sources": 9,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
+     "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/08/news/ocasio_cortez_senato_no_casa_bianca-425780608/?rss",
+     "title": "Ocasio Cortez sceglie il Senato, non correrà per la presidenza Usa"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_ef1490ab-ea72-4258-a20f-bfe841f59ba5.html",
+     "title": "Ocasio-Cortez, intendo correre per il Senato nel 2028"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/08/news/ocasio_cortez_senato_no_casa_bianca-425780608/",
+     "title": "Ocasio Cortez sceglie il Senato, non correrà per la presidenza Usa"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/08/usa-alexandria-ocasio-cortez-candidatura-senato-2028-casa-bianca/",
+     "title": "Alexandria Ocasio-Cortez ha deciso, niente corsa per la Casa Bianca: «Nel 2028 mi candiderò al Senato» – Il video"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/usa-annuncio-candidatura-senato-ocasio-cortez_3dm64Z6XpD3T0T5WwWjHUg",
+     "title": "L'annuncio di Alexandria Ocasio-Cortez: \"Correrò per il Senato nel 2028\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/alexandria-ocasio-cortez-candidata-al-senato-nel-2028-aoc-usa-primarie-elezioni-wd0gx656",
+     "title": "Alexandria Ocasio Cortez annuncia che si candiderà al Senato nel 2028"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/ocasio-cortez-annuncia-candidatura-senato-2028-sfidera-schumer-AJRmKbfC",
+     "title": "Ocasio-Cortez annuncia la candidatura al Senato, rinuncia a correre per la Casa Bianca"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/08/alexandria-ocasio-cortez-candidata-senato/",
+     "title": "Alexandria Ocasio-Cortez si candiderà al Senato"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Zelensky sferza la Nato e gli Usa: 'Per noi niente più linee rosse'",
+   "summary": "Trump: 'Mai pensato di invitarlo al G20'. E valuta stop degli aiuti a Kiev con lo shutdown",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/zelensky-sferza-la-nato-e-gli-usa-per-noi-niente-piu-linee_2d47c9c4-10f9-4c4a-8d28-d20d0f18b550.html",
+   "pub_ts": 1796759596,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/zelensky-sferza-la-nato-e-gli-usa-per-noi-niente-piu-linee_2d47c9c4-10f9-4c4a-8d28-d20d0f18b550.html",
+     "title": "Zelensky sferza la Nato e gli Usa: 'Per noi niente più linee rosse'"
+    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
@@ -28,142 +147,122 @@
      "title": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/08/usa-stop-ucraina-ue-shutdown/",
-     "title": "Gli Usa preparano lo stop agli aiuti all’Ucraina e il ritiro dall’Europa (con lo shutdown)"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/zelensky-non-ci-sono-piu-linee-rosse-trump-minaccia-i-dem-sugli-aiuti-a-kiev-ojjfj1zo",
+     "title": "Zelensky: «Non ci sono più linee rosse». Trump minaccia i dem sugli aiuti a Kiev"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/guerra-russia-ucraina-zelensky-finlandia-hegseth-ultime-news_4X0LvAmVXxL7FbDP4DSCdG",
-     "title": "Ucraina, oggi Zelensky in Finlandia per vertice sulla sicurezza. Dagli Usa: \"Da Hegseth stop aiuti a Kiev in caso di shutdown\""
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-meloni-e-amica-ma-colpiremo-ancora-navi-russe-incontro-putin-mosca-ci-odia-fe60bdb5-387f-4bc5-9285-ca8c219238af.html",
-     "title": "Zelensky in Finlandia, vertice internazionale sulla difesa civile"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/07/news/trump_shutdown_minaccia_ritiro_esercito-425779316/",
-     "title": "Il ricatto di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'",
-   "summary": "Dopo che l'F 16 precipitato a Hormuz è stato colpito da un altro velivolo Usa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
-   "pub_ts": 1796657664,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
-     "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/06/news/hormuz_f16_abbattuto_fuoco_amico_usa_guerra_iran-425777388/?rss",
-     "title": "Hormuz, l’F16 precipitato è stato colpito da fuoco amico. Usa: “Errore di puntamento”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/hormuz-f16-americano-colpito-da-fuoco-amico-cosi-gli-usa-cambiano-la-terminologia-xnerufmh",
-     "title": "Hormuz, F16 americano colpito da «fuoco amico». Così gli Usa cambiano la terminologia"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/f16-americano-stretto-hormuz-incidente-fuoco-amico_6ytUep98yjjeChGT3ySKXH",
-     "title": "F-16 americano caduto a Hormuz, colpito per errore da aereo Usa"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/06/jet-militare-caduto-stretto-di-hormuz-fuoco-amico/",
-     "title": "Il jet militare caduto nello stretto di Hormuz era stato colpito per sbaglio da un altro aereo statunitense"
+     "title": "Ucraina, oggi Zelensky in Finlandia: \"Non ci sono più linee rosse\". Dagli Usa: \"Da Hegseth stop aiuti a Kiev in caso di shutdown\""
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
-   "summary": "I sindacati, 'la notizia peggiore'. Alla Mercedes più ore di lavoro per non chiudere siti",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
-   "pub_ts": 1796688540,
+   "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
+   "summary": "Per la classifica di Forbes la premier italiana terza, 'il suo governo il più longevo'",
+   "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
+   "pub_ts": 1796757128,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
-     "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati"
+     "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
+     "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/mirafiori-taglia-la-produzione-stellantis-non-rinnova-330-giovani-interinali-f485f75d-77b2-4c19-a156-1ad223feb520.html",
-     "title": "Mirafiori taglia la produzione, Stellantis non rinnova 330 giovani interinali"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/politica/meloni-classifica-forbes-donne-potenti-mondo_3wcSYKWMzed78lfby6ebKk",
+     "title": "Forbes, Meloni terza nella classifica delle 100 donne più potenti del mondo"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/07/stellantis-taglio-operai-interinali-mirafiori/",
-     "title": "Stellantis, nuova doccia fredda a Mirafiori: via gli operai più giovani. Sindacati e opposizioni: «Il governo faccia qualcosa»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/07/stellantis-mirafiori-produzione-2027/",
-     "title": "Stellantis ha annunciato una nuova riduzione della produzione a Mirafiori"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Sassonia-Anhalt, è il giorno dell’Afd: Siegmund potrebbe essere eletto già al primo turno",
-   "summary": "Oggi il voto dei parlamentari del land orientale. Al candidato di Alternative für Deutschland, a un passo dal diventare il primo governatore di estrema destra della Germania dalla fine del nazismo, mancano solo tre voti per raggiungere la maggioranza. Molti scommettono che...",
-   "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/?rss",
-   "pub_ts": 1796714724,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/?rss",
-     "title": "Sassonia-Anhalt, è il giorno dell’Afd: Siegmund potrebbe essere eletto già al primo turno"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/",
-     "title": "Oggi AfD potrebbe iniziare a governare la Sassonia-Anhalt"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/forbes-premier-giapponese-takaichi-e-donna-piu-potente-mondo-meloni-terza-AJqJsafC",
+     "title": "Forbes: la premier giapponese Takaichi è la donna più potente del mondo, Meloni terza"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/07/germania-lultradestra-di-afd-a-un-passo-dal-primo-governatore-in-sassonia-anhalt-decisivi-i-voti-dei-dissidenti-della-cdu/8595440/",
-     "title": "Germania, l’ultradestra di AfD a un passo dal primo governatore in Sassonia-Anhalt. Decisivi i voti dei dissidenti della Cdu"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/08/classifica-forbes-donne-potenti-meloni-notizie/8596457/",
+     "title": "Meloni tra le donne più potenti al mondo secondo Forbes. Ecco la classifica e le ragioni della rivista statunitense"
     }
    ]
   },
   {
    "category": "politica",
    "area": "italia",
-   "title": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
-   "summary": "A Londra l'incontro con Burnham: 'Putin ci odia e attaccherà'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-   "pub_ts": 1796681936,
+   "title": "Svolta in Germania, eletto il primo governatore dell'ultradestra dal nazismo",
+   "summary": "L'AfD esulta, trema Merz. Crolla il cordone sanitario, giallo sui traditori",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/svolta-in-germania-eletto-il-primo-governatore-dellultradestra-dal-nazismo-_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html",
+   "pub_ts": 1796759459,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-     "title": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/svolta-in-germania-eletto-il-primo-governatore-dellultradestra-dal-nazismo-_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html",
+     "title": "Svolta in Germania, eletto il primo governatore dell'ultradestra dal nazismo"
     },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/?rss",
+     "title": "La Sassonia-Anhalt elegge Siegmund governatore: è il primo di ultradestra in Germania dai tempi del nazismo"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/germania-chi-e-ulrich-siegmund-governatore-afd_3tGvrAVloRy3GRmBVk60tu",
+     "title": "Da 'uomo più pericoloso' di Germania a primo governatore Afd, chi è Ulrich Siegmund"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
+   "summary": "Accordo per il Multi-Purpose Habitation module, elemento chiave della futura base",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
+   "pub_ts": 1796757300,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
+     "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/litalia-costruira-la-prima-casa-sulla-luna-lancio-previsto-nel-2033-fdd047e0-d70b-4a87-9ee4-07b2f3811db0.html",
+     "title": "L'Italia costruirà la prima \"casa\" sulla Luna: lancio previsto nel 2033"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/italia-usa-casa-astronauti-luna_76msqIfaywrPrOftvhkzyY",
+     "title": "Accordo Italia-Usa per lo sviluppo della 'casa dell'uomo' sulla Luna. Meloni: \"Grande risultato\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "italia",
+   "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”",
+   "summary": "Il leader di Kiev a Londra incontra William in un bilaterale, poi va a Downing Street e si dice preoccupato dell’avanzata di Marine Le Pen in Francia. Il Cremlino: no a colloqui",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
+   "pub_ts": 1796671447,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
      "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-offensiva-zelensky-raid-navi-di-putin-g20-miami-wulqg7pi",
+     "title": "L’offensiva di Zelensky: Kiev non fermerà i raid sulle navi di Putin"
     },
     {
      "name": "Adnkronos Esteri",
@@ -174,175 +273,89 @@
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York",
-   "summary": "Trump: 'Pronti ad aiutare la Grande Mela a combattere la criminalità'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
-   "pub_ts": 1796676508,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
-     "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/07/news/chef_cinese_ucciso_metro_new_york_proteste_trump_vuole_inviare_esercito-425779091/?rss",
-     "title": "Chef cinese ucciso in metro a New York, le proteste: “Trasporti più sicuri”. Trump rilancia l’idea di inviare l’esercito"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/chef-ucciso-nella-metro-di-brooklyn-trump-offre-supporto-federale-e-visti-ai-familiari-0b38d415-7aab-41e1-a449-5cd7d8a2263d.html",
-     "title": "Chef ucciso nella metro di Brooklyn, Trump offre supporto federale e visti ai familiari"
-    }
-   ]
-  },
-  {
-   "category": "politica",
    "area": "italia",
-   "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
-   "summary": "Prosegue a ritmo serrato il negoziato con gli ultraortodossi. Il rischio di nuove elezioni",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
-   "pub_ts": 1796671091,
-   "n_sources": 3,
+   "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato",
+   "summary": "'Nel programma del centrodestra pieno sostegno a Kiev, in ogni forma'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_b4c576fe-f799-4d21-8a74-ba0d863d4217.html",
+   "pub_ts": 1796756926,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
-     "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_b4c576fe-f799-4d21-8a74-ba0d863d4217.html",
+     "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-governo-eisenkot-fiducia-ultime-notizie-oggi-7-dicembre-i61dopcn",
-     "title": "Israele, Eisenkot notifica alla Knesset di aver formato il governo. Atteso il voto di fiducia entro il 14 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/06/gadi-eisenkot-governo-israele/",
-     "title": "In Israele Gadi Eisenkot ha infine formato una coalizione per governare"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "italia",
-   "title": "Cosa vuole Marine Le Pen su Ue, Ucraina e migranti: l’asse con Meloni contro von der Leyen",
-   "summary": "La candidata all'Eliseo ha abbandonato le posizioni anti-euro. Adesso vuole un'Europa delle Nazioni. Ma in caso di vittoria alle elezioni è pronto l'asse con Spagna e Italia. Nel mirino c'è la presidente della Commissione Europea. La premier italiana però dovrà cambiare politica L'articolo Cosa vuole Marine Le Pen su Ue, Ucraina e migranti: l’asse con Meloni contro von der Leyen proviene da Open.",
-   "link": "https://www.open.online/2026/12/08/marine-pen-giorgia-meloni-ursula-von-der-leyen/",
-   "pub_ts": 1796708180,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/08/marine-pen-giorgia-meloni-ursula-von-der-leyen/",
-     "title": "Cosa vuole Marine Le Pen su Ue, Ucraina e migranti: l’asse con Meloni contro von der Leyen"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/08/news/meloni_ignora_tajani_le_pen_clima_migranti-425779453/",
-     "title": "Meloni ignora Tajani: asse con Le Pen su clima e migranti"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-7-dicembre-2026/",
-     "title": "Cosa c’è dietro l’asse Meloni-Le Pen"
+     "link": "https://www.editorialedomani.it/politica/italia/anche-la-destra-si-divide-sullucraina-salvini-alza-il-prezzo-sul-decreto-aiuti-ysuotnw4",
+     "title": "Anche la destra si divide sull’Ucraina. Salvini alza il prezzo sul decreto aiuti"
     }
    ]
   },
   {
    "category": "politica",
    "area": "mondo",
-   "title": "A Mariah Carey l'inno nazionale Usa al Super Bowl",
-   "summary": "L'annuncio della Nfl dopo che 'All I Want For Christmas' torna number one",
-   "link": "https://www.ansa.it/sito/notizie/sport/2026/12/08/a-mariah-carey-linno-nazionale-usa-al-super-bowl_3fdf47ec-0084-4b3b-bc7d-3b53843918c4.html",
-   "pub_ts": 1796713620,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/08/a-mariah-carey-linno-nazionale-usa-al-super-bowl_3fdf47ec-0084-4b3b-bc7d-3b53843918c4.html",
-     "title": "A Mariah Carey l'inno nazionale Usa al Super Bowl"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/mariah-carey-cantera-linno-nazionale-usa-al-super-bowl-nel-lineup-anche-john-legend-81d35b1b-2e18-40af-bd5c-4e511d327ed1.html",
-     "title": "Mariah Carey canterà l'inno nazionale Usa al Super Bowl. nel lineup anche John Legend"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'",
-   "summary": "'Potrebbe causare gravi problemi anche ad altre agenzie federali che lo utilizzano'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_e12dd190-9e89-4749-bb98-f829bcda82b1.html",
-   "pub_ts": 1796709480,
+   "title": "Duma, 'un attacco di Francia e Gb alla Russia sarebbe l'ultimo della loro storia'",
+   "summary": "Lettera aperta ai Parlamenti di Parigi e Londra",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/duma-un-attacco-di-francia-e-gb-alla-russia-sarebbe-lultimo-della-loro-storia_264ee02f-fe27-44d9-a01a-fb2264c2119d.html",
+   "pub_ts": 1796743972,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_e12dd190-9e89-4749-bb98-f829bcda82b1.html",
-     "title": "Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/duma-un-attacco-di-francia-e-gb-alla-russia-sarebbe-lultimo-della-loro-storia_264ee02f-fe27-44d9-a01a-fb2264c2119d.html",
+     "title": "Duma, 'un attacco di Francia e Gb alla Russia sarebbe l'ultimo della loro storia'"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/attacco-hacker-disattiva-sistema-pagamento-dipartimento-stato-usa-AJftmGfC",
-     "title": "«Attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa»"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/russi-duma-avvertimento-europa_6EJP44zdOFjuhtzHwPsRwM",
+     "title": "Russia, l'avvertimento della Duma: \"Attacco da Francia e Gb? Sarebbe l'ultimo della loro storia\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "area": "mondo",
+   "title": "Scatta la sorveglianza Ue sui servizi cloud di Amazon e Microsoft",
+   "summary": "Aws e Microsoft Azure i primi ad essere designati gatekeeper ai sensi del Dma",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html",
+   "pub_ts": 1796741220,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html",
+     "title": "Scatta la sorveglianza Ue sui servizi cloud di Amazon e Microsoft"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/ue-nuove-regole-per-amazon-e-microsoft-6-mesi-per-aprire-il-mercato-dei-cloud-alla-concorrenza-e9d0f370-2127-42fb-8499-bf2d61fc73b7.html",
+     "title": "Ue, nuove regole per Amazon e Microsoft: 6 mesi per aprire il mercato dei cloud alla concorrenza"
     }
    ]
   },
   {
    "category": "tech",
    "area": null,
-   "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX",
-   "summary": "Collassa la trattativa per unire i due colossi, il titolo perde l’11 per cento Intanto il mondo trumpiano trema per il tracollo dei bitcoin: è crisi di liquidità",
-   "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
-   "pub_ts": 1796671052,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
-     "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/tesla-spacex-nessun-accordo-addio-fusione/",
-     "title": "Tesla-SpaceX: nessun accordo, addio alla fusione"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/",
-     "title": "Tesla e SpaceX non sono riuscite a mettersi d’accordo per una fusione"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "area": null,
-   "title": "Arriva in Italia Muse, l'agente IA personale di Meta",
-   "summary": "Solo per gli 'over 18', compie azioni con il controllo dell'utente",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
-   "pub_ts": 1796659719,
+   "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
+   "summary": "Sarantakos: \"Confronto con Ue costruttivo. Intelligenza artificiale sicura in ambiente informatico isolato\"",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
+   "pub_ts": 1796741018,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
-     "title": "Arriva in Italia Muse, l'agente IA personale di Meta"
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
+     "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/muse-disponibile-italia-whatsapp-web/",
-     "title": "Muse disponibile in Italia anche su WhatsApp e web"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/07/news/muse-meta-assistente-ia-come-funziona-425778624/?rss",
+     "title": "Abbiamo provato Muse, l’assistente di Meta che vuole diventare “qualcuno”"
     }
    ]
   },
@@ -371,87 +384,61 @@
   {
    "category": "tech",
    "area": null,
-   "title": "Ponte dell'Immacolata: ai mercatini di Natale è boom di turisti",
-   "summary": "Nella città altoatesina scatta un piano per il traffico straordinario. Sulla A22 quattro giornate da bollino nero",
-   "link": "https://www.rainews.it/video/2026/12/ponte-dellimmacolata-ai-mercatini-di-natale-e-boom-di-turisti-a1773d9f-69b9-4eb1-9f26-24a6ffac5801.html",
-   "pub_ts": 1796713080,
+   "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
+   "summary": "'Pone rischi all'acqua e alla finanza. Congresso approvi nuove norme'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
+   "pub_ts": 1796741506,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/ponte-dellimmacolata-ai-mercatini-di-natale-e-boom-di-turisti-a1773d9f-69b9-4eb1-9f26-24a6ffac5801.html",
-     "title": "Ponte dell'Immacolata: ai mercatini di Natale è boom di turisti"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
+     "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "area": null,
+   "title": "Francesca Bria e l’IA: «Non si può difendere ciò che non si controlla»",
+   "summary": "Dagli allarmi bomba nelle scuole al software Gotham acquistato dalla Difesa italiana. Il colloquio con l’economista sul il rischio di un'IA di Stato in mano a Musk e Thiel: «I governi hanno speso 1,4 miliardi con Palantir. Chi possiede il kill switch decide il nostro futuro»",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/08/news/francesca_bria_e_l_ia_non_si_puo_difendere_cio_che_non_si_controlla_album_italian_tech_rischi_ia-425766327/?rss",
+   "pub_ts": 1796706000,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/08/news/francesca_bria_e_l_ia_non_si_puo_difendere_cio_che_non_si_controlla_album_italian_tech_rischi_ia-425766327/?rss",
+     "title": "Francesca Bria e l’IA: «Non si può difendere ciò che non si controlla»"
     }
    ]
   },
   {
    "category": "varia",
    "area": null,
-   "title": "Alla Scala contestata Liliana Segre. Dieci minuti di applausi per l'Otello",
-   "summary": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
-   "pub_ts": 1796712140,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
-     "title": "Alla Scala contestata Liliana Segre. Dieci minuti di applausi per l'Otello"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html",
-     "title": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/otello-scala-la-liturgia-della-prima-cronaca-e-commenti-longo-d9d7dfe3-b352-4f20-a1c8-3a53c1f31d07.html",
-     "title": "L'Otello alla Scala, dieci minuti di applausi, pubblico diviso su tenore e regia"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/07/news/otello_prima_scala_applausi_e_buu_segre_contestata_dai_pro_pal-425779642/",
-     "title": "Scala, applausi e “buu”. Segre contestata dai pro Pal all’esterno"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/07/prima-teatro-scala-milano-otello-protesta/",
-     "title": "Dieci minuti di applausi (e qualche fischio) alla Prima della Scala. Presidio in piazza «contro la sfilata del lusso»: contestata anche Liliana Segre"
-    },
-    {
-     "name": "Sole 24 Ore Cultura",
-     "link": "https://www.ilsole24ore.com/art/prima-sant-ambrogio-cresce-l-attesa-l-otello-AJGDAbeC",
-     "title": "Prima della Scala, 10 minuti di applausi per l’Otello"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
-   "area": null,
-   "title": "Nella corsa ai Golden Globe domina l'Odissea, Strippoli è fuori",
-   "summary": "La Bola Negra insidia Nolan, snobbato Dune. Tre candidature per Artificial di Guadagnino",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/07/nella-corsa-ai-golden-globe-domina-lodissea-strippoli-e-fuori_b9157384-b818-4953-973e-a0db8a060330.html",
-   "pub_ts": 1796681460,
+   "title": "La7 si riserva di tutelare i propri diritti: 'Enrico Mentana è ancora dipendente'",
+   "summary": "Anche con Sky, dopo l'annuncio di ieri sull'iniziativa editoriale a Tv8",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_2892d8c5-b2d4-4715-abbc-31c0d8a6fba4.html",
+   "pub_ts": 1796757852,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/07/nella-corsa-ai-golden-globe-domina-lodissea-strippoli-e-fuori_b9157384-b818-4953-973e-a0db8a060330.html",
-     "title": "Nella corsa ai Golden Globe domina l'Odissea, Strippoli è fuori"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_2892d8c5-b2d4-4715-abbc-31c0d8a6fba4.html",
+     "title": "La7 si riserva di tutelare i propri diritti: 'Enrico Mentana è ancora dipendente'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/golden-globe-odissea-di-nolan-domina-le-nomination-con-nove-candidature-b643efd4-e4a2-40ba-b310-b35c45c38af0.html",
-     "title": "Golden Globe, \"Odissea\" di Nolan domina le nomination con nove candidature"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_47d30f63-1b8a-42c3-8558-41ddd035ebb1.html",
+     "title": "La7 si riserva di tutelare i propri diritti, Enrico Mentana è ancora dipendente"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/07/tutte-le-nomination-ai-golden-globe-2027/",
-     "title": "Tutte le nomination ai Golden Globe 2027"
+     "link": "https://www.ilpost.it/2026/12/07/enrico-mentana-tv8/",
+     "title": "Enrico Mentana andrà a TV8"
     }
    ],
    "subtype": "cultura"
@@ -459,22 +446,22 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Sotto l'albero torna Harry Potter, la serie che riaccende la magia",
-   "summary": "Su Hbo Max la prima stagione con un cast tutto nuovo guidato da Dominic McLaughlin",
-   "link": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html",
-   "pub_ts": 1796670837,
+   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
+   "summary": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+   "pub_ts": 1796754720,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html",
-     "title": "Sotto l'albero torna Harry Potter, la serie che riaccende la magia"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+     "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata"
     },
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_8482b6f7-a853-481b-b0af-f54e5e648d05.html",
-     "title": "Sotto l'albero torna Harry Potter, la serie che riaccende la magia"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/sci-partenza-con-il-botto-piste-affollate-per-il-ponte-dellimmacolata-19e60c58-7ab8-4460-89c9-404cea2a2a56.html",
+     "title": "Sci, partenza con il botto: piste affollate per il ponte dell'Immacolata"
     }
    ],
    "subtype": "cultura"
@@ -482,17 +469,45 @@
   {
    "category": "varia",
    "area": null,
-   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-   "summary": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-   "pub_ts": 1796669626,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit",
+   "summary": "La premiazione in diretta a Più Libri più Liberi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+   "pub_ts": 1796753394,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+     "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/treccani-il-libro-dellanno-2026-guarda-oltre-la-cronaca-e-racconta-il-futuro_4oYvZxt5yxawiN7hYJkivq",
+     "title": "Treccani, il Libro dell'anno 2026 guarda oltre la cronaca e racconta il futuro"
+    }
+   ],
+   "subtype": "cultura"
+  },
+  {
+   "category": "varia",
+   "area": null,
+   "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa",
+   "summary": "Rischi per la condivisione di dati medici dei cittadini keniani",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
+   "pub_ts": 1796740260,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-     "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
+     "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/ingerenze-dati-kenya-boccia-accordo-sanitario-245-miliardi-gli-usa-AJk2vbfC",
+     "title": "Ingerenze sui dati, il Kenya boccia accordo sanitario da 2,45 miliardi con gli Usa"
     }
    ],
    "subtype": "scienza"
@@ -500,17 +515,22 @@
   {
    "category": "varia",
    "area": null,
-   "title": "La Nasa rivela le prime immagini dal telescopio spaziale Roman",
-   "summary": "Il nuovissimo telescopio spaziale della Nasa rivela la grandiosità e la vastità dell’universo come mai prima d’ora. L'agenzia spaziale ha diffuso le prime immagini",
-   "link": "https://www.rainews.it/video/2026/12/nasa-rivela-prime-immagini-da-telescopio-spaziale-roman-23759efe-6ef9-4c8d-882a-bf8d2bff37fb.html",
-   "pub_ts": 1796711160,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
+   "summary": "Trapianto combinato cuore-polmoni per un ventenne veneto",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
+   "pub_ts": 1796731080,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/nasa-rivela-prime-immagini-da-telescopio-spaziale-roman-23759efe-6ef9-4c8d-882a-bf8d2bff37fb.html",
-     "title": "La Nasa rivela le prime immagini dal telescopio spaziale Roman"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
+     "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_dc65d56f-660d-4ebb-b3c5-68eb833657ac.html",
+     "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette"
     }
    ],
    "subtype": "scienza"
@@ -522,18 +542,13 @@
    "summary": "Condannato e poi assolto. Ma per la Cassazione era il responsabile dell'organizzazione dell'eccidio",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
    "pub_ts": 1796682444,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cronaca",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/e-morto-franco-freda-lideologo-nero-di-piazza-fontana_05424142-4592-484c-91bd-19b136b887cb.html",
      "title": "È morto Franco Freda, l'ideologo nero della strage di Piazza Fontana"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/muore-a-85-anni-franco-freda-lideologo-nero-della-strategia-della-tensione-f401f56f-3e98-4585-917d-e309a4b34580.html",
-     "title": "Muore a 85 anni Franco Freda, l'ideologo \"nero\" della strategia della tensione"
     },
     {
      "name": "Domani",
@@ -550,109 +565,100 @@
  ],
  "articles": [
   {
-   "title": "'Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
-   "description": "Wsj: l'amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
-   "pub_ts": 1796712247,
-   "source": "ANSA Mondo",
+   "title": "La Lega plaude alla vittoria di Siegmund in Sassonia-Anhalt. Fdi prende le distanze",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html",
+   "description": "Fazzolari: 'Fenomeno circoscritto ad alcuni lander'. L'opposizione: 'Meloni ci dica con chi sta'",
+   "pub_ts": 1796759929,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Pentagono dice addio al 'fuoco amico', ora si parla di 'bersagliamento errato'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/pentagono-dice-addio-al-fuoco-amico-ora-si-parla-di-bersagliamento-errato_fddcc5a6-6a87-4739-8eb8-2ab7e8394369.html",
-   "description": "Dopo che l'F 16 precipitato a Hormuz è stato colpito da un altro velivolo Usa",
-   "pub_ts": 1796657664,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Stellantis, a Mirafiori un solo turno e 330 giovani interinali non confermati",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
-   "description": "I sindacati, 'la notizia peggiore'. Alla Mercedes più ore di lavoro per non chiudere siti",
-   "pub_ts": 1796688540,
+   "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
+   "description": "I progressisti guardano a El-Sayed per il 2028. Mamdani vuole più tasse per ricchi e aziende",
+   "pub_ts": 1796753490,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Sassonia-Anhalt, è il giorno dell’Afd: Siegmund potrebbe essere eletto già al primo turno",
-   "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/?rss",
-   "description": "Oggi il voto dei parlamentari del land orientale. Al candidato di Alternative für Deutschland, a un passo dal diventare il primo governatore di estrema destra della Germania dalla fine del nazismo, mancano solo tre voti per raggiungere la maggioranza. Molti scommettono che...",
-   "pub_ts": 1796714724,
+   "title": "Zelensky sferza la Nato e gli Usa: 'Per noi niente più linee rosse'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/zelensky-sferza-la-nato-e-gli-usa-per-noi-niente-piu-linee_2d47c9c4-10f9-4c4a-8d28-d20d0f18b550.html",
+   "description": "Trump: 'Mai pensato di invitarlo al G20'. E valuta stop degli aiuti a Kiev con lo shutdown",
+   "pub_ts": 1796759596,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
+   "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
+   "description": "Per la classifica di Forbes la premier italiana terza, 'il suo governo il più longevo'",
+   "pub_ts": 1796757128,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Svolta in Germania, eletto il primo governatore dell'ultradestra dal nazismo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/svolta-in-germania-eletto-il-primo-governatore-dellultradestra-dal-nazismo-_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html",
+   "description": "L'AfD esulta, trema Merz. Crolla il cordone sanitario, giallo sui traditori",
+   "pub_ts": 1796759459,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
+   "description": "Accordo per il Multi-Purpose Habitation module, elemento chiave della futura base",
+   "pub_ts": 1796757300,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky: “Meloni un’amica, ma continuano i raid sulle navi russe”. E a Burnham: “Siete nel mirino di Putin”",
+   "link": "https://www.repubblica.it/esteri/2026/12/07/news/zelensky_londra_nel_mirino_putin_teme_vittoria_le_pen-425779161/?rss",
+   "description": "Il leader di Kiev a Londra incontra William in un bilaterale, poi va a Downing Street e si dice preoccupato dell’avanzata di Marine Le Pen in Francia. Il Cremlino: no a colloqui",
+   "pub_ts": 1796671447,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-   "description": "A Londra l'incontro con Burnham: 'Putin ci odia e attaccherà'",
-   "pub_ts": 1796681936,
-   "source": "ANSA",
+   "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_b4c576fe-f799-4d21-8a74-ba0d863d4217.html",
+   "description": "'Nel programma del centrodestra pieno sostegno a Kiev, in ogni forma'",
+   "pub_ts": 1796756926,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Cuoco cinese ucciso in metro a Brooklyn, la rabbia di New York",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/07/cuoco-cinese-ucciso-in-metro-a-brooklyn-la-rabbia-di-new-york_ca48ffd0-95af-49e1-af18-e333299231cb.html",
-   "description": "Trump: 'Pronti ad aiutare la Grande Mela a combattere la criminalità'",
-   "pub_ts": 1796676508,
+   "title": "Duma, 'un attacco di Francia e Gb alla Russia sarebbe l'ultimo della loro storia'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/duma-un-attacco-di-francia-e-gb-alla-russia-sarebbe-lultimo-della-loro-storia_264ee02f-fe27-44d9-a01a-fb2264c2119d.html",
+   "description": "Lettera aperta ai Parlamenti di Parigi e Londra",
+   "pub_ts": 1796743972,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "La fronda tiene in bilico Eisenkot, la fiducia entro la settimana",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
-   "description": "Prosegue a ritmo serrato il negoziato con gli ultraortodossi. Il rischio di nuove elezioni",
-   "pub_ts": 1796671091,
+   "title": "Scatta la sorveglianza Ue sui servizi cloud di Amazon e Microsoft",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html",
+   "description": "Aws e Microsoft Azure i primi ad essere designati gatekeeper ai sensi del Dma",
+   "pub_ts": 1796741220,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Cosa vuole Marine Le Pen su Ue, Ucraina e migranti: l’asse con Meloni contro von der Leyen",
-   "link": "https://www.open.online/2026/12/08/marine-pen-giorgia-meloni-ursula-von-der-leyen/",
-   "description": "La candidata all'Eliseo ha abbandonato le posizioni anti-euro. Adesso vuole un'Europa delle Nazioni. Ma in caso di vittoria alle elezioni è pronto l'asse con Spagna e Italia. Nel mirino c'è la presidente della Commissione Europea. La premier italiana però dovrà cambiare politica L'articolo Cosa vuole Marine Le Pen su Ue, Ucraina e migranti: l’asse con Meloni contro von der Leyen proviene da Open.",
-   "pub_ts": 1796708180,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "A Mariah Carey l'inno nazionale Usa al Super Bowl",
-   "link": "https://www.ansa.it/sito/notizie/sport/2026/12/08/a-mariah-carey-linno-nazionale-usa-al-super-bowl_3fdf47ec-0084-4b3b-bc7d-3b53843918c4.html",
-   "description": "L'annuncio della Nfl dopo che 'All I Want For Christmas' torna number one",
-   "pub_ts": 1796713620,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Media, 'attacco hacker disattiva sistema pagamento del Dipartimento Stato Usa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/media-attacco-hacker-disattiva-sistema-pagamento-del-dipartimento-stato-usa_e12dd190-9e89-4749-bb98-f829bcda82b1.html",
-   "description": "'Potrebbe causare gravi problemi anche ad altre agenzie federali che lo utilizzano'",
-   "pub_ts": 1796709480,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Terremoto Big Tech: fallisce la fusione tra Tesla e SpaceX",
-   "link": "https://www.editorialedomani.it/politica/mondo/terremoto-big-tech-fallisce-la-fusione-musk-tesla-spacex-sxbtalb2",
-   "description": "Collassa la trattativa per unire i due colossi, il titolo perde l’11 per cento Intanto il mondo trumpiano trema per il tracollo dei bitcoin: è crisi di liquidità",
-   "pub_ts": 1796671052,
-   "source": "Domani",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Arriva in Italia Muse, l'agente IA personale di Meta",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
-   "description": "Solo per gli 'over 18', compie azioni con il controllo dell'utente",
-   "pub_ts": 1796659719,
+   "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
+   "description": "Sarantakos: \"Confronto con Ue costruttivo. Intelligenza artificiale sicura in ambiente informatico isolato\"",
+   "pub_ts": 1796741018,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -667,56 +673,65 @@
    "section": "tech"
   },
   {
-   "title": "Ponte dell'Immacolata: ai mercatini di Natale è boom di turisti",
-   "link": "https://www.rainews.it/video/2026/12/ponte-dellimmacolata-ai-mercatini-di-natale-e-boom-di-turisti-a1773d9f-69b9-4eb1-9f26-24a6ffac5801.html",
-   "description": "Nella città altoatesina scatta un piano per il traffico straordinario. Sulla A22 quattro giornate da bollino nero",
-   "pub_ts": 1796713080,
-   "source": "Rai News",
+   "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
+   "description": "'Pone rischi all'acqua e alla finanza. Congresso approvi nuove norme'",
+   "pub_ts": 1796741506,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Alla Scala contestata Liliana Segre. Dieci minuti di applausi per l'Otello",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/alla-scala-dieci-minuti-di-applausi-e-qualche-buu-a-otello-e-regia_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
-   "description": "Lo spettacolo ha avuto un record di incassi: due milioni 915.775 euro con 1909 spettatori, 300 mila euro più dell'anno scorso",
-   "pub_ts": 1796712140,
+   "title": "Francesca Bria e l’IA: «Non si può difendere ciò che non si controlla»",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/08/news/francesca_bria_e_l_ia_non_si_puo_difendere_cio_che_non_si_controlla_album_italian_tech_rischi_ia-425766327/?rss",
+   "description": "Dagli allarmi bomba nelle scuole al software Gotham acquistato dalla Difesa italiana. Il colloquio con l’economista sul il rischio di un'IA di Stato in mano a Musk e Thiel: «I governi hanno speso 1,4 miliardi con Palantir. Chi possiede il kill switch decide il nostro futuro»",
+   "pub_ts": 1796706000,
+   "source": "Repubblica Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "La7 si riserva di tutelare i propri diritti: 'Enrico Mentana è ancora dipendente'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_2892d8c5-b2d4-4715-abbc-31c0d8a6fba4.html",
+   "description": "Anche con Sky, dopo l'annuncio di ieri sull'iniziativa editoriale a Tv8",
+   "pub_ts": 1796757852,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "varia"
+  },
+  {
+   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+   "description": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "pub_ts": 1796754720,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Nella corsa ai Golden Globe domina l'Odissea, Strippoli è fuori",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/07/nella-corsa-ai-golden-globe-domina-lodissea-strippoli-e-fuori_b9157384-b818-4953-973e-a0db8a060330.html",
-   "description": "La Bola Negra insidia Nolan, snobbato Dune. Tre candidature per Artificial di Guadagnino",
-   "pub_ts": 1796681460,
+   "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+   "description": "La premiazione in diretta a Più Libri più Liberi",
+   "pub_ts": 1796753394,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "Sotto l'albero torna Harry Potter, la serie che riaccende la magia",
-   "link": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html",
-   "description": "Su Hbo Max la prima stagione con un cast tutto nuovo guidato da Dominic McLaughlin",
-   "pub_ts": 1796670837,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/07/ansa-box-sintomi-fraintesi-e-rischi-specifici-infarto-piu-subdolo-per_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-   "description": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
-   "pub_ts": 1796669626,
+   "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
+   "description": "Rischi per la condivisione di dati medici dei cittadini keniani",
+   "pub_ts": 1796740260,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   },
   {
-   "title": "La Nasa rivela le prime immagini dal telescopio spaziale Roman",
-   "link": "https://www.rainews.it/video/2026/12/nasa-rivela-prime-immagini-da-telescopio-spaziale-roman-23759efe-6ef9-4c8d-882a-bf8d2bff37fb.html",
-   "description": "Il nuovissimo telescopio spaziale della Nasa rivela la grandiosità e la vastità dell’universo come mai prima d’ora. L'agenzia spaziale ha diffuso le prime immagini",
-   "pub_ts": 1796711160,
-   "source": "Rai News",
+   "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
+   "description": "Trapianto combinato cuore-polmoni per un ventenne veneto",
+   "pub_ts": 1796731080,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "varia"
   },
