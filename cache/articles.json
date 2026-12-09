@@ -1,6 +1,6 @@
 {
- "generated_at": 1796843986,
- "updated_at": 1796843986,
+ "generated_at": 1796844054,
+ "updated_at": 1796844054,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,61 +12,108 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Israele",
+     "testo": "Israele è governato da una coalizione guidata dal premier Benjamin Netanyahu, al potere da molti anni con brevi interruzioni. Il Parlamento è la Knesset; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
     }
    ],
-   "area": "mondo",
-   "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
-   "summary": "La mossa della deputata progressista arriva dopo che il leader dem e senatore dello stato di New York Chuck Schumer ha confermato il proprio ritiro al termine del suo mandato tra due anni. Con questa scelta esclude la possibile candidatura alle primarie del partito per la presidenza",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
-   "pub_ts": 1796788260,
+   "area": "italia",
+   "title": "Al via il governo Eisenkot, Netanyahu capo dell'opposizione",
+   "summary": "La leadership rabbinica di Ebraismo unito della Torah ha dato istruzioni ai parlamentari della formazione politica di portare avanti le trattative di coalizione con Eisenkot: così si rafforzerebbe la risicata maggioranza dell’ex generale. Il premier incaricato sta trattando sull’esenzione dal servizio militare, il voto di fiducia potrebbe arrivare già giovedì",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
+   "pub_ts": 1796842617,
    "n_sources": 8,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
-     "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
+     "title": "Al via il governo Eisenkot, Netanyahu capo dell'opposizione"
     },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/08/news/ocasio_cortez_senato_no_casa_bianca-425780608/?rss",
-     "title": "Ocasio Cortez sceglie il Senato, non correrà per la presidenza Usa"
+     "link": "https://www.repubblica.it/esteri/2026/12/09/news/israele_governo_eisenkot_accordo_ortodossi-425782604/?rss",
+     "title": "Israele, firmato l’accordo con gli ortodossi, Eisenkot domani al voto di fiducia: “Saremo degni”"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_ef1490ab-ea72-4258-a20f-bfe841f59ba5.html",
-     "title": "Ocasio-Cortez, intendo correre per il Senato nel 2028"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/niente-casa-bianca-per-alexandria-ocasio-cortez-nel-2028-correra-per-un-seggio-al-senato-a23341ec-5e1b-499a-85b9-ac43cf74b56d.html",
-     "title": "La Casa Bianca può attendere, Alexandria Ocasio-Cortez nel 2028 correrà per il Senato"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/speaker-knesset-il-governo-prestera-giuramento-domani-alle-14_85e996f9-ba97-4b70-83bd-675829d40f13.html",
+     "title": "Speaker Knesset, il governo presterà giuramento domani alle 14"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/usa-annuncio-candidatura-senato-ocasio-cortez_3dm64Z6XpD3T0T5WwWjHUg",
-     "title": "L'annuncio di Alexandria Ocasio-Cortez: \"Correrò per il Senato nel 2028\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-governo-eisenkot-voto-news_3AH9DHCjMH6mHTzqsFJiCM",
+     "title": "Israele, domani voto di fiducia per il governo Eisenkot. L'Iran avverte: \"Impari dai fallimenti di Netanyahu e Trump\""
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/alexandria-ocasio-cortez-candidata-al-senato-nel-2028-aoc-usa-primarie-elezioni-wd0gx656",
-     "title": "Alexandria Ocasio Cortez annuncia che si candiderà al Senato nel 2028"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/ocasio-cortez-annuncia-candidatura-senato-2028-sfidera-schumer-AJRmKbfC",
-     "title": "Ocasio-Cortez annuncia la candidatura al Senato, rinuncia a correre per la Casa Bianca"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-si-rabbini-domani-giuramento-eisenkot-houthi-colpiscono-kingdom-tower-riad-890b4440-04dc-4356-bcf5-b13e95a6f64c.html",
+     "title": "Accordo tra Eisenkot e gli ultraortodossi per un governo di coalizione, domani il giuramento"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/08/alexandria-ocasio-cortez-candidata-senato/",
-     "title": "Alexandria Ocasio-Cortez si candiderà al Senato"
+     "link": "https://www.ilpost.it/2026/12/09/coalizione-eisenkot-israele/",
+     "title": "Alla fine Eisenkot si è accordato con gli ultraortodossi"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/09/news/israele_governo_eisenkot_accordo_ortodossi-425782604/",
+     "title": "Israele, verso il governo: firmato l’accordo con gli ortodossi, Eisenkot domani al voto di fiducia"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-usa-iran-stati-uniti-arabia-saudita-attacco-torre-riad-feriti-n1sr5ctw",
+     "title": "Israele, Eisenkot ha trovato l’accordo di coalizione con gli ultraortodossi in vista del voto di fiducia"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Un misterioso vertice internazionale di spie a Mosca: il nuovo giallo dell’intelligence russa",
+   "summary": "A bordo dell’aereo governativo americano che negli ultimi giorni ha fatto la spola tra Londra e Mosca ci sarebbe stato il direttore dell’Fbi, Kash Patel. A rivelarlo è Axios, che cita quattro fonti informate del viaggio. Secondo il sito americano, Patel è rimasto nella capitale russa da domenica 6 a martedì 8 dicembre, incontrando diversi […] L'articolo “Il direttore dell’Fbi è volato a Mosca per…",
+   "link": "https://www.repubblica.it/esteri/2026/12/09/news/vertice_spie_mosca_intelligence_svr_naryshkin-425783158/?rss",
+   "pub_ts": 1796842702,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/09/news/vertice_spie_mosca_intelligence_svr_naryshkin-425783158/?rss",
+     "title": "Un misterioso vertice internazionale di spie a Mosca: il nuovo giallo dell’intelligence russa"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/axios-il-direttore-dellfbi-e-volato-a-mosca-domenica_2fe85dcd-d1f0-4a15-8c4a-ad4691018ee3.html",
+     "title": "Axios, 'il direttore dell'Fbi è volato a Mosca domenica'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/usa-russia-capo-fbi-mosca-axios_1W7dTN2XWWzUxEvdotnms",
+     "title": "\"Capo dell'Fbi in missione a Mosca, incontro con il numero uno dell'intelligence russa\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/09/news/vertice_spie_mosca_intelligence_svr_naryshkin-425783158/",
+     "title": "Un misterioso vertice internazionale di spie a Mosca: il nuovo giallo dell’intelligence russa"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/09/kash-patel-mosca-fbi-russia-notizie/8597652/",
+     "title": "“Il direttore dell’Fbi è volato a Mosca per una missione riservata. Ha incontrato il capo dei servizi segreti”: la rivelazione di Axios"
     }
    ]
   },
@@ -83,65 +130,32 @@
     }
    ],
    "area": "mondo",
-   "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”",
-   "summary": "La minaccia del presidente degli Stati Uniti arriva via social, mentre il Congresso cerca di scongiurare la paralisi delle attività amministrative federali. Secondo il Wall Street Journal, il segretario alla Difesa statunitense, Pete Hegseth, avrebbe già predisposto il memorandum che, però, non è ancora stato firmato",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/?rss",
-   "pub_ts": 1796781600,
-   "n_sources": 5,
+   "title": "Zelensky, 'Trump non vuole che l'Ucraina vinca la guerra contro la Russia'",
+   "summary": "Vasto attacco ucraino a Taganrog: “Otto morti e 77 feriti”. Axios: “Il direttore dell'Fbi è volato a Mosca domenica”. Eliseo, rinviata “di comune accordo” la visita del presidente ucraino domani a Parigi. Mosca: “L’Italia ha commesso errori ma incolpa la Russia”",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/zelensky-trump-non-vuole-che-lucraina-vinca-la-guerra-contro-la-russia_b0bc6c63-eae6-4efc-83ab-4443ee812886.html",
+   "pub_ts": 1796843695,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/?rss",
-     "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/zelensky-sferza-la-nato-e-gli-usa-per-noi-niente-piu-linee_2d47c9c4-10f9-4c4a-8d28-d20d0f18b550.html",
-     "title": "Zelensky sferza la Nato e gli Usa: 'Per noi niente più linee rosse'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-sfida-non-abbiamo-piu-linee-rosse-da-rispettare-1caea349-978d-4796-9eaa-11905411aa2c.html",
-     "title": "La sfida di Zelensky: \"Non abbiamo più linee rosse da rispettare\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/",
-     "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/zelensky-trump-non-vuole-che-lucraina-vinca-la-guerra-contro-la-russia_b0bc6c63-eae6-4efc-83ab-4443ee812886.html",
+     "title": "Zelensky, 'Trump non vuole che l'Ucraina vinca la guerra contro la Russia'"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/zelensky-non-ci-sono-piu-linee-rosse-trump-minaccia-i-dem-sugli-aiuti-a-kiev-ojjfj1zo",
-     "title": "Zelensky: «Non ci sono più linee rosse». Trump minaccia i dem sugli aiuti a Kiev"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Media Usa: “La Cia sta condividendo informazioni di intelligence con i big dell’IA”",
-   "summary": "\"Per consentire di continuare ad avere un vantaggio sulla Cina\"",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/media_usa_la_cia_sta_condividendo_informazioni_di_intelligence_con_i_big_dell_ia-425781560/?rss",
-   "pub_ts": 1796788913,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/media_usa_la_cia_sta_condividendo_informazioni_di_intelligence_con_i_big_dell_ia-425781560/?rss",
-     "title": "Media Usa: “La Cia sta condividendo informazioni di intelligence con i big dell’IA”"
+     "link": "https://www.editorialedomani.it/politica/mondo/trump-non-vuole-che-ucraina-vinca-zelensky-alza-posta-rubio-ingrato-jyfhh42g",
+     "title": "«Trump non vuole che l’Ucraina vinca». Zelensky alza la posta, Rubio lo attacca"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/wp-cia-sta-condividendo-informazioni-intelligence-con-colossi-ia-usa_e8d22f73-cc05-490a-8fcd-cb125588c335.html",
-     "title": "Wp, 'Cia sta condividendo informazioni intelligence con colossi IA Usa'"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-accusa-cremlino-europa_64HgkFBVDs0aOWCVLFutN2",
+     "title": "Ucraina-Russia, Zelensky: \"Trump non vuole che vinciamo\". Rubio: \"Parole ingrate\""
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/media_usa_la_cia_sta_condividendo_informazioni_di_intelligence_con_i_big_dell_ia-425781560/",
-     "title": "Media Usa: “La Cia sta condividendo informazioni di intelligence con i big dell’IA”"
+     "link": "https://www.repubblica.it/esteri/2026/12/09/diretta/guerra_ucraina_russia_news_oggi-425781494/",
+     "title": "Ucraina - Russia, news. Rubio: “Da Zelensky parole ingrate, Kiev non esisterebbe senza sostegno Usa”"
     }
    ]
   },
@@ -149,83 +163,70 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     }
    ],
    "area": "italia",
-   "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
-   "summary": "(Adnkronos) - L’Agenzia spaziale italiana (Asi) e quella statunitense (Nasa) hanno firmato un accordo \"di rilevanza strategica\" per lo sviluppo del Multi-Purpose Habitation Module. Urso: \"Casa degli astronauti sulla Luna Made in Italy, la costruiremo a Torino\"",
-   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
-   "pub_ts": 1796757300,
+   "title": "I ragazzi di Crans Montana da Mattarella: 'Vi saremo sempre vicini'",
+   "summary": "“Siete stati bravissimi. Vi esprimo apprezzamento e riconoscenza. Siete stati anche voi, come i medici, protagonisti dell’azione di recupero che ha reso possibile il ritorno a casa, la rinascita”. A quasi un anno dalla strage di Crans-Montana, il presidente della Repubblica, Sergio Mattarella, ha ricevuto al Quirinale i giovani sopravvissuti all’incendio di Capodanno e le […] L'articolo “Ci…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/mattarella-riceve-sopravvissuti-a-tragedia-crans-montana-e-familiari-vittime_e6a808ed-37cd-4664-a47c-32d2fef578cd.html",
+   "pub_ts": 1796841909,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/mattarella-riceve-sopravvissuti-a-tragedia-crans-montana-e-familiari-vittime_e6a808ed-37cd-4664-a47c-32d2fef578cd.html",
+     "title": "I ragazzi di Crans Montana da Mattarella: 'Vi saremo sempre vicini'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/mattarella-ai-ragazzi-di-crans-montana-ci-avrete-sempre-vicini_a8a0543a-655a-46dd-943f-6dfc21b20b3e.html",
+     "title": "Mattarella ai ragazzi di Crans Montana, 'ci avrete sempre vicini'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/il-presidente-mattarella-incontra-i-ragazzi-di-crans-montana-complimenti-per-il-vostro-recupero-97fbacf7-df14-4987-a3bf-ea1385fcd673.html",
+     "title": "Il presidente Mattarella incontra i ragazzi di Crans-Montana: \"Complimenti per il vostro recupero\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/09/strage-crans-montana-mattarella-sopravvissuti-notizie/8597529/",
+     "title": "“Ci avrete sempre vicini”: Mattarella incontra al Quirinale i ragazzi sopravvissuti alla strage di Crans Montana"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Germania e AfD",
+     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
+    }
+   ],
+   "area": "mondo",
+   "title": "Weidel: \"Taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati\"",
+   "summary": "Weidel contro tutti: «Basta strumentalizzare l’Olocausto contro di noi». Merz è sempre più in difficoltà e ora rischia di vedere implodere la Cdu",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_30518b06-8a07-4653-8a44-8c680185e0d9.html",
+   "pub_ts": 1796843603,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
-     "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_30518b06-8a07-4653-8a44-8c680185e0d9.html",
+     "title": "Weidel: \"Taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati\""
     },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/litalia-costruira-la-prima-casa-sulla-luna-lancio-previsto-nel-2033-fdd047e0-d70b-4a87-9ee4-07b2f3811db0.html",
-     "title": "L'Italia costruirà la prima \"casa\" sulla Luna: lancio previsto nel 2033"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/italia-usa-casa-astronauti-luna_76msqIfaywrPrOftvhkzyY",
-     "title": "Accordo Italia-Usa per lo sviluppo della 'casa dell'uomo' sulla Luna. Meloni: \"Grande risultato\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Hezbollah e Libano",
-     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
-    }
-   ],
-   "area": "italia",
-   "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
-   "summary": "Resta bloccata la strada verso l'aeroporto dopo l'appello alla mobilitazione",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html",
-   "pub_ts": 1796761836,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html",
-     "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_773ff51f-6c75-48f3-b070-995a1e0fd608.html",
+     "title": "Weidel, taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/08/somalia-scontri-esercito-baidoa/",
-     "title": "In Somalia ci sono stati violenti scontri tra l’esercito regolare e le milizie fedeli all’ex governo regionale della Somalia sud-occidentale"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": null,
-   "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
-   "summary": "'Pone rischi all'acqua e alla finanza. Congresso approvi nuove norme'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
-   "pub_ts": 1796741506,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
-     "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/germania-afd-sassonia-anhalt-merz-weidel-siegmund-figebooi",
+     "title": "AfD avverte Italia e Francia: «Non finanzieremo più i debiti degli altri Stati Ue»"
     }
    ]
   },
@@ -239,16 +240,49 @@
    ],
    "area": null,
    "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
-   "summary": "Sarantakos: \"Confronto con Ue costruttivo. Intelligenza artificiale sicura in ambiente informatico isolato\"",
+   "summary": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
-   "pub_ts": 1796741018,
-   "n_sources": 1,
-   "documented": false,
+   "pub_ts": 1796834672,
+   "n_sources": 3,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
      "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'"
+    },
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/07/news/muse-meta-assistente-ia-come-funziona-425778624/?rss",
+     "title": "Abbiamo provato Muse, l’assistente IA di Meta che vuole diventare “qualcuno”"
+    },
+    {
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/meta-muse-italia-lino-banfi-vieni-avanti-cretino/",
+     "title": "Per presentare in Italia il suo nuovo agente AI, Muse, Meta ha usato una scena del film Vieni avanti cretino con Lino Banfi"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'",
+   "summary": "\"Soprattutto in campagna elettorale, per sapere cosa è vero\"",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
+   "pub_ts": 1796834234,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
+     "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_07f10648-60e3-4c45-a0fe-2a1a2a1521dd.html",
+     "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'"
     }
    ]
   },
@@ -256,22 +290,31 @@
    "category": "tech",
    "contesto": [
     {
-     "tema": "Nvidia e chip",
-     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    },
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
     }
    ],
    "area": null,
-   "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo",
-   "summary": "Frenano sul finale e chiudono in negativo le piazze del vecchio continente, in una seduta fiacca sospesa tra attesa per la decisione della Federal reserve e le tensioni intorno al settore tecnologico",
-   "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
-   "pub_ts": 1796749860,
-   "n_sources": 1,
-   "documented": false,
+   "title": "“Gli agenti IA si parlano in neuralese, una lingua per noi incomprensibile”. L’allarme di Microsoft",
+   "summary": "Il presidente di Microsoft Brad Smith avverte che gli agenti iniziano a comunicare in un idioma a noi incomprensibile e chiede al Congresso una legge entro il 2027. Gli studi di Emergence AI, Anthropic e OpenAI raccontano però un rischio diverso: anche il testo che sembra chiaro...",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/09/news/neuralese_lingua_agenti_ia_brad_smith_microsoft-425782435/?rss",
+   "pub_ts": 1796816972,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
-     "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/09/news/neuralese_lingua_agenti_ia_brad_smith_microsoft-425782435/?rss",
+     "title": "“Gli agenti IA si parlano in neuralese, una lingua per noi incomprensibile”. L’allarme di Microsoft"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/microsoft-chiede-leggi-ai-agenti-sfuggono-di-mano/",
+     "title": "Microsoft chiede leggi sull’AI: gli agenti sfuggono di mano"
     }
    ]
   },
@@ -279,17 +322,17 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Violazione di copyright: The New York Times denuncia SpaceXSI",
-   "summary": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso.",
-   "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
-   "pub_ts": 1796741228,
+   "title": "Violazione della concorrenza sull'IA, autorithy Gran Bretagna indaga su Meta",
+   "summary": "Colosso Usa è sospettato di favorire il suo agente Muse fra gli utenti di WhatsApp",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/09/violazione-della-concorrenza-sullia-autorithy-gran-bretagna-indaga-su-meta_d5403f64-5459-456c-91e8-09db6980d4af.html",
+   "pub_ts": 1796834311,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
-     "title": "Violazione di copyright: The New York Times denuncia SpaceXSI"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/09/violazione-della-concorrenza-sullia-autorithy-gran-bretagna-indaga-su-meta_d5403f64-5459-456c-91e8-09db6980d4af.html",
+     "title": "Violazione della concorrenza sull'IA, autorithy Gran Bretagna indaga su Meta"
     }
    ]
   },
@@ -297,22 +340,116 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
-   "summary": "A San Martino di Castrozza tantissimi appassionati hanno raggiunto le montagne per il primo assaggio di neve. Tra principianti ed esperti, grande entusiasmo per l'avvio della stagione invernale",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
-   "pub_ts": 1796754720,
+   "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana",
+   "summary": "L’iconico abito nero firmato Christina Stambolian, indossato dalla principessa nel 1994 la sera in cui l'allora principe Carlo ammise pubblicamente il tradimento, è stato battuto da Sotheby’s a una cifra record: era valutato tra i 150mila e i 300mila dollari L'articolo Il celebre «Revenge Dress» di Lady Diana venduto all’asta a New York per 5,8 milioni di dollari: polverizzate le stime proviene…",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_bad8ad0d-4770-4165-a028-caa6df344ec8.html",
+   "pub_ts": 1796842764,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_bad8ad0d-4770-4165-a028-caa6df344ec8.html",
+     "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_3eef8d20-414b-4242-82d5-1536a5b3ebca.html",
+     "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/all-asta-da-sothebys-il-revenge-dress-di-lady-diana-mila-dollari-quanto-venduto-3abdd31b-8f07-413e-9c93-b146d45a7028.html",
+     "title": "Il celebre 'revenge dress' di Lady Diana vola a oltre sette milioni in asta da Sotheby’s"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/09/revenge-dress-lady-diana-venduto-asta-sothebys-new-york/",
+     "title": "Il celebre «Revenge Dress» di Lady Diana venduto all’asta a New York per 5,8 milioni di dollari: polverizzate le stime"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/lady-diana-asta-revenge-dress_7lFbqiokYRWjZ0MXRlk1z6",
+     "title": "Il 'revenge dress' di Lady Diana venduto all'asta per oltre 7 milioni di dollari"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/lady-diana-asta-record-sotheby-s-il-vestito-vendetta-AJYacygC",
+     "title": "Lady Diana, asta record da Sotheby’s per il «vestito della vendetta»"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno",
+   "summary": "Dall’Associazione Civita predisposti dieci indicatori. Giordani: «La sfida è portare la cultura al centro delle strategie d’impresa e, più in generale, dei nostri modelli di sviluppo sostenibile»",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
+   "pub_ts": 1796840493,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
-     "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
+     "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/sci-partenza-con-il-botto-piste-affollate-per-il-ponte-dellimmacolata-19e60c58-7ab8-4460-89c9-404cea2a2a56.html",
-     "title": "Sci, partenza con il botto: piste affollate per il ponte dell'Immacolata"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/responsabilita-culturale-imprese-pronto-modello-contare-e-raccontare-quello-che-fanno-AJOSRsgC",
+     "title": "Responsabilità culturale delle imprese, pronto un modello per contare (e raccontare) quello che fanno"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
+   "summary": "Nella seconda edizione il riconoscimento è andato a Storia di un’amicizia (Quodlibet) e Non scrivere di me (Einaudi)",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+   "pub_ts": 1796839831,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+     "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/premio-magis-bancomat-vincono-ermanno-cavazzoni-e-veronica-raimo-b893lzis",
+     "title": "Premio Magis Bancomat, vincono Ermanno Cavazzoni e Veronica Raimo"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
+   "pub_ts": 1796824800,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/09/mercoledi-9-dicembre-3/",
+     "title": "Mercoledì 9 dicembre"
     }
    ]
   },
@@ -352,76 +489,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
-   "summary": "A Più Libri, Baldissera Di Mauro e Sarwish Waheed premiati ex aequo per gli Esordienti",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-   "pub_ts": 1796756504,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
+   "summary": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+   "pub_ts": 1796752251,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-     "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\"",
-   "summary": "A Più libri, l'anno scorso ho perso la battaglia. La morte di Augias ci lascia più soli",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
-   "pub_ts": 1796753559,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+     "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata"
+    },
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
-     "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\""
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Dacia Maraini, il libro è diventato una merce",
-   "summary": "Scrittrice a Più Libri in dialogo con Postorino che dice 'bisogna trovare un equilibrio'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
-   "pub_ts": 1796750335,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
-     "title": "Dacia Maraini, il libro è diventato una merce"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio",
-   "summary": "Docufiction su RaiPlay per i 90 anni dalla morte del drammaturgo poi a gennaio su Rai 3",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
-   "pub_ts": 1796748915,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
-     "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/08/museo-del-cinema-di-torino-ponte-dellimmacolata-da-record_e4e5aefa-9c0e-40ee-9cb3-39f942fbc84f.html",
+     "title": "Museo del cinema di Torino, ponte dell'Immacolata da record"
     }
    ]
   },
@@ -429,22 +512,45 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
-   "summary": "Trapianto combinato cuore-polmoni per un ventenne veneto a Torino",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
-   "pub_ts": 1796731080,
+   "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio",
+   "summary": "Una nuova analisi suggerisce che l'esercizio fisico non sia solo uno strumento per migliorare i sintomi, ma potrebbe diminuire il rischio che la malattia si aggravi",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
+   "pub_ts": 1796816420,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
-     "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
+     "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/labrevolution/2026/12/09/news/sclerosi_multipla_l_attivita_fisica_riduce_il_rischio_di_ricadute-425782397/?rss",
+     "title": "Sclerosi multipla, l'attività fisica riduce il rischio di ricadute"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
+   "summary": "Studio dalle università di Padova e Pisa 'i ritmi cardiaci si influenzano reciprocamente'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
+   "pub_ts": 1796813231,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
+     "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto"
     },
     {
      "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_dc65d56f-660d-4ebb-b3c5-68eb833657ac.html",
-     "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_e030ae35-aacf-4243-acb0-96911b4f6865.html",
+     "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto"
     }
    ]
   },
@@ -452,127 +558,141 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-   "summary": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-   "pub_ts": 1796745116,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Covid, cos’è la nuova variante «Perijove» (PJ.2.1): quanto cresce, quali sono i sintomi e i consigli di Pregliasco per le feste",
+   "summary": "Soprannominata come il punto dell'orbita più vicino a Giove per la sua fortissima affinità con i recettori umani Ace2, la discendente di Omicron JN.1 ha già raggiunto il 20% dei casi negli Stati Uniti. L'Oms la classifica sotto monitoraggio con rischio globale basso: nessuna maggiore gravità clinica, ma si raccomanda prudenza e attenzione ai fragili… L'articolo Covid, cos’è la nuova variante…",
+   "link": "https://www.open.online/2026/12/09/variante-covid-perijove-pj-2-1-sintomi-contagi-pregliasco/",
+   "pub_ts": 1796839943,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-     "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R",
-   "summary": "All'ospedale Maggiore, unica infusione eviterà terapie ulteriori",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
-   "pub_ts": 1796729878,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/09/variante-covid-perijove-pj-2-1-sintomi-contagi-pregliasco/",
+     "title": "Covid, cos’è la nuova variante «Perijove» (PJ.2.1): quanto cresce, quali sono i sintomi e i consigli di Pregliasco per le feste"
+    },
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
-     "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R"
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/12/09/news/covid_nuova_variante_perijove_sintomi-425783014/?rss",
+     "title": "Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
-   "description": "La mossa della deputata progressista arriva dopo che il leader dem e senatore dello stato di New York Chuck Schumer ha confermato il proprio ritiro al termine del suo mandato tra due anni. Con questa scelta esclude la possibile candidatura alle primarie del partito per la presidenza",
-   "pub_ts": 1796788260,
+   "title": "Al via il governo Eisenkot, Netanyahu capo dell'opposizione",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
+   "description": "La leadership rabbinica di Ebraismo unito della Torah ha dato istruzioni ai parlamentari della formazione politica di portare avanti le trattative di coalizione con Eisenkot: così si rafforzerebbe la risicata maggioranza dell’ex generale. Il premier incaricato sta trattando sull’esenzione dal servizio militare, il voto di fiducia potrebbe arrivare già giovedì",
+   "pub_ts": 1796842617,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/?rss",
-   "description": "La minaccia del presidente degli Stati Uniti arriva via social, mentre il Congresso cerca di scongiurare la paralisi delle attività amministrative federali. Secondo il Wall Street Journal, il segretario alla Difesa statunitense, Pete Hegseth, avrebbe già predisposto il memorandum che, però, non è ancora stato firmato",
-   "pub_ts": 1796781600,
+   "title": "Un misterioso vertice internazionale di spie a Mosca: il nuovo giallo dell’intelligence russa",
+   "link": "https://www.repubblica.it/esteri/2026/12/09/news/vertice_spie_mosca_intelligence_svr_naryshkin-425783158/?rss",
+   "description": "A bordo dell’aereo governativo americano che negli ultimi giorni ha fatto la spola tra Londra e Mosca ci sarebbe stato il direttore dell’Fbi, Kash Patel. A rivelarlo è Axios, che cita quattro fonti informate del viaggio. Secondo il sito americano, Patel è rimasto nella capitale russa da domenica 6 a martedì 8 dicembre, incontrando diversi […] L'articolo “Il direttore dell’Fbi è volato a Mosca per…",
+   "pub_ts": 1796842702,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Media Usa: “La Cia sta condividendo informazioni di intelligence con i big dell’IA”",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/media_usa_la_cia_sta_condividendo_informazioni_di_intelligence_con_i_big_dell_ia-425781560/?rss",
-   "description": "\"Per consentire di continuare ad avere un vantaggio sulla Cina\"",
-   "pub_ts": 1796788913,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
-   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
-   "description": "(Adnkronos) - L’Agenzia spaziale italiana (Asi) e quella statunitense (Nasa) hanno firmato un accordo \"di rilevanza strategica\" per lo sviluppo del Multi-Purpose Habitation Module. Urso: \"Casa degli astronauti sulla Luna Made in Italy, la costruiremo a Torino\"",
-   "pub_ts": 1796757300,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_47190754-5d10-46a5-8de3-80cc3907bdab.html",
-   "description": "Resta bloccata la strada verso l'aeroporto dopo l'appello alla mobilitazione",
-   "pub_ts": 1796761836,
+   "title": "Zelensky, 'Trump non vuole che l'Ucraina vinca la guerra contro la Russia'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/zelensky-trump-non-vuole-che-lucraina-vinca-la-guerra-contro-la-russia_b0bc6c63-eae6-4efc-83ab-4443ee812886.html",
+   "description": "Vasto attacco ucraino a Taganrog: “Otto morti e 77 feriti”. Axios: “Il direttore dell'Fbi è volato a Mosca domenica”. Eliseo, rinviata “di comune accordo” la visita del presidente ucraino domani a Parigi. Mosca: “L’Italia ha commesso errori ma incolpa la Russia”",
+   "pub_ts": 1796843695,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/08/il-presidente-di-microsoft-ia-sta-sfuggendo-al-nostro-controllo_b2cb6c86-e752-4ecb-af1c-12fb4c18777f.html",
-   "description": "'Pone rischi all'acqua e alla finanza. Congresso approvi nuove norme'",
-   "pub_ts": 1796741506,
-   "source": "ANSA Tecnologia",
+   "title": "I ragazzi di Crans Montana da Mattarella: 'Vi saremo sempre vicini'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/mattarella-riceve-sopravvissuti-a-tragedia-crans-montana-e-familiari-vittime_e6a808ed-37cd-4664-a47c-32d2fef578cd.html",
+   "description": "“Siete stati bravissimi. Vi esprimo apprezzamento e riconoscenza. Siete stati anche voi, come i medici, protagonisti dell’azione di recupero che ha reso possibile il ritorno a casa, la rinascita”. A quasi un anno dalla strage di Crans-Montana, il presidente della Repubblica, Sergio Mattarella, ha ricevuto al Quirinale i giovani sopravvissuti all’incendio di Capodanno e le […] L'articolo “Ci…",
+   "pub_ts": 1796841909,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
+  },
+  {
+   "title": "Weidel: \"Taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_30518b06-8a07-4653-8a44-8c680185e0d9.html",
+   "description": "Weidel contro tutti: «Basta strumentalizzare l’Olocausto contro di noi». Merz è sempre più in difficoltà e ora rischia di vedere implodere la Cdu",
+   "pub_ts": 1796843603,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
   },
   {
    "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
-   "description": "Sarantakos: \"Confronto con Ue costruttivo. Intelligenza artificiale sicura in ambiente informatico isolato\"",
-   "pub_ts": 1796741018,
+   "description": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
+   "pub_ts": 1796834672,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo",
-   "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
-   "description": "Frenano sul finale e chiudono in negativo le piazze del vecchio continente, in una seduta fiacca sospesa tra attesa per la decisione della Federal reserve e le tensioni intorno al settore tecnologico",
-   "pub_ts": 1796749860,
-   "source": "Rai News",
+   "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
+   "description": "\"Soprattutto in campagna elettorale, per sapere cosa è vero\"",
+   "pub_ts": 1796834234,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Violazione di copyright: The New York Times denuncia SpaceXSI",
-   "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
-   "description": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso.",
-   "pub_ts": 1796741228,
-   "source": "Punto Informatico",
+   "title": "“Gli agenti IA si parlano in neuralese, una lingua per noi incomprensibile”. L’allarme di Microsoft",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/09/news/neuralese_lingua_agenti_ia_brad_smith_microsoft-425782435/?rss",
+   "description": "Il presidente di Microsoft Brad Smith avverte che gli agenti iniziano a comunicare in un idioma a noi incomprensibile e chiede al Congresso una legge entro il 2027. Gli studi di Emergence AI, Anthropic e OpenAI raccontano però un rischio diverso: anche il testo che sembra chiaro...",
+   "pub_ts": 1796816972,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
-   "description": "A San Martino di Castrozza tantissimi appassionati hanno raggiunto le montagne per il primo assaggio di neve. Tra principianti ed esperti, grande entusiasmo per l'avvio della stagione invernale",
-   "pub_ts": 1796754720,
+   "title": "Violazione della concorrenza sull'IA, autorithy Gran Bretagna indaga su Meta",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/09/violazione-della-concorrenza-sullia-autorithy-gran-bretagna-indaga-su-meta_d5403f64-5459-456c-91e8-09db6980d4af.html",
+   "description": "Colosso Usa è sospettato di favorire il suo agente Muse fra gli utenti di WhatsApp",
+   "pub_ts": 1796834311,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_bad8ad0d-4770-4165-a028-caa6df344ec8.html",
+   "description": "L’iconico abito nero firmato Christina Stambolian, indossato dalla principessa nel 1994 la sera in cui l'allora principe Carlo ammise pubblicamente il tradimento, è stato battuto da Sotheby’s a una cifra record: era valutato tra i 150mila e i 300mila dollari L'articolo Il celebre «Revenge Dress» di Lady Diana venduto all’asta a New York per 5,8 milioni di dollari: polverizzate le stime proviene…",
+   "pub_ts": 1796842764,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
+   "description": "Dall’Associazione Civita predisposti dieci indicatori. Giordani: «La sfida è portare la cultura al centro delle strategie d’impresa e, più in generale, dei nostri modelli di sviluppo sostenibile»",
+   "pub_ts": 1796840493,
    "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+   "description": "Nella seconda edizione il riconoscimento è andato a Storia di un’amicizia (Quodlibet) e Non scrivere di me (Einaudi)",
+   "pub_ts": 1796839831,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1796824800,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -586,65 +706,38 @@
    "section": "cultura"
   },
   {
-   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-   "description": "A Più Libri, Baldissera Di Mauro e Sarwish Waheed premiati ex aequo per gli Esordienti",
-   "pub_ts": 1796756504,
+   "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
+   "description": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "pub_ts": 1796752251,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
-   "description": "A Più libri, l'anno scorso ho perso la battaglia. La morte di Augias ci lascia più soli",
-   "pub_ts": 1796753559,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Dacia Maraini, il libro è diventato una merce",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
-   "description": "Scrittrice a Più Libri in dialogo con Postorino che dice 'bisogna trovare un equilibrio'",
-   "pub_ts": 1796750335,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
-   "description": "Docufiction su RaiPlay per i 90 anni dalla morte del drammaturgo poi a gennaio su Rai 3",
-   "pub_ts": 1796748915,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
-   "description": "Trapianto combinato cuore-polmoni per un ventenne veneto a Torino",
-   "pub_ts": 1796731080,
+   "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
+   "description": "Una nuova analisi suggerisce che l'esercizio fisico non sia solo uno strumento per migliorare i sintomi, ma potrebbe diminuire il rischio che la malattia si aggravi",
+   "pub_ts": 1796816420,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
-   "description": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
-   "pub_ts": 1796745116,
+   "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
+   "description": "Studio dalle università di Padova e Pisa 'i ritmi cardiaci si influenzano reciprocamente'",
+   "pub_ts": 1796813231,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
-   "description": "All'ospedale Maggiore, unica infusione eviterà terapie ulteriori",
-   "pub_ts": 1796729878,
-   "source": "ANSA Salute",
+   "title": "Covid, cos’è la nuova variante «Perijove» (PJ.2.1): quanto cresce, quali sono i sintomi e i consigli di Pregliasco per le feste",
+   "link": "https://www.open.online/2026/12/09/variante-covid-perijove-pj-2-1-sintomi-contagi-pregliasco/",
+   "description": "Soprannominata come il punto dell'orbita più vicino a Giove per la sua fortissima affinità con i recettori umani Ace2, la discendente di Omicron JN.1 ha già raggiunto il 20% dei casi negli Stati Uniti. L'Oms la classifica sotto monitoraggio con rischio globale basso: nessuna maggiore gravità clinica, ma si raccomanda prudenza e attenzione ai fragili… L'articolo Covid, cos’è la nuova variante…",
+   "pub_ts": 1796839943,
+   "source": "Open",
    "source_priority": 1,
    "section": "scienza"
   }
