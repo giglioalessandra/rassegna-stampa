@@ -1,74 +1,28 @@
 {
- "generated_at": 1796793960,
- "updated_at": 1796793960,
+ "generated_at": 1796843986,
+ "updated_at": 1796843986,
  "quotas": {
-  "politica": 10,
+  "politica": 5,
   "tech": 4,
-  "varia": 5
+  "cultura": 6,
+  "scienza": 3
  },
  "items": [
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Afd in Sassonia-Anhalt, la vignetta di Ellekappa",
-   "summary": "",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/siegmund_governatore_afd_sassonia_anhalt_vignetta_ellekappa-425780926/?rss",
-   "pub_ts": 1796770860,
-   "n_sources": 9,
-   "documented": true,
-   "sources": [
+   "contesto": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/siegmund_governatore_afd_sassonia_anhalt_vignetta_ellekappa-425780926/?rss",
-     "title": "Afd in Sassonia-Anhalt, la vignetta di Ellekappa"
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la-lega-plaude-alla-vittoria-di-siegmund-in-sassonia-anhalt.-fdi-prende-le-distanze_049bc8ed-19a7-4c86-8247-3c7c67f04853.html",
-     "title": "La Lega plaude alla vittoria di Siegmund in Sassonia-Anhalt. Fdi prende le distanze"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/siegmund-presidente-della-sassonia-anhalt-il-primo-dellultradestra-dal-dopoguerra_3a6ae48d-1eaf-451c-811c-038273632965.html",
-     "title": "Siegmund presidente della Sassonia-Anhalt, il primo dell'ultradestra dal dopoguerra"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/siegmund_governatore_afd_sassonia_anhalt_vignetta_ellekappa-425780926/",
-     "title": "Afd in Sassonia-Anhalt, la vignetta di Ellekappa"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/germania-chi-e-ulrich-siegmund-governatore-afd_3tGvrAVloRy3GRmBVk60tu",
-     "title": "Da 'uomo più pericoloso' di Germania a primo governatore Afd, chi è Ulrich Siegmund"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/afd-elegge-suo-primo-governatore-sassonia-anhalt-passa-siegmund-AJIGBOfC",
-     "title": "Afd elegge il suo primo governatore: in Sassonia-Anhalt passa Siegmund"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/08/afd-voto-sassonia-anhalt-ulrich-siegmund/",
-     "title": "Ora AfD governa la Sassonia-Anhalt"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/08/afd-sassonia-anhalt-centrodestra-italiano-notizie/8596539/",
-     "title": "Afd conquista la Sassonia-Anhalt, festeggiano Lega e Vannacci. Fdi prende le distanze, Fazzolari: “Fenomeno circoscritto”"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/il-muro-anti-afd-e-crollato-siegmund-conquista-la-sassonia-anhalt/",
-     "title": "Il muro anti-Afd è crollato: Siegmund conquista la Sassonia-Anhalt"
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
-   ]
-  },
-  {
-   "category": "politica",
+   ],
    "area": "mondo",
    "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
-   "summary": "I progressisti guardano a El-Sayed per il 2028. Mamdani vuole più tasse per ricchi e aziende",
+   "summary": "La mossa della deputata progressista arriva dopo che il leader dem e senatore dello stato di New York Chuck Schumer ha confermato il proprio ritiro al termine del suo mandato tra due anni. Con questa scelta esclude la possibile candidatura alle primarie del partito per la presidenza",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
    "pub_ts": 1796788260,
    "n_sources": 8,
@@ -118,12 +72,22 @@
   },
   {
    "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
    "area": "mondo",
    "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”",
-   "summary": "Il leader ucraino in visita a Helsinki respinge gli inviti alla moderazione dopo gli attacchi alle navi russe in Libia e nel Baltico. Su Putin: “Il vecchio che governa in Russia non resterà al potere per sempre”",
+   "summary": "La minaccia del presidente degli Stati Uniti arriva via social, mentre il Congresso cerca di scongiurare la paralisi delle attività amministrative federali. Secondo il Wall Street Journal, il segretario alla Difesa statunitense, Pete Hegseth, avrebbe già predisposto il memorandum che, però, non è ancora stato firmato",
    "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/?rss",
    "pub_ts": 1796781600,
-   "n_sources": 6,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
@@ -150,48 +114,12 @@
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/zelensky-non-ci-sono-piu-linee-rosse-trump-minaccia-i-dem-sugli-aiuti-a-kiev-ojjfj1zo",
      "title": "Zelensky: «Non ci sono più linee rosse». Trump minaccia i dem sugli aiuti a Kiev"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-russia-ucraina-zelensky-finlandia-hegseth-ultime-news_4X0LvAmVXxL7FbDP4DSCdG",
-     "title": "Ucraina, oggi Zelensky in Finlandia: \"Non ci sono più linee rosse\". Dagli Usa: \"Da Hegseth stop aiuti a Kiev in caso di shutdown\""
     }
    ]
   },
   {
    "category": "politica",
-   "area": "italia",
-   "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
-   "summary": "Per la classifica di Forbes la premier italiana terza, 'il suo governo il più longevo'",
-   "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
-   "pub_ts": 1796757128,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
-     "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/politica/meloni-classifica-forbes-donne-potenti-mondo_3wcSYKWMzed78lfby6ebKk",
-     "title": "Forbes, Meloni terza nella classifica delle 100 donne più potenti del mondo"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/forbes-premier-giapponese-takaichi-e-donna-piu-potente-mondo-meloni-terza-AJqJsafC",
-     "title": "Forbes: la premier giapponese Takaichi è la donna più potente del mondo, Meloni terza"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/08/classifica-forbes-donne-potenti-meloni-notizie/8596457/",
-     "title": "Meloni tra le donne più potenti al mondo secondo Forbes. Ecco la classifica e le ragioni della rivista statunitense"
-    }
-   ]
-  },
-  {
-   "category": "politica",
+   "contesto": [],
    "area": "mondo",
    "title": "Media Usa: “La Cia sta condividendo informazioni di intelligence con i big dell’IA”",
    "summary": "\"Per consentire di continuare ad avere un vantaggio sulla Cina\"",
@@ -219,9 +147,15 @@
   },
   {
    "category": "politica",
+   "contesto": [
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
    "area": "italia",
    "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
-   "summary": "Accordo per il Multi-Purpose Habitation module, elemento chiave della futura base",
+   "summary": "(Adnkronos) - L’Agenzia spaziale italiana (Asi) e quella statunitense (Nasa) hanno firmato un accordo \"di rilevanza strategica\" per lo sviluppo del Multi-Purpose Habitation Module. Urso: \"Casa degli astronauti sulla Luna Made in Italy, la costruiremo a Torino\"",
    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
    "pub_ts": 1796757300,
    "n_sources": 3,
@@ -246,72 +180,12 @@
   },
   {
    "category": "politica",
-   "area": "mondo",
-   "title": "L’ideologo di Afd:“Vogliamo una milizia e a scuola studiare meno Hitler. E non ci melonizzeremo”",
-   "summary": "Intervista a Hans-Thomas Tillschneider, che ha esteso il programma dell’ultratedesca tedesca",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/l_ideologo_di_afdvogliamo_una_milizia_e_a_scuola_studiare_meno_hitler_e_non_ci_melonizzeremo-425780985/?rss",
-   "pub_ts": 1796770860,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
+   "contesto": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/l_ideologo_di_afdvogliamo_una_milizia_e_a_scuola_studiare_meno_hitler_e_non_ci_melonizzeremo-425780985/?rss",
-     "title": "L’ideologo di Afd:“Vogliamo una milizia e a scuola studiare meno Hitler. E non ci melonizzeremo”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/l_ideologo_di_afdvogliamo_una_milizia_e_a_scuola_studiare_meno_hitler_e_non_ci_melonizzeremo-425780985/",
-     "title": "L’ideologo di Afd:“Vogliamo una milizia e a scuola studiare meno Hitler. E non ci melonizzeremo”"
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
     }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Bolaffi: “Afd ferma a 80 anni fa, non hanno accettato la rinascita della Germania dopo la guerra”",
-   "summary": "Per il filosofo della politica e germanista, la vittoria del partito di estrema destra in Sassonia-Anhalt rappresenta una “rottura traumatica della storia. E deve allarmare. “Sono putiniani e antieuropei”",
-   "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia_anhalt_voto_afd_bolaffi_intervista_non_hanno_accettato_germania_democratica-425781056/?rss",
-   "pub_ts": 1796770860,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia_anhalt_voto_afd_bolaffi_intervista_non_hanno_accettato_germania_democratica-425781056/?rss",
-     "title": "Bolaffi: “Afd ferma a 80 anni fa, non hanno accettato la rinascita della Germania dopo la guerra”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia_anhalt_voto_afd_bolaffi_intervista_non_hanno_accettato_germania_democratica-425781056/",
-     "title": "Bolaffi: “Afd ferma a 80 anni fa, non hanno accettato la rinascita della Germania dopo la guerra”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "area": "mondo",
-   "title": "Gettarsi oltre il muro di Israele: tra i palestinesi che rischiano la vita per lavorare. Il reportage",
-   "summary": "Dopo il 7 ottobre 2023 Netanyahu ha cancellato 120 mila permessi di ingresso. Ora per guadagnarsi da vivere si entra da clandestini",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/cisgiordania_israele_muro_lavoro_reportage-425780969/?rss",
-   "pub_ts": 1796770860,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/cisgiordania_israele_muro_lavoro_reportage-425780969/?rss",
-     "title": "Gettarsi oltre il muro di Israele: tra i palestinesi che rischiano la vita per lavorare. Il reportage"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/09/news/cisgiordania_israele_muro_lavoro_reportage-425780969/",
-     "title": "Gettarsi oltre il muro di Israele: tra i palestinesi rischiano la vita per lavorare. Il reportage"
-    }
-   ]
-  },
-  {
-   "category": "politica",
+   ],
    "area": "italia",
    "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
    "summary": "Resta bloccata la strada verso l'aeroporto dopo l'appello alla mobilitazione",
@@ -334,28 +208,12 @@
   },
   {
    "category": "tech",
-   "area": null,
-   "title": ">>>ANSA/ Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026",
-   "summary": "Tra le ricerche emergenti Buen Camino, sapiosessuale, referendum sulla giustizia e l'Iran",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/ansa-sinner-sal-da-vinci-franco-baresi-google-riavvolge-il-nastro-del_6aaa85be-aef6-406d-b8da-6d6206c96732.html",
-   "pub_ts": 1796790060,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
+   "contesto": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/ansa-sinner-sal-da-vinci-franco-baresi-google-riavvolge-il-nastro-del_6aaa85be-aef6-406d-b8da-6d6206c96732.html",
-     "title": ">>>ANSA/ Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/da-sinner-al-six-seven-il-2026-degli-italiani-raccontato-dalle-ricerche-su-google-4968af98-1b01-4965-b6c5-4467bdc1ee01.html",
-     "title": "Da Sinner al six seven: il 2026 degli italiani raccontato dalle ricerche su Google"
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
-   ]
-  },
-  {
-   "category": "tech",
+   ],
    "area": null,
    "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
    "summary": "'Pone rischi all'acqua e alla finanza. Congresso approvi nuove norme'",
@@ -373,6 +231,12 @@
   },
   {
    "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
    "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
    "summary": "Sarantakos: \"Confronto con Ue costruttivo. Intelligenza artificiale sicura in ambiente informatico isolato\"",
@@ -390,82 +254,51 @@
   },
   {
    "category": "tech",
+   "contesto": [
+    {
+     "tema": "Nvidia e chip",
+     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
+    }
+   ],
    "area": null,
-   "title": "Sciame sismico ai Campi Flegrei, scossa più forte di magnitudo 3.5",
-   "summary": "Evento partito alle 19.26 e avvertito a Pozzuoli e nei quartieri occidentali di Napoli, senza danni segnalati al momento",
-   "link": "https://www.rainews.it/articoli/2026/12/sciame-sismico-ai-campi-flegrei-scossa-piu-forte-di-magnitudo-3punto5-d93cb8f1-b163-4939-82bc-921926223028.html",
-   "pub_ts": 1796762580,
+   "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo",
+   "summary": "Frenano sul finale e chiudono in negativo le piazze del vecchio continente, in una seduta fiacca sospesa tra attesa per la decisione della Federal reserve e le tensioni intorno al settore tecnologico",
+   "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
+   "pub_ts": 1796749860,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/sciame-sismico-ai-campi-flegrei-scossa-piu-forte-di-magnitudo-3punto5-d93cb8f1-b163-4939-82bc-921926223028.html",
-     "title": "Sciame sismico ai Campi Flegrei, scossa più forte di magnitudo 3.5"
+     "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
+     "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo"
     }
    ]
   },
   {
-   "category": "varia",
+   "category": "tech",
+   "contesto": [],
    "area": null,
-   "title": "La7 minaccia causa a Sky e Mentana. Lui in diretta: 'Sono qui al tg'",
-   "summary": "Scontro dopo l'annuncio di ieri del prossimo incarico a TV8",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-minaccia-causa-a-sky-e-mentana.-lui-in-diretta-sono-qui-al-tg_0f425e0d-a276-4cea-b304-687ff2c885fb.html",
-   "pub_ts": 1796760699,
-   "n_sources": 4,
-   "documented": true,
+   "title": "Violazione di copyright: The New York Times denuncia SpaceXSI",
+   "summary": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso.",
+   "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
+   "pub_ts": 1796741228,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-minaccia-causa-a-sky-e-mentana.-lui-in-diretta-sono-qui-al-tg_0f425e0d-a276-4cea-b304-687ff2c885fb.html",
-     "title": "La7 minaccia causa a Sky e Mentana. Lui in diretta: 'Sono qui al tg'"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_2892d8c5-b2d4-4715-abbc-31c0d8a6fba4.html",
-     "title": "La7 si riserva di tutelare i propri diritti: 'Enrico Mentana è ancora dipendente'"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/08/news/enrico_mentana_comunicato_la7_dipendente-425781179/",
-     "title": "Scontro tra Mentana e La7: “È ancora un dipendente”. Lui in diretta ribatte: \"Sono ancora qui al tg”"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/leggo-questo-comunicato-con-imbarazzo-mentana-replica-in-diretta-a-la7/",
-     "title": "“Leggo questo comunicato con imbarazzo”. Mentana replica in diretta a La7"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
+     "title": "Violazione di copyright: The New York Times denuncia SpaceXSI"
     }
-   ],
-   "subtype": "cultura"
+   ]
   },
   {
-   "category": "varia",
-   "area": null,
-   "title": "Enrico Mentana ha deciso: 'Vado a Tv8'",
-   "summary": "Al via progetto informativo in chiaro Il tg delle 20 per il canale Sky e maratone di approfondimento verso le elezioni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
-   "pub_ts": 1796761805,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
-     "title": "Enrico Mentana ha deciso: 'Vado a Tv8'"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/enrico-mentana-comunicato-tg-la7/",
-     "title": "Enrico Mentana ha risposto dal TG La7 a un comunicato di La7 contro di lui"
-    }
-   ],
-   "subtype": "cultura"
-  },
-  {
-   "category": "varia",
+   "category": "cultura",
+   "contesto": [],
    "area": null,
    "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
-   "summary": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "summary": "A San Martino di Castrozza tantissimi appassionati hanno raggiunto le montagne per il primo assaggio di neve. Tra principianti ed esperti, grande entusiasmo per l'avvio della stagione invernale",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
    "pub_ts": 1796754720,
    "n_sources": 2,
@@ -481,37 +314,123 @@
      "link": "https://www.rainews.it/video/2026/12/sci-partenza-con-il-botto-piste-affollate-per-il-ponte-dellimmacolata-19e60c58-7ab8-4460-89c9-404cea2a2a56.html",
      "title": "Sci, partenza con il botto: piste affollate per il ponte dell'Immacolata"
     }
-   ],
-   "subtype": "cultura"
+   ]
   },
   {
-   "category": "varia",
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
-   "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa",
-   "summary": "Rischi per la condivisione di dati medici dei cittadini keniani",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
-   "pub_ts": 1796740260,
+   "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit",
+   "summary": "(Adnkronos) - Dalla guerra in Iran al primo anno di Leone XIV, dai grandi anniversari ai protagonisti della cultura: il volume di 600 pagine, diretto da Stefano Salis, sarà in libreria dall'11 dicembre",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+   "pub_ts": 1796753394,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
-     "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+     "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/ingerenze-dati-kenya-boccia-accordo-sanitario-245-miliardi-gli-usa-AJk2vbfC",
-     "title": "Ingerenze sui dati, il Kenya boccia accordo sanitario da 2,45 miliardi con gli Usa"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/treccani-il-libro-dellanno-2026-guarda-oltre-la-cronaca-e-racconta-il-futuro_4oYvZxt5yxawiN7hYJkivq",
+     "title": "Treccani, il Libro dell'anno 2026 guarda oltre la cronaca e racconta il futuro"
     }
-   ],
-   "subtype": "scienza"
+   ]
   },
   {
-   "category": "varia",
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
+   "summary": "A Più Libri, Baldissera Di Mauro e Sarwish Waheed premiati ex aequo per gli Esordienti",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+   "pub_ts": 1796756504,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+     "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\"",
+   "summary": "A Più libri, l'anno scorso ho perso la battaglia. La morte di Augias ci lascia più soli",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
+   "pub_ts": 1796753559,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
+     "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\""
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Dacia Maraini, il libro è diventato una merce",
+   "summary": "Scrittrice a Più Libri in dialogo con Postorino che dice 'bisogna trovare un equilibrio'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
+   "pub_ts": 1796750335,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
+     "title": "Dacia Maraini, il libro è diventato una merce"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio",
+   "summary": "Docufiction su RaiPlay per i 90 anni dalla morte del drammaturgo poi a gennaio su Rai 3",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
+   "pub_ts": 1796748915,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
+     "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
    "area": null,
    "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
-   "summary": "Trapianto combinato cuore-polmoni per un ventenne veneto",
+   "summary": "Trapianto combinato cuore-polmoni per un ventenne veneto a Torino",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
    "pub_ts": 1796731080,
    "n_sources": 2,
@@ -527,24 +446,50 @@
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_dc65d56f-660d-4ebb-b3c5-68eb833657ac.html",
      "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette"
     }
-   ],
-   "subtype": "scienza"
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
+   "summary": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+   "pub_ts": 1796745116,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+     "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R",
+   "summary": "All'ospedale Maggiore, unica infusione eviterà terapie ulteriori",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
+   "pub_ts": 1796729878,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
+     "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R"
+    }
+   ]
   }
  ],
  "articles": [
   {
-   "title": "Afd in Sassonia-Anhalt, la vignetta di Ellekappa",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/siegmund_governatore_afd_sassonia_anhalt_vignetta_ellekappa-425780926/?rss",
-   "description": "",
-   "pub_ts": 1796770860,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Ocasio-Cortez si sfila dalla corsa alla Casa Bianca, punta al Senato",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/08/ocasio-cortez-intendo-correre-per-il-senato-nel-2028_e5bbd27b-9329-42c3-945d-7dcfddad5331.html",
-   "description": "I progressisti guardano a El-Sayed per il 2028. Mamdani vuole più tasse per ricchi e aziende",
+   "description": "La mossa della deputata progressista arriva dopo che il leader dem e senatore dello stato di New York Chuck Schumer ha confermato il proprio ritiro al termine del suo mandato tra due anni. Con questa scelta esclude la possibile candidatura alle primarie del partito per la presidenza",
    "pub_ts": 1796788260,
    "source": "ANSA",
    "source_priority": 1,
@@ -553,18 +498,9 @@
   {
    "title": "Zelensky avverte la Nato sui raid: “Non ci sono più linee rosse”",
    "link": "https://www.repubblica.it/esteri/2026/12/09/news/zelensky_nato_russia_linee_rosse-425781283/?rss",
-   "description": "Il leader ucraino in visita a Helsinki respinge gli inviti alla moderazione dopo gli attacchi alle navi russe in Libia e nel Baltico. Su Putin: “Il vecchio che governa in Russia non resterà al potere per sempre”",
+   "description": "La minaccia del presidente degli Stati Uniti arriva via social, mentre il Congresso cerca di scongiurare la paralisi delle attività amministrative federali. Secondo il Wall Street Journal, il segretario alla Difesa statunitense, Pete Hegseth, avrebbe già predisposto il memorandum che, però, non è ancora stato firmato",
    "pub_ts": 1796781600,
    "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
-   "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
-   "description": "Per la classifica di Forbes la premier italiana terza, 'il suo governo il più longevo'",
-   "pub_ts": 1796757128,
-   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -580,36 +516,9 @@
   {
    "title": "Italia e Usa insieme su sviluppo e uso della prima casa dell'uomo sulla Luna",
    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/08/italia-e-usa-insieme-su-sviluppo-e-uso-della-prima-casa-delluomo-sulla_a816aefa-7ee0-4b17-b941-bb4eac408d12.html",
-   "description": "Accordo per il Multi-Purpose Habitation module, elemento chiave della futura base",
+   "description": "(Adnkronos) - L’Agenzia spaziale italiana (Asi) e quella statunitense (Nasa) hanno firmato un accordo \"di rilevanza strategica\" per lo sviluppo del Multi-Purpose Habitation Module. Urso: \"Casa degli astronauti sulla Luna Made in Italy, la costruiremo a Torino\"",
    "pub_ts": 1796757300,
    "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "L’ideologo di Afd:“Vogliamo una milizia e a scuola studiare meno Hitler. E non ci melonizzeremo”",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/l_ideologo_di_afdvogliamo_una_milizia_e_a_scuola_studiare_meno_hitler_e_non_ci_melonizzeremo-425780985/?rss",
-   "description": "Intervista a Hans-Thomas Tillschneider, che ha esteso il programma dell’ultratedesca tedesca",
-   "pub_ts": 1796770860,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Bolaffi: “Afd ferma a 80 anni fa, non hanno accettato la rinascita della Germania dopo la guerra”",
-   "link": "https://www.repubblica.it/esteri/2026/12/08/news/sassonia_anhalt_voto_afd_bolaffi_intervista_non_hanno_accettato_germania_democratica-425781056/?rss",
-   "description": "Per il filosofo della politica e germanista, la vittoria del partito di estrema destra in Sassonia-Anhalt rappresenta una “rottura traumatica della storia. E deve allarmare. “Sono putiniani e antieuropei”",
-   "pub_ts": 1796770860,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Gettarsi oltre il muro di Israele: tra i palestinesi che rischiano la vita per lavorare. Il reportage",
-   "link": "https://www.repubblica.it/esteri/2026/12/09/news/cisgiordania_israele_muro_lavoro_reportage-425780969/?rss",
-   "description": "Dopo il 7 ottobre 2023 Netanyahu ha cancellato 120 mila permessi di ingresso. Ora per guadagnarsi da vivere si entra da clandestini",
-   "pub_ts": 1796770860,
-   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -621,15 +530,6 @@
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
-  },
-  {
-   "title": ">>>ANSA/ Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/ansa-sinner-sal-da-vinci-franco-baresi-google-riavvolge-il-nastro-del_6aaa85be-aef6-406d-b8da-6d6206c96732.html",
-   "description": "Tra le ricerche emergenti Buen Camino, sapiosessuale, referendum sulla giustizia e l'Iran",
-   "pub_ts": 1796790060,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
   },
   {
    "title": "Il presidente di Microsoft, 'IA sta sfuggendo al nostro controllo'",
@@ -650,58 +550,103 @@
    "section": "tech"
   },
   {
-   "title": "Sciame sismico ai Campi Flegrei, scossa più forte di magnitudo 3.5",
-   "link": "https://www.rainews.it/articoli/2026/12/sciame-sismico-ai-campi-flegrei-scossa-piu-forte-di-magnitudo-3punto5-d93cb8f1-b163-4939-82bc-921926223028.html",
-   "description": "Evento partito alle 19.26 e avvertito a Pozzuoli e nei quartieri occidentali di Napoli, senza danni segnalati al momento",
-   "pub_ts": 1796762580,
+   "title": "Le Borse europee chiudono in rosso, Nvidia fallisce il rimbalzo",
+   "link": "https://www.rainews.it/articoli/2026/12/le-borse-europee-chiudono-in-rosso-4e6871ac-6545-4f27-90be-99336d289a1e.html",
+   "description": "Frenano sul finale e chiudono in negativo le piazze del vecchio continente, in una seduta fiacca sospesa tra attesa per la decisione della Federal reserve e le tensioni intorno al settore tecnologico",
+   "pub_ts": 1796749860,
    "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "La7 minaccia causa a Sky e Mentana. Lui in diretta: 'Sono qui al tg'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/08/la7-minaccia-causa-a-sky-e-mentana.-lui-in-diretta-sono-qui-al-tg_0f425e0d-a276-4cea-b304-687ff2c885fb.html",
-   "description": "Scontro dopo l'annuncio di ieri del prossimo incarico a TV8",
-   "pub_ts": 1796760699,
-   "source": "ANSA Cultura",
+   "title": "Violazione di copyright: The New York Times denuncia SpaceXSI",
+   "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
+   "description": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso.",
+   "pub_ts": 1796741228,
+   "source": "Punto Informatico",
    "source_priority": 1,
-   "section": "varia"
-  },
-  {
-   "title": "Enrico Mentana ha deciso: 'Vado a Tv8'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/07/mentana-sono-felice-di-annunciare-la-mia-decisione-di-entrare-nel-gruppo-sky_661e65a7-1493-46de-82e9-71d8743a5797.html",
-   "description": "Al via progetto informativo in chiaro Il tg delle 20 per il canale Sky e maratone di approfondimento verso le elezioni",
-   "pub_ts": 1796761805,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "varia"
+   "section": "tech"
   },
   {
    "title": "Musei reali Torino, oltre 24.700 ingressi per il ponte dell'Immacolata",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/08/musei-reali-torino-oltre-24.700-ingressi-per-il-ponte-dellimmacolata_e3e62931-4797-4976-8f04-a2454207b5c5.html",
-   "description": "Nei primi tre giorni +36,79% rispetto al 2025",
+   "description": "A San Martino di Castrozza tantissimi appassionati hanno raggiunto le montagne per il primo assaggio di neve. Tra principianti ed esperti, grande entusiasmo per l'avvio della stagione invernale",
    "pub_ts": 1796754720,
    "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "varia"
+   "section": "cultura"
   },
   {
-   "title": "Alta Corte Kenya, incostituzionale accordo sanitario da 2,5 miliardi con gli Usa",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/08/alta-corte-kenya-incostituzionale-accordo-sanitario-da-25-miliardi-con-gli-usa_907c5af7-ef97-4d2e-9147-07f7737c1532.html",
-   "description": "Rischi per la condivisione di dati medici dei cittadini keniani",
-   "pub_ts": 1796740260,
-   "source": "ANSA Salute",
+   "title": "Storia di un'amicizia di Cavazzoni libro dell'anno di Fahrenheit",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/08/storia-di-unamicizia-di-cavazzoni-libro-dellanno-di-fahrenheit_60d5fc95-310f-4eff-a6f7-0486084574fa.html",
+   "description": "(Adnkronos) - Dalla guerra in Iran al primo anno di Leone XIV, dai grandi anniversari ai protagonisti della cultura: il volume di 600 pagine, diretto da Stefano Salis, sarà in libreria dall'11 dicembre",
+   "pub_ts": 1796753394,
+   "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "varia"
+   "section": "cultura"
+  },
+  {
+   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
+   "description": "A Più Libri, Baldissera Di Mauro e Sarwish Waheed premiati ex aequo per gli Esordienti",
+   "pub_ts": 1796756504,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Zerocalcare: \"Non facciamo finta che è tutto normale, troviamo insieme una linea\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/zerocalcare-non-facciamo-finta-che-e-tutto-normale-troviamo-insieme-una_ec6dc01b-d0be-4e6b-8fe6-662edc15dd43.html",
+   "description": "A Più libri, l'anno scorso ho perso la battaglia. La morte di Augias ci lascia più soli",
+   "pub_ts": 1796753559,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Dacia Maraini, il libro è diventato una merce",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/08/dacia-maraini-il-libro-e-diventato-una-merce_16fc120c-1d4d-471f-9303-9a3684999d28.html",
+   "description": "Scrittrice a Più Libri in dialogo con Postorino che dice 'bisogna trovare un equilibrio'",
+   "pub_ts": 1796750335,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Pirandello raccontato da otto donne della sua vita nel ritratto di Quatriglio",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/08/pirandello-raccontato-da-otto-donne-della-sua-vita-nel-ritratto-di-quatriglio_0ce7de9c-4ff3-468d-a71d-36649662d460.html",
+   "description": "Docufiction su RaiPlay per i 90 anni dalla morte del drammaturgo poi a gennaio su Rai 3",
+   "pub_ts": 1796748915,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
   },
   {
    "title": "Grandi arterie del cuore collegate al contrario, salvato alle Molinette",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/grandi-arterie-del-cuore-collegate-al-contrario-salvato-alle-molinette_6c62ae8a-20c0-4f11-84a8-0e6a4677d0a7.html",
-   "description": "Trapianto combinato cuore-polmoni per un ventenne veneto",
+   "description": "Trapianto combinato cuore-polmoni per un ventenne veneto a Torino",
    "pub_ts": 1796731080,
    "source": "ANSA Salute",
    "source_priority": 1,
-   "section": "varia"
+   "section": "scienza"
+  },
+  {
+   "title": "Sintomi fraintesi e rischi specifici, l'infarto è più subdolo per le donne",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/sintomi-fraintesi-e-rischi-specifici-linfarto-e-piu-subdolo-per-le-donne_1788c152-81f6-434a-920b-bae75e6a77cd.html",
+   "description": "Cardiologo, 'sono anche più colpite dalla forma meno nota, senza l'ostruzione dei vasi'",
+   "pub_ts": 1796745116,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_5b3d092e-d61a-4e46-a136-ee007acb3275.html",
+   "description": "All'ospedale Maggiore, unica infusione eviterà terapie ulteriori",
+   "pub_ts": 1796729878,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
   }
  ]
 }

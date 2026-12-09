@@ -1,30 +1,206 @@
 [
-  {"name": "ANSA Politica", "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml", "section": "italia", "priority": 1},
-  {"name": "ANSA Cronaca", "url": "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml", "section": "italia", "priority": 1},
-  {"name": "ANSA", "url": "https://www.ansa.it/sito/ansait_rss.xml", "section": "italia", "priority": 1},
-  {"name": "la Repubblica", "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml", "section": "italia", "priority": 2},
-  {"name": "Open", "url": "https://www.open.online/feed/", "section": "italia", "priority": 2},
-  {"name": "Domani", "url": "https://www.editorialedomani.it/rss", "section": "italia", "priority": 2},
-  {"name": "Il Fatto Quotidiano", "url": "https://www.ilfattoquotidiano.it/feed/", "section": "italia", "priority": 3},
-  {"name": "Nicola Porro", "url": "https://www.nicolaporro.it/feed/", "section": "italia", "priority": 3},
-  {"name": "ANSA Mondo", "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml", "section": "mondo", "priority": 1},
-  {"name": "ANSA Cultura", "url": "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml", "section": "varia_cultura", "priority": 1},
-  {"name": "Repubblica Esteri", "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml", "section": "mondo", "priority": 1},
-  {"name": "Sole 24 Ore Mondo", "url": "https://www.ilsole24ore.com/rss/mondo.xml", "section": "mondo", "priority": 2},
-  {"name": "Repubblica Tecnologia", "url": "https://www.repubblica.it/rss/tecnologia/rss2.0.xml", "section": "tech", "priority": 1},
-  {"name": "ANSA Tecnologia", "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia_rss.xml", "section": "tech", "priority": 1},
-  {"name": "Punto Informatico", "url": "https://www.punto-informatico.it/feed/", "section": "tech", "priority": 2},
-  {"name": "Repubblica Cultura", "url": "https://www.repubblica.it/rss/cultura/rss2.0.xml", "section": "varia_cultura", "priority": 1},
-  {"name": "Sole 24 Ore Cultura", "url": "https://www.ilsole24ore.com/rss/cultura.xml", "section": "varia_cultura", "priority": 2},
-  {"name": "Repubblica Green", "url": "https://www.repubblica.it/rss/green-and-blue/rss2.0.xml", "section": "varia_scienza", "priority": 2},
-  {"name": "ANSA Salute", "url": "https://www.ansa.it/canale_saluteebenessere/notizie/saluteebenessere_rss.xml", "section": "varia_scienza", "priority": 1},
-  {"name": "Repubblica Salute", "url": "https://www.repubblica.it/rss/salute/rss2.0.xml", "section": "varia_scienza", "priority": 2},
-  {"name": "Repubblica Ambiente", "url": "https://www.repubblica.it/rss/ambiente/rss2.0.xml", "section": "varia_scienza", "priority": 2},
-  {"name": "Media INAF", "url": "https://www.media.inaf.it/feed/", "section": "varia_scienza", "priority": 2},
-  {"name": "Galileo", "url": "https://www.galileonet.it/feed/", "section": "varia_scienza", "priority": 2},
-  {"name": "Adnkronos Esteri", "url": "https://www.adnkronos.com/RSS_Esteri.xml", "section": "mondo", "priority": 2},
-  {"name": "Adnkronos Cultura", "url": "https://www.adnkronos.com/RSS_Cultura.xml", "section": "varia_cultura", "priority": 2},
-  {"name": "Rai News", "url": "https://www.rainews.it/rss/tutti", "section": "misto", "priority": 2},
-  {"name": "Il Post", "url": "https://www.ilpost.it/feed", "section": "misto", "priority": 2},
-  {"name": "EtaBeta Rai", "url": "https://giuliomagnifico.github.io/raiplay-feed/feed_etabeta.xml", "section": "varia_scienza", "priority": 2}
+ {
+  "name": "ANSA Politica",
+  "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
+  "section": "italia",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Cronaca",
+  "url": "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
+  "section": "italia",
+  "priority": 1
+ },
+ {
+  "name": "ANSA",
+  "url": "https://www.ansa.it/sito/ansait_rss.xml",
+  "section": "italia",
+  "priority": 1
+ },
+ {
+  "name": "la Repubblica",
+  "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
+  "section": "italia",
+  "priority": 2
+ },
+ {
+  "name": "Open",
+  "url": "https://www.open.online/feed/",
+  "section": "italia",
+  "priority": 2
+ },
+ {
+  "name": "Domani",
+  "url": "https://www.editorialedomani.it/rss",
+  "section": "italia",
+  "priority": 2
+ },
+ {
+  "name": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/feed/",
+  "section": "italia",
+  "priority": 3
+ },
+ {
+  "name": "Nicola Porro",
+  "url": "https://www.nicolaporro.it/feed/",
+  "section": "italia",
+  "priority": 3
+ },
+ {
+  "name": "ANSA Mondo",
+  "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
+  "section": "mondo",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Cultura",
+  "url": "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml",
+  "section": "varia_cultura",
+  "priority": 1
+ },
+ {
+  "name": "Repubblica Esteri",
+  "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
+  "section": "mondo",
+  "priority": 1
+ },
+ {
+  "name": "Sole 24 Ore Mondo",
+  "url": "https://www.ilsole24ore.com/rss/mondo.xml",
+  "section": "mondo",
+  "priority": 2
+ },
+ {
+  "name": "Repubblica Tecnologia",
+  "url": "https://www.repubblica.it/rss/tecnologia/rss2.0.xml",
+  "section": "tech",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Tecnologia",
+  "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia_rss.xml",
+  "section": "tech",
+  "priority": 1
+ },
+ {
+  "name": "Punto Informatico",
+  "url": "https://www.punto-informatico.it/feed/",
+  "section": "tech",
+  "priority": 2
+ },
+ {
+  "name": "Repubblica Cultura",
+  "url": "https://www.repubblica.it/rss/cultura/rss2.0.xml",
+  "section": "varia_cultura",
+  "priority": 1
+ },
+ {
+  "name": "Sole 24 Ore Cultura",
+  "url": "https://www.ilsole24ore.com/rss/cultura.xml",
+  "section": "varia_cultura",
+  "priority": 2
+ },
+ {
+  "name": "Repubblica Green",
+  "url": "https://www.repubblica.it/rss/green-and-blue/rss2.0.xml",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "ANSA Salute",
+  "url": "https://www.ansa.it/canale_saluteebenessere/notizie/saluteebenessere_rss.xml",
+  "section": "varia_scienza",
+  "priority": 1
+ },
+ {
+  "name": "Repubblica Salute",
+  "url": "https://www.repubblica.it/rss/salute/rss2.0.xml",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "Repubblica Ambiente",
+  "url": "https://www.repubblica.it/rss/ambiente/rss2.0.xml",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "Media INAF",
+  "url": "https://www.media.inaf.it/feed/",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "Galileo",
+  "url": "https://www.galileonet.it/feed/",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "Adnkronos Esteri",
+  "url": "https://www.adnkronos.com/RSS_Esteri.xml",
+  "section": "mondo",
+  "priority": 2
+ },
+ {
+  "name": "Adnkronos Cultura",
+  "url": "https://www.adnkronos.com/RSS_Cultura.xml",
+  "section": "varia_cultura",
+  "priority": 2
+ },
+ {
+  "name": "Rai News",
+  "url": "https://www.rainews.it/rss/tutti",
+  "section": "misto",
+  "priority": 2
+ },
+ {
+  "name": "Il Post",
+  "url": "https://www.ilpost.it/feed",
+  "section": "misto",
+  "priority": 2
+ },
+ {
+  "name": "EtaBeta Rai",
+  "url": "https://giuliomagnifico.github.io/raiplay-feed/feed_etabeta.xml",
+  "section": "varia_scienza",
+  "priority": 2
+ },
+ {
+  "name": "ANSA Cinema",
+  "url": "https://www.ansa.it/sito/notizie/cultura/cinema/cinema_rss.xml",
+  "section": "varia_cultura",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Europa",
+  "url": "https://www.ansa.it/europa/notizie/rss.xml",
+  "section": "mondo",
+  "priority": 1
+ },
+ {
+  "name": "Repubblica Spettacoli",
+  "url": "https://www.repubblica.it/rss/spettacoli/rss2.0.xml",
+  "section": "varia_cultura",
+  "priority": 2
+ },
+ {
+  "name": "Cinematografo",
+  "url": "https://www.cinematografo.it/feed/",
+  "section": "varia_cultura",
+  "priority": 2
+ },
+ {
+  "name": "Rivista Studio",
+  "url": "https://www.rivistastudio.com/feed/",
+  "section": "varia_cultura",
+  "priority": 3
+ },
+ {
+  "name": "Il Sole 24 Ore Società",
+  "url": "https://www.ilsole24ore.com/rss/italia.xml",
+  "section": "misto",
+  "priority": 3
+ }
 ]
