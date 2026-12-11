@@ -1,6 +1,6 @@
 {
- "generated_at": 1796894355,
- "updated_at": 1796894355,
+ "generated_at": 1796958647,
+ "updated_at": 1796958647,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,93 +12,51 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "Nuovo round di colloqui sull'Ucraina, Zelensky all'attacco di Trump",
-   "summary": "Irritato per il mancato invito al G20 e forte dei cambi di equilibrio al Congresso, il presidente ucraino va giù duro col tycoon. «Dichiarazioni ungrateful », commenta l’amministrazione Usa. Putin incalza: «Non ho dubbi, vinceremo alle nostre condizioni»",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/09/ansa-nuovo-round-di-colloqui-sullucraina-zelensky-allattacco-di-trump_c10cb40e-5fb1-48ff-9cc2-87f4bbbce73a.html",
-   "pub_ts": 1796894280,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/09/ansa-nuovo-round-di-colloqui-sullucraina-zelensky-allattacco-di-trump_c10cb40e-5fb1-48ff-9cc2-87f4bbbce73a.html",
-     "title": "Nuovo round di colloqui sull'Ucraina, Zelensky all'attacco di Trump"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/nuovo-round-di-colloqui-sullucraina-zelensky-allattacco-di-trump_0810f8c1-57c9-4712-b0d7-5e479be31e1d.html",
-     "title": "Nuovo round di colloqui sull'Ucraina, Zelensky all'attacco di Trump"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/rubio-da-zelensky-parole-ingrate-ucraina-non-esisterebbe-senza-nostro-sostegno_c75de4f7-c7ea-4182-8d9c-7bfd41bf38a8.html",
-     "title": "Rubio, 'da Zelensky parole ingrate, Ucraina non esisterebbe senza nostro sostegno'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-trump-non-vuole-farci-vincere-rubio-ingrato-aereo-mosca-patel-oggi-discorso-putin-2a93bc67-e8b7-4ca1-8faa-e13a57a673d9.html",
-     "title": "Zelensky: \"Trump non vuole che vinciamo\". Rubio: \"Ingrato\""
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-botta-risposta-zelensky-rubio_6sB6DNdjTRcT2MGR4WJy8k",
-     "title": "Ucraina, Rubio avverte Zelensky: \"Da lui parole ingrate, Kiev senza gli Usa non esisterebbe più\""
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/trump-non-vuole-che-ucraina-vinca-zelensky-alza-posta-rubio-ingrato-jyfhh42g",
-     "title": "«Trump non vuole che l’Ucraina vinca». Zelensky alza la posta, Rubio lo attacca"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
     {
      "tema": "Israele",
      "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    },
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
    "area": "italia",
-   "title": "Israele, giornata decisiva per il nuovo governo: Eisenkot alla prova della fiducia",
-   "summary": "Nel pomeriggio la Knesset si esprime sull’esecutivo. Che sarà più forte dopo l’accordo con i deputati di Ebraismo unito, l’ex generale dovrebbe ottenere almeno 52 voti su 120, contro i circa 46 della coalizione di Netanyahu",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_governo_eisenkot_fiducia_netanyahu-425784505/?rss",
-   "pub_ts": 1796887935,
-   "n_sources": 6,
+   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+   "summary": "Il governo guidato dal Benjamin Netanyahu arriva ufficialmente al capolinea. Gadi Eisenkot è il nuovo primo ministro di Israele. La Knesset ha votato la fiducia al governo guidato dall’ex capo di Stato maggiore e leader di Yashar con 58 voti favorevoli e 50 contrari. Undici deputati si sono astenuti e uno era assente. Hanno votato […] L'articolo Eisenkot è il nuovo primo ministro di Israele:…",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+   "pub_ts": 1796953320,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_governo_eisenkot_fiducia_netanyahu-425784505/?rss",
-     "title": "Israele, giornata decisiva per il nuovo governo: Eisenkot alla prova della fiducia"
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+     "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
-     "title": "Al via il governo Eisenkot, Netanyahu capo dell'opposizione"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
+     "title": "Svolta in Israele, nasce il fragile governo di Eisenkot"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-fragile-fiducia-eisenkot-58-si-50-no-netanyahu-governo-controllato-da-terroristi-82302926-a72b-438c-a0e7-0addaab6727a.html",
+     "title": "Israele volta pagina, per Eisenkot 58 sì e 50 no. Netanyahu: \"Un governo controllato dai terroristi\""
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_governo_eisenkot_fiducia_netanyahu-425784505/",
-     "title": "Israele, giornata decisiva per il nuovo governo: Eisenkot alla prova della fiducia"
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
+     "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
+     "title": "Il partito ultraortodosso che ha portato Eisenkot al governo di Israele"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-governo-eisenkot-voto-oggi-knesset_1J8T1QwtEHsQjZ366QA1sE",
-     "title": "Israele, oggi voto di fiducia sul governo Eisenkot. Dagli ultraortodossi ai coloni, l'accordo di coalizione"
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gadi-eisenkot-primo-ministro_3OKBp2fKcFggG8GiK9piLy",
+     "title": "Israele, Eisenkot è il nuovo primo ministro. Meloni: \"Pronta a lavorare insieme per pace\". Trump: \"Penso che farà un grande lavoro\""
     },
     {
      "name": "Domani",
@@ -106,9 +64,56 @@
      "title": "Il giorno di Eisenkot: sì degli ultraortodossi al governo anti-Netanyahu"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/09/coalizione-eisenkot-israele/",
-     "title": "Alla fine Eisenkot si è accordato con gli ultraortodossi"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
+     "title": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/eisenkot-ce-lha-fatta-e-primo-ministro-di-israele-estromesso-netanyahu/",
+     "title": "Eisenkot ce l’ha fatta: è primo ministro di Israele, finisce l’era Netanyahu"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
+   "area": "italia",
+   "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato",
+   "summary": "“Presidente Meloni, lei oggi è venuta nell’Aula del Senato e da presidente del Consiglio ha attaccato frontalmente un senatore che è un eroe dell’antimafia. Questo si chiama squadrismo e ha rivelato tutta la sua storia, ha rivelato perfettamente chi è. Lei, presidente Meloni, è una fascista”. Lo ha detto il capogruppo M5s a Palazzo Madama, […] L'articolo Meloni contro Scarpinato, Pirondini (M5s)…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
+   "pub_ts": 1796936449,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
+     "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+     "title": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/vi-dovete-vergognare-fascisti-meloni-attacca-scarpinato-caos-in-senato/",
+     "title": "“Vi dovete vergognare”, “Fascisti”. Meloni attacca Scarpinato, caos in Senato"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/scarpinato-meloni-stragi-92-notizie/8599016/",
+     "title": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”"
     }
    ]
   },
@@ -124,38 +129,28 @@
      "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "italia",
-   "title": "Crolla muro su una tenda a Gaza, morto un bambino",
-   "summary": "(Adnkronos) - Il partito Yashar ha firmato un accordo di coalizione con la formazione ultraortodossa Ebraismo Unito della Torah (Utj), completando così un passaggio decisivo verso la nascita del nuovo esecutivo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html",
-   "pub_ts": 1796892960,
-   "n_sources": 5,
+   "area": "mondo",
+   "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”",
+   "summary": "\"Ha subito la stessa sorte dei suoi sostenitori a Washington\"",
+   "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
+   "pub_ts": 1796954384,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
+     "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html",
-     "title": "Crolla muro su una tenda a Gaza, morto un bambino"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html",
+     "title": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-fiducia-governo-eisenkot-gaza-alluvioni-bombe-uccisa-bambina-6-anni-ecc5e12c-4bb3-4c33-ac4c-86950f895423.html",
-     "title": "Oggi la fiducia al governo Eisenkot. A Gaza City un muro crolla su una tenda, morto un bambino"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-governo-eisenkot-voto-news_3AH9DHCjMH6mHTzqsFJiCM",
-     "title": "Israele, giovedì voto di fiducia per il governo Eisenkot. L'Iran avverte: \"Impari dai fallimenti di Netanyahu e Trump\""
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/guerra-usa-iran-stati-uniti-arabia-saudita-attacco-torre-riad-feriti-n1sr5ctw",
-     "title": "Israele, Eisenkot ha trovato l’accordo di coalizione con gli ultraortodossi in vista del voto di fiducia"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/economia-finanza/ef-articoli/israele-il-governo-eisenkot-alla-prova-della-fiducia-tutti-i-rischi/",
-     "title": "Israele, il governo Eisenkot alla prova della fiducia: tutti i rischi"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/",
+     "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”"
     }
    ]
   },
@@ -167,37 +162,32 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Meloni: 'La proposta di bilancio Ue non è ricevibile, accordo lontano'",
-   "summary": "La premier in aula per le comunicazioni in vista del prossimo consiglio europeo: «Non accettiamo di pagare di più per ottenere di meno». L’accordo è lontano e palazzo Chigi non «si farà dettare i tempi». Sui migranti, «oggi l’Ue parla la nostra lingua»",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-   "pub_ts": 1796892635,
-   "n_sources": 4,
+   "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
+   "summary": "Dibattito infuocato in Parlamento su bilancio Ue e sostegno all'Ucraina. La premier attacca le opposizioni: «Campo largo ma vuoto». Al senato lo scontro sulla vicenda Mafia e appalti",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+   "pub_ts": 1796936682,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-     "title": "Meloni: 'La proposta di bilancio Ue non è ricevibile, accordo lontano'"
-    },
-    {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/meloni-la-proposta-di-bilancio-ue-non-e-ricevibile-accordo-lontano_d0c529b6-90c9-43b1-b4a0-3c7fb3f4d094.html",
-     "title": "Meloni, la proposta di bilancio Ue non è ricevibile, accordo lontano"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+     "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
-     "title": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/",
+     "title": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/meloni-proposta-bilancio-ue-non-e-ricevibile-accordo-lontano-AJA7pWhC",
-     "title": "Meloni: no a finanziare il bilancio Ue con Ets, ok al prestito Ue a Kiev ma limitato al 2027"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/10/meloni-ucraina-ue-camera-senato-opposizione-replica-diretta/",
+     "title": "Bagarre al Senato, Meloni accusa gli M5s: «Avete difeso un senatore che ha tentato di depistare, vergognatevi». Licheri portato fuori dall’aula- La diretta"
     }
    ]
   },
@@ -205,32 +195,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Germania e AfD",
-     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Weidel: “Indecente usare l’Olocausto contro di noi”. Attacco a Italia e Francia",
-   "summary": "La leader di Alternative für Deutschland: “Basta finanziare i debiti dei Paesi Ue”. Tutti uomini nel gabinetto del neo-governatore della Sassonia-Anhalt",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/alice_weidel_olocausto_attacco_italia_francia-425783868/?rss",
-   "pub_ts": 1796860800,
+   "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+   "summary": "“La Federazione Russa dispone di un arsenale nucleare che, considerando nel suo complesso le armi nucleari tattiche, e voglio sottolineare proprio questo aspetto, è di gran lunga superiore, di diverse volte, al potenziale complessivo di tutti i Paesi della Nato messi insieme”. Lo ha detto nella mattinata italiana Vladimir Putin durante la conferenza stampa di […] L'articolo Putin: “La Russia ha…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+   "pub_ts": 1796927603,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/alice_weidel_olocausto_attacco_italia_francia-425783868/?rss",
-     "title": "Weidel: “Indecente usare l’Olocausto contro di noi”. Attacco a Italia e Francia"
-    },
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_773ff51f-6c75-48f3-b070-995a1e0fd608.html",
-     "title": "Weidel, taglieremo fondi alla Ue e non finanzieremo i debiti degli altri Stati"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+     "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\""
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/germania-afd-sassonia-anhalt-merz-weidel-siegmund-figebooi",
-     "title": "AfD avverte Italia e Francia: «Non finanzieremo più i debiti degli altri Stati Ue»"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/putin-russia-armi-nucleari-europa_4ZQPrrpKW2ustLdpNjyp5G",
+     "title": "Putin, il 'messaggio' all'Europa: \"Le armi nucleari della Russia non hanno rivali\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/arsenale-nucleare-russia-nato-dati-notizie/8598881/",
+     "title": "Putin: “La Russia ha un arsenale nucleare di gran lunga superiore alla Nato”. Ma il vantaggio riguarda solo le armi tattiche"
     }
    ]
   },
@@ -243,22 +237,103 @@
     }
    ],
    "area": null,
-   "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
-   "summary": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
-   "pub_ts": 1796834672,
+   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
+   "summary": "Il riconoscimento arriva esattamente un anno dopo che Amodei è stato tra i protagonisti del riconoscimento collettivo assegnato nel 2025 agli \"Architetti dell'intelligenza artificiale\"",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+   "pub_ts": 1796926800,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
+    },
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html",
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_af64a776-dc8e-4df2-a9ec-9bc8468d1f09.html",
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/dario-amodei-il-papa-di-claude-e-la-persona-dellanno-2026-di-time-3e005a4f-3496-4390-9a51-6b81d3128272.html",
+     "title": "Dario Amodei, il \"papà\" di Claude è la Persona dell'Anno 2026 di Time"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/dario-amodei-anthropic-persona-anno-2026-time_76J5rOeU4DMWnLPF8hdT0g",
+     "title": "Dario Amodei di Anthropic è la Persona dell'anno di 'Time'"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/10/dario-amodei-persona-anno-time/",
+     "title": "Dario Amodei è la persona dell’anno di Time"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Nvidia e chip",
+     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
+    }
+   ],
+   "area": null,
+   "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
+   "summary": "Dopo 11 giorni di dimissioni, Jensen Huang è tornato al comando di NVIDIA con uno stipendio di 1 dollaro all'anno, senza bonus né azioni fino al 2028.",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
+   "pub_ts": 1796922859,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
-     "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
+     "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni"
     },
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/07/news/muse-meta-assistente-ia-come-funziona-425778624/?rss",
-     "title": "Abbiamo provato Muse, l’assistente IA di Meta che vuole diventare “qualcuno”"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/10/nvidia-jensen-huang-paga-1-dollaro/",
+     "title": "Nvidia ha ridotto la paga di Jensen Huang a 1 dollaro"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/jensen-huang-torna-nvidia-si-fa-pagare-1-dollaro-anno/",
+     "title": "Jensen Huang torna in NVIDIA e si fa pagare 1 dollaro all’anno"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia",
+   "summary": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
+   "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
+   "pub_ts": 1796909295,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
+     "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia"
     },
     {
      "name": "Rivista Studio",
@@ -269,47 +344,6 @@
   },
   {
    "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'",
-   "summary": "\"Soprattutto in campagna elettorale, per sapere cosa è vero\"",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
-   "pub_ts": 1796834234,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
-     "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_07f10648-60e3-4c45-a0fe-2a1a2a1521dd.html",
-     "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Aruba Cloud regala fino a 250 euro di credito per provare server e servizi AI",
-   "summary": "Aruba Cloud sta regalando fino a 250€ di credito per provare server e servizi AI, incluse le infrastrutture dedicate per sviluppare app.",
-   "link": "https://www.punto-informatico.it/aruba-cloud-regala-fino-250-euro-credito-provare-server-servizi-ai/",
-   "pub_ts": 1796894345,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/aruba-cloud-regala-fino-250-euro-credito-provare-server-servizi-ai/",
-     "title": "Aruba Cloud regala fino a 250 euro di credito per provare server e servizi AI"
-    }
-   ]
-  },
-  {
-   "category": "tech",
    "contesto": [
     {
      "tema": "Intelligenza artificiale",
@@ -317,17 +351,17 @@
     }
    ],
    "area": null,
-   "title": "ChatGPT, nuove protezioni contro le richieste violente: cosa cambia",
-   "summary": "OpenAI introduce su ChatGPT avvisi, chiusura delle conversazioni e sospensione dell'account per chi mostra un interesse persistente per la violenza.",
-   "link": "https://www.punto-informatico.it/chatgpt-nuove-protezioni-contro-richieste-violente-cosa-cambia/",
-   "pub_ts": 1796893482,
+   "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026",
+   "summary": "Google Gemini conquista il primo posto davanti a CieID e ChatGpt. Tre assistenti di intelligenza artificiale figurano tra le dieci applicazioni gratuite più scaricate dagli italiani. Tra i videogiochi gratis dominano invece i puzzle, con Block Blast in testa.",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
+   "pub_ts": 1796936945,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/chatgpt-nuove-protezioni-contro-richieste-violente-cosa-cambia/",
-     "title": "ChatGPT, nuove protezioni contro le richieste violente: cosa cambia"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
+     "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026"
     }
    ]
   },
@@ -335,55 +369,55 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana",
-   "summary": "(Adnkronos) - Cifra stellare per l'abito indossato dalla principessa il 29 giugno 1994, la stessa sera in cui il principe Carlo confessò la sua infedeltà",
-   "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_3eef8d20-414b-4242-82d5-1536a5b3ebca.html",
-   "pub_ts": 1796840222,
-   "n_sources": 4,
+   "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch",
+   "summary": "È stato annunciato Twin Peaks: The Game, il primo vero videogioco ufficiale tratto dalla serie creata da David Lynch e Mark Frost, sviluppato con la collaborazione degli eredi di Lynch, morto nel gennaio 2025. Come racconta il Guardian, il progetto è stato presentato il 9 dicembre durante Day of the Devs, la vetrina dedicata ai […]",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
+   "pub_ts": 1796922420,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_3eef8d20-414b-4242-82d5-1536a5b3ebca.html",
-     "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana"
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
+     "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/twin-peaks-diventa-un-videogioco-si-indaga-nei-panni-dellagente-cooper-0f10500f-bc62-4e8d-afa2-a24a272435b7.html",
+     "title": "\"Twin Peaks\" diventa un videogioco, si indaga nei panni dell'agente Cooper"
+    },
+    {
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/twin-peaks-the-game-videogioco-ufficiale-david-lynch/",
+     "title": "È stato annunciato il primo videogioco ufficiale di Twin Peaks"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile",
+   "summary": "L’artista celebra il debutto con un’edizione speciale e un tour. E racconta la follia e l’innocenza degli esordi. “Oggi mi sento come allora, ho imparato a dare il giusto peso ai giudizi degli altri”",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
+   "pub_ts": 1796906924,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
+     "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/09/asta-revenge-dress-diana-spencer/",
-     "title": "È stato venduto all’asta il famoso “revenge dress” di Diana Spencer"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/lady-diana-asta-revenge-dress_7lFbqiokYRWjZ0MXRlk1z6",
-     "title": "Il 'revenge dress' di Lady Diana venduto all'asta per oltre 7 milioni di dollari"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/lady-diana-asta-record-sotheby-s-il-vestito-vendetta-AJYacygC",
-     "title": "Lady Diana, asta record da Sotheby’s per il «vestito della vendetta»"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Addio a Rossella Izzo, voce di Meryl Streep e regista di grandi fiction tv",
-   "summary": "Morta a 73 anni una delle grandi protagoniste del doppiaggio italiano, vincitrice di un Nastro d'Argento per l'interpretazione vocale di Sarandon in 'Thelma & Louise'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/09/addio-a-rossella-izzo-voce-di-meryl-streep-e-regista-di-grandi-fiction-tv_f128fa4d-0c8d-4f20-b9b7-38d5c38967e6.html",
-   "pub_ts": 1796891312,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/09/addio-a-rossella-izzo-voce-di-meryl-streep-e-regista-di-grandi-fiction-tv_f128fa4d-0c8d-4f20-b9b7-38d5c38967e6.html",
-     "title": "Addio a Rossella Izzo, voce di Meryl Streep e regista di grandi fiction tv"
+     "link": "https://www.ilpost.it/2026/12/10/pinochet-20-anni-morte-politica/",
+     "title": "La normalizzazione di Pinochet, vent’anni dopo"
     },
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/09/news/addio_a_rossella_izzo_straordinaria_voce_di_meryl_streep_e_susan_sarandon-425783974/?rss",
-     "title": "Addio a Rossella Izzo, straordinaria voce di Meryl Streep e Susan Sarandon"
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/10/news/mika_intervista_venti_anni_debutto_life_in_cartoon_motion-425783693/?rss",
+     "title": "Mika: “Un successo lungo vent’anni. Ora nessuno mi può giudicare”"
     }
    ]
   },
@@ -391,45 +425,27 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno",
-   "summary": "Dall’Associazione Civita predisposti dieci indicatori. Giordani: «La sfida è portare la cultura al centro delle strategie d’impresa e, più in generale, dei nostri modelli di sviluppo sostenibile»",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
-   "pub_ts": 1796840493,
-   "n_sources": 2,
+   "title": "È morto Don McLean, cantante e autore di “American Pie”",
+   "summary": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
+   "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
+   "pub_ts": 1796940720,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
-     "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
+     "title": "È morto Don McLean, cantante e autore di “American Pie”"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/responsabilita-culturale-imprese-pronto-modello-contare-e-raccontare-quello-che-fanno-AJOSRsgC",
-     "title": "Responsabilità culturale delle imprese, pronto un modello per contare (e raccontare) quello che fanno"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
-   "summary": "Nella seconda edizione il riconoscimento è andato a Storia di un’amicizia (Quodlibet) e Non scrivere di me (Einaudi)",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-   "pub_ts": 1796839831,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-     "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/2026/12/10/news/don_mclean_morto_anni_american_pie_chi_era-425786948/?rss",
+     "title": "Don McLean è morto a 81 anni: bye bye mr “American Pie”"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/cultura/premio-magis-bancomat-vincono-ermanno-cavazzoni-e-veronica-raimo-b893lzis",
-     "title": "Premio Magis Bancomat, vincono Ermanno Cavazzoni e Veronica Raimo"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/2026/12/10/news/don_mclean_morto_anni_american_pie_chi_era-425786948/",
+     "title": "Don McLean è morto a 81 anni: bye bye mr “American Pie”"
     }
    ]
   },
@@ -437,27 +453,31 @@
    "category": "cultura",
    "contesto": [
     {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    },
+    {
+     "tema": "Premi letterari",
+     "testo": "Il Premio Strega è il più importante premio letterario italiano per un romanzo; il Nobel per la letteratura va a un autore per l'insieme dell'opera. Tra i premi europei ci sono il Goncourt (Francia) e il Booker (Regno Unito)."
     }
    ],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
-   "pub_ts": 1796824800,
+   "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
+   "summary": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
+   "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
+   "pub_ts": 1796944167,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
+     "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/09/mercoledi-9-dicembre-3/",
-     "title": "Mercoledì 9 dicembre"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/photoansa-tutti-i-video-della-presentazione-al-maxxi_a90cc7cb-3630-46ab-a859-c0c1177fc86e.html",
+     "title": "PHOTOANSA Tutti i video della presentazione al Maxxi"
     }
    ]
   },
@@ -465,17 +485,45 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "I quadri 'dialogano' con antiche cornici al Palazzo Ducale di Guastalla",
-   "summary": "Dal 12 dicembre una mostra mette in relazione mondi apparentemente lontani",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/i-quadri-dialogano-con-antiche-cornici-al-palazzo-ducale-di-guastalla_90611192-3f80-4c03-bd8c-0a4716d2db55.html",
-   "pub_ts": 1796893827,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria",
+   "summary": "Dopo il trionfo di \"Diamanti\", il regista italo-turco torna con un racconto corale sull’amicizia e la fragilità della memoria",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
+   "pub_ts": 1796937120,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
+     "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/la-memoria-lamicizia-e-una-diva-fragile-il-nuovo-incanto-di-ferzan-ozpetek-d8bc74b4-f825-4dd7-8669-229ee5b4fe4f.html",
+     "title": "La memoria, l’amicizia e una diva fragile: il nuovo incanto di Ferzan Ozpetek"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
+   "summary": "Archeo-stazione si è aggiudicata il premio assoluto best station del Prix Versailles 2026",
+   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
+   "pub_ts": 1796930340,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
+     "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'"
+    },
+    {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/i-quadri-dialogano-con-antiche-cornici-al-palazzo-ducale-di-guastalla_90611192-3f80-4c03-bd8c-0a4716d2db55.html",
-     "title": "I quadri 'dialogano' con antiche cornici al Palazzo Ducale di Guastalla"
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_fdfbe2be-2f4f-48e3-b4c7-9b6590cbfa63.html",
+     "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'"
     }
    ]
   },
@@ -483,22 +531,22 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
-   "summary": "Studio dalle università di Padova e Pisa 'i ritmi cardiaci si influenzano reciprocamente'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
-   "pub_ts": 1796856748,
+   "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+",
+   "summary": "Siglato accordo tra la fondazione e la società di cybersicurezza. 'Insieme per il futuro dei bimbi'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
+   "pub_ts": 1796930185,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
-     "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
+     "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+"
     },
     {
      "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_e030ae35-aacf-4243-acb0-96911b4f6865.html",
-     "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_ece01576-7d77-46fb-8a56-d3396cc47a0b.html",
+     "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+"
     }
    ]
   },
@@ -506,208 +554,208 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Covid, identikit della nuova variante 'Perijove': tra i sintomi febbre, tosse e mal di gola",
-   "summary": "Avanza negli Stati Uniti e in Europa, è sotto osservazione con le sue 24 mutazioni. Pregliasco: “Ha un’alta capacità di contagio”. “Burioni: “L’unico modo per schermarci è fare il vaccino”",
-   "link": "https://www.rainews.it/articoli/2026/12/covid-identikit-della-nuova-variante-perijove-tra-i-sintomi-febbre-tosse-e-mal-di-gola--4211d283-93cd-4023-a7bc-866f11bc8565.html",
-   "pub_ts": 1796880360,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/covid-identikit-della-nuova-variante-perijove-tra-i-sintomi-febbre-tosse-e-mal-di-gola--4211d283-93cd-4023-a7bc-866f11bc8565.html",
-     "title": "Covid, identikit della nuova variante 'Perijove': tra i sintomi febbre, tosse e mal di gola"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/2026/12/09/news/covid_nuova_variante_perijove_sintomi-425783014/?rss",
-     "title": "Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio",
-   "summary": "Una nuova analisi suggerisce che l'esercizio fisico non sia solo uno strumento per migliorare i sintomi, ma potrebbe diminuire il rischio che la malattia si aggravi",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
-   "pub_ts": 1796816420,
+   "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori",
+   "summary": "Gli obiettivi europei del Pnrr, sulla carta, sono stati raggiunti. Ma la riforma della sanità territoriale è ancora in alto mare. Quasi tre Case della comunità su dieci non dispongono di tutti i servizi obbligatori e 332 delle 1.802 programmate dalle Regioni non ne hanno attivato nemmeno uno. Un terzo degli Ospedali di comunità deve […] L'articolo Sanità territoriale, la riforma è in alto mare:…",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
+   "pub_ts": 1796923446,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
-     "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
+     "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/gimbe-sanita-territoriale-riforma-ssn-case-comunita-notizie/8598802/",
+     "title": "Sanità territoriale, la riforma è in alto mare: incomplete 3 Case di comunità su 10. E mancano 4mila posti letto"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
+   "summary": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
+   "pub_ts": 1796919119,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
+     "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia"
     },
     {
      "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/labrevolution/2026/12/09/news/sclerosi_multipla_l_attivita_fisica_riduce_il_rischio_di_ricadute-425782397/?rss",
-     "title": "Sclerosi multipla, l'attività fisica riduce il rischio di ricadute"
+     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/10/news/tumore_al_seno_con_i_test_genomici_si_puo_evitare_il_35_delle_chemioterapie-425785711/?rss",
+     "title": "Tumore al seno, con i test genomici si può evitare il 35% delle chemioterapie"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Nuovo round di colloqui sull'Ucraina, Zelensky all'attacco di Trump",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/09/ansa-nuovo-round-di-colloqui-sullucraina-zelensky-allattacco-di-trump_c10cb40e-5fb1-48ff-9cc2-87f4bbbce73a.html",
-   "description": "Irritato per il mancato invito al G20 e forte dei cambi di equilibrio al Congresso, il presidente ucraino va giù duro col tycoon. «Dichiarazioni ungrateful », commenta l’amministrazione Usa. Putin incalza: «Non ho dubbi, vinceremo alle nostre condizioni»",
-   "pub_ts": 1796894280,
-   "source": "ANSA Europa",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Israele, giornata decisiva per il nuovo governo: Eisenkot alla prova della fiducia",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_governo_eisenkot_fiducia_netanyahu-425784505/?rss",
-   "description": "Nel pomeriggio la Knesset si esprime sull’esecutivo. Che sarà più forte dopo l’accordo con i deputati di Ebraismo unito, l’ex generale dovrebbe ottenere almeno 52 voti su 120, contro i circa 46 della coalizione di Netanyahu",
-   "pub_ts": 1796887935,
+   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+   "description": "Il governo guidato dal Benjamin Netanyahu arriva ufficialmente al capolinea. Gadi Eisenkot è il nuovo primo ministro di Israele. La Knesset ha votato la fiducia al governo guidato dall’ex capo di Stato maggiore e leader di Yashar con 58 voti favorevoli e 50 contrari. Undici deputati si sono astenuti e uno era assente. Hanno votato […] L'articolo Eisenkot è il nuovo primo ministro di Israele:…",
+   "pub_ts": 1796953320,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Crolla muro su una tenda a Gaza, morto un bambino",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_6d71d576-1272-4c26-8d9a-d5fac29a26e2.html",
-   "description": "(Adnkronos) - Il partito Yashar ha firmato un accordo di coalizione con la formazione ultraortodossa Ebraismo Unito della Torah (Utj), completando così un passaggio decisivo verso la nascita del nuovo esecutivo",
-   "pub_ts": 1796892960,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni: 'La proposta di bilancio Ue non è ricevibile, accordo lontano'",
+   "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-   "description": "La premier in aula per le comunicazioni in vista del prossimo consiglio europeo: «Non accettiamo di pagare di più per ottenere di meno». L’accordo è lontano e palazzo Chigi non «si farà dettare i tempi». Sui migranti, «oggi l’Ue parla la nostra lingua»",
-   "pub_ts": 1796892635,
+   "description": "“Presidente Meloni, lei oggi è venuta nell’Aula del Senato e da presidente del Consiglio ha attaccato frontalmente un senatore che è un eroe dell’antimafia. Questo si chiama squadrismo e ha rivelato tutta la sua storia, ha rivelato perfettamente chi è. Lei, presidente Meloni, è una fascista”. Lo ha detto il capogruppo M5s a Palazzo Madama, […] L'articolo Meloni contro Scarpinato, Pirondini (M5s)…",
+   "pub_ts": 1796936449,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Weidel: “Indecente usare l’Olocausto contro di noi”. Attacco a Italia e Francia",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/alice_weidel_olocausto_attacco_italia_francia-425783868/?rss",
-   "description": "La leader di Alternative für Deutschland: “Basta finanziare i debiti dei Paesi Ue”. Tutti uomini nel gabinetto del neo-governatore della Sassonia-Anhalt",
-   "pub_ts": 1796860800,
+   "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”",
+   "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
+   "description": "\"Ha subito la stessa sorte dei suoi sostenitori a Washington\"",
+   "pub_ts": 1796954384,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Arriva in Italia Meta Muse, 'agente IA per la vita quotidiana, solo per over 18'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/08/arriva-in-italia-meta-muse-agente-ia-per-la-vita-quotidiana-solo-per_fe04ce0f-e543-4667-be8a-39868d23f7c5.html",
+   "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+   "description": "Dibattito infuocato in Parlamento su bilancio Ue e sostegno all'Ucraina. La premier attacca le opposizioni: «Campo largo ma vuoto». Al senato lo scontro sulla vicenda Mafia e appalti",
+   "pub_ts": 1796936682,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+   "description": "“La Federazione Russa dispone di un arsenale nucleare che, considerando nel suo complesso le armi nucleari tattiche, e voglio sottolineare proprio questo aspetto, è di gran lunga superiore, di diverse volte, al potenziale complessivo di tutti i Paesi della Nato messi insieme”. Lo ha detto nella mattinata italiana Vladimir Putin durante la conferenza stampa di […] L'articolo Putin: “La Russia ha…",
+   "pub_ts": 1796927603,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+   "description": "Il riconoscimento arriva esattamente un anno dopo che Amodei è stato tra i protagonisti del riconoscimento collettivo assegnato nel 2025 agli \"Architetti dell'intelligenza artificiale\"",
+   "pub_ts": 1796926800,
+   "source": "Repubblica Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
+   "description": "Dopo 11 giorni di dimissioni, Jensen Huang è tornato al comando di NVIDIA con uno stipendio di 1 dollaro all'anno, senza bonus né azioni fino al 2028.",
+   "pub_ts": 1796922859,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia",
+   "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
    "description": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
-   "pub_ts": 1796834672,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Benanti, 'rendere obbligatorio riconoscimento dei contenuti generati dall'IA'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/09/benanti-rendere-obbligatorio-riconoscimento-dei-contenuti-generati-dallia_cc4b2423-6c77-46a6-abd0-c54e60ece538.html",
-   "description": "\"Soprattutto in campagna elettorale, per sapere cosa è vero\"",
-   "pub_ts": 1796834234,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Aruba Cloud regala fino a 250 euro di credito per provare server e servizi AI",
-   "link": "https://www.punto-informatico.it/aruba-cloud-regala-fino-250-euro-credito-provare-server-servizi-ai/",
-   "description": "Aruba Cloud sta regalando fino a 250€ di credito per provare server e servizi AI, incluse le infrastrutture dedicate per sviluppare app.",
-   "pub_ts": 1796894345,
+   "pub_ts": 1796909295,
    "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "ChatGPT, nuove protezioni contro le richieste violente: cosa cambia",
-   "link": "https://www.punto-informatico.it/chatgpt-nuove-protezioni-contro-richieste-violente-cosa-cambia/",
-   "description": "OpenAI introduce su ChatGPT avvisi, chiusura delle conversazioni e sospensione dell'account per chi mostra un interesse persistente per la violenza.",
-   "pub_ts": 1796893482,
-   "source": "Punto Informatico",
+   "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
+   "description": "Google Gemini conquista il primo posto davanti a CieID e ChatGpt. Tre assistenti di intelligenza artificiale figurano tra le dieci applicazioni gratuite più scaricate dagli italiani. Tra i videogiochi gratis dominano invece i puzzle, con Block Blast in testa.",
+   "pub_ts": 1796936945,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Oltre sette milioni di dollari da Sotheby's per il vestito della vendetta di Diana",
-   "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/09/oltre-sette-milioni-di-dollari-da-sothebys-per-il-vestito-della-vendetta-di-diana_3eef8d20-414b-4242-82d5-1536a5b3ebca.html",
-   "description": "(Adnkronos) - Cifra stellare per l'abito indossato dalla principessa il 29 giugno 1994, la stessa sera in cui il principe Carlo confessò la sua infedeltà",
-   "pub_ts": 1796840222,
+   "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
+   "description": "È stato annunciato Twin Peaks: The Game, il primo vero videogioco ufficiale tratto dalla serie creata da David Lynch e Mark Frost, sviluppato con la collaborazione degli eredi di Lynch, morto nel gennaio 2025. Come racconta il Guardian, il progetto è stato presentato il 9 dicembre durante Day of the Devs, la vetrina dedicata ai […]",
+   "pub_ts": 1796922420,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Addio a Rossella Izzo, voce di Meryl Streep e regista di grandi fiction tv",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/09/addio-a-rossella-izzo-voce-di-meryl-streep-e-regista-di-grandi-fiction-tv_f128fa4d-0c8d-4f20-b9b7-38d5c38967e6.html",
-   "description": "Morta a 73 anni una delle grandi protagoniste del doppiaggio italiano, vincitrice di un Nastro d'Argento per l'interpretazione vocale di Sarandon in 'Thelma & Louise'",
-   "pub_ts": 1796891312,
-   "source": "ANSA Cultura",
+   "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
+   "description": "L’artista celebra il debutto con un’edizione speciale e un tour. E racconta la follia e l’innocenza degli esordi. “Oggi mi sento come allora, ho imparato a dare il giusto peso ai giudizi degli altri”",
+   "pub_ts": 1796906924,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Responsabilità culturale delle imprese, un nuovo sistema per valutarne l'impegno",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/09/responsabilita-culturale-delle-imprese-un-nuovo-sistema-per-valutarne-limpegno_41932b83-273f-4001-9c5b-8646e710c1f0.html",
-   "description": "Dall’Associazione Civita predisposti dieci indicatori. Giordani: «La sfida è portare la cultura al centro delle strategie d’impresa e, più in generale, dei nostri modelli di sviluppo sostenibile»",
-   "pub_ts": 1796840493,
-   "source": "ANSA Cultura",
+   "title": "È morto Don McLean, cantante e autore di “American Pie”",
+   "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
+   "description": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
+   "pub_ts": 1796940720,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Ermanno Cavazzoni e Veronica Raimo vincono il Premio Magis Bancomat Letteratura",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/08/ermanno-cavazzoni-e-veronica-raimo-vincono-il-premio-magis-bancomat-letteratura_152300c8-7f18-4050-b8d7-d63270d58cb5.html",
-   "description": "Nella seconda edizione il riconoscimento è andato a Storia di un’amicizia (Quodlibet) e Non scrivere di me (Einaudi)",
-   "pub_ts": 1796839831,
-   "source": "ANSA Cultura",
+   "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
+   "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
+   "description": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
+   "pub_ts": 1796944167,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi mercoledì 9 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/09/news/stasera_in_tv_film_programmi_serie_di_oggi_mercoledi_9_dicembre-425780196/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1796824800,
-   "source": "Repubblica Spettacoli",
+   "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
+   "description": "Dopo il trionfo di \"Diamanti\", il regista italo-turco torna con un racconto corale sull’amicizia e la fragilità della memoria",
+   "pub_ts": 1796937120,
+   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "I quadri 'dialogano' con antiche cornici al Palazzo Ducale di Guastalla",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/i-quadri-dialogano-con-antiche-cornici-al-palazzo-ducale-di-guastalla_90611192-3f80-4c03-bd8c-0a4716d2db55.html",
-   "description": "Dal 12 dicembre una mostra mette in relazione mondi apparentemente lontani",
-   "pub_ts": 1796893827,
-   "source": "ANSA Cultura",
+   "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
+   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
+   "description": "Archeo-stazione si è aggiudicata il premio assoluto best station del Prix Versailles 2026",
+   "pub_ts": 1796930340,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Sotto stress il nostro corpo si coordina con quello di chi ci sta accanto",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/09/sotto-stress-il-nostro-corpo-si-coordina-con-quello-di-chi-ci-sta-accanto_8cce3eec-189b-423e-aa32-d47a8f4f7839.html",
-   "description": "Studio dalle università di Padova e Pisa 'i ritmi cardiaci si influenzano reciprocamente'",
-   "pub_ts": 1796856748,
+   "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
+   "description": "Siglato accordo tra la fondazione e la società di cybersicurezza. 'Insieme per il futuro dei bimbi'",
+   "pub_ts": 1796930185,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Covid, identikit della nuova variante 'Perijove': tra i sintomi febbre, tosse e mal di gola",
-   "link": "https://www.rainews.it/articoli/2026/12/covid-identikit-della-nuova-variante-perijove-tra-i-sintomi-febbre-tosse-e-mal-di-gola--4211d283-93cd-4023-a7bc-866f11bc8565.html",
-   "description": "Avanza negli Stati Uniti e in Europa, è sotto osservazione con le sue 24 mutazioni. Pregliasco: “Ha un’alta capacità di contagio”. “Burioni: “L’unico modo per schermarci è fare il vaccino”",
-   "pub_ts": 1796880360,
-   "source": "Rai News",
+   "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
+   "description": "Gli obiettivi europei del Pnrr, sulla carta, sono stati raggiunti. Ma la riforma della sanità territoriale è ancora in alto mare. Quasi tre Case della comunità su dieci non dispongono di tutti i servizi obbligatori e 332 delle 1.802 programmate dalle Regioni non ne hanno attivato nemmeno uno. Un terzo degli Ospedali di comunità deve […] L'articolo Sanità territoriale, la riforma è in alto mare:…",
+   "pub_ts": 1796923446,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
-   "description": "Una nuova analisi suggerisce che l'esercizio fisico non sia solo uno strumento per migliorare i sintomi, ma potrebbe diminuire il rischio che la malattia si aggravi",
-   "pub_ts": 1796816420,
+   "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
+   "description": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
+   "pub_ts": 1796919119,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
