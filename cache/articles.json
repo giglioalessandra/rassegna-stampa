@@ -1,6 +1,6 @@
 {
- "generated_at": 1796958647,
- "updated_at": 1796958647,
+ "generated_at": 1797021504,
+ "updated_at": 1797021504,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,6 +8,63 @@
   "scienza": 3
  },
  "items": [
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'",
+   "summary": "Quattro giorni di tregua durante le festività, uno scambio di oltre 3mila prigionieri ma anche le tensioni attorno a Kaliningrad messe sul tavolo. È stato questo il menù del colloquio telefonico avuto tra il presidente degli Stati Uniti, Donald Trump, e Vladimir Putin. Al centro della discussione il via libera, concordato, allo stop ad attacchi […] L'articolo Ucraina, telefonata Trump-Putin: ok a…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
+   "pub_ts": 1797020817,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
+     "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+     "title": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/stragi-a-raffica-in-ucraina-poi-la-mossa-trump-putin-si-alla-tregua-natalizia-t2g905j8",
+     "title": "Stragi a raffica in Ucraina. Poi la mossa Trump-Putin: «Sì alla tregua natalizia»"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/11/guerra-russia-ucraina-trump-putin-11-dic-diretta/",
+     "title": "Trump chiama Putin: «Ha accettato una tregua per le feste». La minaccia del Cremlino su Kaliningrad: «Faremo di tutto per difenderla» – La diretta"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-putin-ha-accettato-una-tregua-per-il-capodanno-e-il-natale-ortodosso_6I5ePD1FIkJ1FPYgAtYWxK",
+     "title": "Ucraina, Trump: \"Putin ha accettato una tregua per il Capodanno e il Natale ortodosso\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/diretta/guerra_ucraina_russia_news_oggi-425787028/",
+     "title": "Guerra Ucraina Russia. Telefonata Trump-Putin: “Tregua per le feste”. Kiev, uccisi tre ufficiali"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
+     "title": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri"
+    }
+   ]
+  },
   {
    "category": "politica",
    "contesto": [
@@ -22,10 +79,10 @@
    ],
    "area": "italia",
    "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-   "summary": "Il governo guidato dal Benjamin Netanyahu arriva ufficialmente al capolinea. Gadi Eisenkot è il nuovo primo ministro di Israele. La Knesset ha votato la fiducia al governo guidato dall’ex capo di Stato maggiore e leader di Yashar con 58 voti favorevoli e 50 contrari. Undici deputati si sono astenuti e uno era assente. Hanno votato […] L'articolo Eisenkot è il nuovo primo ministro di Israele:…",
+   "summary": "In 58, su 120, deputati hanno dato il via libera all’esecutivo dell’ex generale. Sarà un'alleanza fra forze di destra, centro, sinistra e ultraortodossi. Il premier: «Ripristineremo il ruolo internazionale di Israele con gli alleati»",
    "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-   "pub_ts": 1796953320,
-   "n_sources": 9,
+   "pub_ts": 1797015420,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
@@ -40,33 +97,18 @@
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-fragile-fiducia-eisenkot-58-si-50-no-netanyahu-governo-controllato-da-terroristi-82302926-a72b-438c-a0e7-0addaab6727a.html",
-     "title": "Israele volta pagina, per Eisenkot 58 sì e 50 no. Netanyahu: \"Un governo controllato dai terroristi\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
-     "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione"
+     "link": "https://www.rainews.it/video/2026/12/israele-gadi-eisenkot-benjamin-netanyahu-gaza-cisgiordania-coloni-figlio-morto-medio-oriente-video-22aa6957-f312-4ba3-b241-73c281999ec4.html",
+     "title": "Le lacrime per il figlio morto a Gaza, poi i primi impegni: governo Eisenkot al via"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
-     "title": "Il partito ultraortodosso che ha portato Eisenkot al governo di Israele"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-gadi-eisenkot-primo-ministro_3OKBp2fKcFggG8GiK9piLy",
-     "title": "Israele, Eisenkot è il nuovo primo ministro. Meloni: \"Pronta a lavorare insieme per pace\". Trump: \"Penso che farà un grande lavoro\""
+     "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
+     "title": "Cambierà qualcosa con il governo Eisenkot?"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/governo-eisenkot-ultraortodossi-governo-anti-netanyahu-utiia0yw",
-     "title": "Il giorno di Eisenkot: sì degli ultraortodossi al governo anti-Netanyahu"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
-     "title": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari"
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
+     "title": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario"
     },
     {
      "name": "Nicola Porro",
@@ -79,152 +121,96 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato",
-   "summary": "“Presidente Meloni, lei oggi è venuta nell’Aula del Senato e da presidente del Consiglio ha attaccato frontalmente un senatore che è un eroe dell’antimafia. Questo si chiama squadrismo e ha rivelato tutta la sua storia, ha rivelato perfettamente chi è. Lei, presidente Meloni, è una fascista”. Lo ha detto il capogruppo M5s a Palazzo Madama, […] L'articolo Meloni contro Scarpinato, Pirondini (M5s)…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-   "pub_ts": 1796936449,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-     "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
-     "title": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/vi-dovete-vergognare-fascisti-meloni-attacca-scarpinato-caos-in-senato/",
-     "title": "“Vi dovete vergognare”, “Fascisti”. Meloni attacca Scarpinato, caos in Senato"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/scarpinato-meloni-stragi-92-notizie/8599016/",
-     "title": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": "mondo",
-   "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”",
-   "summary": "\"Ha subito la stessa sorte dei suoi sostenitori a Washington\"",
-   "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
-   "pub_ts": 1796954384,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
-     "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html",
-     "title": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/",
-     "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
-   "summary": "Dibattito infuocato in Parlamento su bilancio Ue e sostegno all'Ucraina. La premier attacca le opposizioni: «Campo largo ma vuoto». Al senato lo scontro sulla vicenda Mafia e appalti",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-   "pub_ts": 1796936682,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-     "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/",
-     "title": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/10/meloni-ucraina-ue-camera-senato-opposizione-replica-diretta/",
-     "title": "Bagarre al Senato, Meloni accusa gli M5s: «Avete difeso un senatore che ha tentato di depistare, vergognatevi». Licheri portato fuori dall’aula- La diretta"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
      "tema": "Russia di Putin",
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
-   "summary": "“La Federazione Russa dispone di un arsenale nucleare che, considerando nel suo complesso le armi nucleari tattiche, e voglio sottolineare proprio questo aspetto, è di gran lunga superiore, di diverse volte, al potenziale complessivo di tutti i Paesi della Nato messi insieme”. Lo ha detto nella mattinata italiana Vladimir Putin durante la conferenza stampa di […] L'articolo Putin: “La Russia ha…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
-   "pub_ts": 1796927603,
+   "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca",
+   "summary": "Sanzioni sul settore energetico, finanziario, restrizioni ai viaggi e misure personali. L’Unione europea ha trovato l’accordo sul 22esimo pacchetto di sanzioni alla Russia nel corso dell’ultima riunione del Coreper, il comitato degli ambasciatori degli Stati membri, che adesso richiederà il passaggio, apparentemente formale, in sede di Consiglio Affari Esteri lunedì. A dare l’annuncio è stata […]…",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
+   "pub_ts": 1797010657,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
-     "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\""
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
+     "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/putin-russia-armi-nucleari-europa_4ZQPrrpKW2ustLdpNjyp5G",
-     "title": "Putin, il 'messaggio' all'Europa: \"Le armi nucleari della Russia non hanno rivali\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/sanzioni-russia-in-dirittura-darrivo-22esimo-pacchetto-colpiti-cripto-e-flotta-ombra_1qRLVnXGzexKm8sXQvASeU",
+     "title": "Sanzioni Russia: in dirittura d'arrivo 22esimo pacchetto, colpiti cripto e flotta ombra"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/arsenale-nucleare-russia-nato-dati-notizie/8598881/",
-     "title": "Putin: “La Russia ha un arsenale nucleare di gran lunga superiore alla Nato”. Ma il vantaggio riguarda solo le armi tattiche"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/",
+     "title": "Accordo in Ue sul 22esimo pacchetto di sanzioni a Mosca: da oggi saranno rinnovate ogni 3 anni. “Vietate anche le bandiere russe nello sport”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'",
+   "summary": "Il co-portavoce di Avs: “Ma sarebbe imperdonabile andare divisi”. Il segretario di + Europa: “Basta armi a Kiev non è una posizione da forza progressista”. Il leader di Iv: “È il momento di presentarsi uniti” . Fratoianni: “Lavoriamo per trovare posizioni comuni”",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+   "pub_ts": 1797021076,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+     "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
+     "title": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+    },
+    {
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+    }
+   ],
+   "area": "italia",
+   "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
+   "summary": "La Russa cita Mattarella, nuovo affondo sulla Consulta. Per il Pd 'la misura è colma'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+   "pub_ts": 1797018802,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+     "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_995f33c7-4561-44fe-98ea-327ed3ea6a3e.html",
+     "title": "Incontro tra Marina Berlusconi e Tajani, 'ribadita l'importanza dell'unità di FI'"
     }
    ]
   },
@@ -237,22 +223,22 @@
     }
    ],
    "area": null,
-   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
-   "summary": "Il riconoscimento arriva esattamente un anno dopo che Amodei è stato tra i protagonisti del riconoscimento collettivo assegnato nel 2025 agli \"Architetti dell'intelligenza artificiale\"",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
-   "pub_ts": 1796926800,
-   "n_sources": 7,
+   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+   "summary": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
+   "pub_ts": 1797009755,
+   "n_sources": 6,
    "documented": true,
    "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”"
-    },
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
      "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
+    },
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”"
     },
     {
      "name": "ANSA Tecnologia",
@@ -260,85 +246,42 @@
      "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_af64a776-dc8e-4df2-a9ec-9bc8468d1f09.html",
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/dario-amodei-il-papa-di-claude-e-la-persona-dellanno-2026-di-time-3e005a4f-3496-4390-9a51-6b81d3128272.html",
-     "title": "Dario Amodei, il \"papà\" di Claude è la Persona dell'Anno 2026 di Time"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/dario-amodei-anthropic-persona-anno-2026-time_76J5rOeU4DMWnLPF8hdT0g",
-     "title": "Dario Amodei di Anthropic è la Persona dell'anno di 'Time'"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+     "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME"
     },
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/10/dario-amodei-persona-anno-time/",
      "title": "Dario Amodei è la persona dell’anno di Time"
+    },
+    {
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/dario-amodei-cavallo-calypso-time-persona-anno/",
+     "title": "Nel profilo che il TIME gli ha dedicato in quanto Persona dell’anno 2026, Dario Amodei ha raccontato che spesso condivide le decisioni difficili con un cavallo che abita nella sua casa delle vacanze in Italia"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Nvidia e chip",
-     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
-   "summary": "Dopo 11 giorni di dimissioni, Jensen Huang è tornato al comando di NVIDIA con uno stipendio di 1 dollaro all'anno, senza bonus né azioni fino al 2028.",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
-   "pub_ts": 1796922859,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
-     "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/nvidia-jensen-huang-paga-1-dollaro/",
-     "title": "Nvidia ha ridotto la paga di Jensen Huang a 1 dollaro"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/jensen-huang-torna-nvidia-si-fa-pagare-1-dollaro-anno/",
-     "title": "Jensen Huang torna in NVIDIA e si fa pagare 1 dollaro all’anno"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia",
-   "summary": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
-   "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
-   "pub_ts": 1796909295,
+   "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
+   "summary": "A novembre deciso il freno a un prototipo, il rischio passato da 'basso' a 'incerto'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
+   "pub_ts": 1797021040,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
-     "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
+     "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028"
     },
     {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/meta-muse-italia-lino-banfi-vieni-avanti-cretino/",
-     "title": "Per presentare in Italia il suo nuovo agente AI, Muse, Meta ha usato una scena del film Vieni avanti cretino con Lino Banfi"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_5f6b4ca1-0fe5-466b-ab0f-cab636bb32e6.html",
+     "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028"
     }
    ]
   },
@@ -351,17 +294,77 @@
     }
    ],
    "area": null,
-   "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026",
-   "summary": "Google Gemini conquista il primo posto davanti a CieID e ChatGpt. Tre assistenti di intelligenza artificiale figurano tra le dieci applicazioni gratuite più scaricate dagli italiani. Tra i videogiochi gratis dominano invece i puzzle, con Block Blast in testa.",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
-   "pub_ts": 1796936945,
+   "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv",
+   "summary": "Pubblicati i dati su acqua ed elettricità, incremento di 500 volte per richieste complesse",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
+   "pub_ts": 1797004371,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
+     "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake",
+   "summary": "Battute, movimenti e sfondo restano identici, cambia solo la persona. Le inchieste di BBC Verify e Futurism raccontano un furto che gli strumenti delle piattaforme, costruiti per riconoscere i volti, faticano a vedere",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
+   "pub_ts": 1796994514,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
-     "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026"
+     "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
+     "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Premi e festival del cinema",
+     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
+    },
+    {
+     "tema": "Premi letterari",
+     "testo": "Il Premio Strega è il più importante premio letterario italiano per un romanzo; il Nobel per la letteratura va a un autore per l'insieme dell'opera. Tra i premi europei ci sono il Goncourt (Francia) e il Booker (Regno Unito)."
+    }
+   ],
+   "area": null,
+   "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\"",
+   "summary": "Paolo Sorrentino torna alle serie tv e, per farlo, riparte da sé stesso. Netflix ha annunciato Hanno tutti ragione, una serie in quattro episodi tratta dal primo romanzo del regista, uscito per Feltrinelli nel 2010 e tradotto in 16 lingue. Sorrentino la scriverà e la dirigerà, e secondo Sky TG24 le riprese dovrebbero cominciare nella primavera […]",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
+   "pub_ts": 1796995743,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
+     "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\""
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/11/news/paolo_sorrentino_serie_tony_pagoda_hanno_tutti_ragione_netflix-425788160/?rss",
+     "title": "Paolo Sorrentino torna alle serie con Tony Pagoda e “Hanno tutti ragione”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/11/sorrentino-serie-netflix/",
+     "title": "Il regista Paolo Sorrentino farà una serie su Netflix basata sul suo romanzo “Hanno tutti ragione”"
+    },
+    {
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/hanno-tutti-ragione-sorrentino-serie-netflix-tony-pagoda/",
+     "title": "La prossima opera di Paolo Sorrentino è una serie tv tratta da un romanzo con cui Paolo Sorrentino ha quasi vinto il Premio Strega"
     }
    ]
   },
@@ -369,73 +372,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch",
-   "summary": "È stato annunciato Twin Peaks: The Game, il primo vero videogioco ufficiale tratto dalla serie creata da David Lynch e Mark Frost, sviluppato con la collaborazione degli eredi di Lynch, morto nel gennaio 2025. Come racconta il Guardian, il progetto è stato presentato il 9 dicembre durante Day of the Devs, la vetrina dedicata ai […]",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
-   "pub_ts": 1796922420,
+   "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'",
+   "summary": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
+   "pub_ts": 1796995868,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
-     "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/twin-peaks-diventa-un-videogioco-si-indaga-nei-panni-dellagente-cooper-0f10500f-bc62-4e8d-afa2-a24a272435b7.html",
-     "title": "\"Twin Peaks\" diventa un videogioco, si indaga nei panni dell'agente Cooper"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/twin-peaks-the-game-videogioco-ufficiale-david-lynch/",
-     "title": "È stato annunciato il primo videogioco ufficiale di Twin Peaks"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile",
-   "summary": "L’artista celebra il debutto con un’edizione speciale e un tour. E racconta la follia e l’innocenza degli esordi. “Oggi mi sento come allora, ho imparato a dare il giusto peso ai giudizi degli altri”",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
-   "pub_ts": 1796906924,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
-     "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/pinochet-20-anni-morte-politica/",
-     "title": "La normalizzazione di Pinochet, vent’anni dopo"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/10/news/mika_intervista_venti_anni_debutto_life_in_cartoon_motion-425783693/?rss",
-     "title": "Mika: “Un successo lungo vent’anni. Ora nessuno mi può giudicare”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "È morto Don McLean, cantante e autore di “American Pie”",
-   "summary": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
-   "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
-   "pub_ts": 1796940720,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
-     "title": "È morto Don McLean, cantante e autore di “American Pie”"
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
+     "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'"
     },
     {
      "name": "Repubblica Spettacoli",
@@ -443,9 +390,55 @@
      "title": "Don McLean è morto a 81 anni: bye bye mr “American Pie”"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/10/news/don_mclean_morto_anni_american_pie_chi_era-425786948/",
-     "title": "Don McLean è morto a 81 anni: bye bye mr “American Pie”"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
+     "title": "È morto Don McLean, cantante e autore di “American Pie”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029",
+   "summary": "(Adnkronos) - Le finaliste saranno convocate per le audizioni pubbliche, in programma l’11 e il 12 febbraio 2027, durante cui potranno illustrare le proposte alla giuria",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
+   "pub_ts": 1797013948,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
+     "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/da-bassano-del-grappa-a-tivoli-le-10-finaliste-per-il-titolo-di-capitale-italiana-della-cultura-2029_2IqSk61pNRYDpLhWU2v48I",
+     "title": "Da Bassano del Grappa a Tivoli, le 10 finaliste per il titolo di Capitale italiana della Cultura 2029"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "La fotografia concettuale di Stefano Graziani rivisita il reale",
+   "summary": "Nell’esposizione in corso a Trieste fino al 31 marzo prossimo, “Deriva dei continenti”, sono raccolte un centinaio di immagini, dagli anni Novanta a oggi. Ma il percorso, ci spiega l’artista, non vuole essere una retrospettiva. È invece «la verifica di un’ipotesi»",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
+   "pub_ts": 1797008517,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
+     "title": "La fotografia concettuale di Stefano Graziani rivisita il reale"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/tutto-tende-verso-la-forma-la-fotografia-secondo-stefano-graziani-w3ijawzc",
+     "title": "Tutto tende verso la forma: la fotografia secondo Stefano Graziani"
     }
    ]
   },
@@ -465,7 +458,7 @@
    "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
    "summary": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
    "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
-   "pub_ts": 1796944167,
+   "pub_ts": 1796982420,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -485,45 +478,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria",
-   "summary": "Dopo il trionfo di \"Diamanti\", il regista italo-turco torna con un racconto corale sull’amicizia e la fragilità della memoria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
-   "pub_ts": 1796937120,
+   "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\"",
+   "summary": "Il regista al Festival Luoghi dell'Anima premiato per Nessun dolore",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
+   "pub_ts": 1796978422,
    "n_sources": 2,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
-     "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/la-memoria-lamicizia-e-una-diva-fragile-il-nuovo-incanto-di-ferzan-ozpetek-d8bc74b4-f825-4dd7-8669-229ee5b4fe4f.html",
-     "title": "La memoria, l’amicizia e una diva fragile: il nuovo incanto di Ferzan Ozpetek"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
-   "summary": "Archeo-stazione si è aggiudicata il premio assoluto best station del Prix Versailles 2026",
-   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
-   "pub_ts": 1796930340,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
-     "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'"
-    },
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_fdfbe2be-2f4f-48e3-b4c7-9b6590cbfa63.html",
-     "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
+     "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\""
+    },
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/10/amelio-limmigrato-oggi-offeso-e-umiliato-perche-invisibile_a031647e-7c68-455b-bba6-b21213edfd26.html",
+     "title": "Amelio, \"l'immigrato oggi offeso e umiliato perché invisibile\""
     }
    ]
   },
@@ -554,29 +524,6 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori",
-   "summary": "Gli obiettivi europei del Pnrr, sulla carta, sono stati raggiunti. Ma la riforma della sanità territoriale è ancora in alto mare. Quasi tre Case della comunità su dieci non dispongono di tutti i servizi obbligatori e 332 delle 1.802 programmate dalle Regioni non ne hanno attivato nemmeno uno. Un terzo degli Ospedali di comunità deve […] L'articolo Sanità territoriale, la riforma è in alto mare:…",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
-   "pub_ts": 1796923446,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
-     "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/gimbe-sanita-territoriale-riforma-ssn-case-comunita-notizie/8598802/",
-     "title": "Sanità territoriale, la riforma è in alto mare: incomplete 3 Case di comunità su 10. E mancano 4mila posti letto"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
    "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
    "summary": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
@@ -595,114 +542,221 @@
      "title": "Tumore al seno, con i test genomici si può evitare il 35% delle chemioterapie"
     }
    ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti",
+   "summary": "Master biomedicina spaziale,aiuterà a individuare misure per ridurre rischi delle missioni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
+   "pub_ts": 1797011295,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
+     "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++",
+   "summary": "Una sparatoria con “molte persone colpite”, non si sa ancora se ferite o decedute, è avvenuta all’Islamic Dawa center di Milwaukee. La conferma è arrivata sia dal sindaco Cavalier Johnson che dalla polizia, presente sul luogo. L’ufficio del primo cittadino ha specificato che non è ancora noto se ci siano morti e la situazione viene […] L'articolo Sparatoria in un centro islamico di Milwaukee:…",
+   "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
+   "pub_ts": 1797021082,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
+     "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
+     "title": "Sparatoria nella moschea di Milwaukee. Il sindaco: “Molte vittime”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/",
+     "title": "Sparatoria nella moschea di Milwaukee. Il sindaco: “Molte vittime”"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/usa-sparatoria-in-una-moschea-nel-milwaukee-molte-vittime_2oZ7mLImV6gwKvNgbyX0wI",
+     "title": "Usa, sparatoria in una moschea a Milwaukee: \"Molte vittime\""
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/la-polizia-di-milwaukee-sta-intervenendo-in-seguito-a-una-sparatoria-con-diverse-vittime-in-un-centro-islamico-af48cd49-7b4e-4fc1-8b8f-a669ae450313.html",
+     "title": "Milwaukee, sparatoria con \"diverse vittime\" in un centro islamico"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sparatoria-milwaukee-centro-islamico-vittime-notizie/8600370/",
+     "title": "Sparatoria in un centro islamico di Milwaukee: “Molte persone colpite”"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": null,
+   "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia",
+   "summary": "(Adnkronos) - Zelensky: \"Su bus attacchi deliberati, chi ritarda aiuti è complice della Russia\". Ue concorda 22esimo pacchetto di sanzioni contro Mosca",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
+   "pub_ts": 1797001600,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
+     "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/11/attacco-russo-contro-autobus-pubblico-ucraina/",
+     "title": "Almeno 20 persone sono state uccise da un attacco russo contro un autobus a Zaporizhzhia, in Ucraina"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-11-dicembre_27S0eEw5qfqSj0Y3TcZw8I",
+     "title": "Ucraina, strage a Zaporizhzhia: un altro bus colpito dai russi, 20 morti. Un generale e due alti ufficiali uccisi nell'esplosione di un'auto a Kiev"
+    }
+   ]
   }
  ],
  "articles": [
   {
-   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-   "description": "Il governo guidato dal Benjamin Netanyahu arriva ufficialmente al capolinea. Gadi Eisenkot è il nuovo primo ministro di Israele. La Knesset ha votato la fiducia al governo guidato dall’ex capo di Stato maggiore e leader di Yashar con 58 voti favorevoli e 50 contrari. Undici deputati si sono astenuti e uno era assente. Hanno votato […] L'articolo Eisenkot è il nuovo primo ministro di Israele:…",
-   "pub_ts": 1796953320,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni-M5s, scontro frontale al Senato su Colosimo e Scarpinato",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/meloni-alla-camera-per-le-comunicazioni-in-vista-del-consiglio-ue_c4f53b19-972b-4d18-b3c6-c647e6e36c63.html",
-   "description": "“Presidente Meloni, lei oggi è venuta nell’Aula del Senato e da presidente del Consiglio ha attaccato frontalmente un senatore che è un eroe dell’antimafia. Questo si chiama squadrismo e ha rivelato tutta la sua storia, ha rivelato perfettamente chi è. Lei, presidente Meloni, è una fascista”. Lo ha detto il capogruppo M5s a Palazzo Madama, […] L'articolo Meloni contro Scarpinato, Pirondini (M5s)…",
-   "pub_ts": 1796936449,
+   "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
+   "description": "Quattro giorni di tregua durante le festività, uno scambio di oltre 3mila prigionieri ma anche le tensioni attorno a Kaliningrad messe sul tavolo. È stato questo il menù del colloquio telefonico avuto tra il presidente degli Stati Uniti, Donald Trump, e Vladimir Putin. Al centro della discussione il via libera, concordato, allo stop ad attacchi […] L'articolo Ucraina, telefonata Trump-Putin: ok a…",
+   "pub_ts": 1797020817,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”",
-   "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
-   "description": "\"Ha subito la stessa sorte dei suoi sostenitori a Washington\"",
-   "pub_ts": 1796954384,
+   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+   "description": "In 58, su 120, deputati hanno dato il via libera all’esecutivo dell’ex generale. Sarà un'alleanza fra forze di destra, centro, sinistra e ultraortodossi. Il premier: «Ripristineremo il ruolo internazionale di Israele con gli alleati»",
+   "pub_ts": 1797015420,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-   "description": "Dibattito infuocato in Parlamento su bilancio Ue e sostegno all'Ucraina. La premier attacca le opposizioni: «Campo largo ma vuoto». Al senato lo scontro sulla vicenda Mafia e appalti",
-   "pub_ts": 1796936682,
+   "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
+   "description": "Sanzioni sul settore energetico, finanziario, restrizioni ai viaggi e misure personali. L’Unione europea ha trovato l’accordo sul 22esimo pacchetto di sanzioni alla Russia nel corso dell’ultima riunione del Coreper, il comitato degli ambasciatori degli Stati membri, che adesso richiederà il passaggio, apparentemente formale, in sede di Consiglio Affari Esteri lunedì. A dare l’annuncio è stata […]…",
+   "pub_ts": 1797010657,
+   "source": "ANSA Europa",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+   "description": "Il co-portavoce di Avs: “Ma sarebbe imperdonabile andare divisi”. Il segretario di + Europa: “Basta armi a Kiev non è una posizione da forza progressista”. Il leader di Iv: “È il momento di presentarsi uniti” . Fratoianni: “Lavoriamo per trovare posizioni comuni”",
+   "pub_ts": 1797021076,
    "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
-   "description": "“La Federazione Russa dispone di un arsenale nucleare che, considerando nel suo complesso le armi nucleari tattiche, e voglio sottolineare proprio questo aspetto, è di gran lunga superiore, di diverse volte, al potenziale complessivo di tutti i Paesi della Nato messi insieme”. Lo ha detto nella mattinata italiana Vladimir Putin durante la conferenza stampa di […] L'articolo Putin: “La Russia ha…",
-   "pub_ts": 1796927603,
-   "source": "ANSA Mondo",
+   "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+   "description": "La Russa cita Mattarella, nuovo affondo sulla Consulta. Per il Pd 'la misura è colma'",
+   "pub_ts": 1797018802,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
-   "description": "Il riconoscimento arriva esattamente un anno dopo che Amodei è stato tra i protagonisti del riconoscimento collettivo assegnato nel 2025 agli \"Architetti dell'intelligenza artificiale\"",
-   "pub_ts": 1796926800,
+   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
+   "description": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
+   "pub_ts": 1797009755,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
+   "description": "A novembre deciso il freno a un prototipo, il rischio passato da 'basso' a 'incerto'",
+   "pub_ts": 1797021040,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
+   "description": "Pubblicati i dati su acqua ed elettricità, incremento di 500 volte per richieste complesse",
+   "pub_ts": 1797004371,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
+   "description": "Battute, movimenti e sfondo restano identici, cambia solo la persona. Le inchieste di BBC Verify e Futurism raccontano un furto che gli strumenti delle piattaforme, costruiti per riconoscere i volti, faticano a vedere",
+   "pub_ts": 1796994514,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
-   "description": "Dopo 11 giorni di dimissioni, Jensen Huang è tornato al comando di NVIDIA con uno stipendio di 1 dollaro all'anno, senza bonus né azioni fino al 2028.",
-   "pub_ts": 1796922859,
-   "source": "Repubblica Esteri",
+   "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
+   "description": "Paolo Sorrentino torna alle serie tv e, per farlo, riparte da sé stesso. Netflix ha annunciato Hanno tutti ragione, una serie in quattro episodi tratta dal primo romanzo del regista, uscito per Feltrinelli nel 2010 e tradotto in 16 lingue. Sorrentino la scriverà e la dirigerà, e secondo Sky TG24 le riprese dovrebbero cominciare nella primavera […]",
+   "pub_ts": 1796995743,
+   "source": "ANSA Cinema",
    "source_priority": 1,
-   "section": "tech"
+   "section": "cultura"
   },
   {
-   "title": "Meta Muse si allea con idealo: l’AI confronta i prezzi anche in Italia",
-   "link": "https://www.punto-informatico.it/meta-muse-idealo-ai-confronta-prezzi-italia/",
-   "description": "La superintelligenza di Zuckerberg parla pugliese. Per presentare agli italiani Muse, il suo agente di intelligenza artificiale, Meta non ha scelto un testimonial della Silicon Valley né un riferimento alla filosofia della tecnologia, ma Vieni avanti cretino, il film di Luciano Salce del 1982 con Lino Banfi. Come racconta il Corriere della Sera, il 9 […]",
-   "pub_ts": 1796909295,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "iPhone, dai chatbot ai giochi: le app gratis più scaricate in Italia nel 2026",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/apple_iphone_app_videogiochi_gratis_classifica_italia_2026-425786861/?rss",
-   "description": "Google Gemini conquista il primo posto davanti a CieID e ChatGpt. Tre assistenti di intelligenza artificiale figurano tra le dieci applicazioni gratuite più scaricate dagli italiani. Tra i videogiochi gratis dominano invece i puzzle, con Block Blast in testa.",
-   "pub_ts": 1796936945,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Twin Peaks: The Game è in fase di sviluppo con gli eredi di David Lynch",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/10/twin-peaks-the-game-e-in-fase-di-sviluppo-con-gli-eredi-di-david_9f3fdac9-efad-4f06-8e5c-5f615add1eeb.html",
-   "description": "È stato annunciato Twin Peaks: The Game, il primo vero videogioco ufficiale tratto dalla serie creata da David Lynch e Mark Frost, sviluppato con la collaborazione degli eredi di Lynch, morto nel gennaio 2025. Come racconta il Guardian, il progetto è stato presentato il 9 dicembre durante Day of the Devs, la vetrina dedicata ai […]",
-   "pub_ts": 1796922420,
+   "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
+   "description": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
+   "pub_ts": 1796995868,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "A 20 anni dalla sua morte, Pinochet continua a dividere il Cile",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/a-20-anni-dalla-sua-morte-pinochet-continua-a-dividere-il-cile_d3e6df4c-98cd-4ce8-b72a-124bdfb43518.html",
-   "description": "L’artista celebra il debutto con un’edizione speciale e un tour. E racconta la follia e l’innocenza degli esordi. “Oggi mi sento come allora, ho imparato a dare il giusto peso ai giudizi degli altri”",
-   "pub_ts": 1796906924,
-   "source": "ANSA Mondo",
+   "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
+   "description": "(Adnkronos) - Le finaliste saranno convocate per le audizioni pubbliche, in programma l’11 e il 12 febbraio 2027, durante cui potranno illustrare le proposte alla giuria",
+   "pub_ts": 1797013948,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "È morto Don McLean, cantante e autore di “American Pie”",
-   "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
-   "description": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
-   "pub_ts": 1796940720,
-   "source": "Il Post",
+   "title": "La fotografia concettuale di Stefano Graziani rivisita il reale",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
+   "description": "Nell’esposizione in corso a Trieste fino al 31 marzo prossimo, “Deriva dei continenti”, sono raccolte un centinaio di immagini, dagli anni Novanta a oggi. Ma il percorso, ci spiega l’artista, non vuole essere una retrospettiva. È invece «la verifica di un’ipotesi»",
+   "pub_ts": 1797008517,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -710,26 +764,17 @@
    "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
    "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
    "description": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
-   "pub_ts": 1796944167,
+   "pub_ts": 1796982420,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Ferzan Ōzpetek, il mio melò tra amore, amicizia e memoria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
-   "description": "Dopo il trionfo di \"Diamanti\", il regista italo-turco torna con un racconto corale sull’amicizia e la fragilità della memoria",
-   "pub_ts": 1796937120,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
-   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
-   "description": "Archeo-stazione si è aggiudicata il premio assoluto best station del Prix Versailles 2026",
-   "pub_ts": 1796930340,
-   "source": "ANSA",
+   "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
+   "description": "Il regista al Festival Luoghi dell'Anima premiato per Nessun dolore",
+   "pub_ts": 1796978422,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -743,15 +788,6 @@
    "section": "scienza"
   },
   {
-   "title": "Gimbe, il 30% delle 1.802 Case comunità non ha tutti i servizi obbligatori",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/gimbe-il-30-delle-1.802-case-comunita-non-ha-tutti-i-servizi-obbligatori_d864cbe0-55ab-4f8a-b9d4-bb91999cfa1a.html",
-   "description": "Gli obiettivi europei del Pnrr, sulla carta, sono stati raggiunti. Ma la riforma della sanità territoriale è ancora in alto mare. Quasi tre Case della comunità su dieci non dispongono di tutti i servizi obbligatori e 332 delle 1.802 programmate dalle Regioni non ne hanno attivato nemmeno uno. Un terzo degli Ospedali di comunità deve […] L'articolo Sanità territoriale, la riforma è in alto mare:…",
-   "pub_ts": 1796923446,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
    "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
    "description": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
@@ -759,6 +795,33 @@
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
+  },
+  {
+   "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
+   "description": "Master biomedicina spaziale,aiuterà a individuare misure per ridurre rischi delle missioni",
+   "pub_ts": 1797011295,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++",
+   "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
+   "description": "Una sparatoria con “molte persone colpite”, non si sa ancora se ferite o decedute, è avvenuta all’Islamic Dawa center di Milwaukee. La conferma è arrivata sia dal sindaco Cavalier Johnson che dalla polizia, presente sul luogo. L’ufficio del primo cittadino ha specificato che non è ancora noto se ci siano morti e la situazione viene […] L'articolo Sparatoria in un centro islamico di Milwaukee:…",
+   "pub_ts": 1797021082,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cronaca"
+  },
+  {
+   "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
+   "description": "(Adnkronos) - Zelensky: \"Su bus attacchi deliberati, chi ritarda aiuti è complice della Russia\". Ue concorda 22esimo pacchetto di sanzioni contro Mosca",
+   "pub_ts": 1797001600,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "cronaca"
   }
  ]
 }
