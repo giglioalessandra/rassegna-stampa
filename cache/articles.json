@@ -1,6 +1,6 @@
 {
- "generated_at": 1797021504,
- "updated_at": 1797021504,
+ "generated_at": 1797072944,
+ "updated_at": 1797072944,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -21,17 +21,17 @@
     }
    ],
    "area": "mondo",
-   "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'",
-   "summary": "Quattro giorni di tregua durante le festività, uno scambio di oltre 3mila prigionieri ma anche le tensioni attorno a Kaliningrad messe sul tavolo. È stato questo il menù del colloquio telefonico avuto tra il presidente degli Stati Uniti, Donald Trump, e Vladimir Putin. Al centro della discussione il via libera, concordato, allo stop ad attacchi […] L'articolo Ucraina, telefonata Trump-Putin: ok a…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
-   "pub_ts": 1797020817,
-   "n_sources": 7,
+   "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+   "summary": "Donald Trump ha alzato la voce in diversi momenti nel colloquio telefonico di 50 minuti che ha avuto con Volodymir Zelensky dopo la sua telefonata con Vladimir Putin. Secondo quanto scrive Axios, il Presidente americano ha ripetutamente accusato la controparte ucraina di non voler porre fine alla guerra. Il colloquio è stato “difficile“, ha precisato […] L'articolo “Trump ha alzato più volte la…",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+   "pub_ts": 1797072718,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
-     "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+     "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”"
     },
     {
      "name": "ANSA Mondo",
@@ -39,29 +39,66 @@
      "title": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre"
     },
     {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
+     "title": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale"
+    },
+    {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/stragi-a-raffica-in-ucraina-poi-la-mossa-trump-putin-si-alla-tregua-natalizia-t2g905j8",
      "title": "Stragi a raffica in Ucraina. Poi la mossa Trump-Putin: «Sì alla tregua natalizia»"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/11/guerra-russia-ucraina-trump-putin-11-dic-diretta/",
-     "title": "Trump chiama Putin: «Ha accettato una tregua per le feste». La minaccia del Cremlino su Kaliningrad: «Faremo di tutto per difenderla» – La diretta"
-    },
-    {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-putin-ha-accettato-una-tregua-per-il-capodanno-e-il-natale-ortodosso_6I5ePD1FIkJ1FPYgAtYWxK",
-     "title": "Ucraina, Trump: \"Putin ha accettato una tregua per il Capodanno e il Natale ortodosso\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/diretta/guerra_ucraina_russia_news_oggi-425787028/",
-     "title": "Guerra Ucraina Russia. Telefonata Trump-Putin: “Tregua per le feste”. Kiev, uccisi tre ufficiali"
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-festivita-trump-putin-zelensky_6I5ePD1FIkJ1FPYgAtYWxK",
+     "title": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\""
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
-     "title": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/trump-zelensky-telefonata-tesa-notizie/8600635/",
+     "title": "“Trump ha alzato più volte la voce nella telefonata di 50 minuti con Zelensky”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+   "summary": "Il testo passa ora al presidente Donald Trump - che ha già espresso il suo sostegno - per la firma definitiva",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+   "pub_ts": 1797051741,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+     "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_68aa9c7a-29bf-4652-843a-e96e0327de02.html",
+     "title": "Congresso approva i finanziamenti contro lo shutdown del governo"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+     "title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
+     "title": "Usa, Congresso approva legge finanziamento ed evita shutdown"
     }
    ]
   },
@@ -77,76 +114,28 @@
      "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "italia",
-   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-   "summary": "In 58, su 120, deputati hanno dato il via libera all’esecutivo dell’ex generale. Sarà un'alleanza fra forze di destra, centro, sinistra e ultraortodossi. Il premier: «Ripristineremo il ruolo internazionale di Israele con gli alleati»",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-   "pub_ts": 1797015420,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-     "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
-     "title": "Svolta in Israele, nasce il fragile governo di Eisenkot"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/israele-gadi-eisenkot-benjamin-netanyahu-gaza-cisgiordania-coloni-figlio-morto-medio-oriente-video-22aa6957-f312-4ba3-b241-73c281999ec4.html",
-     "title": "Le lacrime per il figlio morto a Gaza, poi i primi impegni: governo Eisenkot al via"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
-     "title": "Cambierà qualcosa con il governo Eisenkot?"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
-     "title": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/eisenkot-ce-lha-fatta-e-primo-ministro-di-israele-estromesso-netanyahu/",
-     "title": "Eisenkot ce l’ha fatta: è primo ministro di Israele, finisce l’era Netanyahu"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
    "area": "mondo",
-   "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca",
-   "summary": "Sanzioni sul settore energetico, finanziario, restrizioni ai viaggi e misure personali. L’Unione europea ha trovato l’accordo sul 22esimo pacchetto di sanzioni alla Russia nel corso dell’ultima riunione del Coreper, il comitato degli ambasciatori degli Stati membri, che adesso richiederà il passaggio, apparentemente formale, in sede di Consiglio Affari Esteri lunedì. A dare l’annuncio è stata […]…",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
-   "pub_ts": 1797010657,
+   "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'",
+   "summary": "Morto anche il marito. Secondo fonti mediche, i dottori sono riusciti a effettuare un parto d'urgenza e trasferire il bambino in un'incubatrice al Nasser Medical Complex",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
+   "pub_ts": 1797069718,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
-     "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
+     "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/sanzioni-russia-in-dirittura-darrivo-22esimo-pacchetto-colpiti-cripto-e-flotta-ombra_1qRLVnXGzexKm8sXQvASeU",
-     "title": "Sanzioni Russia: in dirittura d'arrivo 22esimo pacchetto, colpiti cripto e flotta ombra"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+     "title": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/",
-     "title": "Accordo in Ue sul 22esimo pacchetto di sanzioni a Mosca: da oggi saranno rinnovate ogni 3 anni. “Vietate anche le bandiere russe nello sport”"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+     "title": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'"
     }
    ]
   },
@@ -158,27 +147,27 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "italia",
-   "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'",
-   "summary": "Il co-portavoce di Avs: “Ma sarebbe imperdonabile andare divisi”. Il segretario di + Europa: “Basta armi a Kiev non è una posizione da forza progressista”. Il leader di Iv: “È il momento di presentarsi uniti” . Fratoianni: “Lavoriamo per trovare posizioni comuni”",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-   "pub_ts": 1797021076,
+   "area": "mondo",
+   "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
+   "summary": "Gli europei temono le ultime mosse del leader Usa. Stop alla linea dura della Cia e messaggi di apertura tramite Patel",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
+   "pub_ts": 1797033600,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-     "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
+     "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
-     "title": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”"
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/",
+     "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin"
     }
    ]
   },
@@ -186,79 +175,27 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
-    },
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+     "tema": "Ministero della Cultura",
+     "testo": "Il ministero della Cultura gestisce musei, patrimonio e fondi per cinema e spettacolo. Il ministro è Alessandro Giuli, in carica da settembre 2024."
     }
    ],
    "area": "italia",
-   "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
-   "summary": "La Russa cita Mattarella, nuovo affondo sulla Consulta. Per il Pd 'la misura è colma'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
-   "pub_ts": 1797018802,
+   "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast",
+   "summary": "Mazzi, titolare del Turismo: “Uno youtuber dovrebbe pagare 50 milioni”. L’assessore Onorato: “Dateci la gestione. Questa storia è colpa di Giuli”",
+   "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
+   "pub_ts": 1797066300,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
-     "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_995f33c7-4561-44fe-98ea-327ed3ea6a3e.html",
-     "title": "Incontro tra Marina Berlusconi e Tajani, 'ribadita l'importanza dell'unità di FI'"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
-   "summary": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
-   "pub_ts": 1797009755,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
-    },
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”"
-    },
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_82aacb86-9a9f-48e4-acdf-bad56307c2e3.html",
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
-     "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME"
+     "name": "la Repubblica",
+     "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
+     "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/dario-amodei-persona-anno-time/",
-     "title": "Dario Amodei è la persona dell’anno di Time"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/dario-amodei-cavallo-calypso-time-persona-anno/",
-     "title": "Nel profilo che il TIME gli ha dedicato in quanto Persona dell’anno 2026, Dario Amodei ha raccontato che spesso condivide le decisioni difficili con un cavallo che abita nella sua casa delle vacanze in Italia"
+     "link": "https://www.ilpost.it/2026/12/11/colosseo-mrbeast-polemica-gioco/",
+     "title": "Chi ha autorizzato MrBeast a girare al Colosseo"
     }
    ]
   },
@@ -269,7 +206,7 @@
    "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
    "summary": "A novembre deciso il freno a un prototipo, il rischio passato da 'basso' a 'incerto'",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
-   "pub_ts": 1797021040,
+   "pub_ts": 1797069900,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -294,17 +231,22 @@
     }
    ],
    "area": null,
-   "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv",
-   "summary": "Pubblicati i dati su acqua ed elettricità, incremento di 500 volte per richieste complesse",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
-   "pub_ts": 1797004371,
-   "n_sources": 1,
-   "documented": false,
+   "title": "OpenAI ha rilasciato un nuovo modello di intelligenza artificiale per ChatGPT, GPT-6.3 Astra",
+   "summary": "Secondo il leaker @icedritual, OpenAI presenterà GPT-6.3 Astra venerdì 11 dicembre. Ecco cosa sappiamo del nuovo modello.",
+   "link": "https://www.ilpost.it/2026/12/12/openai-nuovo-modello-gpt-6-3astra/",
+   "pub_ts": 1797065166,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
-     "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/12/openai-nuovo-modello-gpt-6-3astra/",
+     "title": "OpenAI ha rilasciato un nuovo modello di intelligenza artificiale per ChatGPT, GPT-6.3 Astra"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/gpt-6-3-astra-openai-ogg-debutto/",
+     "title": "GPT-6.3 Astra di OpenAI: oggi il debutto?"
     }
    ]
   },
@@ -312,17 +254,45 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake",
-   "summary": "Battute, movimenti e sfondo restano identici, cambia solo la persona. Le inchieste di BBC Verify e Futurism raccontano un furto che gli strumenti delle piattaforme, costruiti per riconoscere i volti, faticano a vedere",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
-   "pub_ts": 1796994514,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente",
+   "summary": "Principality Stadium gremito: Joshua ha vinto ai punti contro il suo rivale di sempre, apparso sottotono rispetto ai suoi standard abituali",
+   "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
+   "pub_ts": 1797058106,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
-     "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
+     "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/pugilato-anthony-joshua-batte-tyson-fury-e-vince-la-battaglia-dinghilterra-973647fe-fa0d-44fb-8f9b-3008f27c557e.html",
+     "title": "Pugilato: Anthony Joshua batte Tyson Fury e vince la \"Battaglia d'Inghilterra\""
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
+   "summary": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
+   "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+   "pub_ts": 1797008981,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+     "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME"
+    },
+    {
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/dario-amodei-cavallo-calypso-time-persona-anno/",
+     "title": "Nel profilo che il TIME gli ha dedicato in quanto Persona dell’anno 2026, Dario Amodei ha raccontato che spesso condivide le decisioni difficili con un cavallo che abita nella sua casa delle vacanze in Italia"
     }
    ]
   },
@@ -370,29 +340,52 @@
   },
   {
    "category": "cultura",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
-   "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'",
-   "summary": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
-   "pub_ts": 1796995868,
-   "n_sources": 3,
+   "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
+   "summary": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
+   "pub_ts": 1797070833,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
-     "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
+     "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/10/news/don_mclean_morto_anni_american_pie_chi_era-425786948/?rss",
-     "title": "Don McLean è morto a 81 anni: bye bye mr “American Pie”"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/da-curacari-alla-slopaganda-le-parole-che-raccontano-il-2026-secondo-treccani_2JGmdcPrSBPtyZU300zpCk",
+     "title": "Da 'curacari' alla 'slopaganda', le parole che raccontano il 2026 secondo Treccani"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Apre a Torino la nuova Biblioteca Centrale tra libri e laboratori",
+   "summary": "Ha tre piani e 1.400 posti a sedere, tutti sotto il grande e luminoso padiglione di Torino Esposizioni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/11/apre-a-torino-la-nuova-biblioteca-centrale-tra-libri-e-laboratori_184460f2-fa76-4fa5-9c50-ebc7bff20b5d.html",
+   "pub_ts": 1797070586,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/11/apre-a-torino-la-nuova-biblioteca-centrale-tra-libri-e-laboratori_184460f2-fa76-4fa5-9c50-ebc7bff20b5d.html",
+     "title": "Apre a Torino la nuova Biblioteca Centrale tra libri e laboratori"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/10/mortodon-mclean-cantante-american-pie/",
-     "title": "È morto Don McLean, cantante e autore di “American Pie”"
+     "link": "https://www.ilpost.it/2026/12/12/torino-biblioteca-centrale-valentino/",
+     "title": "Torino ha una nuova enorme biblioteca centrale"
     }
    ]
   },
@@ -423,54 +416,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "La fotografia concettuale di Stefano Graziani rivisita il reale",
-   "summary": "Nell’esposizione in corso a Trieste fino al 31 marzo prossimo, “Deriva dei continenti”, sono raccolte un centinaio di immagini, dagli anni Novanta a oggi. Ma il percorso, ci spiega l’artista, non vuole essere una retrospettiva. È invece «la verifica di un’ipotesi»",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
-   "pub_ts": 1797008517,
+   "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”",
+   "summary": "Gli organizzatori del fantasy game sono già al lavoro per la nuova edizione. Emma intanto ha dominato il TotoFestival",
+   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
+   "pub_ts": 1797048023,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
-     "title": "La fotografia concettuale di Stefano Graziani rivisita il reale"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
+     "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/cultura/tutto-tende-verso-la-forma-la-fotografia-secondo-stefano-graziani-w3ijawzc",
-     "title": "Tutto tende verso la forma: la fotografia secondo Stefano Graziani"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    },
-    {
-     "tema": "Premi letterari",
-     "testo": "Il Premio Strega è il più importante premio letterario italiano per un romanzo; il Nobel per la letteratura va a un autore per l'insieme dell'opera. Tra i premi europei ci sono il Goncourt (Francia) e il Booker (Regno Unito)."
-    }
-   ],
-   "area": null,
-   "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
-   "summary": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
-   "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
-   "pub_ts": 1796982420,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
-     "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/photoansa-tutti-i-video-della-presentazione-al-maxxi_a90cc7cb-3630-46ab-a859-c0c1177fc86e.html",
-     "title": "PHOTOANSA Tutti i video della presentazione al Maxxi"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/?rss",
+     "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”"
     }
    ]
   },
@@ -478,68 +439,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\"",
-   "summary": "Il regista al Festival Luoghi dell'Anima premiato per Nessun dolore",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
-   "pub_ts": 1796978422,
+   "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”",
+   "summary": "Ha sempre paura dei corridoi e di notte visioni e fantasmi lo visitano ancora. L’amore per le figlie e i rapporti con Bertolucci, Sergio Leone e Pasolini. A 86 anni il maestro dell’horror si racconta",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
+   "pub_ts": 1797048000,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
-     "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\""
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
+     "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”"
     },
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/10/amelio-limmigrato-oggi-offeso-e-umiliato-perche-invisibile_a031647e-7c68-455b-bba6-b21213edfd26.html",
-     "title": "Amelio, \"l'immigrato oggi offeso e umiliato perché invisibile\""
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+",
-   "summary": "Siglato accordo tra la fondazione e la società di cybersicurezza. 'Insieme per il futuro dei bimbi'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
-   "pub_ts": 1796930185,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
-     "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_ece01576-7d77-46fb-8a56-d3396cc47a0b.html",
-     "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
-   "summary": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
-   "pub_ts": 1796919119,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
-     "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/10/news/tumore_al_seno_con_i_test_genomici_si_puo_evitare_il_35_delle_chemioterapie-425785711/?rss",
-     "title": "Tumore al seno, con i test genomici si può evitare il 35% delle chemioterapie"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/?rss",
+     "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”"
     }
    ]
   },
@@ -562,165 +477,227 @@
    ]
   },
   {
-   "category": "cronaca",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++",
-   "summary": "Una sparatoria con “molte persone colpite”, non si sa ancora se ferite o decedute, è avvenuta all’Islamic Dawa center di Milwaukee. La conferma è arrivata sia dal sindaco Cavalier Johnson che dalla polizia, presente sul luogo. L’ufficio del primo cittadino ha specificato che non è ancora noto se ci siano morti e la situazione viene […] L'articolo Sparatoria in un centro islamico di Milwaukee:…",
-   "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
-   "pub_ts": 1797021082,
-   "n_sources": 6,
-   "documented": true,
+   "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste",
+   "summary": "Le tre V dell'Istituto superiore di sanità ispirate alla Dieta Mediterranea",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
+   "pub_ts": 1797009949,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
-     "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++"
-    },
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
+     "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti",
+   "summary": "Esperti, test aumentano possibilità cura ma va uniformato accesso a profilazione genomica",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
+   "pub_ts": 1797009162,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
-     "title": "Sparatoria nella moschea di Milwaukee. Il sindaco: “Molte vittime”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/",
-     "title": "Sparatoria nella moschea di Milwaukee. Il sindaco: “Molte vittime”"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/usa-sparatoria-in-una-moschea-nel-milwaukee-molte-vittime_2oZ7mLImV6gwKvNgbyX0wI",
-     "title": "Usa, sparatoria in una moschea a Milwaukee: \"Molte vittime\""
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/la-polizia-di-milwaukee-sta-intervenendo-in-seguito-a-una-sparatoria-con-diverse-vittime-in-un-centro-islamico-af48cd49-7b4e-4fc1-8b8f-a669ae450313.html",
-     "title": "Milwaukee, sparatoria con \"diverse vittime\" in un centro islamico"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sparatoria-milwaukee-centro-islamico-vittime-notizie/8600370/",
-     "title": "Sparatoria in un centro islamico di Milwaukee: “Molte persone colpite”"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
+     "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia",
-   "summary": "(Adnkronos) - Zelensky: \"Su bus attacchi deliberati, chi ritarda aiuti è complice della Russia\". Ue concorda 22esimo pacchetto di sanzioni contro Mosca",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
-   "pub_ts": 1797001600,
-   "n_sources": 3,
+   "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia",
+   "summary": "Diverse vittime, oltre 700 feriti e una fabbrica letteralmente disintegrata. È il bilancio provvisorio delle esplosioni avvenute poco dopo le 3 nell’area industriale di Baric, centro abitato situato nel comune di Obrenovac, nell’area metropolitana di Belgrado, in Serbia, nel cuore del centro abitato. Ad essere coinvolto – riferiscono i media locali – è lo stabilimento […] L'articolo Serbia,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
+   "pub_ts": 1797072721,
+   "n_sources": 10,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
-     "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
+     "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/11/attacco-russo-contro-autobus-pubblico-ucraina/",
-     "title": "Almeno 20 persone sono state uccise da un attacco russo contro un autobus a Zaporizhzhia, in Ucraina"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
+     "title": "Serbia, violenta esplosione in una fabbrica di ordigni: “Almeno un morto, 700 feriti ed evacuazioni”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/serbia-non-escludiamo-possibilita-sabotaggio-in-esplosioni-fabbrica_249540bf-fbc9-4094-9bec-d46ecc54a478.html",
+     "title": "Serbia, 'non escludiamo possibilità sabotaggio in esplosioni fabbrica'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/serbia-violenta-esplosione-in-una-fabbrica-esplosivi-700-i-feriti-si-temono-diverse-morti-f6265b01-6615-4147-8d92-0c84fc861ad0.html",
+     "title": "Serbia, violenta esplosione in una fabbrica esplosivi a Baric: 700 i feriti, si temono diverse morti"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/12/serbia-esplosione-fabbrica-esplosivi-belgrado-feriti-video/",
+     "title": "Serbia: maxi esplosione in una fabbrica vicino Belgrado, almeno un morto e oltre 300 feriti – Il video"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/",
+     "title": "Serbia, violenta esplosione in una fabbrica di ordigni: “Almeno un morto, 700 feriti ed evacuazioni”"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-news-oggi-11-dicembre_27S0eEw5qfqSj0Y3TcZw8I",
-     "title": "Ucraina, strage a Zaporizhzhia: un altro bus colpito dai russi, 20 morti. Un generale e due alti ufficiali uccisi nell'esplosione di un'auto a Kiev"
+     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-esplosione-fabbrica-baric-belgrado_7E9SnwwxP6rZqXA382QzDm",
+     "title": "Esplosione in una fabbrica vicino Belgrado: almeno un morto e 700 feriti. \"Non escluso sabotaggio\""
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
+     "title": "Serbia: esplosione in fabbrica, un morto e 700 feriti. Non esclusa ipotesi del sabotaggio"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-fabbrica-serbia-ordigni-video-notizie/8600637/",
+     "title": "Il momento dell’esplosione nella fabbrica di ordigni in Serbia: la nuvola di fuoco illumina la notte"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/serbia-le-fiamme-poi-il-boato-esplode-fabbrica-di-ordigni-morti-e-700-feriti/",
+     "title": "Serbia, le fiamme poi il boato: esplode fabbrica di ordigni, morti e 700 feriti"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'",
+   "summary": "(Adnkronos) - L'assalitore di 19 anni ha aperto il fuoco durante la preghiera del venerdì all'Islamic Dawah Center. La polizia: \"Presa di mira la comunità musulmana\". L'attacco trasmesso in streaming",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+   "pub_ts": 1797069697,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+     "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
+     "title": "Sparatoria nella moschea di Milwaukee. Due morti, tra cui l’attentatore: un 19enne suprematista bianco"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_7dcd91e2-ab91-4977-9574-51f82936a36d.html",
+     "title": "Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/milwaukee-sparatoria-centro-islamico-ci-sono-piu-vittime-AJ01UijC",
+     "title": "Milwaukee, sparatoria al centro islamico: due morti. Grave l’aggressore: 19 anni, suprematista bianco"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/sparatoria-moschea-milwaukee-ultime-notizie_2oZ7mLImV6gwKvNgbyX0wI",
+     "title": "Sparatoria in una moschea a Milwaukee, due morti tra cui l'attentatore. \"Una svastica sui suoi abiti\""
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/sparatoria-alla-moschea-di-milwaukee-molte-vittime/",
+     "title": "Sparatoria alla moschea di Milwaukee: “Molte vittime”"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Ucraina: Putin sente Trump: 'Quattro giorni di tregua per le feste'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/ucraina-putin-sente-trump-quattro-giorni-di-tregua-per-le-feste_0678f67b-52cb-4db5-8a82-a2377561b23e.html",
-   "description": "Quattro giorni di tregua durante le festività, uno scambio di oltre 3mila prigionieri ma anche le tensioni attorno a Kaliningrad messe sul tavolo. È stato questo il menù del colloquio telefonico avuto tra il presidente degli Stati Uniti, Donald Trump, e Vladimir Putin. Al centro della discussione il via libera, concordato, allo stop ad attacchi […] L'articolo Ucraina, telefonata Trump-Putin: ok a…",
-   "pub_ts": 1797020817,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-   "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-   "description": "In 58, su 120, deputati hanno dato il via libera all’esecutivo dell’ex generale. Sarà un'alleanza fra forze di destra, centro, sinistra e ultraortodossi. Il premier: «Ripristineremo il ruolo internazionale di Israele con gli alleati»",
-   "pub_ts": 1797015420,
+   "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+   "description": "Donald Trump ha alzato la voce in diversi momenti nel colloquio telefonico di 50 minuti che ha avuto con Volodymir Zelensky dopo la sua telefonata con Vladimir Putin. Secondo quanto scrive Axios, il Presidente americano ha ripetutamente accusato la controparte ucraina di non voler porre fine alla guerra. Il colloquio è stato “difficile“, ha precisato […] L'articolo “Trump ha alzato più volte la…",
+   "pub_ts": 1797072718,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "I 27 danno il via libera al 22esimo pacchetto sanzioni Ue contro Mosca",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/i-27-danno-il-via-libera-al-22esimo-pacchetto-sanzioni-ue-contro-mosca_f15e837e-a0cc-43dc-90f7-f4ca1c074df6.html",
-   "description": "Sanzioni sul settore energetico, finanziario, restrizioni ai viaggi e misure personali. L’Unione europea ha trovato l’accordo sul 22esimo pacchetto di sanzioni alla Russia nel corso dell’ultima riunione del Coreper, il comitato degli ambasciatori degli Stati membri, che adesso richiederà il passaggio, apparentemente formale, in sede di Consiglio Affari Esteri lunedì. A dare l’annuncio è stata […]…",
-   "pub_ts": 1797010657,
-   "source": "ANSA Europa",
+   "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+   "description": "Il testo passa ora al presidente Donald Trump - che ha già espresso il suo sostegno - per la firma definitiva",
+   "pub_ts": 1797051741,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Tensione sulle primarie. Avs: 'Senza accordo sull'Ucraina non si fanno'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-   "description": "Il co-portavoce di Avs: “Ma sarebbe imperdonabile andare divisi”. Il segretario di + Europa: “Basta armi a Kiev non è una posizione da forza progressista”. Il leader di Iv: “È il momento di presentarsi uniti” . Fratoianni: “Lavoriamo per trovare posizioni comuni”",
-   "pub_ts": 1797021076,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
-   "description": "La Russa cita Mattarella, nuovo affondo sulla Consulta. Per il Pd 'la misura è colma'",
-   "pub_ts": 1797018802,
+   "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
+   "description": "Morto anche il marito. Secondo fonti mediche, i dottori sono riusciti a effettuare un parto d'urgenza e trasferire il bambino in un'incubatrice al Nasser Medical Complex",
+   "pub_ts": 1797069718,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_e77042cf-1d50-481e-ba55-5198877ba71e.html",
-   "description": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
-   "pub_ts": 1797009755,
-   "source": "ANSA",
+   "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
+   "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
+   "description": "Gli europei temono le ultime mosse del leader Usa. Stop alla linea dura della Cia e messaggi di apertura tramite Patel",
+   "pub_ts": 1797033600,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
+  },
+  {
+   "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast",
+   "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
+   "description": "Mazzi, titolare del Turismo: “Uno youtuber dovrebbe pagare 50 milioni”. L’assessore Onorato: “Dateci la gestione. Questa storia è colpa di Giuli”",
+   "pub_ts": 1797066300,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "politica"
   },
   {
    "title": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
    "description": "A novembre deciso il freno a un prototipo, il rischio passato da 'basso' a 'incerto'",
-   "pub_ts": 1797021040,
+   "pub_ts": 1797069900,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "OpenAI svela i consumi di ChatGpt, una domanda semplice equivale a 15 secondi di tv",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/10/openai-svela-i-consumi-di-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv_04e9a568-12d1-4717-bd26-3716be69b26c.html",
-   "description": "Pubblicati i dati su acqua ed elettricità, incremento di 500 volte per richieste complesse",
-   "pub_ts": 1797004371,
-   "source": "ANSA Tecnologia",
+   "title": "OpenAI ha rilasciato un nuovo modello di intelligenza artificiale per ChatGPT, GPT-6.3 Astra",
+   "link": "https://www.ilpost.it/2026/12/12/openai-nuovo-modello-gpt-6-3astra/",
+   "description": "Secondo il leaker @icedritual, OpenAI presenterà GPT-6.3 Astra venerdì 11 dicembre. Ecco cosa sappiamo del nuovo modello.",
+   "pub_ts": 1797065166,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Rubano il video e cancellano il creator: il “reskinning” con l'IA sfugge ai radar anti-deepfake",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/11/news/reskinning_con_l_ia_rubano_il_video_e_cancellano_il_creator_il_sfugge_ai_radar_anti-deepfake-425788226/?rss",
-   "description": "Battute, movimenti e sfondo restano identici, cambia solo la persona. Le inchieste di BBC Verify e Futurism raccontano un furto che gli strumenti delle piattaforme, costruiti per riconoscere i volti, faticano a vedere",
-   "pub_ts": 1796994514,
-   "source": "Repubblica Tecnologia",
+   "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente",
+   "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
+   "description": "Principality Stadium gremito: Joshua ha vinto ai punti contro il suo rivale di sempre, apparso sottotono rispetto ai suoi standard abituali",
+   "pub_ts": 1797058106,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
+   "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+   "description": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
+   "pub_ts": 1797008981,
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
@@ -734,10 +711,19 @@
    "section": "cultura"
   },
   {
-   "title": "Ruth Orkin a Villa Bardini per i 75 anni di 'American Girl in Italy'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/ruth-orkin-a-villa-bardini-per-i-75-anni-di-american-girl-in-italy_781a7e7a-a194-4f2b-a262-5d20603ce623.html",
-   "description": "L’annuncio sul sito ufficiale: il musicista ha subito un arresto cardiaco. Nel 1971 pubblicò una delle canzoni più note del cantautorato americano",
-   "pub_ts": 1796995868,
+   "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
+   "description": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
+   "pub_ts": 1797070833,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Apre a Torino la nuova Biblioteca Centrale tra libri e laboratori",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/11/apre-a-torino-la-nuova-biblioteca-centrale-tra-libri-e-laboratori_184460f2-fa76-4fa5-9c50-ebc7bff20b5d.html",
+   "description": "Ha tre piani e 1.400 posti a sedere, tutti sotto il grande e luminoso padiglione di Torino Esposizioni",
+   "pub_ts": 1797070586,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -752,49 +738,22 @@
    "section": "cultura"
   },
   {
-   "title": "La fotografia concettuale di Stefano Graziani rivisita il reale",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/la-fotografia-concettuale-di-stefano-graziani-rivisita-il-reale_2bce2831-415b-4798-b9ed-084a52ecce53.html",
-   "description": "Nell’esposizione in corso a Trieste fino al 31 marzo prossimo, “Deriva dei continenti”, sono raccolte un centinaio di immagini, dagli anni Novanta a oggi. Ma il percorso, ci spiega l’artista, non vuole essere una retrospettiva. È invece «la verifica di un’ipotesi»",
-   "pub_ts": 1797008517,
-   "source": "ANSA Cultura",
+   "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”",
+   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
+   "description": "Gli organizzatori del fantasy game sono già al lavoro per la nuova edizione. Emma intanto ha dominato il TotoFestival",
+   "pub_ts": 1797048023,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
-   "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
-   "description": "Alla presentazione del volume il Nobel Giorgio Parisi, Mariangela Zappia e Rosa Oliva TUTTI I VIDEO",
-   "pub_ts": 1796982420,
-   "source": "ANSA",
+   "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
+   "description": "Ha sempre paura dei corridoi e di notte visioni e fantasmi lo visitano ancora. L’amore per le figlie e i rapporti con Bertolucci, Sergio Leone e Pasolini. A 86 anni il maestro dell’horror si racconta",
+   "pub_ts": 1797048000,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "cultura"
-  },
-  {
-   "title": "Amelio: \"L'immigrato oggi è offeso e umiliato perché invisibile\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/10/amelio-limmigrato-oggi-e-offeso-e-umiliato-perche-invisibile_bb354f97-2eea-4de5-82d0-53a86dd2a46c.html",
-   "description": "Il regista al Festival Luoghi dell'Anima premiato per Nessun dolore",
-   "pub_ts": 1796978422,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Camere immersive e stimoli sensoriali, accordo tra Bambin Gesù e Deas Cyber+",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/10/camere-immersive-e-stimoli-sensoriali-accordo-tra-bambin-gesu-e-deas-cyber_21177224-16c3-407e-9be6-4563e7448230.html",
-   "description": "Siglato accordo tra la fondazione e la società di cybersicurezza. 'Insieme per il futuro dei bimbi'",
-   "pub_ts": 1796930185,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Tumore al seno, test genomici possono ridurre del 35% la chemioterapia",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/10/tumore-al-seno-test-genomici-tagliano-del-35-la-chemioterapia_6d916265-82a7-4fe2-93e0-c09be10a486f.html",
-   "description": "Dal San Antonio Breast Cancer Symposium arrivano nuovi dati sulla medicina di precisione. La ricerca punta a individuare le tracce molecolari della malattia che potrebbero anticipare una recidiva",
-   "pub_ts": 1796919119,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
   },
   {
    "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti",
@@ -806,20 +765,38 @@
    "section": "scienza"
   },
   {
-   "title": "++ Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee ++",
-   "link": "https://www.ansa.it/sito/notizie/flash/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_bcb56c8e-c248-4d25-8e31-438d4d521cc1.html",
-   "description": "Una sparatoria con “molte persone colpite”, non si sa ancora se ferite o decedute, è avvenuta all’Islamic Dawa center di Milwaukee. La conferma è arrivata sia dal sindaco Cavalier Johnson che dalla polizia, presente sul luogo. L’ufficio del primo cittadino ha specificato che non è ancora noto se ci siano morti e la situazione viene […] L'articolo Sparatoria in un centro islamico di Milwaukee:…",
-   "pub_ts": 1797021082,
+   "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
+   "description": "Le tre V dell'Istituto superiore di sanità ispirate alla Dieta Mediterranea",
+   "pub_ts": 1797009949,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
+   "description": "Esperti, test aumentano possibilità cura ma va uniformato accesso a profilazione genomica",
+   "pub_ts": 1797009162,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
+   "description": "Diverse vittime, oltre 700 feriti e una fabbrica letteralmente disintegrata. È il bilancio provvisorio delle esplosioni avvenute poco dopo le 3 nell’area industriale di Baric, centro abitato situato nel comune di Obrenovac, nell’area metropolitana di Belgrado, in Serbia, nel cuore del centro abitato. Ad essere coinvolto – riferiscono i media locali – è lo stabilimento […] L'articolo Serbia,…",
+   "pub_ts": 1797072721,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Kiev, 5 morti in raid russo contro un minibus a Zaporizhzhia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html",
-   "description": "(Adnkronos) - Zelensky: \"Su bus attacchi deliberati, chi ritarda aiuti è complice della Russia\". Ue concorda 22esimo pacchetto di sanzioni contro Mosca",
-   "pub_ts": 1797001600,
-   "source": "ANSA Mondo",
+   "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+   "description": "(Adnkronos) - L'assalitore di 19 anni ha aperto il fuoco durante la preghiera del venerdì all'Islamic Dawah Center. La polizia: \"Presa di mira la comunità musulmana\". L'attacco trasmesso in streaming",
+   "pub_ts": 1797069697,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   }
