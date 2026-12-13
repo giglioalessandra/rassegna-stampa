@@ -1,6 +1,6 @@
 {
- "generated_at": 1797072944,
- "updated_at": 1797072944,
+ "generated_at": 1797129675,
+ "updated_at": 1797129675,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,51 +12,47 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
     }
    ],
-   "area": "mondo",
-   "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
-   "summary": "Donald Trump ha alzato la voce in diversi momenti nel colloquio telefonico di 50 minuti che ha avuto con Volodymir Zelensky dopo la sua telefonata con Vladimir Putin. Secondo quanto scrive Axios, il Presidente americano ha ripetutamente accusato la controparte ucraina di non voler porre fine alla guerra. Il colloquio è stato “difficile“, ha precisato […] L'articolo “Trump ha alzato più volte la…",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
-   "pub_ts": 1797072718,
+   "area": "italia",
+   "title": "Il re del Belgio accetta le dimissioni di De Wever (2)",
+   "summary": "Dopo 40 giorni di negoziati il leader conservatore fiammingo si dimette definitivamente. Nuovo governo o elezioni anticipate: cosa succede ora",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever-2_fdf09de3-b27d-4a15-8ff3-90473d6bb7af.html",
+   "pub_ts": 1797107148,
    "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
-     "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever-2_fdf09de3-b27d-4a15-8ff3-90473d6bb7af.html",
+     "title": "Il re del Belgio accetta le dimissioni di De Wever (2)"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
-     "title": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever_661b0f51-664a-488b-b426-e83cb1f4a315.html",
+     "title": "Il re del Belgio accetta le dimissioni di De Wever"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
-     "title": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale"
+     "link": "https://www.open.online/2026/12/12/belgio-dimissioni-bart-de-wever-debito-pubblico-video/",
+     "title": "De Wever getta la spugna, Belgio senza governo: «Debito pubblico insostenibile, così finiremo strangolati» – Il video"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/stragi-a-raffica-in-ucraina-poi-la-mossa-trump-putin-si-alla-tregua-natalizia-t2g905j8",
-     "title": "Stragi a raffica in Ucraina. Poi la mossa Trump-Putin: «Sì alla tregua natalizia»"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/12/belgio-primo-ministro-dimissioni/",
+     "title": "È caduto il governo del Belgio"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/crisi-governo-belgio-premier-de-wever-rassegna-dimissioni-AJXofHkC",
+     "title": "Crisi di Governo in Belgio: il premier De Wever rassegna le dimissioni"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-festivita-trump-putin-zelensky_6I5ePD1FIkJ1FPYgAtYWxK",
-     "title": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/12/trump-zelensky-telefonata-tesa-notizie/8600635/",
-     "title": "“Trump ha alzato più volte la voce nella telefonata di 50 minuti con Zelensky”"
+     "link": "https://www.adnkronos.com/internazionale/esteri/belgio-re-filippo-accetta-dimissioni-governo-de-wever_2yAMB5w7gvxTUXVDCLPWDy",
+     "title": "Belgio, il re Filippo accetta le dimissioni del governo De Wever"
     }
    ]
   },
@@ -64,8 +60,8 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
      "tema": "Elezioni americane",
@@ -73,32 +69,37 @@
     }
    ],
    "area": "italia",
-   "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-   "summary": "Il testo passa ora al presidente Donald Trump - che ha già espresso il suo sostegno - per la firma definitiva",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-   "pub_ts": 1797051741,
-   "n_sources": 4,
+   "title": "Lo scoglio Kiev ferma il tavolo del centrosinistra, primarie in bilico",
+   "summary": "Il Pd non è disposto a cedere sulle armi a Kiev. Dopo le parole di Giuseppe Conte sul palco di Atreju, in cui il leader M5s ha ribadito la linea sullo stop al riarmo e agli aiuti militari all’Ucraina, i dem hanno fermato il tavolo dei capogruppo del centrosinistra. Il nodo della guerra rischia di […] L'articolo Armi a Kiev, il Pd ferma il tavolo del centrosinistra dopo le parole di Conte. Boccia:…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html",
+   "pub_ts": 1797117085,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-     "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo"
-    },
-    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_68aa9c7a-29bf-4652-843a-e96e0327de02.html",
-     "title": "Congresso approva i finanziamenti contro lo shutdown del governo"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html",
+     "title": "Lo scoglio Kiev ferma il tavolo del centrosinistra, primarie in bilico"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
-     "title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-tavolo-del-centrosinistra-su-nodo-kiev.-pd-impossibile-andare-avanti_6d2a9c19-88d4-4fde-af07-f0c95a88cd32.html",
+     "title": "Si ferma tavolo del centrosinistra su nodo Kiev. Pd, impossibile andare avanti"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
-     "title": "Usa, Congresso approva legge finanziamento ed evita shutdown"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/atreju-no-alle-armi-conte-non-molla-rottura-kiev-stop-primarie-centrosinistra-tavoli-bkzm3dfr",
+     "title": "Armi a Kiev, Conte rilancia. Salta il tavolo e stop primarie"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/armi-kiev-pd-centrosinistra-parole-conte-boccia/8601169/",
+     "title": "Armi a Kiev, il Pd ferma il tavolo del centrosinistra dopo le parole di Conte. Boccia: “Se non c’è programma unitario non si può andare avanti”"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/campo-largo-scoglio-ucraina-ferma-tavolo-capigruppo-pd-non-possiamo-andare-avanti-AJzlqWkC",
+     "title": "Campo largo, lo scoglio Ucraina ferma il tavolo dei capigruppo. Pd: non possiamo andare avanti"
     }
    ]
   },
@@ -106,36 +107,69 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
-   "area": "mondo",
-   "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'",
-   "summary": "Morto anche il marito. Secondo fonti mediche, i dottori sono riusciti a effettuare un parto d'urgenza e trasferire il bambino in un'incubatrice al Nasser Medical Complex",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
-   "pub_ts": 1797069718,
-   "n_sources": 3,
+   "area": "italia",
+   "title": "Diktat di Conte sull’Ucraina, salta il tavolo del programma. L’ira del Pd: “Patti traditi”",
+   "summary": "Dopo ore di confronto tra i capigruppo, manca l'intesa sulle forniture a Kiev e volano accuse incrociate tra dem, pentastellati e +Europa. Avs richiama alla responsabilità chi si candida alla premiership",
+   "link": "https://www.repubblica.it/politica/2026/12/13/news/conte_atreju_ucraina_salta_tavolo_centrosinistra-425791462/",
+   "pub_ts": 1797116460,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
-     "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/13/news/conte_atreju_ucraina_salta_tavolo_centrosinistra-425791462/",
+     "title": "Diktat di Conte sull’Ucraina, salta il tavolo del programma. L’ira del Pd: “Patti traditi”"
     },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/politica-salta-il-tavolo-dei-progressisti-sullucraina-scontro-tra-pd-m5s-e-alleati-588fbb8d-866b-4854-9332-b35a8fcd22bd.html",
+     "title": "Salta il tavolo dei progressisti sull'Ucraina: scontro tra Pd, M5s e alleati"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/12/campo-largo-tavolo-accordo-ucraina-pd-m5s/",
+     "title": "Niente intesa sull’Ucraina, fallisce il tavolo del Campo largo. L’ira del Pd: «Rotto il patto politico»"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/conte-ha-ucciso-il-campo-largo-salta-il-tavolo-sullucraina-non-si-puo-andare-avanti/",
+     "title": "Conte ha ucciso il Campo Largo, salta il tavolo sull’Ucraina: “Non si può andare avanti”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    }
+   ],
+   "area": "mondo",
+   "title": "L’ombra del sabotaggio contro i “fratelli traditori” che armano l’Ucraina",
+   "summary": "Nel 2025 il servizio segreto russo Svr aveva fatto un comunicato durissimo contro l’industria militare del Paese balcanico",
+   "link": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_ombra_del_sabotaggio_contro_i_fratelli_traditori_che_armano_ucraina-425791233/?rss",
+   "pub_ts": 1797120000,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
-     "title": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo"
+     "link": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_ombra_del_sabotaggio_contro_i_fratelli_traditori_che_armano_ucraina-425791233/?rss",
+     "title": "L’ombra del sabotaggio contro i “fratelli traditori” che armano l’Ucraina"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-     "title": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_ombra_del_sabotaggio_contro_i_fratelli_traditori_che_armano_ucraina-425791233/",
+     "title": "L’ombra del sabotaggio contro i “fratelli traditori” che armano l’Ucraina"
     }
    ]
   },
@@ -152,50 +186,22 @@
     }
    ],
    "area": "mondo",
-   "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
-   "summary": "Gli europei temono le ultime mosse del leader Usa. Stop alla linea dura della Cia e messaggi di apertura tramite Patel",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
-   "pub_ts": 1797033600,
+   "title": "Trump duro con Zelensky: 'Devi andare a Mosca a negoziare con Putin'",
+   "summary": "(Adnkronos) - L'annuncio del presidente americano: \"Cessate il fuoco tra 31 dicembre e 2 gennaio e tra 6 e 8 gennaio. Sul periodo dal 24 al 26 dicembre Kiev e Mosca stanno ancora valutando\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/trump-duro-con-zelensky-devi-andare-a-mosca-a-negoziare-con-putin_84f991ca-0502-4559-b3ba-ab3b829f2d19.html",
+   "pub_ts": 1797117382,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
-     "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/trump-duro-con-zelensky-devi-andare-a-mosca-a-negoziare-con-putin_84f991ca-0502-4559-b3ba-ab3b829f2d19.html",
+     "title": "Trump duro con Zelensky: 'Devi andare a Mosca a negoziare con Putin'"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/",
-     "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Ministero della Cultura",
-     "testo": "Il ministero della Cultura gestisce musei, patrimonio e fondi per cinema e spettacolo. Il ministro è Alessandro Giuli, in carica da settembre 2024."
-    }
-   ],
-   "area": "italia",
-   "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast",
-   "summary": "Mazzi, titolare del Turismo: “Uno youtuber dovrebbe pagare 50 milioni”. L’assessore Onorato: “Dateci la gestione. Questa storia è colpa di Giuli”",
-   "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
-   "pub_ts": 1797066300,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "la Repubblica",
-     "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
-     "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/11/colosseo-mrbeast-polemica-gioco/",
-     "title": "Chi ha autorizzato MrBeast a girare al Colosseo"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-zelensky-accordo-putin_2EiDUMcAva14IU6xaCZeMQ",
+     "title": "Ucraina, Trump in pressing su Zelensky: \"Devi fare un accordo con Putin\""
     }
    ]
   },
@@ -254,22 +260,17 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente",
-   "summary": "Principality Stadium gremito: Joshua ha vinto ai punti contro il suo rivale di sempre, apparso sottotono rispetto ai suoi standard abituali",
-   "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
-   "pub_ts": 1797058106,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Anche l’arbitro ha detto ai pugili Joshua e Fury di combattere di più, per non scontentare il pubblico",
+   "summary": "",
+   "link": "https://www.ilpost.it/flashes/joshua-fury-arbitro-sgrida-per-poco-combattimento/",
+   "pub_ts": 1797069275,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
-     "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/pugilato-anthony-joshua-batte-tyson-fury-e-vince-la-battaglia-dinghilterra-973647fe-fa0d-44fb-8f9b-3008f27c557e.html",
-     "title": "Pugilato: Anthony Joshua batte Tyson Fury e vince la \"Battaglia d'Inghilterra\""
+     "link": "https://www.ilpost.it/flashes/joshua-fury-arbitro-sgrida-per-poco-combattimento/",
+     "title": "Anche l’arbitro ha detto ai pugili Joshua e Fury di combattere di più, per non scontentare il pubblico"
     }
    ]
   },
@@ -277,22 +278,17 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
-   "summary": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
-   "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
-   "pub_ts": 1797008981,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente",
+   "summary": "Lo faranno infine stanotte, nell'atteso incontro tra due dei migliori pugili di questo secolo",
+   "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
+   "pub_ts": 1797058106,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
-     "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/dario-amodei-cavallo-calypso-time-persona-anno/",
-     "title": "Nel profilo che il TIME gli ha dedicato in quanto Persona dell’anno 2026, Dario Amodei ha raccontato che spesso condivide le decisioni difficili con un cavallo che abita nella sua casa delle vacanze in Italia"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
+     "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente"
     }
    ]
   },
@@ -300,41 +296,55 @@
    "category": "cultura",
    "contesto": [
     {
-     "tema": "Premi e festival del cinema",
-     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
-    },
-    {
-     "tema": "Premi letterari",
-     "testo": "Il Premio Strega è il più importante premio letterario italiano per un romanzo; il Nobel per la letteratura va a un autore per l'insieme dell'opera. Tra i premi europei ci sono il Goncourt (Francia) e il Booker (Regno Unito)."
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
     }
    ],
    "area": null,
-   "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\"",
-   "summary": "Paolo Sorrentino torna alle serie tv e, per farlo, riparte da sé stesso. Netflix ha annunciato Hanno tutti ragione, una serie in quattro episodi tratta dal primo romanzo del regista, uscito per Feltrinelli nel 2010 e tradotto in 16 lingue. Sorrentino la scriverà e la dirigerà, e secondo Sky TG24 le riprese dovrebbero cominciare nella primavera […]",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
-   "pub_ts": 1796995743,
-   "n_sources": 4,
+   "title": "‘Ballando con le stelle’, ecco i finalisti. Ravagnani contro D’Urso: “Influenza i voti con i social”",
+   "summary": "Si chiude la seconda semifinale su Rai 1 tra sfide dirette, l'esordio di Eleonora Daniele come ballerina per una notte e le tensioni in giuria. Fuori a un passo dal traguardo Manuela Moreno e Carlo Aloia",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/ballando_con_le_stelle__ecco_i_finalisti_ravagnani_contro_d_urso_influenza_i_voti_con_i_social-425791621/",
+   "pub_ts": 1797128609,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/ballando_con_le_stelle__ecco_i_finalisti_ravagnani_contro_d_urso_influenza_i_voti_con_i_social-425791621/",
+     "title": "‘Ballando con le stelle’, ecco i finalisti. Ravagnani contro D’Urso: “Influenza i voti con i social”"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/ballando_con_le_stelle__ecco_i_finalisti_ravagnani_contro_d_urso_influenza_i_voti_con_i_social-425791621/?rss",
+     "title": "‘Ballando con le stelle’, ecco i finalisti. Ravagnani contro D’Urso: “Influenza i voti con i social”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-sette-coppie-volano-alla-finale-del-19-dicembre--37302a97-b153-4461-8f87-d7c819b47cdf.html",
+     "title": "Ballando con le Stelle, ecco le sette coppie che volano in finale"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\"",
+   "summary": "Premiato con la moglie Amal in Campidoglio: 'L'Italia ha una parte importantissima nella nostra vita'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
+   "pub_ts": 1797093349,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
-     "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\""
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
+     "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\""
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/11/news/paolo_sorrentino_serie_tony_pagoda_hanno_tutti_ragione_netflix-425788160/?rss",
-     "title": "Paolo Sorrentino torna alle serie con Tony Pagoda e “Hanno tutti ragione”"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/11/sorrentino-serie-netflix/",
-     "title": "Il regista Paolo Sorrentino farà una serie su Netflix basata sul suo romanzo “Hanno tutti ragione”"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/hanno-tutti-ragione-sorrentino-serie-netflix-tony-pagoda/",
-     "title": "La prossima opera di Paolo Sorrentino è una serie tv tratta da un romanzo con cui Paolo Sorrentino ha quasi vinto il Premio Strega"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/george-e-amal-in-campidoglio-per-il-premio-internazionale-pace-ed-educazione_83d52c80-d169-4714-b9bb-c54429ec984e.html",
+     "title": "Clooney: 'La difesa dei diritti umani richiede coraggio e intelligenza'"
     }
    ]
   },
@@ -349,20 +359,43 @@
    "area": null,
    "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
    "summary": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
-   "pub_ts": 1797070833,
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
+   "pub_ts": 1797086153,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
      "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani"
     },
     {
      "name": "Adnkronos Cultura",
      "link": "https://www.adnkronos.com/cultura/da-curacari-alla-slopaganda-le-parole-che-raccontano-il-2026-secondo-treccani_2JGmdcPrSBPtyZU300zpCk",
      "title": "Da 'curacari' alla 'slopaganda', le parole che raccontano il 2026 secondo Treccani"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Tg3 Agenda Del Mondo del 13/12/2026",
+   "summary": "(Adnkronos) - Alla GNAMC Galleria Nazionale d'Arte Moderna e Contemporanea di Roma premiati Ugo Zampetti, Umberto Vattani, Patrizia Sandretto Re Rebaudengo, Aliza S. Wong e Chiara Parisi",
+   "link": "https://www.rainews.it/rubriche/tg3agendadelmondo/video/2026/12/Tg3-Agenda-Del-Mondo-del-13122026-e3ce3506-eaf2-4b3e-a49c-f934b984da72.html",
+   "pub_ts": 1797119453,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/rubriche/tg3agendadelmondo/video/2026/12/Tg3-Agenda-Del-Mondo-del-13122026-e3ce3506-eaf2-4b3e-a49c-f934b984da72.html",
+     "title": "Tg3 Agenda Del Mondo del 13/12/2026"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/inside-art-awards-2026-i-riconoscimenti-a-chi-promuove-larte-e-la-cultura-nel-mondo_3Dhuw1mHxtzdb70d0qNHCs",
+     "title": "Inside Art Awards 2026, i riconoscimenti a chi promuove l'arte e la cultura nel mondo"
     }
    ]
   },
@@ -393,68 +426,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029",
-   "summary": "(Adnkronos) - Le finaliste saranno convocate per le audizioni pubbliche, in programma l’11 e il 12 febbraio 2027, durante cui potranno illustrare le proposte alla giuria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
-   "pub_ts": 1797013948,
+   "title": "È morto Armando Celso, cabarettista e storica spalla di Teo Teocoli",
+   "summary": "Il caratterista aveva 92 anni. Gli inizi in teatro con Paolo Poli, poi l’approdo al mitico cabaret milanese e il lungo sodalizio con l’attore",
+   "link": "https://www.ilpost.it/2026/12/12/morto-attore-armando-celso-cabaret-milano/",
+   "pub_ts": 1797093486,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
-     "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/da-bassano-del-grappa-a-tivoli-le-10-finaliste-per-il-titolo-di-capitale-italiana-della-cultura-2029_2IqSk61pNRYDpLhWU2v48I",
-     "title": "Da Bassano del Grappa a Tivoli, le 10 finaliste per il titolo di Capitale italiana della Cultura 2029"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”",
-   "summary": "Gli organizzatori del fantasy game sono già al lavoro per la nuova edizione. Emma intanto ha dominato il TotoFestival",
-   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
-   "pub_ts": 1797048023,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
-     "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/12/morto-attore-armando-celso-cabaret-milano/",
+     "title": "È morto Armando Celso, cabarettista e storica spalla di Teo Teocoli"
     },
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/?rss",
-     "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”",
-   "summary": "Ha sempre paura dei corridoi e di notte visioni e fantasmi lo visitano ancora. L’amore per le figlie e i rapporti con Bertolucci, Sergio Leone e Pasolini. A 86 anni il maestro dell’horror si racconta",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
-   "pub_ts": 1797048000,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
-     "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/?rss",
-     "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”"
+     "link": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/12/news/armando_celso_teo_teocoli_derby_milano-425790634/?rss",
+     "title": "Armando Celso, morta la storica spalla di Teo Teocoli, insieme dai tempi del Derby"
     }
    ]
   },
@@ -462,17 +449,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti",
-   "summary": "Master biomedicina spaziale,aiuterà a individuare misure per ridurre rischi delle missioni",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
-   "pub_ts": 1797011295,
+   "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali",
+   "summary": "Oltre 60 direttori a Roma per ripensare il governo delle aziende sanitarie e ospedaliere",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
+   "pub_ts": 1797086917,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
-     "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
+     "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali"
     }
    ]
   },
@@ -480,17 +467,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste",
-   "summary": "Le tre V dell'Istituto superiore di sanità ispirate alla Dieta Mediterranea",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
-   "pub_ts": 1797009949,
+   "title": "Nasce a Mestre il primo Centro di Avviamento Regionale Paralimpico",
+   "summary": "",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/12/nasce-a-mestre-il-primo-centro-di-avviamento-regionale-paralimpico_b13738ad-c109-424b-bb99-7542401abb8b.html",
+   "pub_ts": 1797075195,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
-     "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/12/nasce-a-mestre-il-primo-centro-di-avviamento-regionale-paralimpico_b13738ad-c109-424b-bb99-7542401abb8b.html",
+     "title": "Nasce a Mestre il primo Centro di Avviamento Regionale Paralimpico"
     }
    ]
   },
@@ -498,80 +485,80 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti",
-   "summary": "Esperti, test aumentano possibilità cura ma va uniformato accesso a profilazione genomica",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
-   "pub_ts": 1797009162,
+   "title": "L'ombra del sabotaggio su armi ed energia: gli eventi dal 2022",
+   "summary": "Dalla Serbia a Nord Stream, da Elmetal a Rheinmetall, fino a BAE Systems e EMCO: indagini e piste aperte sulle infrastrutture critiche",
+   "link": "https://www.rainews.it/video/2026/12/ombra-del-sabotaggio-tra-armi-ed-energia-il-confine-incerto-dal-2022-f32e87d6-a855-4c30-869f-4de57d79469f.html",
+   "pub_ts": 1797102780,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
-     "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/ombra-del-sabotaggio-tra-armi-ed-energia-il-confine-incerto-dal-2022-f32e87d6-a855-4c30-869f-4de57d79469f.html",
+     "title": "L'ombra del sabotaggio su armi ed energia: gli eventi dal 2022"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    }
+   ],
    "area": null,
-   "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia",
-   "summary": "Diverse vittime, oltre 700 feriti e una fabbrica letteralmente disintegrata. È il bilancio provvisorio delle esplosioni avvenute poco dopo le 3 nell’area industriale di Baric, centro abitato situato nel comune di Obrenovac, nell’area metropolitana di Belgrado, in Serbia, nel cuore del centro abitato. Ad essere coinvolto – riferiscono i media locali – è lo stabilimento […] L'articolo Serbia,…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
-   "pub_ts": 1797072721,
-   "n_sources": 10,
+   "title": "Esplode fabbrica di ordigni in Serbia, 'almeno 11 morti e 1.800 feriti'",
+   "summary": "Dopo l’esplosione avvenuta nello stabilimento Prva Iskra, nella cittadina serba di Barič, le testimonianze che arrivano dal Paese restituiscono uno scenario di guerra. Il bollettino ufficiale al momento segnala diversi morti, oltre 1.700 feriti di cui diversi in terapia intensiva, sfollati, sale d’attesa al collasso e parenti accalcati attorno alle strutture sanitarie in attesa di […] L'articolo…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
+   "pub_ts": 1797128880,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
-     "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
+     "title": "Esplode fabbrica di ordigni in Serbia, 'almeno 11 morti e 1.800 feriti'"
     },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
-     "title": "Serbia, violenta esplosione in una fabbrica di ordigni: “Almeno un morto, 700 feriti ed evacuazioni”"
+     "title": "Serbia, esplosioni in due fabbriche di armi: 11 morti. “Ipotesi sabotaggio”. Ma i servizi frenano"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/serbia-non-escludiamo-possibilita-sabotaggio-in-esplosioni-fabbrica_249540bf-fbc9-4094-9bec-d46ecc54a478.html",
-     "title": "Serbia, 'non escludiamo possibilità sabotaggio in esplosioni fabbrica'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/esplosione-in-serbia-7-morti-e-1300-feriti-in-nuovo-bilancio-provvisorio_1a9d858f-8a1c-44af-be62-1aa46af44b44.html",
+     "title": "Esplosione in Serbia, 7 morti e 1300 feriti in nuovo bilancio provvisorio"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/serbia-violenta-esplosione-in-una-fabbrica-esplosivi-700-i-feriti-si-temono-diverse-morti-f6265b01-6615-4147-8d92-0c84fc861ad0.html",
-     "title": "Serbia, violenta esplosione in una fabbrica esplosivi a Baric: 700 i feriti, si temono diverse morti"
+     "link": "https://www.rainews.it/video/2026/12/esplode-fabbrica-in-serbia-11-morti-proclamati-tre-giorni-di-lutto-c8706084-bbb2-44e1-8c8f-3c149404f469.html",
+     "title": "Esplode fabbrica in Serbia, 11 morti. Proclamati tre giorni di lutto"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/12/serbia-esplosione-fabbrica-esplosivi-belgrado-feriti-video/",
-     "title": "Serbia: maxi esplosione in una fabbrica vicino Belgrado, almeno un morto e oltre 300 feriti – Il video"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/",
-     "title": "Serbia, violenta esplosione in una fabbrica di ordigni: “Almeno un morto, 700 feriti ed evacuazioni”"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/esplode-una-fabbrica-di-armi-la-serbia-pensa-al-sabotaggio-h46rng10",
+     "title": "Esplode una fabbrica di armi, la Serbia pensa al «sabotaggio»"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/serbia-esplosione-fabbrica-baric-belgrado_7E9SnwwxP6rZqXA382QzDm",
-     "title": "Esplosione in una fabbrica vicino Belgrado: almeno un morto e 700 feriti. \"Non escluso sabotaggio\""
+     "title": "Scoppia una fabbrica vicino a Belgrado: 11 morti e 1.800 feriti. \"Produceva esplosivi per armi a Kiev. Non escluso sabotaggio\""
     },
     {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
-     "title": "Serbia: esplosione in fabbrica, un morto e 700 feriti. Non esclusa ipotesi del sabotaggio"
+     "title": "Serbia: esplosione in fabbrica, 11 morti e quasi 1800 feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-fabbrica-serbia-ordigni-video-notizie/8600637/",
-     "title": "Il momento dell’esplosione nella fabbrica di ordigni in Serbia: la nuvola di fuoco illumina la notte"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/la-fabbrica-di-esplosivi-saltata-in-aria-tra-incidente-e-sabotaggio-le-ombre-sulla-serbia-che-vende-armi-a-tutti/8601062/",
+     "title": "La fabbrica di esplosivi saltata in aria tra incidente e sabotaggio: le ombre sulla Serbia che vende armi a tutti"
     },
     {
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/serbia-le-fiamme-poi-il-boato-esplode-fabbrica-di-ordigni-morti-e-700-feriti/",
-     "title": "Serbia, le fiamme poi il boato: esplode fabbrica di ordigni, morti e 700 feriti"
+     "title": "Serbia, esplode la fabbrica di Barič. Almeno 11 morti e oltre 1.600 feriti"
     }
    ]
   },
@@ -579,27 +566,22 @@
    "category": "cronaca",
    "contesto": [],
    "area": null,
-   "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'",
-   "summary": "(Adnkronos) - L'assalitore di 19 anni ha aperto il fuoco durante la preghiera del venerdì all'Islamic Dawah Center. La polizia: \"Presa di mira la comunità musulmana\". L'attacco trasmesso in streaming",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
-   "pub_ts": 1797069697,
-   "n_sources": 6,
+   "title": "Sparatoria nella moschea di Milwaukee. Due morti, tra cui l’attentatore: un 19enne suprematista bianco",
+   "summary": "Si chiamava Kaiden Fitterer, aveva 19 anni ed era originario del Wisconsin rurale, il giovane responsabile della sparatoria davanti al Dawah Center di Milwaukee, in cui una persona è stata uccisa e un’altra ferita. Anche il diciannovenne è morto. A riferire la sua identità è stata l’Associated Press, citando due funzionari delle forze dell’ordine informati […] L'articolo Kaiden Fitterer, chi era…",
+   "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
+   "pub_ts": 1797092439,
+   "n_sources": 5,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
-     "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'"
-    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
      "title": "Sparatoria nella moschea di Milwaukee. Due morti, tra cui l’attentatore: un 19enne suprematista bianco"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/usa-sparatoria-con-diverse-vittime-presso-un-centro-islamico-a-milwaukee_7dcd91e2-ab91-4977-9574-51f82936a36d.html",
-     "title": "Usa, sparatoria con 'diverse vittime' presso un centro islamico a Milwaukee"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/sparatoria-moschea-milwaukee-chi-e-il-killer_1YhIVbXZABaygywkOiLGWU",
+     "title": "Sparatoria in moschea a Milwaukee, identificato il killer 19enne: è autore di un manifesto neonazista"
     },
     {
      "name": "Sole 24 Ore Mondo",
@@ -607,9 +589,9 @@
      "title": "Milwaukee, sparatoria al centro islamico: due morti. Grave l’aggressore: 19 anni, suprematista bianco"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/sparatoria-moschea-milwaukee-ultime-notizie_2oZ7mLImV6gwKvNgbyX0wI",
-     "title": "Sparatoria in una moschea a Milwaukee, due morti tra cui l'attentatore. \"Una svastica sui suoi abiti\""
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/sparatoria-milwaukee-moschea-kaiden-fitterer-chi-era-notizie/8600952/",
+     "title": "Kaiden Fitterer, chi era l’assalitore della moschea di Milwaukee e quel documento sul suprematismo bianco"
     },
     {
      "name": "Nicola Porro",
@@ -621,47 +603,47 @@
  ],
  "articles": [
   {
-   "title": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
-   "description": "Donald Trump ha alzato la voce in diversi momenti nel colloquio telefonico di 50 minuti che ha avuto con Volodymir Zelensky dopo la sua telefonata con Vladimir Putin. Secondo quanto scrive Axios, il Presidente americano ha ripetutamente accusato la controparte ucraina di non voler porre fine alla guerra. Il colloquio è stato “difficile“, ha precisato […] L'articolo “Trump ha alzato più volte la…",
-   "pub_ts": 1797072718,
-   "source": "Repubblica Esteri",
+   "title": "Il re del Belgio accetta le dimissioni di De Wever (2)",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/il-re-del-belgio-accetta-le-dimissioni-di-de-wever-2_fdf09de3-b27d-4a15-8ff3-90473d6bb7af.html",
+   "description": "Dopo 40 giorni di negoziati il leader conservatore fiammingo si dimette definitivamente. Nuovo governo o elezioni anticipate: cosa succede ora",
+   "pub_ts": 1797107148,
+   "source": "ANSA Europa",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-   "description": "Il testo passa ora al presidente Donald Trump - che ha già espresso il suo sostegno - per la firma definitiva",
-   "pub_ts": 1797051741,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Media, 'donna incinta uccisa in un raid Idf sugli sfollati a Khan Younis, salvo il bimbo'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/media-donna-incinta-uccisa-in-un-raid-idf-sugli-sfollati-a-khan-younis_0ac3856f-519b-4c9e-ab50-63e199929557.html",
-   "description": "Morto anche il marito. Secondo fonti mediche, i dottori sono riusciti a effettuare un parto d'urgenza e trasferire il bambino in un'incubatrice al Nasser Medical Complex",
-   "pub_ts": 1797069718,
+   "title": "Lo scoglio Kiev ferma il tavolo del centrosinistra, primarie in bilico",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/12/si-ferma-il-tavolo-del-centrosinistra-sul-nodo-ucraina.-per-il-pd-impossibile-andare_1feb49e4-2c7f-4503-acd8-fe71858a26db.html",
+   "description": "Il Pd non è disposto a cedere sulle armi a Kiev. Dopo le parole di Giuseppe Conte sul palco di Atreju, in cui il leader M5s ha ribadito la linea sullo stop al riarmo e agli aiuti militari all’Ucraina, i dem hanno fermato il tavolo dei capogruppo del centrosinistra. Il nodo della guerra rischia di […] L'articolo Armi a Kiev, il Pd ferma il tavolo del centrosinistra dopo le parole di Conte. Boccia:…",
+   "pub_ts": 1797117085,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
-   "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
-   "description": "Gli europei temono le ultime mosse del leader Usa. Stop alla linea dura della Cia e messaggi di apertura tramite Patel",
-   "pub_ts": 1797033600,
+   "title": "Diktat di Conte sull’Ucraina, salta il tavolo del programma. L’ira del Pd: “Patti traditi”",
+   "link": "https://www.repubblica.it/politica/2026/12/13/news/conte_atreju_ucraina_salta_tavolo_centrosinistra-425791462/",
+   "description": "Dopo ore di confronto tra i capigruppo, manca l'intesa sulle forniture a Kiev e volano accuse incrociate tra dem, pentastellati e +Europa. Avs richiama alla responsabilità chi si candida alla premiership",
+   "pub_ts": 1797116460,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "L’ombra del sabotaggio contro i “fratelli traditori” che armano l’Ucraina",
+   "link": "https://www.repubblica.it/esteri/2026/12/13/news/esplosione_serbia_ombra_del_sabotaggio_contro_i_fratelli_traditori_che_armano_ucraina-425791233/?rss",
+   "description": "Nel 2025 il servizio segreto russo Svr aveva fatto un comunicato durissimo contro l’industria militare del Paese balcanico",
+   "pub_ts": 1797120000,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "“Svenduto il Colosseo”. Scintille nel governo sul monumento affittato a MrBeast",
-   "link": "https://roma.repubblica.it/cronaca/2026/12/12/news/colosseo_mrbeast_scontro_governo-425790131/",
-   "description": "Mazzi, titolare del Turismo: “Uno youtuber dovrebbe pagare 50 milioni”. L’assessore Onorato: “Dateci la gestione. Questa storia è colpa di Giuli”",
-   "pub_ts": 1797066300,
-   "source": "la Repubblica",
+   "title": "Trump duro con Zelensky: 'Devi andare a Mosca a negoziare con Putin'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/trump-duro-con-zelensky-devi-andare-a-mosca-a-negoziare-con-putin_84f991ca-0502-4559-b3ba-ab3b829f2d19.html",
+   "description": "(Adnkronos) - L'annuncio del presidente americano: \"Cessate il fuoco tra 31 dicembre e 2 gennaio e tra 6 e 8 gennaio. Sul periodo dal 24 al 26 dicembre Kiev e Mosca stanno ancora valutando\"",
+   "pub_ts": 1797117382,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -684,38 +666,56 @@
    "section": "tech"
   },
   {
+   "title": "Anche l’arbitro ha detto ai pugili Joshua e Fury di combattere di più, per non scontentare il pubblico",
+   "link": "https://www.ilpost.it/flashes/joshua-fury-arbitro-sgrida-per-poco-combattimento/",
+   "description": "",
+   "pub_ts": 1797069275,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "Anthony Joshua ha battuto Tyson Fury ai punti, in un incontro di boxe molto atteso ma un po’ deludente",
    "link": "https://www.ilpost.it/2026/12/12/anthony-joshua-battuto-tyson-fury-punti/",
-   "description": "Principality Stadium gremito: Joshua ha vinto ai punti contro il suo rivale di sempre, apparso sottotono rispetto ai suoi standard abituali",
+   "description": "Lo faranno infine stanotte, nell'atteso incontro tra due dei migliori pugili di questo secolo",
    "pub_ts": 1797058106,
    "source": "Il Post",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
-   "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
-   "description": "Dario Amodei non sottopone proprio tutte le sue idee a un cavallo. Gli sottopone soltanto le decisioni importanti, quelle sì, almeno quando è in vacanza. Il Ceo di Anthropic è stato nominato Persona dell’anno 2026 da TIME. Nel lungo ritratto che gli ha dedicato il giornalista Billy Perrigo, accanto alle trattative con il Pentagono e ai […]",
-   "pub_ts": 1797008981,
-   "source": "Punto Informatico",
+   "title": "‘Ballando con le stelle’, ecco i finalisti. Ravagnani contro D’Urso: “Influenza i voti con i social”",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/ballando_con_le_stelle__ecco_i_finalisti_ravagnani_contro_d_urso_influenza_i_voti_con_i_social-425791621/",
+   "description": "Si chiude la seconda semifinale su Rai 1 tra sfide dirette, l'esordio di Eleonora Daniele come ballerina per una notte e le tensioni in giuria. Fuori a un passo dal traguardo Manuela Moreno e Carlo Aloia",
+   "pub_ts": 1797128609,
+   "source": "la Repubblica",
    "source_priority": 1,
-   "section": "tech"
+   "section": "cultura"
   },
   {
-   "title": "Paolo Sorrentino firma una nuova serie per Netflix, \"Hanno tutti ragione\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/paolo-sorrentino-firma-una-nuova-serie-per-netflix-hanno-tutti_1f49b310-b3c7-4b69-bc3d-360b565c78e4.html",
-   "description": "Paolo Sorrentino torna alle serie tv e, per farlo, riparte da sé stesso. Netflix ha annunciato Hanno tutti ragione, una serie in quattro episodi tratta dal primo romanzo del regista, uscito per Feltrinelli nel 2010 e tradotto in 16 lingue. Sorrentino la scriverà e la dirigerà, e secondo Sky TG24 le riprese dovrebbero cominciare nella primavera […]",
-   "pub_ts": 1796995743,
+   "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
+   "description": "Premiato con la moglie Amal in Campidoglio: 'L'Italia ha una parte importantissima nella nostra vita'",
+   "pub_ts": 1797093349,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
    "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_cd648fd8-a843-4842-b782-31bddb3f27b0.html",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
    "description": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
-   "pub_ts": 1797070833,
+   "pub_ts": 1797086153,
    "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Tg3 Agenda Del Mondo del 13/12/2026",
+   "link": "https://www.rainews.it/rubriche/tg3agendadelmondo/video/2026/12/Tg3-Agenda-Del-Mondo-del-13122026-e3ce3506-eaf2-4b3e-a49c-f934b984da72.html",
+   "description": "(Adnkronos) - Alla GNAMC Galleria Nazionale d'Arte Moderna e Contemporanea di Roma premiati Ugo Zampetti, Umberto Vattani, Patrizia Sandretto Re Rebaudengo, Aliza S. Wong e Chiara Parisi",
+   "pub_ts": 1797119453,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -729,74 +729,56 @@
    "section": "cultura"
   },
   {
-   "title": "Da Bassano del Grappa a Tivoli, 10 finaliste per la Capitale italiana Cultura 2029",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/11/da-bassano-del-grappa-a-tivoli-10-finaliste-per-la-capitale-italiana-cultura-2029_84f0745d-b079-4948-af57-8864ddb4bfe9.html",
-   "description": "(Adnkronos) - Le finaliste saranno convocate per le audizioni pubbliche, in programma l’11 e il 12 febbraio 2027, durante cui potranno illustrare le proposte alla giuria",
-   "pub_ts": 1797013948,
-   "source": "ANSA Cultura",
+   "title": "È morto Armando Celso, cabarettista e storica spalla di Teo Teocoli",
+   "link": "https://www.ilpost.it/2026/12/12/morto-attore-armando-celso-cabaret-milano/",
+   "description": "Il caratterista aveva 92 anni. Gli inizi in teatro con Paolo Poli, poi l’approdo al mitico cabaret milanese e il lungo sodalizio con l’attore",
+   "pub_ts": 1797093486,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "FantaSanremo, ecco chi saranno gli artisti più quotati. E spunta un “bonus Jalisse”",
-   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/12/news/sanremo_2027_festival_fantasanremo_quote_jalisse-425789996/",
-   "description": "Gli organizzatori del fantasy game sono già al lavoro per la nuova edizione. Emma intanto ha dominato il TotoFestival",
-   "pub_ts": 1797048023,
-   "source": "la Repubblica",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Dario Argento: “Mi sono divertito molto, ora spero nell’aldilà”",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/12/news/dario_argento_intervista_malcom_pagani-425789643/",
-   "description": "Ha sempre paura dei corridoi e di notte visioni e fantasmi lo visitano ancora. L’amore per le figlie e i rapporti con Bertolucci, Sergio Leone e Pasolini. A 86 anni il maestro dell’horror si racconta",
-   "pub_ts": 1797048000,
-   "source": "la Repubblica",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Da osteoporosi a problemi oculari, tante le insidie per la salute degli astronauti",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/11/da-osteoporosi-a-problemi-oculari-tante-le-insidie-per-la-salute-degli-astronauti_98d774ff-4f66-4cc5-9a2d-68112a7411d2.html",
-   "description": "Master biomedicina spaziale,aiuterà a individuare misure per ridurre rischi delle missioni",
-   "pub_ts": 1797011295,
+   "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
+   "description": "Oltre 60 direttori a Roma per ripensare il governo delle aziende sanitarie e ospedaliere",
+   "pub_ts": 1797086917,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Varietà alimentare, vicinanza e vita attiva per restare in salute durante le Feste",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html",
-   "description": "Le tre V dell'Istituto superiore di sanità ispirate alla Dieta Mediterranea",
-   "pub_ts": 1797009949,
+   "title": "Nasce a Mestre il primo Centro di Avviamento Regionale Paralimpico",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/12/nasce-a-mestre-il-primo-centro-di-avviamento-regionale-paralimpico_b13738ad-c109-424b-bb99-7542401abb8b.html",
+   "description": "",
+   "pub_ts": 1797075195,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Tumori ginecologici, 18.400 nuovi casi anno. Nasce Osservatorio pazienti",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/11/tumori-ginecologici-18.400-nuovi-casi-anno.-nasce-osservatorio-pazienti_3ccb4572-260a-4303-86dd-6e67e2deb775.html",
-   "description": "Esperti, test aumentano possibilità cura ma va uniformato accesso a profilazione genomica",
-   "pub_ts": 1797009162,
-   "source": "ANSA Salute",
+   "title": "L'ombra del sabotaggio su armi ed energia: gli eventi dal 2022",
+   "link": "https://www.rainews.it/video/2026/12/ombra-del-sabotaggio-tra-armi-ed-energia-il-confine-incerto-dal-2022-f32e87d6-a855-4c30-869f-4de57d79469f.html",
+   "description": "Dalla Serbia a Nord Stream, da Elmetal a Rheinmetall, fino a BAE Systems e EMCO: indagini e piste aperte sulle infrastrutture critiche",
+   "pub_ts": 1797102780,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Catastrofica esplosione in una fabbrica di esplosivi in Serbia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplosioni-in-una-fabbrica-a-belgrado-600-i-feriti-si-temono-morti_8b231526-bc40-408b-a584-187187755992.html",
-   "description": "Diverse vittime, oltre 700 feriti e una fabbrica letteralmente disintegrata. È il bilancio provvisorio delle esplosioni avvenute poco dopo le 3 nell’area industriale di Baric, centro abitato situato nel comune di Obrenovac, nell’area metropolitana di Belgrado, in Serbia, nel cuore del centro abitato. Ad essere coinvolto – riferiscono i media locali – è lo stabilimento […] L'articolo Serbia,…",
-   "pub_ts": 1797072721,
+   "title": "Esplode fabbrica di ordigni in Serbia, 'almeno 11 morti e 1.800 feriti'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
+   "description": "Dopo l’esplosione avvenuta nello stabilimento Prva Iskra, nella cittadina serba di Barič, le testimonianze che arrivano dal Paese restituiscono uno scenario di guerra. Il bollettino ufficiale al momento segnala diversi morti, oltre 1.700 feriti di cui diversi in terapia intensiva, sfollati, sale d’attesa al collasso e parenti accalcati attorno alle strutture sanitarie in attesa di […] L'articolo…",
+   "pub_ts": 1797128880,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Morto l'assalitore della moschea di Milwaukee, 'una svastica sui suoi abiti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/morto-lassalitore-della-moschea-di-milwaukee-una-svastica-sui-suoi-abiti_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
-   "description": "(Adnkronos) - L'assalitore di 19 anni ha aperto il fuoco durante la preghiera del venerdì all'Islamic Dawah Center. La polizia: \"Presa di mira la comunità musulmana\". L'attacco trasmesso in streaming",
-   "pub_ts": 1797069697,
-   "source": "ANSA",
+   "title": "Sparatoria nella moschea di Milwaukee. Due morti, tra cui l’attentatore: un 19enne suprematista bianco",
+   "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
+   "description": "Si chiamava Kaiden Fitterer, aveva 19 anni ed era originario del Wisconsin rurale, il giovane responsabile della sparatoria davanti al Dawah Center di Milwaukee, in cui una persona è stata uccisa e un’altra ferita. Anche il diciannovenne è morto. A riferire la sua identità è stata l’Associated Press, citando due funzionari delle forze dell’ordine informati […] L'articolo Kaiden Fitterer, chi era…",
+   "pub_ts": 1797092439,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   }
