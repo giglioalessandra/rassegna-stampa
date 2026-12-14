@@ -1,6 +1,6 @@
 {
- "generated_at": 1797182286,
- "updated_at": 1797182286,
+ "generated_at": 1797233774,
+ "updated_at": 1797233774,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -16,57 +16,94 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "italia",
-   "title": "Schlein a Conte, 'vediamoci e troviamo soluzione'. Domani l'incontro",
-   "summary": "Elly Schlein e Giuseppe Conte si vedranno lunedì per provare a sciogliere il nodo delle armi all’Ucraina nel programma. All’indomani dello strappo tra il Movimento 5 stelle e i dem, con il tavolo tra i capigruppo saltato per le parole dell’ex premier ad Atreju (“Zelensky ci sta portando in guerra, smettere di mandare armi è […] L'articolo Armi a Kiev, domani incontro tra Conte e Schlein dopo lo…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/schlein-a-conte-vediamoci-e-troviamo-soluzione.-domani-lincontro_681fee1d-2fbe-4e13-8f3a-27f63887e751.html",
-   "pub_ts": 1797179802,
-   "n_sources": 8,
+   "title": "L’abbraccio di Trump a Mosca: “Putin interverrà al G20. Lui può farlo, Zelensky no”",
+   "summary": "La linea dei leader occidentali è di evitare strappi con il presidente Usa quando il capo del Cremlino parlerà in videoconferenza. E Trump anticipa di voler incontrare di nuovo anche la premier italiana",
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/g20_trump_putin_intervento_zelensky_escluso-425793137/?rss",
+   "pub_ts": 1797228435,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/schlein-a-conte-vediamoci-e-troviamo-soluzione.-domani-lincontro_681fee1d-2fbe-4e13-8f3a-27f63887e751.html",
-     "title": "Schlein a Conte, 'vediamoci e troviamo soluzione'. Domani l'incontro"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/g20_trump_putin_intervento_zelensky_escluso-425793137/?rss",
+     "title": "L’abbraccio di Trump a Mosca: “Putin interverrà al G20. Lui può farlo, Zelensky no”"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
-     "title": "Tensione nel Campo largo, domani incontro tra Conte e Schlein"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html",
+     "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/13/campo-largo-armi-ucraina-conte-schlein/",
-     "title": "Conte-Schlein, domani il faccia a faccia dopo la rottura sull’Ucraina. Il leader M5S: «Non è stata colpa nostra»"
+     "link": "https://www.open.online/2026/12/14/g20-trump-putin-meloni-14-dic-ultime-notizie-diretta/",
+     "title": "Meloni al G20 di Trump senza Zelensky, ma con Putin che minaccia: «Il missile nucleare Sarmat è operativo» – La diretta"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/13/news/campo_largo_programma_ucraina_conte_renzi_reazioni-425792173/",
-     "title": "Strappo su Kiev, Schlein cerca Conte: “Vediamoci e troviamo una soluzione”. Domani l'incontro"
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/g20_trump_putin_intervento_zelensky_escluso-425793137/",
+     "title": "L’abbraccio di Trump a Mosca: “Putin interverrà al G20. Lui può farlo, Zelensky no”"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/putin-russia-europa-ultime-news-oggi_3CegugvSwIIRzufkGqg8QY",
+     "title": "Putin: \"Pronti a respingere attacco dall'Europa\". E annuncia: \"Missile nucleare Sarmat è operativo\""
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/atreju-no-alle-armi-conte-non-molla-rottura-kiev-stop-primarie-centrosinistra-tavoli-bkzm3dfr",
-     "title": "Armi a Kiev, Conte rilancia. Salta il tavolo e stop primarie"
+     "link": "https://www.editorialedomani.it/politica/mondo/trump-a-zelensky-deve-trovare-un-accordo-putin-partecipera-al-g20-in-videocollegamento-l19kb1px",
+     "title": "Putin: «Il sistema missilistico Sarmat è già operativo. Pronti a respingere un'eventuale attacco dell'Europa»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
+   "area": "italia",
+   "title": "Si sblocca l'accordo sul condono, 12 mesi per le soprintendenze",
+   "summary": "Si è sbloccata l’impasse nella trattativa sul “condono dei condoni“. La maggioranza, riferisce l’Ansa, ha trovato il punto di caduta sul testo dell’emendamento alla manovra. I tecnici dei ministeri coinvolti hanno raggiunto una mediazione sulla quale il ministero della Cultura guidato da Alessandro Giuli ha dato il proprio parere favorevole. Il Mic, secondo quanto viene […] L'articolo Condono, la…",
+   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html",
+   "pub_ts": 1797192169,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html",
+     "title": "Si sblocca l'accordo sul condono, 12 mesi per le soprintendenze"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/accordo-raggiunto-sul-condono-ce-parere-favorevole-giuli_5632d5c8-bdb3-4002-aad5-e30a530cb0b3.html",
+     "title": "Accordo raggiunto sul condono, c'è parere favorevole Giuli"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/13/condono-accordo-governo-meloni-come-funzionera/",
+     "title": "Il condono si farà, il governo trova un accordo sulla sanatoria edilizia. Alle Soprintendenze 12 mesi di tempo per dare un parere"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/13/news/condono_edilizio_parere_soprintendenze_manovra-425792647/",
+     "title": "Accordo sul condono, c’è l’ok di Giuli. Decisiva la telefonata di Meloni"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/13/armi-ucraina-pd-primarie-notizie/8601428/",
-     "title": "Armi a Kiev, domani incontro tra Conte e Schlein dopo lo strappo. Il leader M5s: “Il tavolo non è saltato per volontà nostra”"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/campo-largo-non-solo-ucraina-ecco-cosa-frena-l-accordo-primarie-piu-lontane-AJZzonkC",
-     "title": "Campo largo, domani faccia a faccia tra Conte e Schlein. Non solo Ucraina: ecco cosa frena l’accordo"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/conte-ha-ucciso-il-campo-largo-salta-il-tavolo-sullucraina-non-si-puo-andare-avanti/",
-     "title": "Conte ha ucciso il Campo Largo, salta il tavolo sull’Ucraina: “Non si può andare avanti”"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/13/condono-edilizio-accordo-maggioranza-soprintendenze-giuli/8601663/",
+     "title": "Condono, la maggioranza trova l’accordo: via libera di Giuli, superato il nodo sul parere delle Soprintendenze"
     }
    ]
   },
@@ -78,42 +115,37 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
-   "area": "mondo",
-   "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità",
-   "summary": "Zelensky: \"La Russia impedisce la pace, i leader al G20 non dimentichino un'ovvia verità\". Il presidente russo: \"Il primo reggimento Sarmat è operativo ma faremo altri test\". L'ex ministro della Difesa ucraino: \"A novembre 50mila perdite tra i russi\"",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html",
-   "pub_ts": 1797179401,
-   "n_sources": 5,
+   "area": "italia",
+   "title": "PRIME PAGINE | Conte-Schlein, un vertice per chiarirsi su programma e prospettive",
+   "summary": "L'ex premier ostenta serenità e invita gli alleati a procedere uniti «per essere vincenti». E nega di essere stato lui a rompere il tavolo con gli alleati: «Abbiamo cercato una mediazione»",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/14/prime-pagine-conte-schlein-un-vertice-per-chiarirsi-su-programma-e-prospettive_4e3d3df7-2fbd-45e4-b842-5078c67f9047.html",
+   "pub_ts": 1797231705,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html",
-     "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/14/prime-pagine-conte-schlein-un-vertice-per-chiarirsi-su-programma-e-prospettive_4e3d3df7-2fbd-45e4-b842-5078c67f9047.html",
+     "title": "PRIME PAGINE | Conte-Schlein, un vertice per chiarirsi su programma e prospettive"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/zelensky-furibondo-per-il-mancato-invito-al-g20-putin-in-videocollegamento-xdt8jcp6",
-     "title": "Il G20 sarà il palcoscenico di Trump. Putin presente in videocollegamento"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/conte-possibili-primarie-senza-esplicitare-alcuni-dettagli-del-programma_a1bba8b7-42e1-4c3c-91f2-c7fc69c3e622.html",
+     "title": "Conte, possibili primarie senza esplicitare alcuni dettagli del programma"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/zelensky-chiama-trump-a-kiev-lui-frena-verro-solo-quando-ci-sara-pace-efee80c5-b910-471b-8bd7-46d9bce1bf06.html",
-     "title": "Putin: \"Pronti a respingere un eventuale attacco dell'Europa\". Trump: \"A Kiev quando ci sarà pace\""
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/14/le-prime-pagine-di-oggi-4763/",
+     "title": "Le prime pagine di oggi"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/putin-russia-europa-ultime-news-oggi_3CegugvSwIIRzufkGqg8QY",
-     "title": "Putin: \"Pronti a respingere attacco dall'Europa\". E annuncia: \"Missile nucleare Sarmat è operativo\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/13/diretta/guerra_ucraina_russia_news_oggi-425791578/",
-     "title": "Guerra Ucraina - Russia. Putin parlerà al G20 via Zoom. Zelensky: “I leader non dimentichino la verità”"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/13/campo-largo-armi-ucraina-conte-schlein/",
+     "title": "La proposta di Conte: «Primarie senza alcuni dettagli del programma». Domani il faccia a faccia con Schlein dopo la rottura sull’Ucraina"
     }
    ]
   },
@@ -130,27 +162,27 @@
     }
    ],
    "area": "mondo",
-   "title": "Il neo ministro israeliano Lapid: 'Tragedia umana la sorte dei palestinesi di Gaza'",
+   "title": "Israele, la svolta di Lapid: “A Gaza tragedia umana, i bimbi non devono morire”",
    "summary": "“La sofferenza umana non è un’arma”. Quella degli abitanti di Gaza, con 1,4 milioni di persone che vivono nelle tende, senza elettricità, riscaldamento o rete fognaria, “è una tragedia umana e non contribuisce in alcun modo alla sicurezza di Israele“. È una netta inversione di rotta rispetto alla retorica del governo di Benjamin Netanyahu quella […] L'articolo “A Gaza tragedia umana”. La svolta…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html",
-   "pub_ts": 1797179013,
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/yair_lapid_gaza_tragedia_israele_bambini-425793115/?rss",
+   "pub_ts": 1797206400,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/yair_lapid_gaza_tragedia_israele_bambini-425793115/?rss",
+     "title": "Israele, la svolta di Lapid: “A Gaza tragedia umana, i bimbi non devono morire”"
+    },
+    {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html",
-     "title": "Il neo ministro israeliano Lapid: 'Tragedia umana la sorte dei palestinesi di Gaza'"
+     "title": "La svolta di Israele: 'A Gaza una tragedia umana'. Varata la commissione sul 7 ottobre"
     },
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/13/yair-lapid-ministro-esteri-israele-sofferenza-gaza-tragedia-umana/",
      "title": "Per il nuovo ministro degli Esteri israeliano a Gaza è in corso «una tragedia umana»"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/13/israele-governo-eisenkot-lapid-gaza-cisgiordania-ue-netanyahu/",
-     "title": "Israele, la svolta di Lapid: «Tragedia umana a Gaza, risponderemo delle azioni di Netanyahu». Von der Leyen: «Inizia una nuova era»"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -163,97 +195,59 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Von der Leyen a Eisenkot: 'Pronti al reset delle relazioni Ue-Israele'",
-   "summary": "Il neo premier: 'Domani approveremo la commissione d'inchiesta sul 7 ottobre'. Destra in piazza a Tel Aviv, scontri",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_f99343cb-e16b-4124-af40-5a59c83c877a.html",
-   "pub_ts": 1797176671,
+   "title": "Kallas: 'Oggi nuove sanzioni alla Russia e le estenderemo per tre anni'",
+   "summary": "A Miami un forum con il leader russo in collegamento ma senza Zelensky. Kallas: “Oggi nuove sanzioni alla Russia e le estenderemo per tre anni”",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_29a290d7-6166-44af-91ec-b452380895ee.html",
+   "pub_ts": 1797233557,
    "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_29a290d7-6166-44af-91ec-b452380895ee.html",
+     "title": "Kallas: 'Oggi nuove sanzioni alla Russia e le estenderemo per tre anni'"
+    },
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_f99343cb-e16b-4124-af40-5a59c83c877a.html",
-     "title": "Von der Leyen a Eisenkot: 'Pronti al reset delle relazioni Ue-Israele'"
+     "link": "https://www.ansa.it/sito/notizie/flash/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_fbe7e944-325a-472a-a06b-704ba62dcd19.html",
+     "title": "++ Kallas, 'oggi nuove sanzioni alla Russia e le estenderemo per tre anni' ++"
     },
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele-2_ca50d43c-cc01-46e1-b93d-afaabaa39ed0.html",
-     "title": "Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele' (2)"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_c64c485d-ed16-4436-a26e-c6b3a4fafb86.html",
-     "title": "Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele'"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "italia",
-   "title": ">>>ANSA/ In Belgio cade De Wever. Il re accetta le dimissioni, si rischia il voto",
-   "summary": "Re Filippo ha accettato la decisione del primo ministro: è stato impossibile trovare un accordo sul bilancio",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/ansa-in-belgio-cade-de-wever.-il-re-accetta-le-dimissioni-si-rischia-il-voto_0c4ab400-f737-476d-9cb3-4f49b9b8831a.html",
-   "pub_ts": 1797097254,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/ansa-in-belgio-cade-de-wever.-il-re-accetta-le-dimissioni-si-rischia-il-voto_0c4ab400-f737-476d-9cb3-4f49b9b8831a.html",
-     "title": ">>>ANSA/ In Belgio cade De Wever. Il re accetta le dimissioni, si rischia il voto"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/crisi-governo-belgio-premier-de-wever-rassegna-dimissioni-AJXofHkC",
-     "title": "Crisi di Governo in Belgio: il premier De Wever rassegna le dimissioni"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/belgio-re-filippo-accetta-dimissioni-governo-de-wever_2yAMB5w7gvxTUXVDCLPWDy",
-     "title": "Belgio, il re Filippo accetta le dimissioni del governo De Wever"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/14/diretta/guerra_ucraina_russia_news_oggi-425793258/",
+     "title": "Guerra Ucraina - Russia, le news di oggi. Trump: “Sicuro che i leader del G20 saranno rispettosi nei confronti di Putin”"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Il carovita ridisegna il Natale, 900 euro in più nel 2026 per gli stessi consumi",
-   "summary": "La cancellazione del rumore diventa sempre più sofisticata, mentre l’intelligenza artificiale trasforma gli auricolari in assistenti capaci di trascrivere e riassumere le conversazioni. Nove idee regalo, dalle proposte più accessibili ai dispositivi di fascia alta per chi cerca...",
-   "link": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/13/cna-il-carovita-ridisegna-il-natale-900-euro-in-piu-nel-2026-per_87f32e0d-c80d-4140-8de7-e9b6afcb3034.html",
-   "pub_ts": 1797158029,
-   "n_sources": 3,
+   "title": "Fabrizio Vidale, IA non spazzerà via i doppiatori, dalla crisi usciremo migliori",
+   "summary": "La voce di Jack Black e Holly, \"per mio lavoro studiate recitazione, siamo doppi attori\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/fabrizio-vidale-ia-non-spazzera-via-i-doppiatori-dalla-crisi-usciremo-migliori_0584381c-625f-41f5-9127-a67bec33e8d9.html",
+   "pub_ts": 1797188789,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/13/cna-il-carovita-ridisegna-il-natale-900-euro-in-piu-nel-2026-per_87f32e0d-c80d-4140-8de7-e9b6afcb3034.html",
-     "title": "Il carovita ridisegna il Natale, 900 euro in più nel 2026 per gli stessi consumi"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/fabrizio-vidale-ia-non-spazzera-via-i-doppiatori-dalla-crisi-usciremo-migliori_0584381c-625f-41f5-9127-a67bec33e8d9.html",
+     "title": "Fabrizio Vidale, IA non spazzerà via i doppiatori, dalla crisi usciremo migliori"
     },
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/10/news/smartphone_regali_natale_2026-425786810/?rss",
-     "title": "Regali Natale 2026, gli smartphone migliori da mettere sotto l'albero"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/12/regali-natale-adolescenti-2/",
-     "title": "Dieci regali di Natale per adolescenti"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/13/fabrizio-vidale-ia-non-spazzera-via-i-doppiatori-dalla-crisi-usciremo-migliori_e1a9909c-ba95-4161-b976-0b80a3bae2ee.html",
+     "title": "Fabrizio Vidale, IA non spazzerà via i doppiatori, dalla crisi usciremo migliori"
     }
    ]
   },
@@ -282,47 +276,37 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "OpenAI GPT-6.3 Astra comprende audio e video",
-   "summary": "GPT-6.3 Astra comprende nativamente audio e video, gestisce attività più complesse e può eseguire compiti in Codex anche per più di un giorno.",
-   "link": "https://www.punto-informatico.it/openai-gpt-6-3-astra-comprende-audio-video/",
-   "pub_ts": 1797179541,
+   "title": "Amazon Music Unlimited: 100 milioni di brani senza pubblicità per 3 mesi gratis",
+   "summary": "Oggi con Amazon Music Unlimited ottieni l'accesso a una piattaforma da oltre 100 milioni di brani senza pubblicità per 3 mesi gratis.",
+   "link": "https://www.punto-informatico.it/amazon-music-unlimited-100-milioni-brani-senza-pubblicita-3-mesi-gratis/",
+   "pub_ts": 1797233515,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/openai-gpt-6-3-astra-comprende-audio-video/",
-     "title": "OpenAI GPT-6.3 Astra comprende audio e video"
+     "link": "https://www.punto-informatico.it/amazon-music-unlimited-100-milioni-brani-senza-pubblicita-3-mesi-gratis/",
+     "title": "Amazon Music Unlimited: 100 milioni di brani senza pubblicità per 3 mesi gratis"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Il Papa nella parrocchia di S. Lucia: \"Guardare ai bisogni altrui senza voltarsi dall'altra parte\"",
-   "summary": "La Chiesa si trova nel quartiere Della Vittoria, quadrante nord-ovest della Capitale, vicino al Tribunale di piazzale Clodio e alla Rai di via Teulada: \"Anche qui c'è disagio, tanti anziani soli\"",
-   "link": "https://www.rainews.it/articoli/2026/12/il-papa-celebra-messa-nella-parrocchia-di-santa-lucia-vicino-al-tribunale-e-alla-rai--883c1554-a9e6-4d08-9d0f-492012fdb26f.html",
-   "pub_ts": 1797179400,
+   "title": "IndiGo cancella oltre 250 voli, disagi in aeroporto a Nuova Delhi",
+   "summary": "Poche ore dopo la low-cost ha comunicato che \"i sistemi sono operativi\" e che i passeggeri possono chiedere il rimborso o riprogrammare il viaggio",
+   "link": "https://www.rainews.it/video/2026/12/indigo-cancella-oltre-250-voli-disagi-in-aeroporto-a-nuova-delhi-0ffdef80-0ff7-4c6d-b670-9e4b3f0f892a.html",
+   "pub_ts": 1797230760,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/il-papa-celebra-messa-nella-parrocchia-di-santa-lucia-vicino-al-tribunale-e-alla-rai--883c1554-a9e6-4d08-9d0f-492012fdb26f.html",
-     "title": "Il Papa nella parrocchia di S. Lucia: \"Guardare ai bisogni altrui senza voltarsi dall'altra parte\""
+     "link": "https://www.rainews.it/video/2026/12/indigo-cancella-oltre-250-voli-disagi-in-aeroporto-a-nuova-delhi-0ffdef80-0ff7-4c6d-b670-9e4b3f0f892a.html",
+     "title": "IndiGo cancella oltre 250 voli, disagi in aeroporto a Nuova Delhi"
     }
    ]
   },
@@ -330,65 +314,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Tre ragazzi aggrediti a Milano, uno accoltellato è in gravi condizioni. Fermato un 21enne per tentato omicidio",
-   "summary": "Ci sono luoghi che, senza magari essere mai stati particolarmente centrali nella nostra esistenza, ricorrono nella nostra geografia personale in maniera tanto casuale quanto ostinata. Per quanto mi riguarda, uno di questi è via Dezza, a Milano, dove la notte dell’Immacolata è stato accoltellato a morte Riccardo Argint, un ragazzo di 16 anni. Via Dezza […]",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/tre-ragazzi-aggrediti-a-milano-uno-accoltellato-e-in-gravi-condizioni_f3d0399d-2bf8-46a3-84ac-6ae932ec80e5.html",
-   "pub_ts": 1797181245,
-   "n_sources": 7,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/tre-ragazzi-aggrediti-a-milano-uno-accoltellato-e-in-gravi-condizioni_f3d0399d-2bf8-46a3-84ac-6ae932ec80e5.html",
-     "title": "Tre ragazzi aggrediti a Milano, uno accoltellato è in gravi condizioni. Fermato un 21enne per tentato omicidio"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/accoltellato-a-milano-21enne-fermato-per-tentato-omicidio_ec625b12-d066-414a-a247-827f2c510bdf.html",
-     "title": "Accoltellato a Milano, 21enne fermato per tentato omicidio"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/13/milano-bicocca-rissa-accoltellamento-diretta-tiktok-discord/",
-     "title": "Milano, maxi-rissa nella notte in diretta sui social: 3 accoltellati, uno è grave. Fermato un 21enne per tentato omicidio"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/riccardo-argint-accoltellato-a-milano-david-gatti-e-gennaro-tufano-accusati-di-omicidio-c5b0dce5-7153-44eb-9e53-93cb198d4b4d.html",
-     "title": "Morte di Riccardo Argint, accoltellato a Milano: due accusati di omicidio"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/12/secondo-ragazzo-argint-omicidio-fermo/",
-     "title": "È stato fermato anche il secondo ragazzo sospettato di essere coinvolto nell’omicidio del 16enne Riccardo Argint a Milano"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/milano-violenta-accoltellato-20enne/",
-     "title": "Milano violenta, accoltellato 20enne"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/via-dezza-milano-riccardo-argint-austoni/",
-     "title": "Una storia violenta, in una via signorile di Milano"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Morto a 87 anni Lee Majors, star de 'L'uomo da sei milioni di dollari'",
-   "summary": "La moglie dell'attore: ''Si è spento serenamente sabato tra l'affetto dei suoi cari\". Candidato ai Golden Globe e protagonista delle serie 'Professione pericolo' e 'L'uomo da sei milioni di dollari', era un'icona pop negli Stati Uniti",
+   "title": "Addio a Lee Majors, la star de 'L'uomo da sei milioni di dollari'",
+   "summary": "Aveva 87 anni, l’annuncio della moglie. Il grande successo con il personaggio del colonnello dai superpoteri bionici. Il matrimonio con la star delle Charlie’s Angels",
    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
-   "pub_ts": 1797179984,
-   "n_sources": 4,
+   "pub_ts": 1797189601,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
-     "title": "Morto a 87 anni Lee Majors, star de 'L'uomo da sei milioni di dollari'"
+     "title": "Addio a Lee Majors, la star de 'L'uomo da sei milioni di dollari'"
     },
     {
      "name": "Il Post",
@@ -399,11 +335,57 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/lee_majors_morto_uomo_sei_milioni_di_dollari-425792469/?rss",
      "title": "Lee Majors, morto l’attore di “L’uomo da sei milioni di dollari” e ex marito di Farrah Fawcett"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Premi e festival del cinema",
+     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
+    }
+   ],
+   "area": null,
+   "title": "Catherine Zeta-Jones: “Ho sempre sognato in grande, oggi scelgo la famiglia”",
+   "summary": "La diva premio Oscar, moglie di Michael Douglas, torna nella serie “Kill Jackie”. “Quand’ero ragazza sono fuggita dal Galles ma soffro ancora della sindrome dell’impostore: temo di non essere all’altezza”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/14/news/catherine_zeta-jones_ho_sempre_sognato_in_grande_oggi_scelgo_la_famiglia-425792944/",
+   "pub_ts": 1797220800,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/14/news/catherine_zeta-jones_ho_sempre_sognato_in_grande_oggi_scelgo_la_famiglia-425792944/",
+     "title": "Catherine Zeta-Jones: “Ho sempre sognato in grande, oggi scelgo la famiglia”"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/morto-a-87-anni-lee-majors-luomo-bionico-star-della-serie-luomo-da-sei-milioni-di-dollari-lutto-cinema-e1fd6dcc-7465-46fa-822d-6110ad934b66.html",
-     "title": "Morto a 87 anni Lee Majors, l'eroe bionico della serie \"L'uomo da sei milioni di dollari\""
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/14/news/catherine_zeta-jones_ho_sempre_sognato_in_grande_oggi_scelgo_la_famiglia-425792944/?rss",
+     "title": "Catherine Zeta-Jones: “Ho sempre sognato in grande, oggi scelgo la famiglia”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "J.K. Rowling diserta il red carpet della nuova serie di Harry Potter: «Ho impegni familiari». L’assenza della scrittrice tra polemiche e ironia social",
+   "summary": "La scrittrice britannica ha annunciato che non sarà alla première londinese del 16 dicembre. Ufficialmente per impegni familiari, ma la sua assenza riaccende il dibattito sulle posizioni controverse sui diritti deIle persone transgender L'articolo J.K. Rowling diserta il red carpet della nuova serie di Harry Potter: «Ho impegni familiari». L’assenza della scrittrice tra polemiche e ironia social…",
+   "link": "https://www.open.online/2026/12/13/j-k-rowling-diserta-red-carpet-nuova-serie-harry-potter/",
+   "pub_ts": 1797195595,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/13/j-k-rowling-diserta-red-carpet-nuova-serie-harry-potter/",
+     "title": "J.K. Rowling diserta il red carpet della nuova serie di Harry Potter: «Ho impegni familiari». L’assenza della scrittrice tra polemiche e ironia social"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/harry_potter_jk_rowling_diserta_premiere_serie_hbo-425792367/?rss",
+     "title": "J.K. Rowling diserta la prima di Harry Potter: pesa la sua polemica sui trans"
     }
    ]
   },
@@ -439,22 +421,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "J.K. Rowling diserta la prima di Harry Potter: pesa la sua polemica sui trans",
-   "summary": "La scrittrice annuncia che non sarà alla presentazione londinese della nuova serie e ironizza sulle polemiche per le sue posizioni sui transgender: “Non disperatevi, la mia rovina e la mia totale capitolazione sono sicuramente dietro l’angolo”",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/harry_potter_jk_rowling_diserta_premiere_serie_hbo-425792367/?rss",
-   "pub_ts": 1797168727,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Quirico, l'Afghanistan un non luogo che per noi esiste quando accadono cose feroci",
+   "summary": "Il reporter racconta l'attrazione per un posto remoto dove muoiono gli imperi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/unlibroalgiorno/2026/12/12/quirico-lafghanistan-un-non-luogo-che-per-noi-esiste-quando-accadono_d25585a3-f8e4-483a-8a46-82ba452a14e2.html",
+   "pub_ts": 1797188957,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/harry_potter_jk_rowling_diserta_premiere_serie_hbo-425792367/?rss",
-     "title": "J.K. Rowling diserta la prima di Harry Potter: pesa la sua polemica sui trans"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/harry_potter_jk_rowling_diserta_premiere_serie_hbo-425792367/",
-     "title": "J.K. Rowling diserta la prima di Harry Potter: pesa la sua polemica sui trans"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/unlibroalgiorno/2026/12/12/quirico-lafghanistan-un-non-luogo-che-per-noi-esiste-quando-accadono_d25585a3-f8e4-483a-8a46-82ba452a14e2.html",
+     "title": "Quirico, l'Afghanistan un non luogo che per noi esiste quando accadono cose feroci"
     }
    ]
   },
@@ -462,50 +439,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\"",
-   "summary": "Premiato con la moglie Amal in Campidoglio: 'L'Italia ha una parte importantissima nella nostra vita'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
-   "pub_ts": 1797093349,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
-     "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\""
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/george-e-amal-in-campidoglio-per-il-premio-internazionale-pace-ed-educazione_83d52c80-d169-4714-b9bb-c54429ec984e.html",
-     "title": "Clooney: 'La difesa dei diritti umani richiede coraggio e intelligenza'"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
-   "summary": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
-   "pub_ts": 1797086153,
-   "n_sources": 2,
-   "documented": true,
+   "title": "A Luca Nannipieri il Premio Letterario-Città di Sarzana 2026",
+   "summary": "Il riconoscimento per La Guernica di Pablo Picasso",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/13/a-luca-nannipieri-il-premio-letterario-citta-di-sarzana-2026_c730fdff-f177-4137-84d6-37fb9bdb387d.html",
+   "pub_ts": 1797188941,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
-     "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/da-curacari-alla-slopaganda-le-parole-che-raccontano-il-2026-secondo-treccani_2JGmdcPrSBPtyZU300zpCk",
-     "title": "Da 'curacari' alla 'slopaganda', le parole che raccontano il 2026 secondo Treccani"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/13/a-luca-nannipieri-il-premio-letterario-citta-di-sarzana-2026_c730fdff-f177-4137-84d6-37fb9bdb387d.html",
+     "title": "A Luca Nannipieri il Premio Letterario-Città di Sarzana 2026"
     }
    ]
   },
@@ -516,7 +460,7 @@
    "title": "A Torino 40mila Babbi Natale per i bambini dell'ospedale Regina Margherita",
    "summary": "Il ricavato per la nuova sala di emodinamica pediatrica",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/a-torino-40mila-babbi-natale-per-i-bambini-dellospedale-regina-margherita_5fa1572b-68d2-4ad5-aa7a-d756b8d95dc6.html",
-   "pub_ts": 1797173368,
+   "pub_ts": 1797187874,
    "n_sources": 3,
    "documented": true,
    "sources": [
@@ -541,17 +485,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Telemedicina, solo il 13,6% degli italiani la utilizza nel privato",
-   "summary": "Indagine, primo ostacolo è la mancata proposta del medico. Cresce l'offerta nelle strutture sanitarie",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html",
-   "pub_ts": 1797164537,
+   "title": "Il giallo dell’ “iscrizione fantasma” sul Colosseo: chi fu davvero l’uomo dietro il successo dell’arena?",
+   "summary": "È tra le Sette meraviglie del mondo moderno ed è uno dei monumenti del passato più studiati al mondo. Eppure il Colosseo nasconde ancora dei segreti. Un’iscrizione fantasma, di cui rimane solo una traccia che nessuno ha ancora potuto decifrare con certezza, potrebbe addirittura riscrivere, almeno in parte, la sua storia. È proprio questa l’ipotesi […] L'articolo Il giallo dell’ “iscrizione…",
+   "link": "https://www.galileonet.it/mistero-iscrizione-fantasma-colosseo/",
+   "pub_ts": 1797230992,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html",
-     "title": "Telemedicina, solo il 13,6% degli italiani la utilizza nel privato"
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/mistero-iscrizione-fantasma-colosseo/",
+     "title": "Il giallo dell’ “iscrizione fantasma” sul Colosseo: chi fu davvero l’uomo dietro il successo dell’arena?"
     }
    ]
   },
@@ -559,17 +503,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali",
-   "summary": "Oltre 60 direttori a Roma per ripensare il governo delle aziende sanitarie e ospedaliere",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
-   "pub_ts": 1797086917,
+   "title": "Influenza, via libera dell’Ema al vaccino a mRna di Moderna per gli over 50",
+   "summary": "Negli studi mFlusiva ha ridotto del 26,6% i casi di influenza rispetto a un vaccino tradizionale",
+   "link": "https://www.rainews.it/articoli/2026/12/influenza-via-libera-dellema-al-vaccino-a-mrna-di-moderna-per-gli-over-50-e71fb681-03ed-4033-8abf-b30d845e6c95.html",
+   "pub_ts": 1797229380,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
-     "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/influenza-via-libera-dellema-al-vaccino-a-mrna-di-moderna-per-gli-over-50-e71fb681-03ed-4033-8abf-b30d845e6c95.html",
+     "title": "Influenza, via libera dell’Ema al vaccino a mRna di Moderna per gli over 50"
     }
    ]
   },
@@ -577,141 +521,141 @@
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Cina e Taiwan",
+     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
     }
    ],
    "area": null,
-   "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric",
-   "summary": "Seimila abitanti evacuati, case danneggiate e timori per la contaminazione dell’aria e delle falde acquifere. Le deflagrazioni sono state registrate dai sismografi fino a 200 chilometri di distanza. Non è il primo grave incidente nell’azienda: due precedenti in trent’anni. Le voci sulla produzione per Kiev mai confermate dal governo serbo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_9a331b38-755f-4e4d-9434-27d2a35d233a.html",
-   "pub_ts": 1797180960,
-   "n_sources": 8,
+   "title": "Terremoto in Cina di magnitudo 5,8. Almeno 61 i morti",
+   "summary": "(Adnkronos) - Scossa di magnitudo 5.4, persone intrappolate sotto alle macerie. Xi Jinping sollecita un impegno \"massimo\" per salvare le vittime e ridurre al minimo il numero dei decessi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/terremoto-in-cina-di-magnitudo-58.-almeno-61-i-morti_6f0a98f0-dabd-4824-ba99-75f6c002abf6.html",
+   "pub_ts": 1797231189,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_9a331b38-755f-4e4d-9434-27d2a35d233a.html",
-     "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/terremoto-in-cina-di-magnitudo-58.-almeno-61-i-morti_6f0a98f0-dabd-4824-ba99-75f6c002abf6.html",
+     "title": "Terremoto in Cina di magnitudo 5,8. Almeno 61 i morti"
     },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
-     "title": "Serbia, esplosioni in due fabbriche di armi: 11 morti. “Ipotesi sabotaggio”. Ma i servizi frenano"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/serbia-esplosione-in-una-fabbrica-di-ordigni-esplosivi-a-baric-700-i-feriti-morti-incendio-in-una-seconda-azienda-28ab94c1-4630-4efc-8866-f9249762e4ff.html",
-     "title": "Serbia, boati in fabbrica esplosivi: 13 morti, tra questi un vigile del fuoco.1700 feriti"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-esplosioni-fabbrica-ultimi-aggiornamenti-oggi_2lmlomjXoBZjKEfUIqsgOU",
-     "title": "Serbia, esplosioni in fabbrica a Baric: morti salgono a 13"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/13/morti-esplosione-serbia/",
-     "title": "I morti nell’esplosione della fabbrica di esplosivi in Serbia sono saliti a 13"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/serbia-oggi-consiglio-sicurezza-e-tre-giorni-lutto-nazionale-l-esplosione-fabbrica-AJfc2mkC",
-     "title": "Serbia, saliti a 13 i morti per l’esplosione della fabbrica"
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/terremoto_cina_magnitudo_morti-425793303/?rss",
+     "title": "Terremoto in Cina di magnitudo 5,8: più di 60 morti, oltre 6mila gli edifici crollati"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/belgrado-esplosioni-fabbrica-ordigni-morti-feriti-cause-ipotesi-sabotaggio-serbia-ultime-notizie-oggi-n6ojdx3r",
-     "title": "Belgrado, esplosioni in una fabbrica di ordigni: almeno 11 morti e 1.600 feriti. Non esclusa l’ipotesi sabotaggio"
+     "link": "https://www.editorialedomani.it/fatti/cina-terremoto-gansu-nordovest-vittime-feriti-ricerche-k3cyzybs",
+     "title": "Cina, terremoto nel nordovest del Paese, almeno 61 vittime"
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/serbia-le-fiamme-poi-il-boato-esplode-fabbrica-di-ordigni-morti-e-700-feriti/",
-     "title": "Serbia, esplode la fabbrica di Barič. Almeno 11 morti e oltre 1.600 feriti"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/terremoto-oggi-cina-morti-feriti_2oUqMh8HG9pzJftjGheI6f",
+     "title": "Terremoto oggi in Cina, oltre 60 morti e più di 120 feriti nel Gansu e nel Ningxia"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/forte-terremoto-in-cina-magnitudo-58-nella-provincia-del-gansu-decine-di-vittime-9a4071a0-e6fe-4166-be8d-94f65c2f3faa.html",
+     "title": "Forte terremoto in Cina, magnitudo 5,8 nella provincia del Gansu. Decine di vittime"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/14/terremoto-cina-morti-gansu/",
+     "title": "Un terremoto nel nord-ovest della Cina ha causato più di 60 morti"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/forte-terremoto-cina-almeno-39-morti-AJTPiHlC",
+     "title": "Terremoto di magnitudine 5,8 nel nord ovest della Cina, almeno 61 morti"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
    "area": null,
-   "title": "Duplice omicidio nel Nuorese, uccisi padre e figlio",
-   "summary": "Indagini a tutto campo. Gli inquirenti non escludono un legame con il delitto di Marco Mameli. Il ragazzo, ucciso oggi, era rimasto ferito durante l'aggressione dell'1 marzo 2025 a Bari Sardo, e si era costituito parte civile al processo",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio_918567d4-194b-47e0-8413-dddf76aa10b8.html",
-   "pub_ts": 1797175440,
+   "title": "Esplosione in Serbia, resiste la pista russa. E Belgrado blinda le installazioni militari",
+   "summary": "Per la tragedia di Barič, «nessuna causa viene esclusa a priori», e «misure di sicurezza sono state rafforzate in tutte le installazioni militari e negli stabilimenti dell’industria della Difesa» della...",
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/esplosione_serbia_belgrado_blinda_installazioni_militari-425793121/?rss",
+   "pub_ts": 1797206400,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio_918567d4-194b-47e0-8413-dddf76aa10b8.html",
-     "title": "Duplice omicidio nel Nuorese, uccisi padre e figlio"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/esplosione_serbia_belgrado_blinda_installazioni_militari-425793121/?rss",
+     "title": "Esplosione in Serbia, resiste la pista russa. E Belgrado blinda le installazioni militari"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-una-delle-vittime-ferita-a-coltellate-nel_2eb9907f-e78b-44c9-8ad8-c3d74ae53ff1.html",
-     "title": "Duplice omicidio nel Nuorese, una delle vittime ferita a coltellate nel 2025"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/14/news/esplosione_serbia_belgrado_blinda_installazioni_militari-425793121/",
+     "title": "Esplosione in Serbia, resiste la pista russa. E Belgrado blinda le installazioni militari"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/ilbono-sardegna-duolice-omicidio-e-delitto-mameli-552a9ffc-7915-4a39-855e-d117540d9f2a.html",
-     "title": "Padre e figlio trovati morti tra gli ulivi. Possibile legame con un altro omicidio"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/serbia-oggi-consiglio-sicurezza-e-tre-giorni-lutto-nazionale-l-esplosione-fabbrica-AJfc2mkC",
+     "title": "Esplosione in Serbia: 14 morti. Sulle indagini di Belgrado l’ombra di Mosca"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Schlein a Conte, 'vediamoci e troviamo soluzione'. Domani l'incontro",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/schlein-a-conte-vediamoci-e-troviamo-soluzione.-domani-lincontro_681fee1d-2fbe-4e13-8f3a-27f63887e751.html",
-   "description": "Elly Schlein e Giuseppe Conte si vedranno lunedì per provare a sciogliere il nodo delle armi all’Ucraina nel programma. All’indomani dello strappo tra il Movimento 5 stelle e i dem, con il tavolo tra i capigruppo saltato per le parole dell’ex premier ad Atreju (“Zelensky ci sta portando in guerra, smettere di mandare armi è […] L'articolo Armi a Kiev, domani incontro tra Conte e Schlein dopo lo…",
-   "pub_ts": 1797179802,
-   "source": "ANSA Politica",
+   "title": "L’abbraccio di Trump a Mosca: “Putin interverrà al G20. Lui può farlo, Zelensky no”",
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/g20_trump_putin_intervento_zelensky_escluso-425793137/?rss",
+   "description": "La linea dei leader occidentali è di evitare strappi con il presidente Usa quando il capo del Cremlino parlerà in videoconferenza. E Trump anticipa di voler incontrare di nuovo anche la premier italiana",
+   "pub_ts": 1797228435,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html",
-   "description": "Zelensky: \"La Russia impedisce la pace, i leader al G20 non dimentichino un'ovvia verità\". Il presidente russo: \"Il primo reggimento Sarmat è operativo ma faremo altri test\". L'ex ministro della Difesa ucraino: \"A novembre 50mila perdite tra i russi\"",
-   "pub_ts": 1797179401,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Il neo ministro israeliano Lapid: 'Tragedia umana la sorte dei palestinesi di Gaza'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html",
-   "description": "“La sofferenza umana non è un’arma”. Quella degli abitanti di Gaza, con 1,4 milioni di persone che vivono nelle tende, senza elettricità, riscaldamento o rete fognaria, “è una tragedia umana e non contribuisce in alcun modo alla sicurezza di Israele“. È una netta inversione di rotta rispetto alla retorica del governo di Benjamin Netanyahu quella […] L'articolo “A Gaza tragedia umana”. La svolta…",
-   "pub_ts": 1797179013,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Von der Leyen a Eisenkot: 'Pronti al reset delle relazioni Ue-Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_f99343cb-e16b-4124-af40-5a59c83c877a.html",
-   "description": "Il neo premier: 'Domani approveremo la commissione d'inchiesta sul 7 ottobre'. Destra in piazza a Tel Aviv, scontri",
-   "pub_ts": 1797176671,
+   "title": "Si sblocca l'accordo sul condono, 12 mesi per le soprintendenze",
+   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html",
+   "description": "Si è sbloccata l’impasse nella trattativa sul “condono dei condoni“. La maggioranza, riferisce l’Ansa, ha trovato il punto di caduta sul testo dell’emendamento alla manovra. I tecnici dei ministeri coinvolti hanno raggiunto una mediazione sulla quale il ministero della Cultura guidato da Alessandro Giuli ha dato il proprio parere favorevole. Il Mic, secondo quanto viene […] L'articolo Condono, la…",
+   "pub_ts": 1797192169,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": ">>>ANSA/ In Belgio cade De Wever. Il re accetta le dimissioni, si rischia il voto",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/12/ansa-in-belgio-cade-de-wever.-il-re-accetta-le-dimissioni-si-rischia-il-voto_0c4ab400-f737-476d-9cb3-4f49b9b8831a.html",
-   "description": "Re Filippo ha accettato la decisione del primo ministro: è stato impossibile trovare un accordo sul bilancio",
-   "pub_ts": 1797097254,
+   "title": "PRIME PAGINE | Conte-Schlein, un vertice per chiarirsi su programma e prospettive",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/14/prime-pagine-conte-schlein-un-vertice-per-chiarirsi-su-programma-e-prospettive_4e3d3df7-2fbd-45e4-b842-5078c67f9047.html",
+   "description": "L'ex premier ostenta serenità e invita gli alleati a procedere uniti «per essere vincenti». E nega di essere stato lui a rompere il tavolo con gli alleati: «Abbiamo cercato una mediazione»",
+   "pub_ts": 1797231705,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Israele, la svolta di Lapid: “A Gaza tragedia umana, i bimbi non devono morire”",
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/yair_lapid_gaza_tragedia_israele_bambini-425793115/?rss",
+   "description": "“La sofferenza umana non è un’arma”. Quella degli abitanti di Gaza, con 1,4 milioni di persone che vivono nelle tende, senza elettricità, riscaldamento o rete fognaria, “è una tragedia umana e non contribuisce in alcun modo alla sicurezza di Israele“. È una netta inversione di rotta rispetto alla retorica del governo di Benjamin Netanyahu quella […] L'articolo “A Gaza tragedia umana”. La svolta…",
+   "pub_ts": 1797206400,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Kallas: 'Oggi nuove sanzioni alla Russia e le estenderemo per tre anni'",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_29a290d7-6166-44af-91ec-b452380895ee.html",
+   "description": "A Miami un forum con il leader russo in collegamento ma senza Zelensky. Kallas: “Oggi nuove sanzioni alla Russia e le estenderemo per tre anni”",
+   "pub_ts": 1797233557,
    "source": "ANSA Europa",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il carovita ridisegna il Natale, 900 euro in più nel 2026 per gli stessi consumi",
-   "link": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/13/cna-il-carovita-ridisegna-il-natale-900-euro-in-piu-nel-2026-per_87f32e0d-c80d-4140-8de7-e9b6afcb3034.html",
-   "description": "La cancellazione del rumore diventa sempre più sofisticata, mentre l’intelligenza artificiale trasforma gli auricolari in assistenti capaci di trascrivere e riassumere le conversazioni. Nove idee regalo, dalle proposte più accessibili ai dispositivi di fascia alta per chi cerca...",
-   "pub_ts": 1797158029,
-   "source": "ANSA",
+   "title": "Fabrizio Vidale, IA non spazzerà via i doppiatori, dalla crisi usciremo migliori",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/13/fabrizio-vidale-ia-non-spazzera-via-i-doppiatori-dalla-crisi-usciremo-migliori_0584381c-625f-41f5-9127-a67bec33e8d9.html",
+   "description": "La voce di Jack Black e Holly, \"per mio lavoro studiate recitazione, siamo doppi attori\"",
+   "pub_ts": 1797188789,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "tech"
   },
@@ -725,38 +669,47 @@
    "section": "tech"
   },
   {
-   "title": "OpenAI GPT-6.3 Astra comprende audio e video",
-   "link": "https://www.punto-informatico.it/openai-gpt-6-3-astra-comprende-audio-video/",
-   "description": "GPT-6.3 Astra comprende nativamente audio e video, gestisce attività più complesse e può eseguire compiti in Codex anche per più di un giorno.",
-   "pub_ts": 1797179541,
+   "title": "Amazon Music Unlimited: 100 milioni di brani senza pubblicità per 3 mesi gratis",
+   "link": "https://www.punto-informatico.it/amazon-music-unlimited-100-milioni-brani-senza-pubblicita-3-mesi-gratis/",
+   "description": "Oggi con Amazon Music Unlimited ottieni l'accesso a una piattaforma da oltre 100 milioni di brani senza pubblicità per 3 mesi gratis.",
+   "pub_ts": 1797233515,
    "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Il Papa nella parrocchia di S. Lucia: \"Guardare ai bisogni altrui senza voltarsi dall'altra parte\"",
-   "link": "https://www.rainews.it/articoli/2026/12/il-papa-celebra-messa-nella-parrocchia-di-santa-lucia-vicino-al-tribunale-e-alla-rai--883c1554-a9e6-4d08-9d0f-492012fdb26f.html",
-   "description": "La Chiesa si trova nel quartiere Della Vittoria, quadrante nord-ovest della Capitale, vicino al Tribunale di piazzale Clodio e alla Rai di via Teulada: \"Anche qui c'è disagio, tanti anziani soli\"",
-   "pub_ts": 1797179400,
+   "title": "IndiGo cancella oltre 250 voli, disagi in aeroporto a Nuova Delhi",
+   "link": "https://www.rainews.it/video/2026/12/indigo-cancella-oltre-250-voli-disagi-in-aeroporto-a-nuova-delhi-0ffdef80-0ff7-4c6d-b670-9e4b3f0f892a.html",
+   "description": "Poche ore dopo la low-cost ha comunicato che \"i sistemi sono operativi\" e che i passeggeri possono chiedere il rimborso o riprogrammare il viaggio",
+   "pub_ts": 1797230760,
    "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Tre ragazzi aggrediti a Milano, uno accoltellato è in gravi condizioni. Fermato un 21enne per tentato omicidio",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/tre-ragazzi-aggrediti-a-milano-uno-accoltellato-e-in-gravi-condizioni_f3d0399d-2bf8-46a3-84ac-6ae932ec80e5.html",
-   "description": "Ci sono luoghi che, senza magari essere mai stati particolarmente centrali nella nostra esistenza, ricorrono nella nostra geografia personale in maniera tanto casuale quanto ostinata. Per quanto mi riguarda, uno di questi è via Dezza, a Milano, dove la notte dell’Immacolata è stato accoltellato a morte Riccardo Argint, un ragazzo di 16 anni. Via Dezza […]",
-   "pub_ts": 1797181245,
-   "source": "ANSA",
+   "title": "Addio a Lee Majors, la star de 'L'uomo da sei milioni di dollari'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
+   "description": "Aveva 87 anni, l’annuncio della moglie. Il grande successo con il personaggio del colonnello dai superpoteri bionici. Il matrimonio con la star delle Charlie’s Angels",
+   "pub_ts": 1797189601,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Morto a 87 anni Lee Majors, star de 'L'uomo da sei milioni di dollari'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/13/morto-a-87-anni-lee-majors-star-de-luomo-da-sei-milioni-di-dollari_2ade9da0-5dbf-4647-bf9c-c9c308c0cddf.html",
-   "description": "La moglie dell'attore: ''Si è spento serenamente sabato tra l'affetto dei suoi cari\". Candidato ai Golden Globe e protagonista delle serie 'Professione pericolo' e 'L'uomo da sei milioni di dollari', era un'icona pop negli Stati Uniti",
-   "pub_ts": 1797179984,
-   "source": "ANSA Cultura",
+   "title": "Catherine Zeta-Jones: “Ho sempre sognato in grande, oggi scelgo la famiglia”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/14/news/catherine_zeta-jones_ho_sempre_sognato_in_grande_oggi_scelgo_la_famiglia-425792944/",
+   "description": "La diva premio Oscar, moglie di Michael Douglas, torna nella serie “Kill Jackie”. “Quand’ero ragazza sono fuggita dal Galles ma soffro ancora della sindrome dell’impostore: temo di non essere all’altezza”",
+   "pub_ts": 1797220800,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "J.K. Rowling diserta il red carpet della nuova serie di Harry Potter: «Ho impegni familiari». L’assenza della scrittrice tra polemiche e ironia social",
+   "link": "https://www.open.online/2026/12/13/j-k-rowling-diserta-red-carpet-nuova-serie-harry-potter/",
+   "description": "La scrittrice britannica ha annunciato che non sarà alla première londinese del 16 dicembre. Ufficialmente per impegni familiari, ma la sua assenza riaccende il dibattito sulle posizioni controverse sui diritti deIle persone transgender L'articolo J.K. Rowling diserta il red carpet della nuova serie di Harry Potter: «Ho impegni familiari». L’assenza della scrittrice tra polemiche e ironia social…",
+   "pub_ts": 1797195595,
+   "source": "Open",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -770,28 +723,19 @@
    "section": "cultura"
   },
   {
-   "title": "J.K. Rowling diserta la prima di Harry Potter: pesa la sua polemica sui trans",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/13/news/harry_potter_jk_rowling_diserta_premiere_serie_hbo-425792367/?rss",
-   "description": "La scrittrice annuncia che non sarà alla presentazione londinese della nuova serie e ironizza sulle polemiche per le sue posizioni sui transgender: “Non disperatevi, la mia rovina e la mia totale capitolazione sono sicuramente dietro l’angolo”",
-   "pub_ts": 1797168727,
-   "source": "Repubblica Spettacoli",
+   "title": "Quirico, l'Afghanistan un non luogo che per noi esiste quando accadono cose feroci",
+   "link": "https://www.ansa.it/sito/notizie/cultura/unlibroalgiorno/2026/12/12/quirico-lafghanistan-un-non-luogo-che-per-noi-esiste-quando-accadono_d25585a3-f8e4-483a-8a46-82ba452a14e2.html",
+   "description": "Il reporter racconta l'attrazione per un posto remoto dove muoiono gli imperi",
+   "pub_ts": 1797188957,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Clooney, \"la difesa dei diritti umani richiede pazienza coraggio e intelligenza\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/12/clooney-la-difesa-dei-diritti-umani-richiede-pazienza-coraggio-e-intelligenza_fadbceb5-9db7-440d-af89-2b772da7bced.html",
-   "description": "Premiato con la moglie Amal in Campidoglio: 'L'Italia ha una parte importantissima nella nostra vita'",
-   "pub_ts": 1797093349,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
-   "description": "(Adnkronos) - Nel Libro dell'anno diretto da Stefano Salis una selezione di neologismi e termini tornati in uso: dall'intelligenza artificiale alla politica, dalla cura familiare alle nuove competenze professionali",
-   "pub_ts": 1797086153,
+   "title": "A Luca Nannipieri il Premio Letterario-Città di Sarzana 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/13/a-luca-nannipieri-il-premio-letterario-citta-di-sarzana-2026_c730fdff-f177-4137-84d6-37fb9bdb387d.html",
+   "description": "Il riconoscimento per La Guernica di Pablo Picasso",
+   "pub_ts": 1797188941,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -800,44 +744,44 @@
    "title": "A Torino 40mila Babbi Natale per i bambini dell'ospedale Regina Margherita",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/a-torino-40mila-babbi-natale-per-i-bambini-dellospedale-regina-margherita_5fa1572b-68d2-4ad5-aa7a-d756b8d95dc6.html",
    "description": "Il ricavato per la nuova sala di emodinamica pediatrica",
-   "pub_ts": 1797173368,
+   "pub_ts": 1797187874,
    "source": "ANSA",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Telemedicina, solo il 13,6% degli italiani la utilizza nel privato",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html",
-   "description": "Indagine, primo ostacolo è la mancata proposta del medico. Cresce l'offerta nelle strutture sanitarie",
-   "pub_ts": 1797164537,
-   "source": "ANSA Salute",
+   "title": "Il giallo dell’ “iscrizione fantasma” sul Colosseo: chi fu davvero l’uomo dietro il successo dell’arena?",
+   "link": "https://www.galileonet.it/mistero-iscrizione-fantasma-colosseo/",
+   "description": "È tra le Sette meraviglie del mondo moderno ed è uno dei monumenti del passato più studiati al mondo. Eppure il Colosseo nasconde ancora dei segreti. Un’iscrizione fantasma, di cui rimane solo una traccia che nessuno ha ancora potuto decifrare con certezza, potrebbe addirittura riscrivere, almeno in parte, la sua storia. È proprio questa l’ipotesi […] L'articolo Il giallo dell’ “iscrizione…",
+   "pub_ts": 1797230992,
+   "source": "Galileo",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Sanità, Fiaso lancia il Network delle direzioni strategiche aziendali",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/12/sanita-fiaso-lancia-il-network-delle-direzioni-strategiche-aziendali_4a8b6c56-b2d0-4e1e-9076-0d1dd5d7d909.html",
-   "description": "Oltre 60 direttori a Roma per ripensare il governo delle aziende sanitarie e ospedaliere",
-   "pub_ts": 1797086917,
-   "source": "ANSA Salute",
+   "title": "Influenza, via libera dell’Ema al vaccino a mRna di Moderna per gli over 50",
+   "link": "https://www.rainews.it/articoli/2026/12/influenza-via-libera-dellema-al-vaccino-a-mrna-di-moderna-per-gli-over-50-e71fb681-03ed-4033-8abf-b30d845e6c95.html",
+   "description": "Negli studi mFlusiva ha ridotto del 26,6% i casi di influenza rispetto a un vaccino tradizionale",
+   "pub_ts": 1797229380,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_9a331b38-755f-4e4d-9434-27d2a35d233a.html",
-   "description": "Seimila abitanti evacuati, case danneggiate e timori per la contaminazione dell’aria e delle falde acquifere. Le deflagrazioni sono state registrate dai sismografi fino a 200 chilometri di distanza. Non è il primo grave incidente nell’azienda: due precedenti in trent’anni. Le voci sulla produzione per Kiev mai confermate dal governo serbo",
-   "pub_ts": 1797180960,
-   "source": "ANSA Mondo",
+   "title": "Terremoto in Cina di magnitudo 5,8. Almeno 61 i morti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/terremoto-in-cina-di-magnitudo-58.-almeno-61-i-morti_6f0a98f0-dabd-4824-ba99-75f6c002abf6.html",
+   "description": "(Adnkronos) - Scossa di magnitudo 5.4, persone intrappolate sotto alle macerie. Xi Jinping sollecita un impegno \"massimo\" per salvare le vittime e ridurre al minimo il numero dei decessi",
+   "pub_ts": 1797231189,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Duplice omicidio nel Nuorese, uccisi padre e figlio",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/duplice-omicidio-nel-nuorese-uccisi-padre-e-figlio_918567d4-194b-47e0-8413-dddf76aa10b8.html",
-   "description": "Indagini a tutto campo. Gli inquirenti non escludono un legame con il delitto di Marco Mameli. Il ragazzo, ucciso oggi, era rimasto ferito durante l'aggressione dell'1 marzo 2025 a Bari Sardo, e si era costituito parte civile al processo",
-   "pub_ts": 1797175440,
-   "source": "ANSA",
+   "title": "Esplosione in Serbia, resiste la pista russa. E Belgrado blinda le installazioni militari",
+   "link": "https://www.repubblica.it/esteri/2026/12/14/news/esplosione_serbia_belgrado_blinda_installazioni_militari-425793121/?rss",
+   "description": "Per la tragedia di Barič, «nessuna causa viene esclusa a priori», e «misure di sicurezza sono state rafforzate in tutte le installazioni militari e negli stabilimenti dell’industria della Difesa» della...",
+   "pub_ts": 1797206400,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   }
