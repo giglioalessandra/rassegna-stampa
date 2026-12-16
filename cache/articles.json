@@ -1,6 +1,6 @@
 {
- "generated_at": 1797382734,
- "updated_at": 1797382734,
+ "generated_at": 1797423327,
+ "updated_at": 1797423327,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -16,57 +16,89 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
+   "area": "italia",
+   "title": "Salvini riapre il fronte Ucraina: 'Chiederò di non inviare più armi'",
+   "summary": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+   "pub_ts": 1797422180,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+     "title": "Salvini riapre il fronte Ucraina: 'Chiederò di non inviare più armi'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/meloni-decreto-ucraina-va-presentato-ne-parlero-con-salvini-_3f7ac59e-cc9d-41fd-8a7b-1d671b94b5bf.html",
+     "title": "Meloni, 'decreto Ucraina va presentato, ne parlerò con Salvini '++"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/16/news/programma_centrodestra_ucraina_lega_salvini_armi-425799290/",
+     "title": "Ucraina, Salvini spacca il centrodestra: mai più armi. E vuole toglierle dal programma di coalizione"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/16/salvini-meloni-tajani-armi-ucraina-video/",
+     "title": "L’ultimatum di Salvini a Meloni e Tajani: «Basta armi all’Ucraina» – Il video"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/pure-salvini-alza-il-tiro-voglio-lo-stop-di-armi-allucraina/",
+     "title": "Pure Salvini alza il tiro: “Voglio lo stop alle armi all’Ucraina”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
      "tema": "Russia di Putin",
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "italia",
-   "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
-   "summary": "Il presidente russo in collegamento con il summit in Florida: «Disposto a discutere di pace con Usa e Ue». Ma alle sue condizioni. Trump si intesta la tregua natalizia accordata dalla Russia. Duro Burnham: «Denunciamo l’attacco illegale»",
-   "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-   "pub_ts": 1797382171,
-   "n_sources": 8,
+   "title": "Zelensky: 'Siamo pronti al tango ma gli Usa cercano di salvare la faccia a Putin'",
+   "summary": "Trump scarica il presidente ucraino: 'Non vuole l'accordo, deve dimettersi. Resta perché l'Europa gli dà i soldi'. Mosca: 'Fallito il tentativo dei Paesi Ue di ucrainizzare il vertice G20'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+   "pub_ts": 1797415417,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-     "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”"
-    },
-    {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
-     "title": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'"
+     "title": "Zelensky: 'Siamo pronti al tango ma gli Usa cercano di salvare la faccia a Putin'"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9bc4e89c-67ab-4356-900e-c9cc1792176b.html",
-     "title": "Trump, 'Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-siamo-pronti-al-tango-ma-gli-usa-cercano-di-salvare-la-faccia-a-putin_cd603d5d-490c-45f0-882c-d8a5bf2c3159.html",
+     "title": "Zelensky, siamo pronti al tango ma gli Usa cercano di salvare la faccia a Putin"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-trump-contro-zelensky-guerra_5TkF90C3T5b0Er0YKFzxIz",
-     "title": "Ucraina, Trump: \"Putin vuole un accordo. Zelensky non è un buon presidente e non vuole intesa, dovrebbe farsi da parte\""
+     "title": "Ucraina, Trump: \"Putin vuole un accordo. Zelensky non è un buon presidente e non vuole intesa, deve dimettersi\""
     },
     {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/g20-comunicato-finale-risoluzione-guerre-necessaria-la-crescita-AJknDMnC",
-     "title": "Trump: «G20 un successo, America rispettata». In Ucraina Zelensky «dovrebbe dimettersi». Il comunicato: «Risoluzione guerre necessaria alla crescita»"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/15/g20-meloni-zelensky-putin-tango/",
-     "title": "G20, Meloni: «Io avrei invitato Zelensky. Il tango si balla in due? È Putin che non balla»"
+     "title": "Trump: «G20 successo, America rispettata». Zelensky «dovrebbe dimettersi»"
     },
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/15/italia-contraria-alla-riforma-ets-della-commissione-europea/",
      "title": "Perché in Europa si sta litigando sull’ETS"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/putin-g20-invasione-ucraina-asse-trump-comizio-du311wrm",
-     "title": "«Non ho invaso l’Ucraina». Al G20 Trump benedice il video comizio di Putin"
     }
    ]
   },
@@ -74,123 +106,41 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
-    }
-   ],
-   "area": "italia",
-   "title": "La presidente della Cpi non è a Strasburgo per ricevere il Premio Sacharov",
-   "summary": "Gli stati membri sono arrivati all’Assemblea dell'Aja senza un piano comune per garantire la sopravvivenza della Corte. Ancora più preoccupante è la centralità attribuita da diversi governi al dialogo con gli Stati Uniti. Perché negoziare con chi minaccia di demolirla senza aver prima predisposto gli strumenti per difenderla?",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/la-presidente-della-cpi-non-sara-a-strasburgo-per-ricevere-il-premio-sacharov_27b80aa4-9f62-43a2-9fe7-b66e4e30db24.html",
-   "pub_ts": 1797365504,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/la-presidente-della-cpi-non-sara-a-strasburgo-per-ricevere-il-premio-sacharov_27b80aa4-9f62-43a2-9fe7-b66e4e30db24.html",
-     "title": "La presidente della Cpi non è a Strasburgo per ricevere il Premio Sacharov"
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/15/tajani-premio-sacharov-monito-a-difendere-la-giustizia-internazionale_0e131e57-b97a-4a14-b26d-04c08002b12b.html",
-     "title": "Tajani, 'premio Sacharov monito a difendere la giustizia internazionale'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/15/news/premio_sacharov_corte_penale_internazionale_aitala_sanzioni_usa-425796780/?rss",
-     "title": "Premio Sacharov, Aitala: “Le istituzioni europee ci sostengano, l’operatività bancaria è essenziale”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/commenti/premio-sacharov-non-bastera-salvare-cpi-em0uhrkj",
-     "title": "Il premio Sacharov non basterà per salvare la Cpi"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/premio-sacharov-alla-cpi-il-vicepresidente-aitala-al-potere-si-accompagnano-le-responsabilita-24b40f97-8f06-4d70-b7fa-53d086385bf5.html",
-     "title": "Premio Sacharov alla CPI, il vicepresidente Aitala: \"Al potere si accompagnano le responsabilità\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": "mondo",
-   "title": "Automotive, il Parlamento europeo allenta la stretta sulle emissioni",
-   "summary": "Il motore a combustione potrebbe sopravvivere al 2035. Il condizionale è d’obbligo, perché manca ancora il confronto con gli Stati membri per giungere a un accordo sul testo definitivo, anche se la strada sembra segnata. Con 363 voti favorevoli, 189 contrari e 102 astensioni, il Parlamento europeo ha tuttavia approvato una revisione degli obiettivi sulle […] L'articolo Auto, il Parlamento europeo…",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/15/automotive-il-parlamento-europeo-allenta-la-stretta-sulle-emissioni-_17988177-94f8-4e49-b39a-8601060ef008.html",
-   "pub_ts": 1797360917,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/15/automotive-il-parlamento-europeo-allenta-la-stretta-sulle-emissioni-_17988177-94f8-4e49-b39a-8601060ef008.html",
-     "title": "Automotive, il Parlamento europeo allenta la stretta sulle emissioni"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/15/parlamento-europeo-revisione-divieto-vendita-auto-benzina-diesel-2035/",
-     "title": "Il Parlamento europeo ha fatto un passo indietro sul divieto della vendita di auto a benzina e diesel dal 2035"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/economia/ue-nuovi-obiettivi-co2-auto-e-furgoni-dal-parlamento-europeo_63r4LtrCycS340YVZAMiK7",
-     "title": "Ue: nuovi obiettivi CO2 auto e furgoni dal Parlamento Europeo"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/l-eurocamera-allenta-stretta-emissioni-auto-piu-flessibilita-AJnmhomC",
-     "title": "L’Eurocamera allenta la stretta sulle emissioni auto, più flessibilità"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/15/auto-il-parlamento-europeo-allenta-i-vincoli-sulla-co%e2%82%82-e-apre-al-termico-oltre-il-2035/8603702/",
-     "title": "Auto, il Parlamento europeo allenta i vincoli sulla CO₂ e apre al termico oltre il 2035"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    }
-   ],
-   "area": "italia",
-   "title": "La manovra cambia: restyling card anziani, stop tagli scuola e fondi a Cpr",
-   "summary": "Proteste, critiche, manifestazioni, mediazioni, battaglie interne. E alla fine la Legge di Bilancio cambia forma, almeno un po’. Governo e maggioranza trattano, discutono, limano i dettagli, costretti a fare i conti con l’aritmetica dei conti e gli equilibri labili di coalizione. Quota 64 conquista un posto nella manovra, cambia il prelievo su banche e assicurazioni, […] L'articolo Legge di…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html",
-   "pub_ts": 1797369166,
+   "title": "Rottami sbarcati da Israele a Brindisi. Il sospetto: “Macerie di Gaza”. Le foto esclusive",
+   "summary": "Dal 2025 l’Italia è diventata il primo importatore mondiale di rottami ferrosi provenienti da Israele, superando la Turchia dopo l’annuncio di quest’ultima, nel maggio 2024, di aver interrotto i rapporti commerciali con Tel Aviv. La rapida crescita dei flussi verso i porti italiani è recentemente stata al centro di una lunga inchiesta di Altreconomia, degli […] L'articolo Rottami ferrosi da…",
+   "link": "https://www.repubblica.it/esteri/2026/12/16/news/rottami_gaza_israele_brindisi_inchiesta-425798427/?rss",
+   "pub_ts": 1797419772,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html",
-     "title": "La manovra cambia: restyling card anziani, stop tagli scuola e fondi a Cpr"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/16/news/rottami_gaza_israele_brindisi_inchiesta-425798427/?rss",
+     "title": "Rottami sbarcati da Israele a Brindisi. Il sospetto: “Macerie di Gaza”. Le foto esclusive"
     },
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html",
-     "title": "Manovra: la Lega incassa Quota 64, salta l'incremento Ires per le banche"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/esposto-su-rottami-ferrosi-a-brindisi-detriti-dei-bombardamenti-di-gaza_cf01fdb0-4fa9-499a-a2cb-84346597f1ea.html",
+     "title": "Esposto su rottami ferrosi a Brindisi: 'Detriti dei bombardamenti di Gaza'"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/15/news/manovra_tagli_scuola_banche_sanita-425798505/",
-     "title": "Manovra, saltano i tagli alla scuola. Un miliardo per la sanità, cambia il prelievo alle banche"
+     "link": "https://www.repubblica.it/esteri/2026/12/16/news/rottami_gaza_israele_brindisi_inchiesta-425798427/",
+     "title": "Rottami sbarcati da Israele a Brindisi. Il sospetto: “Macerie di Gaza”. Le foto esclusive"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/15/legge-bilancio-quota-64-scuola-banche-notizie/8603861/",
-     "title": "Legge di Bilancio, si cambia: la Lega incassa Quota 64 per le pensioni, saltano l’incremento Ires per le banche e i tagli alla scuola"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/16/rottami-ferrosi-israele-porti-brindisi-venezia-macerie-gaza/8604321/",
+     "title": "Rottami ferrosi da Israele, esplode l’import in Italia: “Sono le macerie di Gaza”"
     }
    ]
   },
@@ -207,22 +157,22 @@
     }
    ],
    "area": "mondo",
-   "title": "Mosca, scambio di prigionieri con Kiev, 500 per parte",
-   "summary": "Dallo scalo di Gomel, in Bielorussia, gli ucraini rientrano in patria e i russi viaggiano in senso inverso. I commissari per i diritti umani Lantratova e Lubinets confermano la prosecuzione domani. Resta la speranza della tregua di Natale",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/mosca-scambio-di-prigionieri-con-kiev-500-per-parte_f2d760de-611a-43c4-b598-4442b034b9c7.html",
-   "pub_ts": 1797358500,
+   "title": "Avviata seconda giornata dello scambio di prigionieri tra Mosca e Kiev",
+   "summary": "(Adnkronos) - Le parole del tycoon a margine del G20. Nello scambio tra Ucraina e Russia coinvolte 1.702 persone per parte, confermano i media",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/avviata-seconda-giornata-dello-scambio-di-prigionieri-tra-mosca-e-kiev_b7369530-758d-4883-ae79-a7ad74140202.html",
+   "pub_ts": 1797420744,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/mosca-scambio-di-prigionieri-con-kiev-500-per-parte_f2d760de-611a-43c4-b598-4442b034b9c7.html",
-     "title": "Mosca, scambio di prigionieri con Kiev, 500 per parte"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/avviata-seconda-giornata-dello-scambio-di-prigionieri-tra-mosca-e-kiev_b7369530-758d-4883-ae79-a7ad74140202.html",
+     "title": "Avviata seconda giornata dello scambio di prigionieri tra Mosca e Kiev"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/mosca-e-kiev-al-via-il-piu-grande-scambio-di-prigionieri-i-pullman-varcano-la-frontiera-15ec0579-2134-467b-b2a5-c961c229dfad.html",
-     "title": "Mosca e Kiev, al via il più grande scambio di prigionieri: i pullman varcano la frontiera"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-ultime-notizie_5Do8vnjtVNku5gNo5Kq7bt",
+     "title": "Ucraina, Trump: \"Putin e Zelensky trovino soluzione, io disponibile\". Scambio prigionieri Mosca-Kiev in Bielorussia"
     },
     {
      "name": "Il Post",
@@ -232,34 +182,78 @@
    ]
   },
   {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Germania e AfD",
-     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
-    },
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Rapporto ONU, i dieci rischi dell’intelligenza artificiale per i minori",
-   "summary": "L’apocalisse dell’Intelligenza artificiale è lo scenario paventato dai leader della Germania, Finlandia e Regno Unito, durante il G20 di Miami, Stati Uniti. Il presidente finlandese Alexander Stubb ha evocato una “catastrofe”, entro sei mesi, senza argomentare i motivi dell’inquietante previsione. Il cancelliere tedesco Friedrich Merz – citato dalla testata Politico – ha rivelato un commento […]…",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/14/news/rapporto_onu_rischi_ia_per_minori-425794704/?rss",
-   "pub_ts": 1797353349,
-   "n_sources": 2,
+   "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Gli auguri di Natale di Harry e Meghan, con donazioni per poveri in Gb e Usa",
+   "summary": "Archie, sette anni, e Lilibet, cinque, in piedi sul davanzale di una grande finestra mentre si tengono per mano e guardano di spalle la campagna inglese, sotto lo sguardo sorridente di Harry e Meghan seduti accanto all’albero addobbato. È il ritratto scelto dai duchi di Sussex per il biglietto di auguri di Natale, il primo […] L'articolo Harry e Meghan, la foto di Natale ricorda un celebre scatto…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/gli-auguri-di-natale-di-harry-e-meghan-con-donazioni-per-poveri-in-gb-e-usa_42a83bab-c96c-47ef-9f3d-15e4c6f47e25.html",
+   "pub_ts": 1797420623,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/14/news/rapporto_onu_rischi_ia_per_minori-425794704/?rss",
-     "title": "Rapporto ONU, i dieci rischi dell’intelligenza artificiale per i minori"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/gli-auguri-di-natale-di-harry-e-meghan-con-donazioni-per-poveri-in-gb-e-usa_42a83bab-c96c-47ef-9f3d-15e4c6f47e25.html",
+     "title": "Gli auguri di Natale di Harry e Meghan, con donazioni per poveri in Gb e Usa"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/meghan-markle-la-cartolina-di-natale-con-harry-e-i-figli-9cbb6e99-ce31-45b3-a2f3-e8ff100c3ce1.html",
+     "title": "Harry e Meghan, sui social la cartolina di Natale con i figli"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/15/intelligenza-artificiale-merz-stubb-catastrofe-notizie/8603372/",
-     "title": "Intelligenza artificiale, rischi fuori controllo: Merz evoca Pearl Harbor e Stubb una “catastrofe” nei prossimi sei mesi"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/16/harry-e-meghan-la-foto-di-natale-ricorda-un-celebre-scatto-di-lady-diana-di-34-anni-fa-archie-e-lilibet-come-william-e-harry-a-windsor-e-ce-un-altro-dettaglio-che-rimanda-alla-corona/8604371/",
+     "title": "Harry e Meghan, la foto di Natale ricorda un celebre scatto di Lady Diana di 34 anni fa: Archie e Lilibet come William e Harry a Windsor. E c’è un altro dettaglio che rimanda alla Corona"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini",
+   "summary": "Una contestazione da 700 milioni di euro per sei anni di contributi previdenziali non versati ai rider. È quanto l’Inps chiede a Deliveroo Italia srl al termine degli accertamenti condotti insieme al Nucleo Carabinieri dell’Ispettorato del lavoro. Come riporta il Corriere della Sera, si tratta del verbale di accertamento di importo più elevato mai stilato […] L'articolo L’Inps chiede 700 milioni…",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+   "pub_ts": 1797417666,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+     "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/16/deliveroo-inps-700-milioni-contributi-previdenziali-rider/",
+     "title": "L’Inps chiede 700 milioni a Deliveroo: «Non ha versato i contributi previdenziali per i rider». L’azienda: «Irragionevole»"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/gig-economy-contributi-inps-chiede-700-milioni-deliveroo/",
+     "title": "Gig economy e contributi: INPS chiede 700 milioni a Deliveroo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/contributi-omessi-ai-rider-linps-chiede-il-conto-a-deliveroo-per-700-milioni--3d106b32-ea05-4054-9553-25b93971d5b1.html",
+     "title": "Contributi omessi ai rider: l'Inps chiede il conto a Deliveroo per 700 milioni"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/16/deliveroo-inps-700-milioni/",
+     "title": "L’INPS ha chiesto a Deliveroo di pagare 700 milioni di euro"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/milanoquotidiano/linps-chiede-700-milioni-di-euro-a-deliveroo-per-contributi-non-versati-ai-rider/",
+     "title": "L’Inps chiede 700 milioni di euro a Deliveroo per contributi non versati ai rider"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/inps-chiede-700-milioni-deliveroo-contributi-non-versati-AJcP5enC",
+     "title": "L’Inps chiede 700 milioni a Deliveroo per contributi non versati"
     }
    ]
   },
@@ -349,8 +343,8 @@
    "title": "L'Estranea è fuori dalla shortlist degli Oscar",
    "summary": "“Artificial” per ora è dentro due categorie per le musiche di Damon Albarn. In corsa anche “One Right Here” brano scritto da Diane Warren e interpretato da Andrea Bocelli e Jennifer Hudson per “Maserati” . “L’estranea” non è rientrata tra i miglior film internazionali. Le...",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
-   "pub_ts": 1797377365,
-   "n_sources": 3,
+   "pub_ts": 1797410556,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -364,6 +358,11 @@
      "title": "Artificial di Guadagnino in shortlist Oscar per colonna sonora e canzone originale"
     },
     {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/16/lestranea-escluso-candidati-oscar/",
+     "title": "Il film italiano “L’estranea” non sarà tra i candidati al premio Oscar per il miglior film internazionale"
+    },
+    {
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/15/news/paolo_strippoli_oscar_2027_shortlist_miglior_film_internazionale-425798159/?rss",
      "title": "Oscar, le shortlist: Strippoli è fuori. Guadagnino in gara per canzone e colonna sonora"
@@ -372,113 +371,24 @@
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Sandokan con Kabir Bedi torna su RaiPlay in versione restaurata dal 18 dicembre",
-   "summary": "In anteprima a Sotto 18+ Film Festival di Torino e in streaming a partire dal 18 dicembre. Parla l’artefice dell’operazione di salvataggio",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/sandokan-con-kabir-bedi-torna-su-raiplay-in-versione-restaurata-dal-18-dicembre_5fa854c7-5505-461e-9b3e-10f9ca3b0984.html",
-   "pub_ts": 1797354639,
+   "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+   "summary": "Da oggi nelle sale italiane «Avengers: Doomsday» e «Dune: Parte tre». I film di Marvel-Disney Company e Warner Bros. negli Usa dal 18 dicembre",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+   "pub_ts": 1797422474,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/sandokan-con-kabir-bedi-torna-su-raiplay-in-versione-restaurata-dal-18-dicembre_5fa854c7-5505-461e-9b3e-10f9ca3b0984.html",
-     "title": "Sandokan con Kabir Bedi torna su RaiPlay in versione restaurata dal 18 dicembre"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+     "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/14/news/sandokan_restaurato_sceneggiato_kabir_bedi-425794397/?rss",
-     "title": "“La Tigre è ancora viva”: il Sandokan di Kabir Bedi restaurato arriva su RaiPlay"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Premi letterari",
-     "testo": "Il Premio Strega è il più importante premio letterario italiano per un romanzo; il Nobel per la letteratura va a un autore per l'insieme dell'opera. Tra i premi europei ci sono il Goncourt (Francia) e il Booker (Regno Unito)."
-    }
-   ],
-   "area": null,
-   "title": "Canzoni di Natale, sotto l'albero spuntano i cloni",
-   "summary": "(Adnkronos) - Dai saggi ai romanzi passando per i gialli, sono tante le proposte per i giorni di festa. Tra i volumi da non perdere l'ultimo del premio Strega Di Pietrantonio e quello di Donato Carrisi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/canzoni-di-natale-sotto-lalbero-spuntano-i-cloni_c494e54a-4248-454b-8c2b-e08d59e29672.html",
-   "pub_ts": 1797354425,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/canzoni-di-natale-sotto-lalbero-spuntano-i-cloni_c494e54a-4248-454b-8c2b-e08d59e29672.html",
-     "title": "Canzoni di Natale, sotto l'albero spuntano i cloni"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/da-bruno-vespa-a-eshkol-nevo-fioccano-i-libri-sotto-lalbero-di-natale_2X9Nk8JACfjUJsxQAw6mI3",
-     "title": "Da Bruno Vespa a Eshkol Nevo, fioccano i libri sotto l'albero di Natale"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 15 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/15/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_15_dicembre-425793612/?rss",
-   "pub_ts": 1797343200,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/15/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_15_dicembre-425793612/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi martedì 15 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/15/martedi-15-dicembre-3/",
-     "title": "Martedì 15 dicembre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Dario Amodei, persona dell’AI",
-   "summary": "La persona dell’anno per il TIME ha ammesso di non sapere fino in fondo come funziona la cosa che gli è valsa proprio quel titolo. Dario Amodei, l’amministratore delegato di Anthropic, che la settimana scorsa la rivista americana ha indicato come il principale artefice di questa fase vertiginosa dell’intelligenza artificiale, ha detto in un’intervista a […]",
-   "link": "https://www.ilpost.it/2026/12/15/dario-amodei-persona-dellai/",
-   "pub_ts": 1797329722,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/15/dario-amodei-persona-dellai/",
-     "title": "Dario Amodei, persona dell’AI"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/dario-amodei-intelligenza-artificiale/",
-     "title": "Dario Amodei, persona dell’anno per il TIME e Ceo di una delle più grandi aziende AI, ha detto che lui non è che proprio capisce né sa come funzioni l’AI"
+     "name": "Sole 24 Ore Cultura",
+     "link": "https://www.ilsole24ore.com/art/cinema-dunesday-vale-1-miliardo-sara-week-end-piu-ricco-sempre-AJwGWomC",
+     "title": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre"
     }
    ]
   },
@@ -486,22 +396,91 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Isabella Rossellini alla mostra 'Oriana. Solo io posso raccontare la mia storia'",
-   "summary": "L'attrice fu intervistata nel 1980 dalla reporter, erano amiche",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/isabella-rossellini-alla-mostra-oriana.-solo-io-posso-raccontare-la-mia-storia_1a676c2a-05ea-4917-95f5-d85fdb66caf2.html",
-   "pub_ts": 1797263035,
+   "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse",
+   "summary": "Diretto dai Russo Bros, con un supercast da Downey jr a Pugh, si avvia a macinare record",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
+   "pub_ts": 1797412633,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/isabella-rossellini-alla-mostra-oriana.-solo-io-posso-raccontare-la-mia-storia_1a676c2a-05ea-4917-95f5-d85fdb66caf2.html",
-     "title": "Isabella Rossellini alla mostra 'Oriana. Solo io posso raccontare la mia storia'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
+     "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse"
     },
     {
      "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/14/isabella-rossellini-alla-mostra-oriana.-solo-io-posso-raccontare-la-mia-storia_2e2e4e92-2f06-49ae-865a-f3cb16c11cd4.html",
-     "title": "Isabella Rossellini alla mostra 'Oriana. Solo io posso raccontare la mia storia'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_6d3fcf0e-7947-4c9b-b7b9-197b9499d3e1.html",
+     "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "La Torre di Pisa è stabile, pendenza varia solo mezzo millimetro l'anno",
+   "summary": "Dal salvataggio del 2001, che la portò alla riapertura al pubblico, la pendenza varia mezzo millimetro l'anno: in 33 anni ridotta di oltre mezzo grado",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/la-torre-di-pisa-e-stabile-pendenza-varia-solo-mezzo-millimetro-lanno_9d2be849-4bf9-4cdf-9149-4d8e0dd5de44.html",
+   "pub_ts": 1797408720,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/la-torre-di-pisa-e-stabile-pendenza-varia-solo-mezzo-millimetro-lanno_9d2be849-4bf9-4cdf-9149-4d8e0dd5de44.html",
+     "title": "La Torre di Pisa è stabile, pendenza varia solo mezzo millimetro l'anno"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/torre-di-pisa-sempre-piu-stabile-dopo-25-anni-continua-a-diminuire-inclinazione-c0e8cc27-072c-426c-9bff-6bd65d09514c.html",
+     "title": "La Torre di Pisa è sempre più stabile: dopo 25 anni continua a diminuire l'inclinazione"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Dove comincia il viaggio, tredici itinerari italiani a bordo di treni d'epoca",
+   "summary": "Esce volume fotografico e guida di EDT con la consulenza di Fondazione Fs Italiane",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_d9b739ab-849c-4571-959e-63e5052075d6.html",
+   "pub_ts": 1797355982,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_d9b739ab-849c-4571-959e-63e5052075d6.html",
+     "title": "Dove comincia il viaggio, tredici itinerari italiani a bordo di treni d'epoca"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_viaggi/notizie/itinerari/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_25f20913-d488-468e-99b3-c1878de4a4b8.html",
+     "title": "Dove comincia il viaggio, tredici itinerari italiani a bordo di treni d'epoca"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Il 2027 della Triennale si interroga sulla libertà",
+   "summary": "Da Ferré a Gabriel Orozco, da Lina Bo Bardi e Kazuyo Sejima al nuovo Museo del Design",
+   "link": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/15/un-2027-allinsegna-della-liberta-per-triennale-milano_19ebcba0-a968-49df-a4fa-beacb4a52993.html",
+   "pub_ts": 1797354764,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/15/un-2027-allinsegna-della-liberta-per-triennale-milano_19ebcba0-a968-49df-a4fa-beacb4a52993.html",
+     "title": "Il 2027 della Triennale si interroga sulla libertà"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/un-2027-allinsegna-della-liberta-per-triennale-milano_eb20b4e8-3a70-4993-a735-3f77574876ee.html",
+     "title": "Un 2027 all'insegna della libertà per Triennale Milano"
     }
    ]
   },
@@ -509,17 +488,68 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Iss, il radon causa 3.200 casi di cancro al polmone l'anno",
-   "summary": "Invisibile, inodore e naturalmente presente nel sottosuolo, può accumularsi nelle abitazioni mettendo a rischio la salute causando diversi tipi di tumore",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/iss-il-radon-causa-3.200-casi-di-cancro-al-polmone-lanno_7e40b35f-ff4a-4777-ab1f-2dc34afdacc7.html",
-   "pub_ts": 1797326413,
+   "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
+   "summary": "Stabile il numero dei nuovi casi, ma alcune neoplasie sono in crescita. Il nuovo rapporto Aiom fotografa un Paese con quasi 2 milioni di persone in vita a 10 anni da una diagnosi oncologica. Ancora differenze Nord-Sud",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+   "pub_ts": 1797421483,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/iss-il-radon-causa-3.200-casi-di-cancro-al-polmone-lanno_7e40b35f-ff4a-4777-ab1f-2dc34afdacc7.html",
-     "title": "Iss, il radon causa 3.200 casi di cancro al polmone l'anno"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+     "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/16/news/tumori_4_milioni_italiani_vivono_10_dieci_anni_diagnosi-425797771/?rss",
+     "title": "I numeri del cancro 2026: aumentano i casi di melanoma, tumore al pancreas e polmone nelle donne"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [
+    {
+     "tema": "Germania e AfD",
+     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
+    }
+   ],
+   "area": null,
+   "title": "Arrestato Poletti, ex giocatore del Torino, eroe della nazionale: era ricercato in Costa Rica",
+   "summary": "L'83enne, condannato a 12 anni nel paese centroamericano per reati contro il patrimonio, è stato rintracciato nel litorale romagnolo. Fu tra i protagonisti della storica semifinale dei Mondiali del 1970 tra Italia e Germania",
+   "link": "https://www.rainews.it/articoli/2026/12/arrestato-poletti-ex-giocatore-del-torino-eroe-della-nazionale-era-ricercato-in-costa-rica-romagna-455ceb3e-4407-4c9f-87fa-a5b46a5d65c0.html",
+   "pub_ts": 1797409260,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/arrestato-poletti-ex-giocatore-del-torino-eroe-della-nazionale-era-ricercato-in-costa-rica-romagna-455ceb3e-4407-4c9f-87fa-a5b46a5d65c0.html",
+     "title": "Arrestato Poletti, ex giocatore del Torino, eroe della nazionale: era ricercato in Costa Rica"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/16/fabrizio-poletti-ex-calciatore-torino-ricercato-costa-rica-arrestato-cerva-ravenna/",
+     "title": "L’ex calciatore 83enne Fabrizio Poletti, ricercato in Costa Rica, è stato arrestato a Cervia"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Tumore polmone, Istituto Superiore di Sanità: \"3.200 casi l'anno a causa del radon\"",
+   "summary": "Invisibile, inodore e naturalmente presente nel sottosuolo, può accumularsi nelle abitazioni mettendo a rischio la salute causando diversi tipi di tumore",
+   "link": "https://www.rainews.it/articoli/2026/12/tumore-polmone-istituto-superiore-di-sanita-3200-casi-lanno-a-causa-del-radon-236a78b1-fe29-4e9d-aa32-91b1df79a247.html",
+   "pub_ts": 1797401400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/tumore-polmone-istituto-superiore-di-sanita-3200-casi-lanno-a-causa-del-radon-236a78b1-fe29-4e9d-aa32-91b1df79a247.html",
+     "title": "Tumore polmone, Istituto Superiore di Sanità: \"3.200 casi l'anno a causa del radon\""
     },
     {
      "name": "Repubblica Salute",
@@ -529,141 +559,95 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Da diagnosi a sepsi, l'IA aiuta ma non sostituisce il giudizio clinico",
-   "summary": "Bruno (Simit): \"L'ultima parola spetta sempre al medico\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/15/da-diagnosi-a-sepsi-lia-aiuta-ma-non-sostituisce-il-giudizio-clinico_625b12f4-1257-4b29-bde7-e67c26d1fca8.html",
-   "pub_ts": 1797352382,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/15/da-diagnosi-a-sepsi-lia-aiuta-ma-non-sostituisce-il-giudizio-clinico_625b12f4-1257-4b29-bde7-e67c26d1fca8.html",
-     "title": "Da diagnosi a sepsi, l'IA aiuta ma non sostituisce il giudizio clinico"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Campus biomedico, 9 persone su 10 disposte a cambiare abitudini di mobilità",
-   "summary": "One Health Mobility Report, 'salute si costruisce anche nei contesti in cui viviamo'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/15/campus-biomedico-9-persone-su-10-disposte-a-cambiare-abitudini-di-mobilita_436add96-d528-45bd-8b32-f578854744c3.html",
-   "pub_ts": 1797350836,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/15/campus-biomedico-9-persone-su-10-disposte-a-cambiare-abitudini-di-mobilita_436add96-d528-45bd-8b32-f578854744c3.html",
-     "title": "Campus biomedico, 9 persone su 10 disposte a cambiare abitudini di mobilità"
-    }
-   ]
-  },
-  {
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Riforma della giustizia",
-     "testo": "Il governo vuole separare le carriere di giudici e pubblici ministeri. I magistrati, rappresentati dall'Anm, temono di perdere autonomia dalla politica. Il Csm è l'organo di autogoverno della magistratura."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": null,
-   "title": "Bozza relazione Antimafia, 'su vicenda De Gennaro zone d'ombra'",
-   "summary": "Come da attese, la presidente della Commissione Antimafia, Chiara Colosimo, ha presentato la bozza di relazione sulla strage di via D’Amelio in ufficio di presidenza e ha trasmesso il testo ai commissari. L’esponente di Fratelli d’Italia vuole subito chiudere la questione e, come da previsioni, la bozza esclude la pista nera e il caso De […] L'articolo “Mafia-appalti concausa del strage di via…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/bozza-relazione-antimafia-su-vicenda-de-gennaro-zone-dombra_f5b493e0-6974-4097-beb7-a756e9a6aef7.html",
-   "pub_ts": 1797370435,
-   "n_sources": 5,
+   "title": "Zelensky, 'pronto a farmi da parte se Putin ferma la guerra'",
+   "summary": "Dopo la chiusura del G20, nessun passo avanti sul conflitto: Trump si schiera al fianco di Putin, mentre Zelensky ringrazia gli europei. Sul campo, l’esercito ucraino attacca una fabbrica russa di polvere da sparo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html",
+   "pub_ts": 1797407463,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/bozza-relazione-antimafia-su-vicenda-de-gennaro-zone-dombra_f5b493e0-6974-4097-beb7-a756e9a6aef7.html",
-     "title": "Bozza relazione Antimafia, 'su vicenda De Gennaro zone d'ombra'"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/15/antimafia-de-gennaro-pista-nera-fdi/",
-     "title": "La commissione Antimafia cancella la «pista nera» e su De Gennaro: «Permangono rilevanti zone d’ombra»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/15/news/relazione_antimafia_concusioni_colosimo-425797594/",
-     "title": "L’Antimafia: “Mafia e appalti concausa stragi, pista nera inconsistente. Su De Gennaro zone d’ombra”"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html",
+     "title": "Zelensky, 'pronto a farmi da parte se Putin ferma la guerra'"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/mafia-e-appalti-la-relazione-di-colosimo-pista-nera-inconsistente-ak6b2c30",
-     "title": "Stragi, cancellata la pista nera. Colosimo uccide l’Antimafia"
+     "link": "https://www.editorialedomani.it/politica/mondo/g20-trump-putin-ucraina-zelensky-aggiornamenti-conflitto-oggi-16-dicembre-llphbser",
+     "title": "G20, Trump: «Putin vuole un accordo, Zelensky no». Lui replica: «Pronto a dimettermi per la pace»"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/15/strage-via-damelio-bozza-colosimo-mafia-appalti-notizie/8603706/",
-     "title": "“Mafia-appalti concausa del strage di via D’Amelio. Pista nera del tutto inconsistente”: le tesi nella bozza di relazione dell’Antimafia di Colosimo"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucarina-attacco-kiev-morti-zelensky-putin-ultime-news_2SHeFXNn39PNrEIEQI0v5l",
+     "title": "Ucraina, attacco russo su Kiev: almeno 5 morti. Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\""
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
-   "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-   "description": "Il presidente russo in collegamento con il summit in Florida: «Disposto a discutere di pace con Usa e Ue». Ma alle sue condizioni. Trump si intesta la tregua natalizia accordata dalla Russia. Duro Burnham: «Denunciamo l’attacco illegale»",
-   "pub_ts": 1797382171,
+   "title": "Salvini riapre il fronte Ucraina: 'Chiederò di non inviare più armi'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+   "description": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
+   "pub_ts": 1797422180,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky: 'Siamo pronti al tango ma gli Usa cercano di salvare la faccia a Putin'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+   "description": "Trump scarica il presidente ucraino: 'Non vuole l'accordo, deve dimettersi. Resta perché l'Europa gli dà i soldi'. Mosca: 'Fallito il tentativo dei Paesi Ue di ucrainizzare il vertice G20'",
+   "pub_ts": 1797415417,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Rottami sbarcati da Israele a Brindisi. Il sospetto: “Macerie di Gaza”. Le foto esclusive",
+   "link": "https://www.repubblica.it/esteri/2026/12/16/news/rottami_gaza_israele_brindisi_inchiesta-425798427/?rss",
+   "description": "Dal 2025 l’Italia è diventata il primo importatore mondiale di rottami ferrosi provenienti da Israele, superando la Turchia dopo l’annuncio di quest’ultima, nel maggio 2024, di aver interrotto i rapporti commerciali con Tel Aviv. La rapida crescita dei flussi verso i porti italiani è recentemente stata al centro di una lunga inchiesta di Altreconomia, degli […] L'articolo Rottami ferrosi da…",
+   "pub_ts": 1797419772,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "La presidente della Cpi non è a Strasburgo per ricevere il Premio Sacharov",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/15/la-presidente-della-cpi-non-sara-a-strasburgo-per-ricevere-il-premio-sacharov_27b80aa4-9f62-43a2-9fe7-b66e4e30db24.html",
-   "description": "Gli stati membri sono arrivati all’Assemblea dell'Aja senza un piano comune per garantire la sopravvivenza della Corte. Ancora più preoccupante è la centralità attribuita da diversi governi al dialogo con gli Stati Uniti. Perché negoziare con chi minaccia di demolirla senza aver prima predisposto gli strumenti per difenderla?",
-   "pub_ts": 1797365504,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Automotive, il Parlamento europeo allenta la stretta sulle emissioni",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/15/automotive-il-parlamento-europeo-allenta-la-stretta-sulle-emissioni-_17988177-94f8-4e49-b39a-8601060ef008.html",
-   "description": "Il motore a combustione potrebbe sopravvivere al 2035. Il condizionale è d’obbligo, perché manca ancora il confronto con gli Stati membri per giungere a un accordo sul testo definitivo, anche se la strada sembra segnata. Con 363 voti favorevoli, 189 contrari e 102 astensioni, il Parlamento europeo ha tuttavia approvato una revisione degli obiettivi sulle […] L'articolo Auto, il Parlamento europeo…",
-   "pub_ts": 1797360917,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "La manovra cambia: restyling card anziani, stop tagli scuola e fondi a Cpr",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/15/la-manovra-cambia-restyling-card-anziani-stop-tagli-scuola-e-fondi-a-cpr_22a43a4e-6f20-42d8-bfac-a42afb4d6cdd.html",
-   "description": "Proteste, critiche, manifestazioni, mediazioni, battaglie interne. E alla fine la Legge di Bilancio cambia forma, almeno un po’. Governo e maggioranza trattano, discutono, limano i dettagli, costretti a fare i conti con l’aritmetica dei conti e gli equilibri labili di coalizione. Quota 64 conquista un posto nella manovra, cambia il prelievo su banche e assicurazioni, […] L'articolo Legge di…",
-   "pub_ts": 1797369166,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Mosca, scambio di prigionieri con Kiev, 500 per parte",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/mosca-scambio-di-prigionieri-con-kiev-500-per-parte_f2d760de-611a-43c4-b598-4442b034b9c7.html",
-   "description": "Dallo scalo di Gomel, in Bielorussia, gli ucraini rientrano in patria e i russi viaggiano in senso inverso. I commissari per i diritti umani Lantratova e Lubinets confermano la prosecuzione domani. Resta la speranza della tregua di Natale",
-   "pub_ts": 1797358500,
+   "title": "Avviata seconda giornata dello scambio di prigionieri tra Mosca e Kiev",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/avviata-seconda-giornata-dello-scambio-di-prigionieri-tra-mosca-e-kiev_b7369530-758d-4883-ae79-a7ad74140202.html",
+   "description": "(Adnkronos) - Le parole del tycoon a margine del G20. Nello scambio tra Ucraina e Russia coinvolte 1.702 persone per parte, confermano i media",
+   "pub_ts": 1797420744,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Rapporto ONU, i dieci rischi dell’intelligenza artificiale per i minori",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/14/news/rapporto_onu_rischi_ia_per_minori-425794704/?rss",
-   "description": "L’apocalisse dell’Intelligenza artificiale è lo scenario paventato dai leader della Germania, Finlandia e Regno Unito, durante il G20 di Miami, Stati Uniti. Il presidente finlandese Alexander Stubb ha evocato una “catastrofe”, entro sei mesi, senza argomentare i motivi dell’inquietante previsione. Il cancelliere tedesco Friedrich Merz – citato dalla testata Politico – ha rivelato un commento […]…",
-   "pub_ts": 1797353349,
-   "source": "Repubblica Tecnologia",
+   "title": "Gli auguri di Natale di Harry e Meghan, con donazioni per poveri in Gb e Usa",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/gli-auguri-di-natale-di-harry-e-meghan-con-donazioni-per-poveri-in-gb-e-usa_42a83bab-c96c-47ef-9f3d-15e4c6f47e25.html",
+   "description": "Archie, sette anni, e Lilibet, cinque, in piedi sul davanzale di una grande finestra mentre si tengono per mano e guardano di spalle la campagna inglese, sotto lo sguardo sorridente di Harry e Meghan seduti accanto all’albero addobbato. È il ritratto scelto dai duchi di Sussex per il biglietto di auguri di Natale, il primo […] L'articolo Harry e Meghan, la foto di Natale ricorda un celebre scatto…",
+   "pub_ts": 1797420623,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "L'Inps chiede 700 milioni a Deliveroo per l'omissione di contributi ai fattorini",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/linps-chiede-700-milioni-a-deliveroo-per-lomissione-di-contributi-ai-fattorini_b2c05a3d-6fff-46da-9f8b-43064773990b.html",
+   "description": "Una contestazione da 700 milioni di euro per sei anni di contributi previdenziali non versati ai rider. È quanto l’Inps chiede a Deliveroo Italia srl al termine degli accertamenti condotti insieme al Nucleo Carabinieri dell’Ispettorato del lavoro. Come riporta il Corriere della Sera, si tratta del verbale di accertamento di importo più elevato mai stilato […] L'articolo L’Inps chiede 700 milioni…",
+   "pub_ts": 1797417666,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "tech"
   },
@@ -698,89 +682,89 @@
    "title": "L'Estranea è fuori dalla shortlist degli Oscar",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
    "description": "“Artificial” per ora è dentro due categorie per le musiche di Damon Albarn. In corsa anche “One Right Here” brano scritto da Diane Warren e interpretato da Andrea Bocelli e Jennifer Hudson per “Maserati” . “L’estranea” non è rientrata tra i miglior film internazionali. Le...",
-   "pub_ts": 1797377365,
+   "pub_ts": 1797410556,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Sandokan con Kabir Bedi torna su RaiPlay in versione restaurata dal 18 dicembre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/15/sandokan-con-kabir-bedi-torna-su-raiplay-in-versione-restaurata-dal-18-dicembre_5fa854c7-5505-461e-9b3e-10f9ca3b0984.html",
-   "description": "In anteprima a Sotto 18+ Film Festival di Torino e in streaming a partire dal 18 dicembre. Parla l’artefice dell’operazione di salvataggio",
-   "pub_ts": 1797354639,
+   "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+   "description": "Da oggi nelle sale italiane «Avengers: Doomsday» e «Dune: Parte tre». I film di Marvel-Disney Company e Warner Bros. negli Usa dal 18 dicembre",
+   "pub_ts": 1797422474,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
+   "description": "Diretto dai Russo Bros, con un supercast da Downey jr a Pugh, si avvia a macinare record",
+   "pub_ts": 1797412633,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Canzoni di Natale, sotto l'albero spuntano i cloni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/15/canzoni-di-natale-sotto-lalbero-spuntano-i-cloni_c494e54a-4248-454b-8c2b-e08d59e29672.html",
-   "description": "(Adnkronos) - Dai saggi ai romanzi passando per i gialli, sono tante le proposte per i giorni di festa. Tra i volumi da non perdere l'ultimo del premio Strega Di Pietrantonio e quello di Donato Carrisi",
-   "pub_ts": 1797354425,
+   "title": "La Torre di Pisa è stabile, pendenza varia solo mezzo millimetro l'anno",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/15/la-torre-di-pisa-e-stabile-pendenza-varia-solo-mezzo-millimetro-lanno_9d2be849-4bf9-4cdf-9149-4d8e0dd5de44.html",
+   "description": "Dal salvataggio del 2001, che la portò alla riapertura al pubblico, la pendenza varia mezzo millimetro l'anno: in 33 anni ridotta di oltre mezzo grado",
+   "pub_ts": 1797408720,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 15 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/15/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_15_dicembre-425793612/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797343200,
-   "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Dario Amodei, persona dell’AI",
-   "link": "https://www.ilpost.it/2026/12/15/dario-amodei-persona-dellai/",
-   "description": "La persona dell’anno per il TIME ha ammesso di non sapere fino in fondo come funziona la cosa che gli è valsa proprio quel titolo. Dario Amodei, l’amministratore delegato di Anthropic, che la settimana scorsa la rivista americana ha indicato come il principale artefice di questa fase vertiginosa dell’intelligenza artificiale, ha detto in un’intervista a […]",
-   "pub_ts": 1797329722,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Isabella Rossellini alla mostra 'Oriana. Solo io posso raccontare la mia storia'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/isabella-rossellini-alla-mostra-oriana.-solo-io-posso-raccontare-la-mia-storia_1a676c2a-05ea-4917-95f5-d85fdb66caf2.html",
-   "description": "L'attrice fu intervistata nel 1980 dalla reporter, erano amiche",
-   "pub_ts": 1797263035,
+   "title": "Dove comincia il viaggio, tredici itinerari italiani a bordo di treni d'epoca",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_d9b739ab-849c-4571-959e-63e5052075d6.html",
+   "description": "Esce volume fotografico e guida di EDT con la consulenza di Fondazione Fs Italiane",
+   "pub_ts": 1797355982,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Iss, il radon causa 3.200 casi di cancro al polmone l'anno",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/14/iss-il-radon-causa-3.200-casi-di-cancro-al-polmone-lanno_7e40b35f-ff4a-4777-ab1f-2dc34afdacc7.html",
+   "title": "Il 2027 della Triennale si interroga sulla libertà",
+   "link": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/15/un-2027-allinsegna-della-liberta-per-triennale-milano_19ebcba0-a968-49df-a4fa-beacb4a52993.html",
+   "description": "Da Ferré a Gabriel Orozco, da Lina Bo Bardi e Kazuyo Sejima al nuovo Museo del Design",
+   "pub_ts": 1797354764,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+   "description": "Stabile il numero dei nuovi casi, ma alcune neoplasie sono in crescita. Il nuovo rapporto Aiom fotografa un Paese con quasi 2 milioni di persone in vita a 10 anni da una diagnosi oncologica. Ancora differenze Nord-Sud",
+   "pub_ts": 1797421483,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Arrestato Poletti, ex giocatore del Torino, eroe della nazionale: era ricercato in Costa Rica",
+   "link": "https://www.rainews.it/articoli/2026/12/arrestato-poletti-ex-giocatore-del-torino-eroe-della-nazionale-era-ricercato-in-costa-rica-romagna-455ceb3e-4407-4c9f-87fa-a5b46a5d65c0.html",
+   "description": "L'83enne, condannato a 12 anni nel paese centroamericano per reati contro il patrimonio, è stato rintracciato nel litorale romagnolo. Fu tra i protagonisti della storica semifinale dei Mondiali del 1970 tra Italia e Germania",
+   "pub_ts": 1797409260,
+   "source": "Rai News",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Tumore polmone, Istituto Superiore di Sanità: \"3.200 casi l'anno a causa del radon\"",
+   "link": "https://www.rainews.it/articoli/2026/12/tumore-polmone-istituto-superiore-di-sanita-3200-casi-lanno-a-causa-del-radon-236a78b1-fe29-4e9d-aa32-91b1df79a247.html",
    "description": "Invisibile, inodore e naturalmente presente nel sottosuolo, può accumularsi nelle abitazioni mettendo a rischio la salute causando diversi tipi di tumore",
-   "pub_ts": 1797326413,
-   "source": "ANSA Salute",
+   "pub_ts": 1797401400,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Da diagnosi a sepsi, l'IA aiuta ma non sostituisce il giudizio clinico",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/15/da-diagnosi-a-sepsi-lia-aiuta-ma-non-sostituisce-il-giudizio-clinico_625b12f4-1257-4b29-bde7-e67c26d1fca8.html",
-   "description": "Bruno (Simit): \"L'ultima parola spetta sempre al medico\"",
-   "pub_ts": 1797352382,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Campus biomedico, 9 persone su 10 disposte a cambiare abitudini di mobilità",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/15/campus-biomedico-9-persone-su-10-disposte-a-cambiare-abitudini-di-mobilita_436add96-d528-45bd-8b32-f578854744c3.html",
-   "description": "One Health Mobility Report, 'salute si costruisce anche nei contesti in cui viviamo'",
-   "pub_ts": 1797350836,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Bozza relazione Antimafia, 'su vicenda De Gennaro zone d'ombra'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/15/bozza-relazione-antimafia-su-vicenda-de-gennaro-zone-dombra_f5b493e0-6974-4097-beb7-a756e9a6aef7.html",
-   "description": "Come da attese, la presidente della Commissione Antimafia, Chiara Colosimo, ha presentato la bozza di relazione sulla strage di via D’Amelio in ufficio di presidenza e ha trasmesso il testo ai commissari. L’esponente di Fratelli d’Italia vuole subito chiudere la questione e, come da previsioni, la bozza esclude la pista nera e il caso De […] L'articolo “Mafia-appalti concausa del strage di via…",
-   "pub_ts": 1797370435,
-   "source": "ANSA Cronaca",
+   "title": "Zelensky, 'pronto a farmi da parte se Putin ferma la guerra'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/15/zelensky-pronto-a-farmi-da-parte-se-putin-ferma-la-guerra_e3d3f962-998a-4faf-acf7-866dde7511a8.html",
+   "description": "Dopo la chiusura del G20, nessun passo avanti sul conflitto: Trump si schiera al fianco di Putin, mentre Zelensky ringrazia gli europei. Sul campo, l’esercito ucraino attacca una fabbrica russa di polvere da sparo",
+   "pub_ts": 1797407463,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   }
