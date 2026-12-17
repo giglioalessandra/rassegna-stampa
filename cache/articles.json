@@ -1,6 +1,6 @@
 {
- "generated_at": 1797457000,
- "updated_at": 1797457000,
+ "generated_at": 1797473294,
+ "updated_at": 1797473294,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -16,16 +16,16 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
     }
    ],
    "area": "italia",
    "title": "Salvini scuote il centrodestra: 'Basta armi all'Ucraina'",
-   "summary": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
+   "summary": "Tensioni in maggioranza alla vigilia del provvedimento per l’invio di forniture nel 2027. Forza Italia: “Nostalgie del governo gialloverde”. Il Carroccio vuole l’appoggio a Kiev fuori dal documento di coalizione. FdI contraria",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
-   "pub_ts": 1797451747,
-   "n_sources": 6,
+   "pub_ts": 1797465600,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
@@ -34,19 +34,14 @@
      "title": "Salvini scuote il centrodestra: 'Basta armi all'Ucraina'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/salvini-guasta-festa-post-g20-meloni-basta-armi-ucraina-legge-elettorale-ds6myx0z",
-     "title": "Salvini guasta la festa post G20 a Meloni: «Basta armi a Kiev»"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/17/news/destra_ucraina_programma_armi_salvini-425801620/",
+     "title": "La destra si spacca sull’Ucraina e Salvini insiste: “Mai più armi”. Ora il duello è sul programma"
     },
     {
      "name": "Rai News",
      "link": "https://www.rainews.it/video/2026/12/ucraina-divide-politica-italiana-salvini-basta-armi-a-kiev-tg3-valerio-13d3e255-898a-4091-8e5e-7c25b81acecc.html",
      "title": "L'Ucraina divide la politica italiana. Salvini: “Basta armi a Kiev”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/16/news/programma_centrodestra_ucraina_lega_salvini_armi-425799290/",
-     "title": "Ucraina, Salvini spacca il centrodestra: mai più armi. E vuole toglierle dal programma di coalizione"
     },
     {
      "name": "Il Sole 24 Ore Società",
@@ -73,63 +68,11 @@
     }
    ],
    "area": "mondo",
-   "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
-   "summary": "Il tycoon alla cena di gala: «Alcuni di voi non li rispetto per niente». Ma accoglie trionfalmente l’autocrate di Pechino. Lavrov rivela che gli Usa hanno opposto «un netto rifiuto» ai tentativi europei di includere il tema ucraino nella dichiarazione conclusiva. Sull’intelligenza artificiale, il presidente si dice contrario a un eccesso di controllo",
-   "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-   "pub_ts": 1797448860,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-     "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9bc4e89c-67ab-4356-900e-c9cc1792176b.html",
-     "title": "Trump, 'Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/zelensky-contro-trump-putin-ucraina-russia_15CJTT8lEU8LD9Yqs87ja7",
-     "title": "Ucraina, Zelensky: \"Putin come Hitler e Trump è dalla sua parte\""
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/g20-trump-putin-ucraina-zelensky-aggiornamenti-conflitto-oggi-16-dicembre-llphbser",
-     "title": "G20, Trump: «Putin vuole un accordo, Zelensky no». Lui replica: «Pronto a dimettermi per la pace»"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/g20-comunicato-finale-risoluzione-guerre-necessaria-la-crescita-AJknDMnC",
-     "title": "Trump: «G20 successo, America rispettata». Zelensky «dovrebbe dimettersi»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/15/italia-contraria-alla-riforma-ets-della-commissione-europea/",
-     "title": "Perché in Europa si sta litigando sull’ETS"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
    "title": "'La fabbrica di Baric stava per esportare esplosivi destinati a Kiev'",
    "summary": "Due giorni dopo la devastante esplosione, lunedì la fabbrica di esplosivi serba Prva Iskra di Barič avrebbe dovuto consegnare 16 tonnellate di materiale ad alto potenziale a un’industria...",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/media-la-fabbrica-di-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_b06c18ac-655c-4945-9efd-286089640cde.html",
    "pub_ts": 1797445190,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -151,58 +94,6 @@
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/esplosione-serbia-la-fabbrica-baric-stava-esportare-esplosivi-destinati-kiev-AJiIGHoC",
      "title": "Esplosione in Serbia, «la fabbrica di Barič stava per esportare esplosivi destinati a Kiev»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/esplosione_serbia_dalla_fabbrica_in_partenza_carico_verso_ucraina-425800530/",
-     "title": "Esplosione in Serbia, dalla fabbrica era in partenza un carico verso l’Ucraina"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "In Usa è bufera su Trump, 'al G20 imbarazzante, Putin è e resta un paria'",
-   "summary": "Una lettera riservata di Sir Christian Turner al premier Andy Burnham finisce sul Times durante il G20 a Miami ed esplode la polemica. Il primo ministro: “Ci saranno conseguenze serie per la talpa. Mi sono scusato con gli americani”",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/i-dem-attaccano-trump-putin-deve-restare-un-paria-linvasione-russa-un-fatto_25f59883-6bf4-4ece-a595-34253aeb0eaa.html",
-   "pub_ts": 1797444924,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/i-dem-attaccano-trump-putin-deve-restare-un-paria-linvasione-russa-un-fatto_25f59883-6bf4-4ece-a595-34253aeb0eaa.html",
-     "title": "In Usa è bufera su Trump, 'al G20 imbarazzante, Putin è e resta un paria'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/leak_ambasciatore_regno_unito_trump_amico_putin_ostacola_pace-425799166/?rss",
-     "title": "Londra, l’imbarazzante leak dell’ambasciatore in Usa: “Trump amico di Putin ostacola la pace a Kiev”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/i-dem-attaccano-trump-putin-deve-restare-un-paria-linvasione-russa-un-fatto_44572c46-fa48-4f33-9b6e-fd5774c8f276.html",
-     "title": "I dem attaccano Trump, 'Putin deve restare un paria, l'invasione russa un fatto'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/usa-dopo-il-g20-i-democratici-usa-contro-trump-putin-e-e-deve-rimanere-un-paria-83f85787-8ea6-4a42-9f51-d341db755e2d.html",
-     "title": "Usa, dopo il G20 i democratici contro Trump: \"Putin è e deve rimanere un paria\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/leak_ambasciatore_regno_unito_trump_amico_putin_ostacola_pace-425799166/",
-     "title": "Londra, l’imbarazzante leak dell’ambasciatore in Usa: “Trump amico di Putin ostacola la pace a Kiev”"
     }
    ]
   },
@@ -249,6 +140,80 @@
    ]
   },
   {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'",
+   "summary": "Il Presidente ucraino: \"Ormai Trump sta con Mosca\". A Parigi vertice sul progetto antibalistico Freyja, Zelensky ringrazia anche l'Italia. Nella giornata di ieri liberati altri prigionieri tra Russia e Ucraina. Entro Natale saranno più di 3.000",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
+   "pub_ts": 1797468240,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
+     "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-d7d73748-c7e6-4dd4-84f3-b65463e3181e.html",
+     "title": "Zelensky incassa l'appoggio europeo. Trump \"giorno bellissimo per la liberazione dei prigionieri\""
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/16/guerra-in-ucraina-scambio-prigionieri/",
+     "title": "È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
+   "summary": "Zelensky al vertice dei leader Ue: 'Pronto a ballare il tango, ma non cedo il Donbass'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
+   "pub_ts": 1797465260,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
+     "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/ansazelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_366711a6-2f45-4869-9eb5-edab5127b642.html",
+     "title": ">>>ANSA/Zelensky, 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+     "title": "L'Ue replica a Trump: 'Noi con Kiev'. E Parigi spinge sullo scudo anti-missili"
+    }
+   ]
+  },
+  {
    "category": "tech",
    "contesto": [
     {
@@ -278,57 +243,6 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Con Skydive, ChatGpt usa il computer mentre l’utente gli parla",
-   "summary": "La nuova funzione di OpenAI controlla mouse e tastiera e può intervenire sui programmi aperti. I big delle IA putano a modelli che controllano i computer",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/15/news/skydive_openai_mac_come_funziona-425797479/?rss",
-   "pub_ts": 1797348812,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/15/news/skydive_openai_mac_come_funziona-425797479/?rss",
-     "title": "Con Skydive, ChatGpt usa il computer mentre l’utente gli parla"
-    },
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/15/openai-lancia-skydive-su-chatgpt.-altman-cambia-il-modo-di-usare-il-computer_784485d1-ac78-45d3-b5f9-cb1e74439b77.html",
-     "title": "OpenAI lancia Skydive su ChatGpt. Altman, 'cambia il modo di usare il computer'"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Meta avrebbe valutato la scansione di 20 milioni di libri per l'addestramento dell'IA",
-   "summary": "Documenti giudiziari appena resi pubblici svelano Project Vellum, un'operazione industriale attraverso cui Meta ha acquistato e digitalizzato milioni di volumi, puntando a costruire un enorme archivio per l'addestramento dell'IA senza pagare licenze agli autori",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/15/meta-avrebbe-valutato-la-scansione-di-20-milioni-di-libri-per-laddestramento-dellia_3824ec64-8b14-44bf-af6d-01f69166ae77.html",
-   "pub_ts": 1797347636,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/15/meta-avrebbe-valutato-la-scansione-di-20-milioni-di-libri-per-laddestramento-dellia_3824ec64-8b14-44bf-af6d-01f69166ae77.html",
-     "title": "Meta avrebbe valutato la scansione di 20 milioni di libri per l'addestramento dell'IA"
-    },
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/14/news/meta-project-vellum-libri-distrutti-addestramento-ia-425795497/?rss",
-     "title": "Meta, il piano per distruggere milioni di libri e addestrare la sua IA"
-    }
-   ]
-  },
-  {
-   "category": "tech",
    "contesto": [],
    "area": null,
    "title": "IA, droni e robot: i progetti hi-tech per la prevenzione e la sicurezza sulle autostrade italiane",
@@ -346,6 +260,42 @@
    ]
   },
   {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Come programmare l’invio automatico di un messaggio su WhatsApp",
+   "summary": "Per gestire con flessibilità le nostre interazioni sulla piattaforma, WhatsApp ci permette di programmare l’invio dei messaggi: ecco come farlo in modo semplice e veloce",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_programmare_invio_automatico_messaggio_su_whatsapp-425800252/?rss",
+   "pub_ts": 1797430449,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_programmare_invio_automatico_messaggio_su_whatsapp-425800252/?rss",
+     "title": "Come programmare l’invio automatico di un messaggio su WhatsApp"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Come disattivare Muse di Meta su WhatsApp, Instagram e Facebook",
+   "summary": "La guida semplice e pratica per disattivare senza stress il nuovo agente IA Muse di Meta sui nostri account WhatsApp, Instagram e Facebook.",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_disattivare_muse_meta_su_whatsapp_instagram_e_facebook-425800238/?rss",
+   "pub_ts": 1797430348,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_disattivare_muse_meta_su_whatsapp_instagram_e_facebook-425800238/?rss",
+     "title": "Come disattivare Muse di Meta su WhatsApp, Instagram e Facebook"
+    }
+   ]
+  },
+  {
    "category": "cultura",
    "contesto": [],
    "area": null,
@@ -353,7 +303,7 @@
    "summary": "La Fondazione Giorgio Armani cederà il 15% del capitale sociale di Giorgio Armani spa a L’Oréal, EssilorLuxottica e agli eredi dello stilista, attuando le volontà testamentarie del fondatore. Nel dettaglio, annuncia la fondazione, il 10% sarà acquisito dal gruppo francese L’Oréal, il 2% da EssilorLuxottica e il restante 3% dagli eredi di Giorgio Armani. Il […] L'articolo La Fondazione Armani cede…",
    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
    "pub_ts": 1797445767,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -370,11 +320,6 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/",
      "title": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/armani-il-nuovo-impero-prende-forma-loreal-al-10-essilorluxottica-al-2-919bb460-1d8b-452b-90b0-3c002c535084.html",
-     "title": "Armani, il nuovo impero prende forma: L'Oréal al 10%, EssilorLuxottica al 2%"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -586,26 +531,41 @@
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
-     "tema": "Medio Oriente",
-     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": null,
-   "title": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-   "summary": "I media israeliani riportano che è salito a quattro nepalesi il bilancio dei caschi blu dell’Onu rimasti uccisi da colpi d’artiglieria dell’Idf contro una struttura delle Nazioni Unite sul Monte...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-   "pub_ts": 1797456606,
-   "n_sources": 3,
+   "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”",
+   "summary": "Quattro morti e quindici feriti dopo un attacco «per errore» delle forze israeliane contro una struttura delle Nazioni Unite. Il neo premier: «Profondo dolore». Ma si tratta solo dell’ultimo incidente nell’area, tra esplosioni, incendi e sorvoli di droni. Il tempismo dell’incidente non è casuale, per il 17 dicembre è previsto in calendario il voto per la proroga della missione di altri sei mesi",
+   "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+   "pub_ts": 1797470280,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-     "title": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+     "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/destra-in-piazza-a-tel-aviv-30-arresti-dopo-scontri-con-polizia-netanyahu-siamo-solo-allinizio-09769b7c-c60a-473b-a530-965637b757b6.html",
+     "title": "Siria, Israele spara sulla missione ONU. 4 caschi blu uccisi, 17 feriti"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/attacco-idf-siria-missione-onu-caschi-blu-uccisi-cosa-e-successo-rapporto-violazione-zona-cuscinetto-avktpyg3",
+     "title": "Siria, una bomba dell’Idf sulla missione Onu. La prima crisi internazionale di Eisenkot"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/",
+     "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”"
     },
     {
      "name": "Adnkronos Esteri",
@@ -623,36 +583,46 @@
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Medio Oriente",
-     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
     }
    ],
    "area": null,
-   "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”",
-   "summary": "Quattro morti e quindici feriti dopo un attacco «per errore» delle forze israeliane contro una struttura delle Nazioni Unite. Il neo premier: «Profondo dolore». Ma si tratta solo dell’ultimo incidente nell’area, tra esplosioni, incendi e sorvoli di droni. Il tempismo dell’incidente non è casuale, per il 17 dicembre è previsto in calendario il voto per la proroga della missione di altri sei mesi",
-   "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
-   "pub_ts": 1797451366,
-   "n_sources": 3,
+   "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'",
+   "summary": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle relazioni con la Russia",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
+   "pub_ts": 1797465600,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
-     "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
+     "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/attacco-idf-siria-missione-onu-caschi-blu-uccisi-cosa-e-successo-rapporto-violazione-zona-cuscinetto-avktpyg3",
-     "title": "Siria, una bomba dell’Idf sulla missione Onu. La prima crisi internazionale di Eisenkot"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_1c7ed3e0-b811-4b5a-a4aa-f1b0359d2ad6.html",
+     "title": "Schlein, bene che Conte confermi il sostegno a Kiev nel programma"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/",
-     "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”"
+     "link": "https://www.repubblica.it/politica/2026/12/17/news/cemtrosinistra_mediazione_kiev_cinque_punti_avs-425801695/",
+     "title": "Ecco la mediazione su Kiev: “Tutelare le vittime civili”. Mano tesa di Schlein a Conte"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/guerra-ucraina-mattarella-discorso-conte-schlein-spaccature-campo-largo-igp42oys",
+     "title": "Ucraina, Mattarella dà la linea. Conte-Schlein, impasse totale"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/ma-ci-prendono-in-giro-schlein-esulta-per-il-sostegno-di-conte-allucraina/",
+     "title": "Ma ci prendono in giro? Schlein esulta per il “sostegno” di Conte all’Ucraina"
     }
    ]
   }
@@ -661,18 +631,9 @@
   {
    "title": "Salvini scuote il centrodestra: 'Basta armi all'Ucraina'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
-   "description": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
-   "pub_ts": 1797451747,
+   "description": "Tensioni in maggioranza alla vigilia del provvedimento per l’invio di forniture nel 2027. Forza Italia: “Nostalgie del governo gialloverde”. Il Carroccio vuole l’appoggio a Kiev fuori dal documento di coalizione. FdI contraria",
+   "pub_ts": 1797465600,
    "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Il G20 dimentica l’Ucraina e Trump attacca Zelensky: “Vuole i soldi dell’Europa”",
-   "link": "https://www.repubblica.it/esteri/2026/12/15/news/g20_no_ucraina_trump_lavrov-425798630/?rss",
-   "description": "Il tycoon alla cena di gala: «Alcuni di voi non li rispetto per niente». Ma accoglie trionfalmente l’autocrate di Pechino. Lavrov rivela che gli Usa hanno opposto «un netto rifiuto» ai tentativi europei di includere il tema ucraino nella dichiarazione conclusiva. Sull’intelligenza artificiale, il presidente si dice contrario a un eccesso di controllo",
-   "pub_ts": 1797448860,
-   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -681,15 +642,6 @@
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/media-la-fabbrica-di-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_b06c18ac-655c-4945-9efd-286089640cde.html",
    "description": "Due giorni dopo la devastante esplosione, lunedì la fabbrica di esplosivi serba Prva Iskra di Barič avrebbe dovuto consegnare 16 tonnellate di materiale ad alto potenziale a un’industria...",
    "pub_ts": 1797445190,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "In Usa è bufera su Trump, 'al G20 imbarazzante, Putin è e resta un paria'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/i-dem-attaccano-trump-putin-deve-restare-un-paria-linvasione-russa-un-fatto_25f59883-6bf4-4ece-a595-34253aeb0eaa.html",
-   "description": "Una lettera riservata di Sir Christian Turner al premier Andy Burnham finisce sul Times durante il G20 a Miami ed esplode la polemica. Il primo ministro: “Ci saranno conseguenze serie per la talpa. Mi sono scusato con gli americani”",
-   "pub_ts": 1797444924,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -704,6 +656,24 @@
    "section": "politica"
   },
   {
+   "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
+   "description": "Il Presidente ucraino: \"Ormai Trump sta con Mosca\". A Parigi vertice sul progetto antibalistico Freyja, Zelensky ringrazia anche l'Italia. Nella giornata di ieri liberati altri prigionieri tra Russia e Ucraina. Entro Natale saranno più di 3.000",
+   "pub_ts": 1797468240,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
+   "description": "Zelensky al vertice dei leader Ue: 'Pronto a ballare il tango, ma non cedo il Donbass'",
+   "pub_ts": 1797465260,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
    "title": "Stati Usa fanno causa ad aziende americane e cinesi, 'Ia come le armi nucleari'",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_f2b758c8-8474-4c44-b157-18920fecc08d.html",
    "description": "Guidati dal New Mexico contro OpenAI, Anthropic, Google, Meta e SpaceX e Alibaba e altre",
@@ -713,28 +683,28 @@
    "section": "tech"
   },
   {
-   "title": "Con Skydive, ChatGpt usa il computer mentre l’utente gli parla",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/15/news/skydive_openai_mac_come_funziona-425797479/?rss",
-   "description": "La nuova funzione di OpenAI controlla mouse e tastiera e può intervenire sui programmi aperti. I big delle IA putano a modelli che controllano i computer",
-   "pub_ts": 1797348812,
+   "title": "IA, droni e robot: i progetti hi-tech per la prevenzione e la sicurezza sulle autostrade italiane",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/autostrade_stato_strive_sicurezza_prevenzione_robot_progetti-425800393/?rss",
+   "description": "Nell’ambito dell’ecosistema digitale Strive, Autostrade dello Stato ha sviluppato una serie di progetti in sperimentazione su alcuni tratti per monitorare lo stato di salute delle infrastrutture attraverso modelli predittivi",
+   "pub_ts": 1797433625,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Meta avrebbe valutato la scansione di 20 milioni di libri per l'addestramento dell'IA",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/15/meta-avrebbe-valutato-la-scansione-di-20-milioni-di-libri-per-laddestramento-dellia_3824ec64-8b14-44bf-af6d-01f69166ae77.html",
-   "description": "Documenti giudiziari appena resi pubblici svelano Project Vellum, un'operazione industriale attraverso cui Meta ha acquistato e digitalizzato milioni di volumi, puntando a costruire un enorme archivio per l'addestramento dell'IA senza pagare licenze agli autori",
-   "pub_ts": 1797347636,
-   "source": "ANSA Tecnologia",
+   "title": "Come programmare l’invio automatico di un messaggio su WhatsApp",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_programmare_invio_automatico_messaggio_su_whatsapp-425800252/?rss",
+   "description": "Per gestire con flessibilità le nostre interazioni sulla piattaforma, WhatsApp ci permette di programmare l’invio dei messaggi: ecco come farlo in modo semplice e veloce",
+   "pub_ts": 1797430449,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "IA, droni e robot: i progetti hi-tech per la prevenzione e la sicurezza sulle autostrade italiane",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/autostrade_stato_strive_sicurezza_prevenzione_robot_progetti-425800393/?rss",
-   "description": "Nell’ambito dell’ecosistema digitale Strive, Autostrade dello Stato ha sviluppato una serie di progetti in sperimentazione su alcuni tratti per monitorare lo stato di salute delle infrastrutture attraverso modelli predittivi",
-   "pub_ts": 1797433625,
+   "title": "Come disattivare Muse di Meta su WhatsApp, Instagram e Facebook",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/16/news/come_disattivare_muse_meta_su_whatsapp_instagram_e_facebook-425800238/?rss",
+   "description": "La guida semplice e pratica per disattivare senza stress il nuovo agente IA Muse di Meta sui nostri account WhatsApp, Instagram e Facebook.",
+   "pub_ts": 1797430348,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -821,20 +791,20 @@
    "section": "scienza"
   },
   {
-   "title": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
-   "description": "I media israeliani riportano che è salito a quattro nepalesi il bilancio dei caschi blu dell’Onu rimasti uccisi da colpi d’artiglieria dell’Idf contro una struttura delle Nazioni Unite sul Monte...",
-   "pub_ts": 1797456606,
-   "source": "ANSA Mondo",
+   "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”",
+   "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+   "description": "Quattro morti e quindici feriti dopo un attacco «per errore» delle forze israeliane contro una struttura delle Nazioni Unite. Il neo premier: «Profondo dolore». Ma si tratta solo dell’ultimo incidente nell’area, tra esplosioni, incendi e sorvoli di droni. Il tempismo dell’incidente non è casuale, per il 17 dicembre è previsto in calendario il voto per la proroga della missione di altri sei mesi",
+   "pub_ts": 1797470280,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Spari dell’Idf su missione Onu in Siria: quattro morti e otto feriti. Eisenkot: “Profondo rammarico”",
-   "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
-   "description": "Quattro morti e quindici feriti dopo un attacco «per errore» delle forze israeliane contro una struttura delle Nazioni Unite. Il neo premier: «Profondo dolore». Ma si tratta solo dell’ultimo incidente nell’area, tra esplosioni, incendi e sorvoli di droni. Il tempismo dell’incidente non è casuale, per il 17 dicembre è previsto in calendario il voto per la proroga della missione di altri sei mesi",
-   "pub_ts": 1797451366,
-   "source": "Repubblica Esteri",
+   "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
+   "description": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle relazioni con la Russia",
+   "pub_ts": 1797465600,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   }
