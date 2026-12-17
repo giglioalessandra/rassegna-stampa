@@ -1,6 +1,6 @@
 {
- "generated_at": 1797524600,
- "updated_at": 1797524600,
+ "generated_at": 1797541344,
+ "updated_at": 1797541344,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -10,68 +10,138 @@
  "items": [
   {
    "category": "politica",
-   "contesto": [
+   "contesto": [],
+   "area": "italia",
+   "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord",
+   "summary": "Il primo ministro ha presentato il suo piano decennale per governare fino al 2036 e rivoltare il Paese: la Camera dei Lord rimpiazzata da un Senato regionale, nazionalizzazioni, 60 miliardi per le case popolari, tetto ai biglietti dei treni e il possibile ritorno in Ue “con un secondo referendum”. Il premier: “Così torna la speranza”. Ma anche re Carlo pare scettico",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
+   "pub_ts": 1797534653,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
+     "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord"
     },
     {
-     "tema": "Medio Oriente",
-     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/burnham_annuncia_suo_piano_decennale_per_regno_unito_cosi_tornera_la_speranza-425802725/?rss",
+     "title": "Burnham presenta la sua rivoluzione a sinistra: Lord aboliti, possibile rientro in Ue, addio Thatcher"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/regno-unito-burnham-propone-abolire-camera-dei-lord-tg3-augias-25138d0f-3e4d-41b4-973e-fe4e0031de19.html",
+     "title": "Regno Unito, il premier Burnham vuole abolire la Camera dei Lord"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
+     "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/abolire-camera-lord-ecco-misure-piano-10-anni-burnham-ridare-speranza-AJpoB6oC",
+     "title": "Abolire la Camera dei Lord: ecco le misure del piano in 10 anni di Burnham per “ridare speranza”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/regno-unito-camera-dei-lord-abolizione/",
+     "title": "Il governo britannico vuole abolire la Camera dei Lord"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/burnham_annuncia_suo_piano_decennale_per_regno_unito_cosi_tornera_la_speranza-425802725/",
+     "title": "Burnham presenta la sua rivoluzione a sinistra: Lord aboliti, possibile rientro in Ue, addio Thatcher"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
-   "area": "mondo",
-   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
-   "summary": "La Banca centrale europea torna a stringere, per la terza volta quest’anno, i cordoni della politica monetaria. Il Consiglio direttivo ha aumentato di 25 punti base i tassi di riferimento: quello sui depositi sale al 2,75% contro il 2% del giugno 2025, quello sulle operazioni di rifinanziamento principali al 2,90% e quello sui prestiti marginali […] L'articolo La Bce alza ancora i tassi di 25…",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
-   "pub_ts": 1797524185,
-   "n_sources": 9,
+   "area": "italia",
+   "title": "Salvini: 'Basta armi a Kiev fino al voto'. Per FdI 'non è urgente mandarne altre'",
+   "summary": "Il vicepremier lo ribadisce da Cagliari. Crosetto sul no annunciato dal leader della Lega al nuovo decreto sull'Ucraina: «Penso che abbia un obiettivo politico che paga elettoralmente»",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/crosetto-gli-usa-diminuiranno-la-presenza-in-europa-di-25mila-uomini_fde7cc02-45bb-491e-bbcb-eceee253e447.html",
+   "pub_ts": 1797540437,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/crosetto-gli-usa-diminuiranno-la-presenza-in-europa-di-25mila-uomini_fde7cc02-45bb-491e-bbcb-eceee253e447.html",
+     "title": "Salvini: 'Basta armi a Kiev fino al voto'. Per FdI 'non è urgente mandarne altre'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/salvini-dietrofront-no-armi-kiev-solo-mossa-elettorale-qg2ztfi0",
+     "title": "Salvini fa dietrofront. Il no alle armi a Kiev è solo una mossa elettorale"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/17/ucraina-salvini-invio-armi-kiev-elezioni/",
+     "title": "Ucraina, Salvini insiste: «Stop all’invio di armi a Kiev fino alle elezioni. Troveremo un accordo con la maggioranza»"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/aiuti-a-kiev-crosetto-il-decreto-passera-le-armi-non-partiranno-fino-al-voto-79cb4be7-da60-4f1e-9aa1-49bcf1851263.html",
+     "title": "Aiuti a Kiev, Crosetto: \"Il decreto passerà, le armi non partiranno fino al voto\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/17/news/guido_crosetto_ucraina_armi_governo_meloni_g20-425803563/",
+     "title": "Crosetto: “Ora il decreto, autorizza nuove armi a Kiev in futuro. Salvini? Posizione elettorale”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/niente-armi-a-kiev-fino-al-voto-salvini-sfida-gli-alleati/",
+     "title": "“Niente armi a Kiev fino al voto”. Salvini sfida gli alleati"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+    }
+   ],
+   "area": "italia",
+   "title": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
+   "summary": "Alla fine il governo – e i partiti di maggioranza – hanno (in parte) ceduto. La norma al centro dello scontro politico sull’idroelettrico, cioè l’articolo 78 della legge di Bilancio, sarà riscritta attraverso un sub-emendamento appena depositato che in parte ne modifica i contenuti. Dopo settimane di braccio di ferro, durante le quali l’esecutivo Meloni […] L'articolo Idroelettrico, il governo…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html",
+   "pub_ts": 1797539700,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
-     "title": "La Bce alza i tassi di un quarto di punto al 2,75%"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html",
+     "title": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/la-bce-banca-centrale-europea-alza-ancora-i-tassi-depositi-al-2-75-presidente-christine-lagarde-prospettive-incerte-e863171f-8298-4e11-944e-60de895dbde4.html",
-     "title": "La Bce alza ancora i tassi, depositi al 2,75%. Lagarde: \"Prospettive incerte\""
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/economia/bce-rialzo-tassi-inflazione-oggi_6DuYEhXoKSu8E4eJh0Rcmb",
-     "title": "Bce rialza i tassi di un quarto di punto: quanto aumenta la rata del mutuo variabile"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/17/news/bce_alza_tassi_mutuo_fed_inflazione_pil-425803497/",
-     "title": "La Bce alza i tassi di 25 punti base, come la Fed. Timori per nuova inflazione e meno crescita"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/17/bce-rialzo-tassi-25-punti-base-inflazione-pil-eurozona/",
-     "title": "La Bce frena l’inflazione con un rialzo di 25 punti base: i nuovi tassi in vigore dal 23 dicembre"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/la-bce-alza-tassi-un-quarto-punto-275percento-AJHgwzoC",
-     "title": "La Bce alza i tassi di un quarto di punto al 2,75%. Lagarde: «Siamo sotto una cappa di incertezza»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/16/che-medio-oriente-lascia-netanyahu/",
-     "title": "Che Medio Oriente lascia Netanyahu"
+     "link": "https://www.rainews.it/articoli/2026/12/manovra-riscritta-in-extremis-ira-delle-opposizioni-gelo-delle-regioni-sullidroelettrico-8b72cd46-bd8b-44e8-9b12-917060a9c609.html",
+     "title": "Il governo riscrive la Manovra: le modifiche su Difesa, exit tax e idroelettrico"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/17/bce-rialzo-tassi-inflazione-prestiti-notizie/8605938/",
-     "title": "La Bce alza ancora i tassi di 25 punti base. Nuova stangata sui prestiti causa guerra in Medio Oriente scatenata da Usa e Israele"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/la-bce-alza-i-tassi-al-275-mutui-btp-prestiti-cosa-dovete-aspettarvi/",
-     "title": "La Bce alza i tassi al 2,75%. Mutui, Btp, prestiti: cosa dovete aspettarvi"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/17/legge-bilancio-commissione-rinvio-opposizioni-notizie/8606247/",
+     "title": "Slitta ancora la commissione Bilancio, le opposizioni: “Gestione dilettantesca da parte del governo. Parlamento escluso”"
     }
    ]
   },
@@ -88,108 +158,27 @@
     }
    ],
    "area": "mondo",
-   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia",
+   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domenica celebrerà la messa di Natale nella Striscia",
    "summary": "Il Patriarca latino di Gerusalemme arriva alla chiesa della Sacra Famiglia, nella città di Gaza, per una visita pastorale a sostegno della piccola comunità cristiana e della popolazione locale, nei giorni che precedono il Natale",
    "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
-   "pub_ts": 1797523800,
-   "n_sources": 5,
+   "pub_ts": 1797532772,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
-     "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia"
+     "title": "Il cardinale Pizzaballa è entrato a Gaza. Domenica celebrerà la messa di Natale nella Striscia"
     },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html",
-     "title": "Il cardinale Pizzaballa è a Gaza"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_bb16dbdd-5a01-4782-b079-997e33dc2f21.html",
-     "title": "Il cardinale Pizzaballa è a Gaza"
+     "title": "Il cardinale Pizzaballa a Gaza, domenica la messa di Natale"
     },
     {
      "name": "Rai News",
      "link": "https://www.rainews.it/video/2026/12/larrivo-a-gaza-del-patriarca-latino-di-gerusalemme-in-vista-del-natale-domenica-la-messa-9a9f2d08-dc64-498c-9eb6-ba4d08c30941.html",
      "title": "L'arrivo a Gaza di Pizzaballa in vista del Natale, domenica la messa"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/",
-     "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
-    }
-   ],
-   "area": "mondo",
-   "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
-   "summary": "Indagine per presunta frode. Eppo (procura europea) ha chiesto al Parlamento europeo la revoca dell'immunità dell'eurodeputato Jorge Buxadè, capo della delegazione. Vox: \"Massima collaborazione ma sorpresa per il modo di agire\"",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
-   "pub_ts": 1797522900,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
-     "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/spagna-procura-europea-prequisisce-sede-vox-madrid-AJeyJDpC",
-     "title": "Spagna, Procura europea prequisisce la sede di Vox a Madrid"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/procura-ue-dispone-perquisizioni-nella-sede-di-vox-a-madrid-partito-spagnolo-curioso-tempismo-8399fc7a-702f-440a-8644-4b152e5ca65a.html",
-     "title": "Procura Ue dispone perquisizioni nella sede di Vox a Madrid. Partito spagnolo: \"Curioso tempismo\""
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/vox-perquisizione-sede-madrid-frode-fondi-ue_apsfNb1wpjcab91GImGAn",
-     "title": "Spagna, perquisita sede di Vox a Madrid per sospetta frode sui fondi europei"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "italia",
-   "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
-   "summary": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
-   "pub_ts": 1797518580,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
-     "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
-     "title": "Gran Bretagna: Burnham lancia il piano decennale, 'Abolirò la Camera dei Lord'"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/abolire-camera-lord-ecco-misure-piano-10-anni-burnham-ridare-speranza-AJpoB6oC",
-     "title": "Abolire la Camera dei Lord: ecco le misure del piano in 10 anni di Burnham per “ridare speranza”"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/regno-unito-camera-dei-lord-abolizione/",
-     "title": "Il governo britannico vuole abolire la Camera dei Lord"
     }
    ]
   },
@@ -201,83 +190,32 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "italia",
-   "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'",
-   "summary": "Le scosse che stanno facendo tremare la maggioranza a Roma, tra le tensioni sulla manovra economica e le profonde divergenze sulla politica estera e sul dossier Ucraina, arrivano fino a Palazzo Marino. In vista delle elezioni amministrative della primavera del 2027, il centrodestra milanese si ritrova bloccato in una paralisi politica che riflette fedelmente il […] L'articolo Milano, lo scontro…",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
-   "pub_ts": 1797523185,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
-     "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/milanoquotidiano/milano-lo-scontro-forza-italia-lega-su-ucraina-e-manovra-blocca-tutto-tempi-lunghissimi-per-il-candidato-e-ipotesi-corsa-separata-al-voto/",
-     "title": "Milano, lo scontro Forza Italia-Lega su Ucraina e manovra blocca tutto. Tempi lunghissimi per il candidato e ipotesi corsa separata al voto"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
-    }
-   ],
-   "area": null,
-   "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'",
-   "summary": "La Commissione europea infligge una sanzione record da 1,91 miliardi di euro a TikTok per violazione del Digital Services Act: nel mirino lo scrolling infinito e l'algoritmo che crea dipendenza nei minori. L'azienda annuncia ricorso e parla di «decisione politica». L'articolo Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso…",
-   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
-   "pub_ts": 1797521553,
+   "area": "mondo",
+   "title": "Il Consiglio Ue adotta ufficialmente le nuove sanzioni alla Russia",
+   "summary": "(Adnkronos) - Il Cremlino accusa: \"Da tempo Paesi europei conducono guerra ibrida contro di noi\". Putin: \"007 stranieri destabilizzano Paesi sgraditi per portare al potere loro fantocci\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html",
+   "pub_ts": 1797528864,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
-     "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html",
+     "title": "Il Consiglio Ue adotta ufficialmente le nuove sanzioni alla Russia"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/17/multa-record-ue-tiktok-scrolling-infinito-dipendenza-minori/",
-     "title": "Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-17-dicembre_6zYbXqhnuLRn61Zgw2mwiX",
+     "title": "Zelensky a Bruxelles, Ue adotta nuovo pacchetto di sanzioni contro Mosca. Russia: tregua di Natale estesa al Mar Nero"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/tiktok-slot-machine-sanzione-ue-1-91-miliardi/",
-     "title": "TikTok come una slot machine: sanzione Ue da 1,91 miliardi"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
-   "summary": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
-   "pub_ts": 1797523713,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
-     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
-    },
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
-     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-zelensky-incontra-von-der-leyen-costa-unione-europea-negoziati-adesione-prestito-sostegno-kiev-ygvxtq4k",
+     "title": "L’Ue approva il 22esimo pacchetto di sanzioni alla Russia"
     }
    ]
   },
@@ -293,7 +231,7 @@
    "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
    "summary": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
    "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
-   "pub_ts": 1797519120,
+   "pub_ts": 1797536880,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -304,8 +242,31 @@
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/uno-studente-ha-ricomposto-con-lia-182-carte-di-epstein-erano-state-fatte-a-pezzi-06770c12-e747-4a60-93b3-0daac2eff83a.html",
-     "title": "Epstein, con l'IA ricostruisce 182 documenti fatti a pezzi: l'impresa di uno studente di Stanford"
+     "link": "https://www.rainews.it/video/2026/12/cosa-ce-e-cosa-manca-nelle-carte-di-epstein-c9032263-19ec-4f3b-b6f5-35fa6ee527df.html",
+     "title": "Cosa c'è e cosa manca nelle carte di Epstein"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
+   "summary": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
+   "pub_ts": 1797528502,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
+     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
+     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
     }
    ]
   },
@@ -338,6 +299,29 @@
    ]
   },
   {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Natale con Apple TV: il regalo è la prova gratuita di 7 giorni",
+   "summary": "A Natale gli amanti delle serie tv possono ancora regalarsi Apple TV, [affiliate_link link_id=”723″]grazie alla prova gratuita di 7 giorni[/affiliate_link] che dà accesso all’intero catalogo, quindi a tutti i film, documentari e serie disponibili. Se poi scartando il pacco ci si ritrova davanti Ted Lasso e Rebecca Welton, il regalo diventa ancora più zuccheroso. Il […] The post Natale con Apple…",
+   "link": "https://www.punto-informatico.it/natale-con-apple-tv-il-regalo-e-la-prova-gratuita-di-7-giorni/",
+   "pub_ts": 1797517610,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/natale-con-apple-tv-il-regalo-e-la-prova-gratuita-di-7-giorni/",
+     "title": "Natale con Apple TV: il regalo è la prova gratuita di 7 giorni"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/newsletter/4ef595607954fb690352298820afd08d/",
+     "title": "Un regalo di Natale al giorno -8"
+    }
+   ]
+  },
+  {
    "category": "cultura",
    "contesto": [
     {
@@ -349,7 +333,7 @@
    "title": "Aste da record, quasi 20 miliardi di dollari nel 2026",
    "summary": "Mentre la Cop31 è terminata senza un documento politico comune, a novembre 2026 la temperatura media del pianeta ha superato di 2,05°C quella dello stesso mese in epoca preindustriale. Le cause più significative continuano a essere l’uso dei combustibili fossili e le attività antropiche",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
-   "pub_ts": 1797524375,
+   "pub_ts": 1797529846,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -443,29 +427,6 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
-   "summary": "Da oggi nelle sale italiane «Avengers: Doomsday» e «Dune: Parte tre». I film di Marvel-Disney Company e Warner Bros. negli Usa dal 18 dicembre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
-   "pub_ts": 1797447718,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
-     "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni"
-    },
-    {
-     "name": "Sole 24 Ore Cultura",
-     "link": "https://www.ilsole24ore.com/art/cinema-dunesday-vale-1-miliardo-sara-week-end-piu-ricco-sempre-AJwGWomC",
-     "title": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
    "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
    "summary": "Per il gruppo francese un posto in cda",
    "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
@@ -482,6 +443,52 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/",
      "title": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Al cinema l’ingorgo di Natale: “Rischiamo di essere cannibalizzati”. E Avengers già schiaccia tutti",
+   "summary": "I maggiori produttori italiani commentano l’affollamento di uscite tra dicembre e i primi di gennaio. Dai kolossal hollywoodiani ai campioni di di casa nostra come Siani, Bisio, Albanese: “Troppe uscite, non c’è abbastanza spazio”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/17/news/cinema_natale_blockbuster_commedie_ingorgo_dune_avengers_siani_bisio_albanese-425801229/",
+   "pub_ts": 1797480000,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/17/news/cinema_natale_blockbuster_commedie_ingorgo_dune_avengers_siani_bisio_albanese-425801229/",
+     "title": "Al cinema l’ingorgo di Natale: “Rischiamo di essere cannibalizzati”. E Avengers già schiaccia tutti"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/17/news/cinema_natale_blockbuster_commedie_ingorgo_dune_avengers_siani_bisio_albanese-425801229/?rss",
+     "title": "Al cinema l’ingorgo di Natale: “Rischiamo di essere cannibalizzati”. E Avengers già schiaccia tutti"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
+   "summary": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
+   "pub_ts": 1797527028,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
+     "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/17/news/tumore_al_seno_cosi_si_riducono_le_vampate_di_calore_causate_dalle_terapie-425804528/?rss",
+     "title": "Tumore al seno, così si riducono le vampate di calore causate dalle terapie"
     }
    ]
   },
@@ -505,29 +512,6 @@
      "name": "ANSA Salute",
      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_23a84562-b4f4-4361-8163-e1f0de42a69f.html",
      "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
-   "summary": "Stabile il numero dei nuovi casi, ma alcune neoplasie sono in crescita. Il nuovo rapporto Aiom fotografa un Paese con quasi 2 milioni di persone in vita a 10 anni da una diagnosi oncologica. Ancora differenze Nord-Sud",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
-   "pub_ts": 1797439999,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
-     "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/16/news/tumori_4_milioni_italiani_vivono_10_dieci_anni_diagnosi-425797771/?rss",
-     "title": "I numeri del cancro 2026: aumentano i casi di melanoma, tumore al pancreas e polmone nelle donne"
     }
    ]
   },
@@ -562,17 +546,17 @@
     }
    ],
    "area": null,
-   "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
-   "summary": "Donald Trump incassa una prima sconfitta al Congresso degli Stati Uniti sui nuovi “Epstein Files“. La Camera dei Rappresentanti ha votato per annullare il veto posto dal presidente sull’Epstein Files Transparency Act, un disegno di legge che impone la diffusione di nuovi documenti governativi relativi al caso di Jeffrey Epstein. Il voto si è concluso […] L'articolo La Camera Usa respinge il veto…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-   "pub_ts": 1797524146,
+   "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+   "summary": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento nella vicenda",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+   "pub_ts": 1797541100,
    "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-     "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+     "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto"
     },
     {
      "name": "Repubblica Esteri",
@@ -580,14 +564,29 @@
      "title": "Epstein, la Camera boccia il veto di Trump, solo 5 votano no. Adesso la palla passa al Senato"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/la-camera-usa-supera-il-veto-di-trump-sulla-legge-su-epstein_6accf36f-748c-4af1-b595-bc9d8edb1f60.html",
-     "title": "++ La Camera Usa supera il veto di Trump sulla legge su Epstein ++"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/17/caso-epstein-veto-trump-legge-trasparenza-voto-camera-senato/",
+     "title": "Caso Epstein, dopo la Camera anche il Senato boccia il veto di Trump sulla pubblicazione dei nuovi file. Il presidente Usa: «Nulla da nascondere»"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/usa-la-camera-annulla-veto-di-trump-su-epstein-files-tycoon-approvare-carta-diritti-per-vittime-8842ea82-4ba2-4468-91d4-226bd541594c.html",
+     "title": "Usa, Il Congresso annulla il veto di Trump sulla pubblicazione degli Epstein File"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/trump_voto_camera_caso_epstein_repubblicani-425804502/",
+     "title": "Caso Epstein, l’imbarazzo di Trump per la sconfitta al Congresso: anche i suoi gli voltano le spalle"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/",
+     "title": "Il veto di Trump sugli “Epstein Files” è stato ribaltato dal Congresso"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/epstein-trmp-camera-veto_4RZ8zZOAnwGJou5SGoJKZu",
-     "title": "Caso Epstein, Camera rovescia veto Trump su pubblicazione nuovi file"
+     "title": "Caso Epstein, Camera e Senato rovesciano il veto di Trump: la legge passa"
     },
     {
      "name": "Domani",
@@ -595,98 +594,111 @@
      "title": "Trump mette il veto alla pubblicazione di nuovi file su Epstein"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/trump-veto-epstein-files/",
-     "title": "Trump ha messo il veto alla pubblicazione di altri documenti sul caso Epstein"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/trump-inciampa-su-epstein-schiaffo-della-camera-annullato-il-veto-sui-file/",
+     "title": "Trump inciampa su Epstein, schiaffo della Camera: annullato il veto sui file"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/epstein-files-trump-pone-veto-pubblicazione-nuovi-documenti-AJmTDcoC",
-     "title": "Epstein files, voto bipartisan della Camera boccia il veto di Trump alla pubblicazione"
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+    }
+   ],
+   "area": null,
+   "title": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+   "summary": "L’Idf annuncia lo stop dei colpi di artiglieria sui due fronti e il nuovo governo dispone lo sgombero di avamposti non autorizzati in Cisgiordania e abbatte la legge sui media voluta da Bibi. Il partito arabo Ra’am voterà la fiducia all’ex generale. Le critiche di Parigi: «Giudicheremo il nuovo governo dalle sue azioni»",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+   "pub_ts": 1797539120,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+     "title": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/",
-     "title": "Epstein, veto di Trump a pubblicazione di nuovi file. Ma il Congresso può aggirarlo: dilemma nel Gop"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/16/news/israele_spari_su_missione_onu_siria_due_morti_quindici_feriti-425800522/?rss",
+     "title": "Israele spara su missione Onu: morti 4 caschi blu. L’Idf ferma l’artiglieria in Siria e Libano"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/17/epstein-files-camera-usa-veto-trump-notizie/8606117/",
-     "title": "La Camera Usa respinge il veto di Trump sulla pubblicazione dei nuovi “Epstein files”: 415 voti contro 5"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-sospende-raid-siria-libano-eisenkot-crisi-internazionale-idf-rhm4whtm",
+     "title": "Israele sospende i raid sulla Siria e il Libano: Eisenkot è già sub judice"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
-   "description": "La Banca centrale europea torna a stringere, per la terza volta quest’anno, i cordoni della politica monetaria. Il Consiglio direttivo ha aumentato di 25 punti base i tassi di riferimento: quello sui depositi sale al 2,75% contro il 2% del giugno 2025, quello sulle operazioni di rifinanziamento principali al 2,90% e quello sui prestiti marginali […] L'articolo La Bce alza ancora i tassi di 25…",
-   "pub_ts": 1797524185,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
-   "description": "Il Patriarca latino di Gerusalemme arriva alla chiesa della Sacra Famiglia, nella città di Gaza, per una visita pastorale a sostegno della piccola comunità cristiana e della popolazione locale, nei giorni che precedono il Natale",
-   "pub_ts": 1797523800,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
-   "description": "Indagine per presunta frode. Eppo (procura europea) ha chiesto al Parlamento europeo la revoca dell'immunità dell'eurodeputato Jorge Buxadè, capo della delegazione. Vox: \"Massima collaborazione ma sorpresa per il modo di agire\"",
-   "pub_ts": 1797522900,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
-   "description": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
-   "pub_ts": 1797518580,
+   "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
+   "description": "Il primo ministro ha presentato il suo piano decennale per governare fino al 2036 e rivoltare il Paese: la Camera dei Lord rimpiazzata da un Senato regionale, nazionalizzazioni, 60 miliardi per le case popolari, tetto ai biglietti dei treni e il possibile ritorno in Ue “con un secondo referendum”. Il premier: “Così torna la speranza”. Ma anche re Carlo pare scettico",
+   "pub_ts": 1797534653,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
-   "description": "Le scosse che stanno facendo tremare la maggioranza a Roma, tra le tensioni sulla manovra economica e le profonde divergenze sulla politica estera e sul dossier Ucraina, arrivano fino a Palazzo Marino. In vista delle elezioni amministrative della primavera del 2027, il centrodestra milanese si ritrova bloccato in una paralisi politica che riflette fedelmente il […] L'articolo Milano, lo scontro…",
-   "pub_ts": 1797523185,
-   "source": "ANSA Europa",
+   "title": "Salvini: 'Basta armi a Kiev fino al voto'. Per FdI 'non è urgente mandarne altre'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/crosetto-gli-usa-diminuiranno-la-presenza-in-europa-di-25mila-uomini_fde7cc02-45bb-491e-bbcb-eceee253e447.html",
+   "description": "Il vicepremier lo ribadisce da Cagliari. Crosetto sul no annunciato dal leader della Lega al nuovo decreto sull'Ucraina: «Penso che abbia un obiettivo politico che paga elettoralmente»",
+   "pub_ts": 1797540437,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'",
-   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
-   "description": "La Commissione europea infligge una sanzione record da 1,91 miliardi di euro a TikTok per violazione del Digital Services Act: nel mirino lo scrolling infinito e l'algoritmo che crea dipendenza nei minori. L'azienda annuncia ricorso e parla di «decisione politica». L'articolo Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso…",
-   "pub_ts": 1797521553,
+   "title": "Il governo riscrive la manovra. Le opposizioni attaccano: 'Parlamento svilito'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html",
+   "description": "Alla fine il governo – e i partiti di maggioranza – hanno (in parte) ceduto. La norma al centro dello scontro politico sull’idroelettrico, cioè l’articolo 78 della legge di Bilancio, sarà riscritta attraverso un sub-emendamento appena depositato che in parte ne modifica i contenuti. Dopo settimane di braccio di ferro, durante le quali l’esecutivo Meloni […] L'articolo Idroelettrico, il governo…",
+   "pub_ts": 1797539700,
    "source": "ANSA",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
   },
   {
-   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
-   "description": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
-   "pub_ts": 1797523713,
-   "source": "ANSA Politica",
+   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domenica celebrerà la messa di Natale nella Striscia",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
+   "description": "Il Patriarca latino di Gerusalemme arriva alla chiesa della Sacra Famiglia, nella città di Gaza, per una visita pastorale a sostegno della piccola comunità cristiana e della popolazione locale, nei giorni che precedono il Natale",
+   "pub_ts": 1797532772,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
+  },
+  {
+   "title": "Il Consiglio Ue adotta ufficialmente le nuove sanzioni alla Russia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html",
+   "description": "(Adnkronos) - Il Cremlino accusa: \"Da tempo Paesi europei conducono guerra ibrida contro di noi\". Putin: \"007 stranieri destabilizzano Paesi sgraditi per portare al potere loro fantocci\"",
+   "pub_ts": 1797528864,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
   },
   {
    "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
    "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
    "description": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
-   "pub_ts": 1797519120,
+   "pub_ts": 1797536880,
    "source": "Repubblica Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
+   "description": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
+   "pub_ts": 1797528502,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -700,10 +712,19 @@
    "section": "tech"
   },
   {
+   "title": "Natale con Apple TV: il regalo è la prova gratuita di 7 giorni",
+   "link": "https://www.punto-informatico.it/natale-con-apple-tv-il-regalo-e-la-prova-gratuita-di-7-giorni/",
+   "description": "A Natale gli amanti delle serie tv possono ancora regalarsi Apple TV, [affiliate_link link_id=”723″]grazie alla prova gratuita di 7 giorni[/affiliate_link] che dà accesso all’intero catalogo, quindi a tutti i film, documentari e serie disponibili. Se poi scartando il pacco ci si ritrova davanti Ted Lasso e Rebecca Welton, il regalo diventa ancora più zuccheroso. Il […] The post Natale con Apple…",
+   "pub_ts": 1797517610,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "Aste da record, quasi 20 miliardi di dollari nel 2026",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
    "description": "Mentre la Cop31 è terminata senza un documento politico comune, a novembre 2026 la temperatura media del pianeta ha superato di 2,05°C quella dello stesso mese in epoca preindustriale. Le cause più significative continuano a essere l’uso dei combustibili fossili e le attività antropiche",
-   "pub_ts": 1797524375,
+   "pub_ts": 1797529846,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -736,15 +757,6 @@
    "section": "cultura"
   },
   {
-   "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
-   "description": "Da oggi nelle sale italiane «Avengers: Doomsday» e «Dune: Parte tre». I film di Marvel-Disney Company e Warner Bros. negli Usa dal 18 dicembre",
-   "pub_ts": 1797447718,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
    "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
    "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
    "description": "Per il gruppo francese un posto in cda",
@@ -754,20 +766,29 @@
    "section": "cultura"
   },
   {
+   "title": "Al cinema l’ingorgo di Natale: “Rischiamo di essere cannibalizzati”. E Avengers già schiaccia tutti",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/17/news/cinema_natale_blockbuster_commedie_ingorgo_dune_avengers_siani_bisio_albanese-425801229/",
+   "description": "I maggiori produttori italiani commentano l’affollamento di uscite tra dicembre e i primi di gennaio. Dai kolossal hollywoodiani ai campioni di di casa nostra come Siani, Bisio, Albanese: “Troppe uscite, non c’è abbastanza spazio”",
+   "pub_ts": 1797480000,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
+   "description": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
+   "pub_ts": 1797527028,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
    "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
    "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
    "description": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno. In streaming alle ore 14 di venerdì 18 dicembre",
    "pub_ts": 1797523245,
    "source": "ANSA",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
-   "description": "Stabile il numero dei nuovi casi, ma alcune neoplasie sono in crescita. Il nuovo rapporto Aiom fotografa un Paese con quasi 2 milioni di persone in vita a 10 anni da una diagnosi oncologica. Ancora differenze Nord-Sud",
-   "pub_ts": 1797439999,
-   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
@@ -781,11 +802,20 @@
    "section": "scienza"
   },
   {
-   "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-   "description": "Donald Trump incassa una prima sconfitta al Congresso degli Stati Uniti sui nuovi “Epstein Files“. La Camera dei Rappresentanti ha votato per annullare il veto posto dal presidente sull’Epstein Files Transparency Act, un disegno di legge che impone la diffusione di nuovi documenti governativi relativi al caso di Jeffrey Epstein. Il voto si è concluso […] L'articolo La Camera Usa respinge il veto…",
-   "pub_ts": 1797524146,
-   "source": "ANSA",
+   "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+   "description": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento nella vicenda",
+   "pub_ts": 1797541100,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "cronaca"
+  },
+  {
+   "title": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+   "description": "L’Idf annuncia lo stop dei colpi di artiglieria sui due fronti e il nuovo governo dispone lo sgombero di avamposti non autorizzati in Cisgiordania e abbatte la legge sui media voluta da Bibi. Il partito arabo Ra’am voterà la fiducia all’ex generale. Le critiche di Parigi: «Giudicheremo il nuovo governo dalle sue azioni»",
+   "pub_ts": 1797539120,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   }
