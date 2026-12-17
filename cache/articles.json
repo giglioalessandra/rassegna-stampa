@@ -1,6 +1,6 @@
 {
- "generated_at": 1797499831,
- "updated_at": 1797499831,
+ "generated_at": 1797524600,
+ "updated_at": 1797524600,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,51 +12,66 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Medio Oriente",
+     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
     }
    ],
    "area": "mondo",
-   "title": "Zelensky: \"Trump ormai sta con Mosca\". E l'Ue gli fa scudo",
-   "summary": "(Adnkronos) - Le conclusioni dei Ventisette: \"Attuare il divieto di visto per i soldati russi, stretta anche sul turismo\". La presenza del leader ucraino segnale politico dopo il G20 di Miami, al quale non è stato invitato",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/ansazelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_366711a6-2f45-4869-9eb5-edab5127b642.html",
-   "pub_ts": 1797493269,
-   "n_sources": 6,
+   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
+   "summary": "La Banca centrale europea torna a stringere, per la terza volta quest’anno, i cordoni della politica monetaria. Il Consiglio direttivo ha aumentato di 25 punti base i tassi di riferimento: quello sui depositi sale al 2,75% contro il 2% del giugno 2025, quello sulle operazioni di rifinanziamento principali al 2,90% e quello sui prestiti marginali […] L'articolo La Bce alza ancora i tassi di 25…",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+   "pub_ts": 1797524185,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/ansazelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_366711a6-2f45-4869-9eb5-edab5127b642.html",
-     "title": "Zelensky: \"Trump ormai sta con Mosca\". E l'Ue gli fa scudo"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
-     "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'"
-    },
-    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
-     "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo"
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+     "title": "La Bce alza i tassi di un quarto di punto al 2,75%"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-d7d73748-c7e6-4dd4-84f3-b65463e3181e.html",
-     "title": "Zelensky: \"Trump ormai sta con la Russia\". L'Ue gli fa scudo, leader di Kiev a Bruxelles"
+     "link": "https://www.rainews.it/articoli/2026/12/la-bce-banca-centrale-europea-alza-ancora-i-tassi-depositi-al-2-75-presidente-christine-lagarde-prospettive-incerte-e863171f-8298-4e11-944e-60de895dbde4.html",
+     "title": "La Bce alza ancora i tassi, depositi al 2,75%. Lagarde: \"Prospettive incerte\""
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/consiglio-ue-conclusioni-ucraina_b67THhsIS3sdsuV1fyUiU",
-     "title": "Ucraina, i leader del Consiglio Ue: \"Intensificare sostegno militare a Kiev\". Anche Zelensky a Bruxelles"
+     "link": "https://www.adnkronos.com/economia/bce-rialzo-tassi-inflazione-oggi_6DuYEhXoKSu8E4eJh0Rcmb",
+     "title": "Bce rialza i tassi di un quarto di punto: quanto aumenta la rata del mutuo variabile"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/17/news/bce_alza_tassi_mutuo_fed_inflazione_pil-425803497/",
+     "title": "La Bce alza i tassi di 25 punti base, come la Fed. Timori per nuova inflazione e meno crescita"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/17/bce-rialzo-tassi-25-punti-base-inflazione-pil-eurozona/",
+     "title": "La Bce frena l’inflazione con un rialzo di 25 punti base: i nuovi tassi in vigore dal 23 dicembre"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/la-bce-alza-tassi-un-quarto-punto-275percento-AJHgwzoC",
+     "title": "La Bce alza i tassi di un quarto di punto al 2,75%. Lagarde: «Siamo sotto una cappa di incertezza»"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/16/guerra-in-ucraina-scambio-prigionieri/",
-     "title": "È proseguito il più grande scambio di prigionieri di guerra fra Russia e Ucraina, con la liberazione di altre 1.004 persone"
+     "link": "https://www.ilpost.it/2026/12/16/che-medio-oriente-lascia-netanyahu/",
+     "title": "Che Medio Oriente lascia Netanyahu"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/17/bce-rialzo-tassi-inflazione-prestiti-notizie/8605938/",
+     "title": "La Bce alza ancora i tassi di 25 punti base. Nuova stangata sui prestiti causa guerra in Medio Oriente scatenata da Usa e Israele"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/la-bce-alza-i-tassi-al-275-mutui-btp-prestiti-cosa-dovete-aspettarvi/",
+     "title": "La Bce alza i tassi al 2,75%. Mutui, Btp, prestiti: cosa dovete aspettarvi"
     }
    ]
   },
@@ -64,84 +79,117 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
      "tema": "Israele",
      "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "italia",
-   "title": "PRIME PAGINE | Salvini sfida Meloni sul nuovo decreto aiuti per Kiev",
-   "summary": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/17/prime-pagine-salvini-sfida-meloni-sul-nuovo-decreto-aiuti-per_e52ccc1e-4fcc-4837-b436-932fb586885d.html",
-   "pub_ts": 1797490452,
-   "n_sources": 6,
+   "area": "mondo",
+   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia",
+   "summary": "Il Patriarca latino di Gerusalemme arriva alla chiesa della Sacra Famiglia, nella città di Gaza, per una visita pastorale a sostegno della piccola comunità cristiana e della popolazione locale, nei giorni che precedono il Natale",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
+   "pub_ts": 1797523800,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/17/prime-pagine-salvini-sfida-meloni-sul-nuovo-decreto-aiuti-per_e52ccc1e-4fcc-4837-b436-932fb586885d.html",
-     "title": "PRIME PAGINE | Salvini sfida Meloni sul nuovo decreto aiuti per Kiev"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
+     "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
-     "title": "Salvini scuote il centrodestra: 'Basta armi all'Ucraina'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_cc821d8b-f24b-4fbe-bef0-307cc73c7b1f.html",
+     "title": "Il cardinale Pizzaballa è a Gaza"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/le-prime-pagine-di-oggi-4766/",
-     "title": "Le prime pagine di oggi"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/il-cardinale-pizzaballa-e-a-gaza_bb16dbdd-5a01-4782-b079-997e33dc2f21.html",
+     "title": "Il cardinale Pizzaballa è a Gaza"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/larrivo-a-gaza-del-patriarca-latino-di-gerusalemme-in-vista-del-natale-domenica-la-messa-9a9f2d08-dc64-498c-9eb6-ba4d08c30941.html",
+     "title": "L'arrivo a Gaza di Pizzaballa in vista del Natale, domenica la messa"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/17/news/telefonata_meloni_salvini_armi_kiev_decreto_invio-425801668/",
-     "title": "Meloni chiama Salvini: decreto sulle armi a Kiev entro Capodanno ma l’invio solo dopo il voto"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/salvini-guasta-festa-post-g20-meloni-basta-armi-ucraina-legge-elettorale-ds6myx0z",
-     "title": "Salvini guasta la festa post G20 a Meloni: «Basta armi a Kiev»"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/pure-salvini-alza-il-tiro-voglio-lo-stop-di-armi-allucraina/",
-     "title": "Pure Salvini alza il tiro: “Voglio lo stop alle armi all’Ucraina”"
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/",
+     "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia"
     }
    ]
   },
   {
    "category": "politica",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+    }
+   ],
    "area": "mondo",
-   "title": "Media, perquisizione nella sede di Vox a Madrid per l'inchiesta della procura Ue (2)",
-   "summary": "La sede di Vox a Madrid è stata oggetto di una perquisizione predisposta dalla Procura europea nell’ambito di un’indagine su presunte irregolarità nell’utilizzo di fondi Ue che coinvolgerebbero un eurodeputato della formazione di destra radicale. “Potrebbe configurare una possibile frode ai danni del bilancio generale dell’Unione europea, appropriazione indebita di fondi pubblici e…",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/media-perquisizione-nella-sede-di-vox-a-madrid-per-linchiesta-della-procura_0c5d6042-152e-44da-9dd6-d1da4e977e42.html",
-   "pub_ts": 1797499199,
+   "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
+   "summary": "Indagine per presunta frode. Eppo (procura europea) ha chiesto al Parlamento europeo la revoca dell'immunità dell'eurodeputato Jorge Buxadè, capo della delegazione. Vox: \"Massima collaborazione ma sorpresa per il modo di agire\"",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
+   "pub_ts": 1797522900,
    "n_sources": 4,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/media-perquisizione-nella-sede-di-vox-a-madrid-per-linchiesta-della-procura_0c5d6042-152e-44da-9dd6-d1da4e977e42.html",
-     "title": "Media, perquisizione nella sede di Vox a Madrid per l'inchiesta della procura Ue (2)"
-    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
      "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/",
-     "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/spagna-procura-europea-prequisisce-sede-vox-madrid-AJeyJDpC",
+     "title": "Spagna, Procura europea prequisisce la sede di Vox a Madrid"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/17/vox-frode-fondi-ue-perquisizione-indagato-buxade/8605482/",
-     "title": "Perquisizione nella sede di Vox a Madrid: sospetta frode sui fondi Ue"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/procura-ue-dispone-perquisizioni-nella-sede-di-vox-a-madrid-partito-spagnolo-curioso-tempismo-8399fc7a-702f-440a-8644-4b152e5ca65a.html",
+     "title": "Procura Ue dispone perquisizioni nella sede di Vox a Madrid. Partito spagnolo: \"Curioso tempismo\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/vox-perquisizione-sede-madrid-frode-fondi-ue_apsfNb1wpjcab91GImGAn",
+     "title": "Spagna, perquisita sede di Vox a Madrid per sospetta frode sui fondi europei"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
+   "area": "italia",
+   "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
+   "summary": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
+   "pub_ts": 1797518580,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
+     "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
+     "title": "Gran Bretagna: Burnham lancia il piano decennale, 'Abolirò la Camera dei Lord'"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/abolire-camera-lord-ecco-misure-piano-10-anni-burnham-ridare-speranza-AJpoB6oC",
+     "title": "Abolire la Camera dei Lord: ecco le misure del piano in 10 anni di Burnham per “ridare speranza”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/regno-unito-camera-dei-lord-abolizione/",
+     "title": "Il governo britannico vuole abolire la Camera dei Lord"
     }
    ]
   },
@@ -153,60 +201,60 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
     }
    ],
-   "area": "mondo",
-   "title": "'La fabbrica di Baric stava per esportare esplosivi destinati a Kiev'",
-   "summary": "Due giorni dopo la devastante esplosione, lunedì la fabbrica di esplosivi serba Prva Iskra di Barič avrebbe dovuto consegnare 16 tonnellate di materiale ad alto potenziale a un’industria...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/media-la-fabbrica-di-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_b06c18ac-655c-4945-9efd-286089640cde.html",
-   "pub_ts": 1797445190,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/media-la-fabbrica-di-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_b06c18ac-655c-4945-9efd-286089640cde.html",
-     "title": "'La fabbrica di Baric stava per esportare esplosivi destinati a Kiev'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/16/news/esplosione_serbia_dalla_fabbrica_in_partenza_carico_verso_ucraina-425800530/?rss",
-     "title": "Esplosione in Serbia, dalla fabbrica era in partenza un carico verso l’Ucraina"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/media-fabbrica-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_26ee7aa8-8cac-43c2-be78-715aad43c49c.html",
-     "title": "Media, 'fabbrica Baric stava per esportare tonnellate di esplosivi destinate a Kiev'"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/esplosione-serbia-la-fabbrica-baric-stava-esportare-esplosivi-destinati-kiev-AJiIGHoC",
-     "title": "Esplosione in Serbia, «la fabbrica di Barič stava per esportare esplosivi destinati a Kiev»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
    "area": "italia",
-   "title": "Ong, 'tra i 709 detenuti indultati a Cuba ci sono circa 24 prigionieri politici'",
-   "summary": "Sono i primi da quando lunedì la presidente ha concesso la grazia a oltre mille persone, ma ne mancano ancora",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/ong-tra-i-709-detenuti-indultati-a-cuba-ci-sono-circa-24-prigionieri-politici_957d1651-d8f0-4418-86d0-af833791b832.html",
-   "pub_ts": 1797458651,
+   "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'",
+   "summary": "Le scosse che stanno facendo tremare la maggioranza a Roma, tra le tensioni sulla manovra economica e le profonde divergenze sulla politica estera e sul dossier Ucraina, arrivano fino a Palazzo Marino. In vista delle elezioni amministrative della primavera del 2027, il centrodestra milanese si ritrova bloccato in una paralisi politica che riflette fedelmente il […] L'articolo Milano, lo scontro…",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
+   "pub_ts": 1797523185,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/ong-tra-i-709-detenuti-indultati-a-cuba-ci-sono-circa-24-prigionieri-politici_957d1651-d8f0-4418-86d0-af833791b832.html",
-     "title": "Ong, 'tra i 709 detenuti indultati a Cuba ci sono circa 24 prigionieri politici'"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
+     "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/16/venezuela-liberati-prigionieri-politici-2/",
-     "title": "Il Venezuela ha liberato più di 200 prigionieri politici"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/milanoquotidiano/milano-lo-scontro-forza-italia-lega-su-ucraina-e-manovra-blocca-tutto-tempi-lunghissimi-per-il-candidato-e-ipotesi-corsa-separata-al-voto/",
+     "title": "Milano, lo scontro Forza Italia-Lega su Ucraina e manovra blocca tutto. Tempi lunghissimi per il candidato e ipotesi corsa separata al voto"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+    }
+   ],
+   "area": null,
+   "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'",
+   "summary": "La Commissione europea infligge una sanzione record da 1,91 miliardi di euro a TikTok per violazione del Digital Services Act: nel mirino lo scrolling infinito e l'algoritmo che crea dipendenza nei minori. L'azienda annuncia ricorso e parla di «decisione politica». L'articolo Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso…",
+   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+   "pub_ts": 1797521553,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+     "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/17/multa-record-ue-tiktok-scrolling-infinito-dipendenza-minori/",
+     "title": "Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/tiktok-slot-machine-sanzione-ue-1-91-miliardi/",
+     "title": "TikTok come una slot machine: sanzione Ue da 1,91 miliardi"
     }
    ]
   },
@@ -214,22 +262,22 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Google fa marcia indietro: a scuola la ricerca torna senza AI",
-   "summary": "Dopo il patteggiamento da 1 miliardo di dollari con l'FTC, Google fa marcia indietro sull'obbligo di usare l'AI nei prodotti scolastici.",
-   "link": "https://www.punto-informatico.it/google-fa-marcia-indietro-scuola-ricerca-torna-senza-ai/",
-   "pub_ts": 1797497998,
+   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
+   "summary": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
+   "pub_ts": 1797523713,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/google-fa-marcia-indietro-scuola-ricerca-torna-senza-ai/",
-     "title": "Google fa marcia indietro: a scuola la ricerca torna senza AI"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
+     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/google-studenti-intelligenza-artificiale-ricerca/",
-     "title": "Google permetterà alle scuole di usare il suo motore di ricerca senza l’AI"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
+     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
     }
    ]
   },
@@ -242,114 +290,152 @@
     }
    ],
    "area": null,
-   "title": "Stati Usa fanno causa ad aziende americane e cinesi, 'Ia come le armi nucleari'",
-   "summary": "Guidati dal New Mexico contro OpenAI, Anthropic, Google, Meta e SpaceX e Alibaba e altre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_f2b758c8-8474-4c44-b157-18920fecc08d.html",
-   "pub_ts": 1797432417,
+   "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
+   "summary": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
+   "pub_ts": 1797519120,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_f2b758c8-8474-4c44-b157-18920fecc08d.html",
-     "title": "Stati Usa fanno causa ad aziende americane e cinesi, 'Ia come le armi nucleari'"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
+     "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata"
     },
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_8fe34b14-bf5b-484a-a3d7-f3d8625342b4.html",
-     "title": "Stati Usa fanno causa ad aziende americane e cinesi, 'IA come le armi nucleari'"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/uno-studente-ha-ricomposto-con-lia-182-carte-di-epstein-erano-state-fatte-a-pezzi-06770c12-e747-4a60-93b3-0daac2eff83a.html",
+     "title": "Epstein, con l'IA ricostruisce 182 documenti fatti a pezzi: l'impresa di uno studente di Stanford"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Gemini Live Duplex 1 può vedere, sentire e parlare, tutto insieme",
-   "summary": "Google ha presentato Gemini Live Duplex 1 e Live 1, due modelli AI avanzati per gestire le conversazioni vocali e video in tempo reale.",
-   "link": "https://www.punto-informatico.it/gemini-live-duplex-1-vedere-sentire-parlare/",
-   "pub_ts": 1797493297,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+   "contesto": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/gemini-live-duplex-1-vedere-sentire-parlare/",
-     "title": "Gemini Live Duplex 1 può vedere, sentire e parlare, tutto insieme"
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
     }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
+   ],
    "area": null,
-   "title": "La sicurezza nelle mani dell’AI: Google presenta Gemini Titanium",
-   "summary": "Google presenta Gemini Titanium, un modello AI specializzato per la sicurezza, per individuare le vulnerabilità e contrastare gli attacchi.",
-   "link": "https://www.punto-informatico.it/sicurezza-ai-google-gemini-titanium/",
-   "pub_ts": 1797490943,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/sicurezza-ai-google-gemini-titanium/",
-     "title": "La sicurezza nelle mani dell’AI: Google presenta Gemini Titanium"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse",
-   "summary": "“Avengers: Doomsday“, uscito ieri nelle sale cinematografiche, non piace proprio alla critica. Il kolossal viene definito da Mark Kennedy dell’Associated Press “un film sovraffollato di personaggi”, in cui Robert Downey Jr. torna nei panni del villain Doctor Doom e “il tema dei padri e delle famiglie improvvisate dà un po’ di peso emotivo”. Il verdetto […] L'articolo “Gli Avengers smettano di…",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
-   "pub_ts": 1797497703,
-   "n_sources": 3,
+   "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari",
+   "summary": "L’accordo con le autorità americane nasce dalle accuse di violazione della privacy dei bambini sotto i 13 anni. Scuole e genitori, anche in Italia, potranno disattivare le funzioni di intelligenza artificiale del motore di ricerca",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
+   "pub_ts": 1797509853,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
-     "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse"
-    },
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_6d3fcf0e-7947-4c9b-b7b9-197b9499d3e1.html",
-     "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/17/gli-avengers-smettano-di-riunirsi-dopo-leccessivamente-affollato-doomsday-e-unauto-da-clown-dei-supereroi-la-critica-bastona-il-kolossal-ma-e-boom-di-prevendite/8605442/",
-     "title": "“Gli Avengers smettano di riunirsi, dopo l’eccessivamente affollato Doomsday. È un’auto da clown dei supereroi”: la critica bastona il kolossal. Ma è boom di prevendite"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con la visione del fondatore'",
-   "summary": "Per il gruppo francese un posto in cda",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
-   "pub_ts": 1797445767,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
-     "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con la visione del fondatore'"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
-     "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
+     "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/",
-     "title": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore"
+     "link": "https://www.ilpost.it/2026/12/17/google-studenti-intelligenza-artificiale-ricerca/",
+     "title": "Google permetterà alle scuole di usare il suo motore di ricerca senza l’AI"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Clima",
+     "testo": "Con l'accordo di Parigi del 2015 i paesi si sono impegnati a contenere il riscaldamento globale ben sotto i 2 gradi. Ogni anno la conferenza Onu sul clima (Cop) verifica a che punto siamo."
+    }
+   ],
+   "area": null,
+   "title": "Aste da record, quasi 20 miliardi di dollari nel 2026",
+   "summary": "Mentre la Cop31 è terminata senza un documento politico comune, a novembre 2026 la temperatura media del pianeta ha superato di 2,05°C quella dello stesso mese in epoca preindustriale. Le cause più significative continuano a essere l’uso dei combustibili fossili e le attività antropiche",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
+   "pub_ts": 1797524375,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
+     "title": "Aste da record, quasi 20 miliardi di dollari nel 2026"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/ambiente/2026-temperature-record-2027-quasi-certamente-anno-piu-caldo-sempre-cz3hit0g",
+     "title": "Il 2026 è stato da record, ma il 2027 sarà quasi certamente l’anno più caldo di sempre"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
+   "summary": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+   "pub_ts": 1797510570,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+     "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/lopera-monumentale-together-di-lorenzo-quinn-a-villa-bardini-a-firenze_1Fx8W8vWoNkxoYbpND0TWf",
+     "title": "L’opera monumentale 'Together' di Lorenzo Quinn a Villa Bardini a Firenze"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo",
+   "summary": "(Adnkronos) - Dal celebre bacio davanti all'Hôtel de Ville ai ritratti dei protagonisti della cultura del Novecento, passando per le periferie parigine, il mondo dell'infanzia e le scene di vita quotidiana. La Fondazione Federico II porta per la prima volta in Sicilia una retrospettiva dedicata a Robert Doisneau, maestro della fotografia umanista francese. Per celebrare il bicentenario della…",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
+   "pub_ts": 1797499884,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
+     "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/robert-doisneau-la-vita-come-opera-darte-negli-scatti-in-mostra-a-palermo_5NolixvHI1b5QmAmt8AF5z",
+     "title": "Robert Doisneau, la vita come opera d'arte negli scatti in mostra a Palermo"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
+   "pub_ts": 1797516000,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/giovedi-17-dicembre-3/",
+     "title": "Giovedì 17 dicembre"
     }
    ]
   },
@@ -380,73 +466,45 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Max Pezzali: porto in tour il \"bar di provincia\" in cui mi sono formato",
-   "summary": "\"Stessa storia stesso posto stesso bar\", con Cisco, suo amico di sempre, protagonista di varie canzoni e anche della serie tv. C'è un palco B, destinato alle canzoni più intimiste, con un bancone del bar, il flipper, il biliardo",
-   "link": "https://www.rainews.it/video/2026/12/max-pezzali-porto-in-tour-il-bar-di-provincia-in-cui-mi-sono-formato-85133306-1875-4b7a-ada3-281a0db57a63.html",
-   "pub_ts": 1797493320,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/max-pezzali-porto-in-tour-il-bar-di-provincia-in-cui-mi-sono-formato-85133306-1875-4b7a-ada3-281a0db57a63.html",
-     "title": "Max Pezzali: porto in tour il \"bar di provincia\" in cui mi sono formato"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/16/news/max_pezzali_tour_bar_provincia-425798687/?rss",
-     "title": "Max Pezzali, il nuovo tour è un viaggio nella memoria dei bar di provincia"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo",
-   "summary": "(Adnkronos) - Un viaggio nell’universo dell’artista che riusciva a fermare il tempo",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
-   "pub_ts": 1797429319,
+   "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
+   "summary": "Per il gruppo francese un posto in cda",
+   "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
+   "pub_ts": 1797441340,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
-     "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo"
+     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
+     "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'"
     },
     {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/un-bacio-eterno-illumina-palazzo-reale-di-palermo-per-la-prima-volta-in-sicilia-una-retrospettiva-su-robert-doisneau_6QdQxA6OdIC0rj97Wc0bv6",
-     "title": "Un bacio eterno illumina Palazzo Reale di Palermo, per la prima volta in Sicilia una retrospettiva su Robert Doisneau"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/16/armani-vendita-15-per-cento-dellazienda-loreal-e-essilorluxottica/",
+     "title": "Il gruppo Giorgio Armani ha venduto delle quote della società a L’Oréal e a EssilorLuxottica, come aveva chiesto il suo fondatore"
     }
    ]
   },
   {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Premi e festival del cinema",
-     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
-    }
-   ],
+   "category": "scienza",
+   "contesto": [],
    "area": null,
-   "title": "L'Estranea è fuori dalla shortlist degli Oscar",
-   "summary": "In corsa la musica di Artificial, gli effetti di Mineo per Nolan e Marianelli con Wildwood",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
-   "pub_ts": 1797410556,
+   "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
+   "summary": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno. In streaming alle ore 14 di venerdì 18 dicembre",
+   "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
+   "pub_ts": 1797523245,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
-     "title": "L'Estranea è fuori dalla shortlist degli Oscar"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
+     "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/16/lestranea-escluso-candidati-oscar/",
-     "title": "Il film italiano “L’estranea” non sarà tra i candidati al premio Oscar per il miglior film internazionale"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_23a84562-b4f4-4361-8163-e1f0de42a69f.html",
+     "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti"
     }
    ]
   },
@@ -477,40 +535,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Tumori: crescita stabile a 390mila nuove diagnosi, si vive di più dopo le cure",
-   "summary": "Tumore alla mammella e quello alla prostata restano i più diffusi, big killer il tumore al polmone. Screening salvano la vita ma poche adesioni al Sud",
-   "link": "https://www.rainews.it/video/2026/12/tumori-crescita-stabile-a-390mila-nuove-diagnosi-si-vive-di-piu-dopo-le-cure-c27ede2e-a16a-43fe-aaf7-ef3cdc42e056.html",
-   "pub_ts": 1797498011,
+   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
+   "summary": "Accordo in Conferenza Stato-Regioni, immunizzazione per i neonati con anticorpi monoclonali",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+   "pub_ts": 1797521054,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/tumori-crescita-stabile-a-390mila-nuove-diagnosi-si-vive-di-piu-dopo-le-cure-c27ede2e-a16a-43fe-aaf7-ef3cdc42e056.html",
-     "title": "Tumori: crescita stabile a 390mila nuove diagnosi, si vive di più dopo le cure"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Una guida che può sbagliare: al MUSE l’intelligenza artificiale si mette in mostra",
-   "summary": "Dal 19 dicembre, a Trento, una sfera luminosa accompagna i visitatori tra automi, fantasmi vittoriani e chatbot. E il primo insegnamento è non crederle sulla parola L'articolo Una guida che può sbagliare: al MUSE l’intelligenza artificiale si mette in mostra sembra essere il primo su Galileo .",
-   "link": "https://www.galileonet.it/muse-intelligenza-artificiale-mostra/",
-   "pub_ts": 1797497493,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Galileo",
-     "link": "https://www.galileonet.it/muse-intelligenza-artificiale-mostra/",
-     "title": "Una guida che può sbagliare: al MUSE l’intelligenza artificiale si mette in mostra"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+     "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini"
     }
    ]
   },
@@ -527,47 +562,37 @@
     }
    ],
    "area": null,
-   "title": "Trump pone il veto alla legge per la trasparenza nel caso Epstein. Congressisti: \"Voto per annullarlo\"",
-   "summary": "A una manciata di minuti dalla scadenza della mezzanotte negli Stati Uniti, termine entro cui il provvedimento sarebbe entrato in vigore, Donald Trump ha posto il veto sul disegno di legge bipartisan che avrebbe obbligato il Dipartimento di Giustizia a pubblicare ulteriori documenti relativi a Jeffrey Epstein. L’”Epstein Files Transparency Act II” sarebbe stato automaticamente […] L'articolo…",
+   "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
+   "summary": "Donald Trump incassa una prima sconfitta al Congresso degli Stati Uniti sui nuovi “Epstein Files“. La Camera dei Rappresentanti ha votato per annullare il veto posto dal presidente sull’Epstein Files Transparency Act, un disegno di legge che impone la diffusione di nuovi documenti governativi relativi al caso di Jeffrey Epstein. Il voto si è concluso […] L'articolo La Camera Usa respinge il veto…",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-   "pub_ts": 1797497262,
-   "n_sources": 11,
+   "pub_ts": 1797524146,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-     "title": "Trump pone il veto alla legge per la trasparenza nel caso Epstein. Congressisti: \"Voto per annullarlo\""
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/congressisti-oggi-voto-per-annullare-il-veto-di-trump-alla-legge-sul_51a10c54-9107-4934-95b4-b33ced822a89.html",
-     "title": "Congressisti, oggi voto per annullare il veto di Trump alla legge sul caso Epstein"
+     "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi"
     },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss",
-     "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file"
+     "title": "Epstein, la Camera boccia il veto di Trump, solo 5 votano no. Adesso la palla passa al Senato"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/la-camera-usa-supera-il-veto-di-trump-sulla-legge-su-epstein_6accf36f-748c-4af1-b595-bc9d8edb1f60.html",
+     "title": "++ La Camera Usa supera il veto di Trump sulla legge su Epstein ++"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/epstein-trmp-camera-veto_4RZ8zZOAnwGJou5SGoJKZu",
+     "title": "Caso Epstein, Camera rovescia veto Trump su pubblicazione nuovi file"
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/trump--veto-epstein-flies-congresso-repubblicani-voto-camera-smxmevq5",
      "title": "Trump mette il veto alla pubblicazione di nuovi file su Epstein"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/trump-veto-legge-file-epstein_lDAmWhpa2Arkhqv7IHqjG",
-     "title": "Caso Epstein, Trump blocca la pubblicazione di nuovi documenti"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/17/epstein-file-trump-veto-transparency-act-ii/",
-     "title": "Trump ferma la pubblicazione di nuovi file sul caso Epstein, il veto alla legge poco prima delle rivelazioni: «Notizie vecchie»"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/caso-epstein-trump-blocca-la-pubblicazione-di-nuovi-documenti-veto-alla-legge-sulla-trasparenza-5eaa74f4-086d-432d-81b0-255ce74f919d.html",
-     "title": "Caso Epstein, Trump blocca la pubblicazione di nuovi documenti: \"Incostituzionale\""
     },
     {
      "name": "Il Post",
@@ -577,155 +602,136 @@
     {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/epstein-files-trump-pone-veto-pubblicazione-nuovi-documenti-AJmTDcoC",
-     "title": "Epstein files, Trump pone il veto sulla pubblicazione di nuovi documenti"
+     "title": "Epstein files, voto bipartisan della Camera boccia il veto di Trump alla pubblicazione"
     },
     {
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/",
-     "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file"
+     "title": "Epstein, veto di Trump a pubblicazione di nuovi file. Ma il Congresso può aggirarlo: dilemma nel Gop"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/17/epstein-files-trump-veto-trasparenza-notizie/8605393/",
-     "title": "Trump mette il veto alla pubblicazione dei nuovi “Epstein files” a pochi minuti dalla pubblicazione. Ma ora il Congresso può aggirarlo"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
-   "area": null,
-   "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'",
-   "summary": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle relazioni con la Russia",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
-   "pub_ts": 1797465600,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
-     "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/17/news/cemtrosinistra_mediazione_kiev_cinque_punti_avs-425801695/",
-     "title": "Ecco la mediazione su Kiev: “Tutelare le vittime civili”. Mano tesa di Schlein a Conte"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/ma-ci-prendono-in-giro-schlein-esulta-per-il-sostegno-di-conte-allucraina/",
-     "title": "Ma ci prendono in giro? Schlein esulta per il “sostegno” di Conte all’Ucraina"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/17/epstein-files-camera-usa-veto-trump-notizie/8606117/",
+     "title": "La Camera Usa respinge il veto di Trump sulla pubblicazione dei nuovi “Epstein files”: 415 voti contro 5"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Zelensky: \"Trump ormai sta con Mosca\". E l'Ue gli fa scudo",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/ansazelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_366711a6-2f45-4869-9eb5-edab5127b642.html",
-   "description": "(Adnkronos) - Le conclusioni dei Ventisette: \"Attuare il divieto di visto per i soldati russi, stretta anche sul turismo\". La presenza del leader ucraino segnale politico dopo il G20 di Miami, al quale non è stato invitato",
-   "pub_ts": 1797493269,
-   "source": "ANSA Europa",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "PRIME PAGINE | Salvini sfida Meloni sul nuovo decreto aiuti per Kiev",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/17/prime-pagine-salvini-sfida-meloni-sul-nuovo-decreto-aiuti-per_e52ccc1e-4fcc-4837-b436-932fb586885d.html",
-   "description": "Il leader della Lega chiederà lo stop alle forniture militari fino alla fine del governo. Crosetto: alcuni aiuti autorizzati due anni fa non sono ancora arrivati a Kiev",
-   "pub_ts": 1797490452,
+   "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+   "description": "La Banca centrale europea torna a stringere, per la terza volta quest’anno, i cordoni della politica monetaria. Il Consiglio direttivo ha aumentato di 25 punti base i tassi di riferimento: quello sui depositi sale al 2,75% contro il 2% del giugno 2025, quello sulle operazioni di rifinanziamento principali al 2,90% e quello sui prestiti marginali […] L'articolo La Bce alza ancora i tassi di 25…",
+   "pub_ts": 1797524185,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Media, perquisizione nella sede di Vox a Madrid per l'inchiesta della procura Ue (2)",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/media-perquisizione-nella-sede-di-vox-a-madrid-per-linchiesta-della-procura_0c5d6042-152e-44da-9dd6-d1da4e977e42.html",
-   "description": "La sede di Vox a Madrid è stata oggetto di una perquisizione predisposta dalla Procura europea nell’ambito di un’indagine su presunte irregolarità nell’utilizzo di fondi Ue che coinvolgerebbero un eurodeputato della formazione di destra radicale. “Potrebbe configurare una possibile frode ai danni del bilancio generale dell’Unione europea, appropriazione indebita di fondi pubblici e…",
-   "pub_ts": 1797499199,
+   "title": "Il cardinale Pizzaballa è entrato a Gaza. Domani celebrerà la messa di Natale nella Striscia",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/cardinale_pizzaballa_e_entrato_a_gaza_domani_messa_natale-425803171/?rss",
+   "description": "Il Patriarca latino di Gerusalemme arriva alla chiesa della Sacra Famiglia, nella città di Gaza, per una visita pastorale a sostegno della piccola comunità cristiana e della popolazione locale, nei giorni che precedono il Natale",
+   "pub_ts": 1797523800,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Spagna, perquisizione nella sede di Vox a Madrid per sospetta frode sui fondi Ue",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/spagna_perquisizione_sede_vox_a_madrid_sospetta_frode_fondi_ue-425802364/?rss",
+   "description": "Indagine per presunta frode. Eppo (procura europea) ha chiesto al Parlamento europeo la revoca dell'immunità dell'eurodeputato Jorge Buxadè, capo della delegazione. Vox: \"Massima collaborazione ma sorpresa per il modo di agire\"",
+   "pub_ts": 1797522900,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
+   "description": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
+   "pub_ts": 1797518580,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Lega, 'no a scorciatoie per Ucraina e Moldavia, l'Italia non paghi il conto'",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/voceeurodeputati/2026/12/17/lega-no-a-scorciatoie-per-ucraina-e-moldavia-litalia-non-paghi-il-conto_b6866d16-5168-44a5-9a3f-0752114edd2b.html",
+   "description": "Le scosse che stanno facendo tremare la maggioranza a Roma, tra le tensioni sulla manovra economica e le profonde divergenze sulla politica estera e sul dossier Ucraina, arrivano fino a Palazzo Marino. In vista delle elezioni amministrative della primavera del 2027, il centrodestra milanese si ritrova bloccato in una paralisi politica che riflette fedelmente il […] L'articolo Milano, lo scontro…",
+   "pub_ts": 1797523185,
    "source": "ANSA Europa",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "'La fabbrica di Baric stava per esportare esplosivi destinati a Kiev'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/media-la-fabbrica-di-baric-stava-per-esportare-tonnellate-di-esplosivi-destinate-a-kiev_b06c18ac-655c-4945-9efd-286089640cde.html",
-   "description": "Due giorni dopo la devastante esplosione, lunedì la fabbrica di esplosivi serba Prva Iskra di Barič avrebbe dovuto consegnare 16 tonnellate di materiale ad alto potenziale a un’industria...",
-   "pub_ts": 1797445190,
+   "title": "Maximulta Ue da 1,9 miliardi a TikTok, la piattaforma fa ricorso: 'Decisione politica'",
+   "link": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+   "description": "La Commissione europea infligge una sanzione record da 1,91 miliardi di euro a TikTok per violazione del Digital Services Act: nel mirino lo scrolling infinito e l'algoritmo che crea dipendenza nei minori. L'azienda annuncia ricorso e parla di «decisione politica». L'articolo Multa record da 1,91 miliardi a TikTok per lo scrolling infinito. L’Ue: «Funziona come una slot machine». L’app fa ricorso…",
+   "pub_ts": 1797521553,
    "source": "ANSA",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
   },
   {
-   "title": "Ong, 'tra i 709 detenuti indultati a Cuba ci sono circa 24 prigionieri politici'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/ong-tra-i-709-detenuti-indultati-a-cuba-ci-sono-circa-24-prigionieri-politici_957d1651-d8f0-4418-86d0-af833791b832.html",
-   "description": "Sono i primi da quando lunedì la presidente ha concesso la grazia a oltre mille persone, ma ne mancano ancora",
-   "pub_ts": 1797458651,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Google fa marcia indietro: a scuola la ricerca torna senza AI",
-   "link": "https://www.punto-informatico.it/google-fa-marcia-indietro-scuola-ricerca-torna-senza-ai/",
-   "description": "Dopo il patteggiamento da 1 miliardo di dollari con l'FTC, Google fa marcia indietro sull'obbligo di usare l'AI nei prodotti scolastici.",
-   "pub_ts": 1797497998,
-   "source": "Punto Informatico",
+   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
+   "description": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
+   "pub_ts": 1797523713,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Stati Usa fanno causa ad aziende americane e cinesi, 'Ia come le armi nucleari'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/16/stati-usa-fanno-causa-ad-aziende-americane-e-cinesi-ia-come-le-armi-nucleari_f2b758c8-8474-4c44-b157-18920fecc08d.html",
-   "description": "Guidati dal New Mexico contro OpenAI, Anthropic, Google, Meta e SpaceX e Alibaba e altre",
-   "pub_ts": 1797432417,
-   "source": "ANSA Mondo",
+   "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
+   "description": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
+   "pub_ts": 1797519120,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Gemini Live Duplex 1 può vedere, sentire e parlare, tutto insieme",
-   "link": "https://www.punto-informatico.it/gemini-live-duplex-1-vedere-sentire-parlare/",
-   "description": "Google ha presentato Gemini Live Duplex 1 e Live 1, due modelli AI avanzati per gestire le conversazioni vocali e video in tempo reale.",
-   "pub_ts": 1797493297,
-   "source": "Punto Informatico",
+   "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
+   "description": "L’accordo con le autorità americane nasce dalle accuse di violazione della privacy dei bambini sotto i 13 anni. Scuole e genitori, anche in Italia, potranno disattivare le funzioni di intelligenza artificiale del motore di ricerca",
+   "pub_ts": 1797509853,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "La sicurezza nelle mani dell’AI: Google presenta Gemini Titanium",
-   "link": "https://www.punto-informatico.it/sicurezza-ai-google-gemini-titanium/",
-   "description": "Google presenta Gemini Titanium, un modello AI specializzato per la sicurezza, per individuare le vulnerabilità e contrastare gli attacchi.",
-   "pub_ts": 1797490943,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Arriva Avengers: Doomsday, una valanga di supereroi contro l'apocalisse",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/16/arriva-avengers-doomsday-una-valanga-di-supereroi-contro-lapocalisse_da22510f-3e7e-49ef-9cce-a09abdb0b4f9.html",
-   "description": "“Avengers: Doomsday“, uscito ieri nelle sale cinematografiche, non piace proprio alla critica. Il kolossal viene definito da Mark Kennedy dell’Associated Press “un film sovraffollato di personaggi”, in cui Robert Downey Jr. torna nei panni del villain Doctor Doom e “il tema dei padri e delle famiglie improvvisate dà un po’ di peso emotivo”. Il verdetto […] L'articolo “Gli Avengers smettano di…",
-   "pub_ts": 1797497703,
+   "title": "Aste da record, quasi 20 miliardi di dollari nel 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/aste-da-record-quasi-20-miliardi-di-dollari-nel-2026_3860ef58-e5b1-4cb8-939a-62bf9d152c77.html",
+   "description": "Mentre la Cop31 è terminata senza un documento politico comune, a novembre 2026 la temperatura media del pianeta ha superato di 2,05°C quella dello stesso mese in epoca preindustriale. Le cause più significative continuano a essere l’uso dei combustibili fossili e le attività antropiche",
+   "pub_ts": 1797524375,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con la visione del fondatore'",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
-   "description": "Per il gruppo francese un posto in cda",
-   "pub_ts": 1797445767,
-   "source": "ANSA",
+   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+   "description": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
+   "pub_ts": 1797510570,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
+   "description": "(Adnkronos) - Dal celebre bacio davanti all'Hôtel de Ville ai ritratti dei protagonisti della cultura del Novecento, passando per le periferie parigine, il mondo dell'infanzia e le scene di vita quotidiana. La Fondazione Federico II porta per la prima volta in Sicilia una retrospettiva dedicata a Robert Doisneau, maestro della fotografia umanista francese. Per celebrare il bicentenario della…",
+   "pub_ts": 1797499884,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1797516000,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -739,31 +745,22 @@
    "section": "cultura"
   },
   {
-   "title": "Max Pezzali: porto in tour il \"bar di provincia\" in cui mi sono formato",
-   "link": "https://www.rainews.it/video/2026/12/max-pezzali-porto-in-tour-il-bar-di-provincia-in-cui-mi-sono-formato-85133306-1875-4b7a-ada3-281a0db57a63.html",
-   "description": "\"Stessa storia stesso posto stesso bar\", con Cisco, suo amico di sempre, protagonista di varie canzoni e anche della serie tv. C'è un palco B, destinato alle canzoni più intimiste, con un bancone del bar, il flipper, il biliardo",
-   "pub_ts": 1797493320,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Il bacio eterno di Doisneau in mostra a Palazzo Reale a Palermo",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/16/il-bacio-eterno-di-doisneau-in-mostra-a-palazzo-reale-a-palermo_883caabf-7cf7-4e18-aa06-058283beba30.html",
-   "description": "(Adnkronos) - Un viaggio nell’universo dell’artista che riusciva a fermare il tempo",
-   "pub_ts": 1797429319,
+   "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_a1b57369-a6a7-41fc-ae9a-1b9d3a30321a.html",
+   "description": "Per il gruppo francese un posto in cda",
+   "pub_ts": 1797441340,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "L'Estranea è fuori dalla shortlist degli Oscar",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/lestranea-e-fuori-dalla-shortlist-degli-oscar_89b6eb99-a6f7-4e12-9965-443e46bf76e6.html",
-   "description": "In corsa la musica di Artificial, gli effetti di Mineo per Nolan e Marianelli con Wildwood",
-   "pub_ts": 1797410556,
-   "source": "ANSA Cinema",
+   "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
+   "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
+   "description": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno. In streaming alle ore 14 di venerdì 18 dicembre",
+   "pub_ts": 1797523245,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
   },
   {
    "title": "Tumori, migliora la sopravvivenza. Aumentano melanomi e cancro pancreas",
@@ -775,38 +772,20 @@
    "section": "scienza"
   },
   {
-   "title": "Tumori: crescita stabile a 390mila nuove diagnosi, si vive di più dopo le cure",
-   "link": "https://www.rainews.it/video/2026/12/tumori-crescita-stabile-a-390mila-nuove-diagnosi-si-vive-di-piu-dopo-le-cure-c27ede2e-a16a-43fe-aaf7-ef3cdc42e056.html",
-   "description": "Tumore alla mammella e quello alla prostata restano i più diffusi, big killer il tumore al polmone. Screening salvano la vita ma poche adesioni al Sud",
-   "pub_ts": 1797498011,
-   "source": "Rai News",
+   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+   "description": "Accordo in Conferenza Stato-Regioni, immunizzazione per i neonati con anticorpi monoclonali",
+   "pub_ts": 1797521054,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Una guida che può sbagliare: al MUSE l’intelligenza artificiale si mette in mostra",
-   "link": "https://www.galileonet.it/muse-intelligenza-artificiale-mostra/",
-   "description": "Dal 19 dicembre, a Trento, una sfera luminosa accompagna i visitatori tra automi, fantasmi vittoriani e chatbot. E il primo insegnamento è non crederle sulla parola L'articolo Una guida che può sbagliare: al MUSE l’intelligenza artificiale si mette in mostra sembra essere il primo su Galileo .",
-   "pub_ts": 1797497493,
-   "source": "Galileo",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Trump pone il veto alla legge per la trasparenza nel caso Epstein. Congressisti: \"Voto per annullarlo\"",
+   "title": "Caso Epstein: la Camera Usa supera il veto di Trump, ora tocca al Senato esprimersi",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-   "description": "A una manciata di minuti dalla scadenza della mezzanotte negli Stati Uniti, termine entro cui il provvedimento sarebbe entrato in vigore, Donald Trump ha posto il veto sul disegno di legge bipartisan che avrebbe obbligato il Dipartimento di Giustizia a pubblicare ulteriori documenti relativi a Jeffrey Epstein. L’”Epstein Files Transparency Act II” sarebbe stato automaticamente […] L'articolo…",
-   "pub_ts": 1797497262,
+   "description": "Donald Trump incassa una prima sconfitta al Congresso degli Stati Uniti sui nuovi “Epstein Files“. La Camera dei Rappresentanti ha votato per annullare il veto posto dal presidente sull’Epstein Files Transparency Act, un disegno di legge che impone la diffusione di nuovi documenti governativi relativi al caso di Jeffrey Epstein. Il voto si è concluso […] L'articolo La Camera Usa respinge il veto…",
+   "pub_ts": 1797524146,
    "source": "ANSA",
-   "source_priority": 1,
-   "section": "cronaca"
-  },
-  {
-   "title": "Schlein: 'Bene Conte sul sostegno a Kiev'. Ma lui ribadisce il 'no alle armi'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/schlein-bene-che-conte-confermi-il-sostegno-a-kiev-nel-programma_21545cb7-ddcb-43fb-b112-ecea223771d8.html",
-   "description": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle relazioni con la Russia",
-   "pub_ts": 1797465600,
-   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "cronaca"
   }
