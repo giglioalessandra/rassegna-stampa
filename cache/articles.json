@@ -1,6 +1,6 @@
 {
- "generated_at": 1797580612,
- "updated_at": 1797580612,
+ "generated_at": 1797605571,
+ "updated_at": 1797605571,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,58 +8,6 @@
   "scienza": 3
  },
  "items": [
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "mondo",
-   "title": "Epstein, la Camera boccia il veto di Trump, solo 5 votano no. Adesso la palla passa al Senato",
-   "summary": "Il presidente contro il Transparency Act II, approvato dal Congresso per rendere pubblici altri milioni di documenti legati al caso. Molti repubblicani sono però pronti a voltargli le spalle, già oggi alla Camera",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss",
-   "pub_ts": 1797580038,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss",
-     "title": "Epstein, la Camera boccia il veto di Trump, solo 5 votano no. Adesso la palla passa al Senato"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/congressisti-oggi-voto-per-annullare-il-veto-di-trump-alla-legge-sul_51a10c54-9107-4934-95b4-b33ced822a89.html",
-     "title": "Congressisti, oggi voto per annullare il veto di Trump alla legge sul caso Epstein"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/repubblicani-trump-ribellioni/",
-     "title": "Le prime ribellioni dei Repubblicani contro Trump"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/epstein-schiaffo-trump-camera-veto-repubblicani-l8i5r6wq",
-     "title": "Epstein files: Trump è solo. I dem e i repubblicani votano contro la censura"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/epstein-trmp-camera-veto_4RZ8zZOAnwGJou5SGoJKZu",
-     "title": "Caso Epstein, Camera e Senato rovesciano il veto di Trump: la legge passa"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/trump-inciampa-su-epstein-schiaffo-della-camera-annullato-il-veto-sui-file/",
-     "title": "Trump inciampa su Epstein, schiaffo della Camera: annullato il veto sui file"
-    }
-   ]
-  },
   {
    "category": "politica",
    "contesto": [
@@ -73,27 +21,32 @@
     }
    ],
    "area": "mondo",
-   "title": "'Il ponte di Crimea nuovamente attaccato, bloccato il traffico'",
-   "summary": "Droni e missili ucraini hanno colpito nella notte la Crimea, occupata dalla Russia: l’attacco aveva come obiettivo il ponte sullo stretto di Kerch. L’infrastruttura collega il territorio russo alla Crimea. Non si conoscono le conseguenze di questo nuovo raid: il capo dell’amministrazione della Crimea, Serghei Aksyonov, ha riferito alle agenzie russe che “il traffico dei […] L'articolo Kiev…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
-   "pub_ts": 1797579637,
+   "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+   "summary": "\"Buona occasione per un cessate il fuoco permanente\", dice il leader di Kiev. Sul ponte di Crimea traffico sospeso e poi riaperto. Inaugurati i cluster di adesione dell'Ucraina all'UE. La Svezia stanzia altri 63 milioni di euro di aiuti militari",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+   "pub_ts": 1797605400,
    "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
-     "title": "'Il ponte di Crimea nuovamente attaccato, bloccato il traffico'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+     "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/autorita-russe-il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_5469cf9e-5687-42c2-8372-fdc3b6071bcb.html",
-     "title": "Autorità russe, il ponte di Crimea nuovamente attaccato, bloccato il traffico"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/massiccio_raid_ucraino_viadotto_kerch_crimea-425805780/?rss",
+     "title": "Massiccio raid ucraino contro il viadotto di Kerch in Crimea, traffico sospeso"
     },
     {
      "name": "Rai News",
      "link": "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html",
-     "title": "Attacco ucraino al ponte di Crimea: traffico sospeso. Consiglio Ue, Zelensky: \"Avanti coi negoziati\""
+     "title": "Crimea, raid ucraino sul ponte di Kerch. Zelensky: \"La tregua di Natale estesa al mar Nero\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/massiccio_raid_ucraino_viadotto_kerch_crimea-425805780/",
+     "title": "Massiccio raid ucraino contro il viadotto di Kerch in Crimea, traffico sospeso"
     },
     {
      "name": "Adnkronos Esteri",
@@ -103,12 +56,111 @@
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/aggiornamenti-conflitto-ucraina-nuovo-attacco-ponte-di-crimea-russia-18-dicembre-xnd3sikf",
-     "title": "Nuovo attacco ucraino sul ponte di Crimea, traffico sospeso"
+     "title": "Attacco ucraino sul ponte di Crimea, è stato ripristinato il traffico ferroviario"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "mondo",
+   "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno",
+   "summary": "Israele, notte di proteste contro il neo-governo, 25 arresti. Il premier israeliano: \"Forze israele resteranno a Gaza per molto tempo, obiettivi non ancora raggiunti\". Media: Iran colpisce 8 petroliere a Hormuz",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
+   "pub_ts": 1797600355,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
+     "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/gelo_inondazioni_fango_neonata_morta_di_freddo_gaza_terza_vittima_in_un_mese-425806586/?rss",
+     "title": "Gelo, inondazioni e fango: neonata morta di freddo a Gaza, è la terza vittima nell’ultimo mese"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html",
+     "title": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/il-giallo-sui-contenuti-dei-colloqui-tra-eisenkot-e-meloni-iran-pizzaballa-netanyahu-proteste-houthi--30651910-cd39-43a4-a6b2-38beb592d97e.html",
+     "title": "Neonata muore di freddo a Gaza. Eisenkot: \"Proteste sono un diritto ma condanno violenze\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/gelo_inondazioni_fango_neonata_morta_di_freddo_gaza_terza_vittima_in_un_mese-425806586/",
+     "title": "Gelo, inondazioni e fango: neonata morta di freddo a Gaza, è la terza vittima nell’ultimo mese"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/gaza-neonata-morta-freddo_6tuxZpVDr2aiTQQr1ooFS",
+     "title": "Gaza, ministero Salute: \"Neonata di 33 giorni morta per il freddo, è la terza vittima di questo inverno\""
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "mondo",
+   "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati",
+   "summary": "Una bomba che non ha ancora finito di esplodere. Dopo che, con un voto plebiscitario, il Congresso ha superato il veto di Donald Trump alla legge che impone la pubblicazione di ulteriori documenti sul caso Jeffrey Epstein, lo stesso tycoon ha cercato di prendere (di nuovo) le distanze dal finanziere pedofilo, morto suicida in carcere. […] L'articolo Caso Epstein, Trump dice: “Non era un mio…",
+   "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
+   "pub_ts": 1797598361,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
+     "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-non-ho-nulla-da-nascondere-epstein-non-era-un-mio-amico_1686e55c-0cc5-4c91-80b1-e41f9799f2ae.html",
+     "title": "Trump, non ho nulla da nascondere, Epstein non era un mio amico"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/",
+     "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/trump--veto-epstein-flies-congresso-repubblicani-voto-camera-smxmevq5",
+     "title": "Trump mette il veto alla pubblicazione di nuovi file su Epstein"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/trump-veto-epstein-files/",
+     "title": "Trump ha messo il veto alla pubblicazione di altri documenti sul caso Epstein"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/18/ucraina-russia-guerra-attacco-crimea-oggi-notizie/8606601/",
-     "title": "Kiev attacca ancora il ponte di Crimea, i russi: “Il traffico è stato bloccato”. Altri raid su Dnipro"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/18/caso-epstein-trump-documenti-secretati-notizie/8606905/",
+     "title": "Caso Epstein, Trump dice: “Non era un mio amico”. Ma si sono frequentati fino al 2004. Due milioni le pagine dei file ancora secretate"
     }
    ]
   },
@@ -116,23 +168,13 @@
    "category": "politica",
    "contesto": [],
    "area": "italia",
-   "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord",
-   "summary": "Il primo ministro ha presentato il suo piano decennale per governare fino al 2036 e rivoltare il Paese: la Camera dei Lord rimpiazzata da un Senato regionale, nazionalizzazioni, 60 miliardi per le case popolari, tetto ai biglietti dei treni e il possibile ritorno in Ue “con un...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
-   "pub_ts": 1797534653,
-   "n_sources": 5,
+   "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace",
+   "summary": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
+   "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
+   "pub_ts": 1797526940,
+   "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
-     "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/burnham_annuncia_suo_piano_decennale_per_regno_unito_cosi_tornera_la_speranza-425802725/?rss",
-     "title": "Burnham presenta la sua rivoluzione a sinistra: Lord aboliti, possibile rientro in Ue, addio Thatcher"
-    },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
@@ -154,102 +196,73 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Giappone",
-     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
-    }
-   ],
-   "area": "mondo",
-   "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', si torna al tavolo",
-   "summary": "Nuove modifiche della presidenza irlandese per arrivare ad una ultima proposta di mediazione: aperture a Giappone e Corea del Sud e più flessibilità sulle emissioni. Appuntamento questa mattina alle 10.00. Senza accordo se ne discuterà ad anno nuovo",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html",
-   "pub_ts": 1797565415,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html",
-     "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', si torna al tavolo"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-domani-si-torna-al-tavolo_6c85a03c-40eb-4da4-8432-dc82186c6578.html",
-     "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', domani si torna al tavolo"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/auto-trattativa-ue-in-salita-su-motori-termici-e-perimetro-del-made-in-europe-b9c27a93-a29f-44e5-8e16-a48b91d2bfdc.html",
-     "title": "Auto: trattativa UE in salita su motori termici e perimetro del \"Made in Europe\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/i-27-ue-rinviano-l-intesa-auto-e-made-europe-venerdi-si-torna-tavolo-AJl5OdpC",
-     "title": "I 27 Ue rinviano l’intesa su auto e “Made in Europe”, venerdì si torna al tavolo"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Israele, Eisenkot non cambia: via libera a nuovi coloni in Cisgiordania",
-   "summary": "(Adnkronos) - La premier ha insistito sull’urgenza di garantire a Gaza un accesso umanitario pieno e senza ostacoli, dando completa attuazione al Piano di pace. Il primo ministro israeliano: \"Grazie per costante sostegno e posizione contro sanzioni\"",
-   "link": "https://www.repubblica.it/esteri/2026/12/18/news/israele_eisenkot_nuove_case_insediamenti-425804835/?rss",
-   "pub_ts": 1797552000,
-   "n_sources": 3,
+   "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa",
+   "summary": "Aveva tra i 4 e 5 anni. Il suo corpo sulla riva di Cala Francese. «I miei occhi per oggi hanno visto abbastanza», ha commentato il sindaco dell’isola, Filippo Mannino.",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
+   "pub_ts": 1797601785,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/israele_eisenkot_nuove_case_insediamenti-425804835/?rss",
-     "title": "Israele, Eisenkot non cambia: via libera a nuovi coloni in Cisgiordania"
-    },
-    {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/meloni-sente-eisenkot-israele-contrasti-coloni-estremisti-e-sblocchi-fondi-dellanp_9af9de6c-e51e-4a03-99fe-61300f14b880.html",
-     "title": "Meloni sente Eisenkot, Israele contrasti coloni estremisti e sblocchi fondi dell'Anp"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
+     "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/politica/meloni-eisenkot-telefonata-gaza-coloni_Q75qbOK561yPF1oA0pqfO",
-     "title": "Meloni sente Eisenkot: \"Impegno per nuovo corso relazioni Ue-Israele, ma va contrastata violenza coloni\""
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/18/naufragio-lampedusa-vittime-bambino-felpa-hope/",
+     "title": "Naufragio a Lampedusa, tra le vittime un bimbo con la scritta «hope» sulla felpa"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
-   "summary": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
-   "pub_ts": 1797536880,
+   "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio",
+   "summary": "I fatti sono iniziati nel 2025, è la prima accusa al chatbot per omicidio colposo",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
+   "pub_ts": 1797604916,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
-     "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
+     "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_2ae6efab-eca0-4c15-94d3-560ef69055b1.html",
+     "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Google ritira l'obbligo dell'IA nelle scuole, 'impatto positivo su apprendimento'",
+   "summary": "Anche i genitori potranno attivare una versione della ricerca senza funzioni generative. Patteggiamento da un miliardo di dollari con la Federal Trade Commission degli Stati Uniti",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/18/google-ritira-lobbligo-dellia-nelle-scuole-impatto-positivo-su-apprendimento_ed39c2fa-d10d-47fb-8641-b8f57471a709.html",
+   "pub_ts": 1797596985,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/18/google-ritira-lobbligo-dellia-nelle-scuole-impatto-positivo-su-apprendimento_ed39c2fa-d10d-47fb-8641-b8f57471a709.html",
+     "title": "Google ritira l'obbligo dell'IA nelle scuole, 'impatto positivo su apprendimento'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/cosa-ce-e-cosa-manca-nelle-carte-di-epstein-c9032263-19ec-4f3b-b6f5-35fa6ee527df.html",
-     "title": "Cosa c'è e cosa manca nelle carte di Epstein"
+     "link": "https://www.rainews.it/articoli/2026/12/google-chiude-il-contenzioso-con-le-scuole-e-ritira-lobbligo-dellia-positivo-sullapprendimento-5b981f3a-6921-49d7-85f2-35dacb054731.html",
+     "title": "Google chiude il contenzioso con le scuole e ritira l'obbligo dell'IA: \"Positivo sull'apprendimento\""
     }
    ]
   },
@@ -260,7 +273,7 @@
    "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
    "summary": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
-   "pub_ts": 1797528502,
+   "pub_ts": 1797589497,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -305,81 +318,30 @@
    ]
   },
   {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "A Venezia verrà tolta l’IMU a chi non affitta casa ai turisti",
-   "summary": "È un tentativo per favorire gli abitanti, che da anni se ne stanno andando dal centro storico",
-   "link": "https://www.ilpost.it/2026/12/18/venezia-imu-affitti-residenti-turisti/",
-   "pub_ts": 1797580582,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/venezia-imu-affitti-residenti-turisti/",
-     "title": "A Venezia verrà tolta l’IMU a chi non affitta casa ai turisti"
-    }
-   ]
-  },
-  {
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Justin Timberlake ha raccontato di aver subito abusi sessuali quando aveva tre anni, nell’asilo di una chiesa a Memphis",
-   "summary": "L'artista: \"Spero che le vicende personali\" raccontate possano rappresentare \"un faro di luce per le persone che, nella loro vita, si trovano ad affrontare situazioni ancora più difficili\"",
-   "link": "https://www.ilpost.it/2026/12/18/justin-timberlake-abusi-sessuali/",
-   "pub_ts": 1797572143,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/justin-timberlake-abusi-sessuali/",
-     "title": "Justin Timberlake ha raccontato di aver subito abusi sessuali quando aveva tre anni, nell’asilo di una chiesa a Memphis"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/justin-timberlake-choc-ho-subito-abusi-quando-avevo-solo-tre-anni-acf02457-202d-4977-bdca-43bf5c408c4d.html",
-     "title": "Justin Timberlake choc: \"Ho subito abusi quando avevo solo tre anni\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617/",
-     "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617/?rss",
-     "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
-   "summary": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
-   "pub_ts": 1797510570,
+   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
+   "summary": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
+   "pub_ts": 1797589963,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
-     "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
+     "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026"
     },
     {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/lopera-monumentale-together-di-lorenzo-quinn-a-villa-bardini-a-firenze_1Fx8W8vWoNkxoYbpND0TWf",
-     "title": "L’opera monumentale 'Together' di Lorenzo Quinn a Villa Bardini a Firenze"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/istat-italia-piu-vecchia-e-al-minimo-storico-di-figli-per-donna_001b6418-d36e-4598-880d-f16d5d009e93.html",
+     "title": "Figli al minimo e ultima in Europa per nozze, l'Italia invecchia"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/newsletter/4ef595607954fb690352298820afd08d/",
-     "title": "Un regalo di Natale al giorno -8"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/rubriche/tg2italia/video/2026/12/TG2-Italia-Europa-del-18122026-019ca6eb-df06-49e2-a083-efb932095b20.html",
+     "title": "TG2 Italia Europa del 18/12/2026"
     }
    ]
   },
@@ -387,45 +349,55 @@
    "category": "cultura",
    "contesto": [
     {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
     }
    ],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
-   "pub_ts": 1797516000,
+   "title": "Steven Spielberg, 80 anni con un western all'orizzonte",
+   "summary": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
+   "pub_ts": 1797586774,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
+     "title": "Steven Spielberg, 80 anni con un western all'orizzonte"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
+     "title": "Il film di cui Steven Spielberg parla meno volentieri"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/18/news/steven_spielberg_80_anni_dieci_film_lo_squalo_jurassic_park-425806106/?rss",
+     "title": "Steven Spielberg compie 80 anni: tra squali, alieni e dinosauri i suoi dieci film più belli"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
+   "summary": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
+   "pub_ts": 1797604443,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre"
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
+     "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/giovedi-17-dicembre-3/",
-     "title": "Giovedì 17 dicembre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Cinecittà accende la magia del Natale, tre giorni gratuiti tra luci e mostre",
-   "summary": "L'ad Cacciamani: 'Cinecittà è un cassetto di sogni, il nostro compito è farli viaggiare'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/17/cinecitta-accende-la-magia-del-natale-tre-giorni-gratuiti-tra-luci_e3f53dbf-da19-4e86-8146-a5c6def7f18a.html",
-   "pub_ts": 1797542790,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/17/cinecitta-accende-la-magia-del-natale-tre-giorni-gratuiti-tra-luci_e3f53dbf-da19-4e86-8146-a5c6def7f18a.html",
-     "title": "Cinecittà accende la magia del Natale, tre giorni gratuiti tra luci e mostre"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/",
+     "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”"
     }
    ]
   },
@@ -438,17 +410,22 @@
     }
    ],
    "area": null,
-   "title": "Cda Rai, esaminate le Linee guida del Budget 2027 e della Fiction",
-   "summary": "Presentato il nuovo sito Corporate, aggiornamenti sul Piano immobiliare",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/cda-rai-ok-alle-linee-guida-del-budget-2027-esaminato-il-nuovo_710d5c0d-e28c-4868-9b7f-0bf2e202579c.html",
-   "pub_ts": 1797533978,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
+   "pub_ts": 1797602400,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/cda-rai-ok-alle-linee-guida-del-budget-2027-esaminato-il-nuovo_710d5c0d-e28c-4868-9b7f-0bf2e202579c.html",
-     "title": "Cda Rai, esaminate le Linee guida del Budget 2027 e della Fiction"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/18/venerdi-18-dicembre-3/",
+     "title": "Venerdì 18 dicembre"
     }
    ]
   },
@@ -456,40 +433,45 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Come è cambiata la musica dal 2016 a oggi, quattro protagonisti raccontano",
-   "summary": "All'Auditorium Tommaso Paradiso, Fulminacci, Ditonellapiaga, Sick Luke",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/come-e-cambiata-la-musica-dal-2016-a-oggi-quattro-protagonisti-raccontano_8e64e868-eaa0-4ca2-9842-a43262514113.html",
-   "pub_ts": 1797531469,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/come-e-cambiata-la-musica-dal-2016-a-oggi-quattro-protagonisti-raccontano_8e64e868-eaa0-4ca2-9842-a43262514113.html",
-     "title": "Come è cambiata la musica dal 2016 a oggi, quattro protagonisti raccontano"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
-   "summary": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-   "pub_ts": 1797527028,
+   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
+   "summary": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
+   "pub_ts": 1797545069,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-     "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
+     "title": "Il rapper Luchè lancia DVLA, il suo brand di moda"
     },
     {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/17/news/tumore_al_seno_cosi_si_riducono_le_vampate_di_calore_causate_dalle_terapie-425804528/?rss",
-     "title": "Tumore al seno, così si riducono le vampate di calore causate dalle terapie"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_1da64a95-9698-43b3-8c4d-7239c0214158.html",
+     "title": "Il rapper Luchè lancia DVLA, il suo brand di moda"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE",
+   "summary": "Un film che ci riporta nel 2009 quando il regista di Dune aveva raccontato una tragedia che aveva segnato il Québec. Ora in streaming sulla piattaforma di MYmovies.",
+   "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
+   "pub_ts": 1797587335,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
+     "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/17/denis-villeneuve/",
+     "title": "I blockbuster d’autore di Denis Villeneuve"
     }
    ]
   },
@@ -498,9 +480,9 @@
    "contesto": [],
    "area": null,
    "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
-   "summary": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno. In streaming alle ore 14 di venerdì 18 dicembre",
+   "summary": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno",
    "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
-   "pub_ts": 1797523245,
+   "pub_ts": 1797601188,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -520,17 +502,45 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Nuovo ricorso alla Consulta sul fine vita, 'violati obblighi'",
-   "summary": "Associazione Coscioni: 'Il testo subito in Aula'. La Russa: 'Serve una legge'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/16/ansa-focusnuovo-ricorso-alla-consulta-sul-fine-vita-violati-obblighi_0af40c55-3aa5-49e4-9bc9-bc45f6801ce3.html",
-   "pub_ts": 1797553818,
-   "n_sources": 1,
-   "documented": false,
+   "title": "In Florida uno scimpanzè riceve un pacemaker, è la prima volta",
+   "summary": "Salvato nel 2002 da un laboratorio di ricerca biomedica, il primate di 35 anni soffriva di una grave patologia cardiaca. L’intervento, eseguito in Florida da un’équipe di cardiologi e veterinari, apre nuove prospettive per la cura delle grandi scimmie antropomorfe",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html",
+   "pub_ts": 1797589619,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html",
+     "title": "In Florida uno scimpanzè riceve un pacemaker, è la prima volta"
+    },
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2026/12/18/news/pacemaker_scimpanze_roger_prima_volta_nella_storia-425806564/?rss",
+     "title": "Un pacemaker per lo scimpanzé Roger: è la prima volta nella storia"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
+   "summary": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+   "pub_ts": 1797586399,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/16/ansa-focusnuovo-ricorso-alla-consulta-sul-fine-vita-violati-obblighi_0af40c55-3aa5-49e4-9bc9-bc45f6801ce3.html",
-     "title": "Nuovo ricorso alla Consulta sul fine vita, 'violati obblighi'"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+     "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/vaccini/2026/12/18/news/dalla_gravidanza_alla_terza_eta_come_cambia_il_nuovo_calendario_vaccinale-425806315/?rss",
+     "title": "Dalla gravidanza alla terza età, come cambia il nuovo calendario vaccinale"
     }
    ]
   },
@@ -538,135 +548,117 @@
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": null,
-   "title": "PRIME PAGINE | Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-   "summary": "Il Congresso supera il veto del presidente Usa e approva la legge che impone la diffusione di nuovi documenti sul caso del finanziere pedofilo. Decisivo il voto dei repubblicani",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/18/prime-pagine-schiaffo-atrumpsui-file-epstein-il-congresso-si-ribella-e-annulla-il-veto_201bd63a-5202-406c-bab7-bcf44f353ea2.html",
-   "pub_ts": 1797575623,
-   "n_sources": 6,
+   "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini",
+   "summary": "Continuano le operazioni di ricerca e soccorso, coordinate dalla Guardia Costiera, a seguito di un naufragio verificatosi questa notte lungo la costa di Lampedusa. Un gruppo di migranti, dopo che il gommone sul quale navigavano ha urtato una scogliera, è riuscito a raggiungere autonomamente la terraferma dove, intorno alle ore 00:50, in località Cala Maluk, […] L'articolo Gommone di migranti…",
+   "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
+   "pub_ts": 1797605054,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/18/prime-pagine-schiaffo-atrumpsui-file-epstein-il-congresso-si-ribella-e-annulla-il-veto_201bd63a-5202-406c-bab7-bcf44f353ea2.html",
-     "title": "PRIME PAGINE | Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
+     "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-     "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_file_nomi_vittime_causa_al_governo_trump_congresso-425805631/?rss",
-     "title": "Epstein, nei file i nomi di 180 vittime: causa al governo dopo il veto di Trump respinto dal Congresso"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/naufragio-lampedusa-18-dicembre-morti-dispersi-minori-donne-cosa-e-successo-dati-morti-rotta-mediterraneo-2026-bmkgxpjw",
+     "title": "Naufragio di migranti a Lampedusa: almeno 15 vittime. Tutti i minori a bordo sono morti o dispersi"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/le-prime-pagine-di-oggi-4767/",
-     "title": "Le prime pagine di oggi"
+     "link": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/",
+     "title": "Il grave naufragio a Lampedusa"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/congresso_cancella_veto_epstein_rivolta_contro_trump_legge_archivi-425805363/",
-     "title": "Epstein, rivolta contro Trump: il Congresso cancella il veto sulla legge che apre gli archivi"
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
+     "title": "Gommone di migranti contro gli scogli a Lampedusa: morti in 14, 6 erano bambini fra i 5 e i 10 anni"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/17/caso-epstein-veto-trump-legge-trasparenza-voto-camera-senato/",
-     "title": "Caso Epstein, dopo la Camera anche il Senato boccia il veto di Trump sulla pubblicazione dei nuovi file. Il presidente Usa: «Nulla da nascondere»"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [],
-   "area": null,
-   "title": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
-   "summary": "Mobilitate pure le forze armate impegnate nel trasporto (sia aereo sia via terra) dei soccorritori e degli aiuti umanitari",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_63f6c62d-648c-448e-92de-879a7d49e91a.html",
-   "pub_ts": 1797574269,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_63f6c62d-648c-448e-92de-879a7d49e91a.html",
-     "title": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/18/naufragio-lampedusa-migranti-gommone-notizie/8607068/",
+     "title": "Gommone di migranti sugli scogli a Lampedusa: il soccorso a nuoto nel mare in tempesta"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_e690cd47-5409-4d0d-b377-0b81447ac587.html",
-     "title": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/lampedusa-gommone-sugli-scogli-almeno-14-morti-tra-loro-sei-bambini/",
+     "title": "Lampedusa, gommone sugli scogli. Almeno 14 morti, tra loro sei bambini"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/colata-di-fango-travolge-60-case-a-huancavelica-almeno-19-morti-e-15-dispersi-eff85ab2-e136-46c4-bd42-680927fdc49a.html",
-     "title": "Colata di fango travolge 60 case a Huancavelica, almeno 19 morti e 15 dispersi"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
+     "title": "Gommone di migranti naufraga al largo di Lampedusa, almeno 15 vittime. Domani Piantedosi sull’isola"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Epstein, la Camera boccia il veto di Trump, solo 5 votano no. Adesso la palla passa al Senato",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/?rss",
-   "description": "Il presidente contro il Transparency Act II, approvato dal Congresso per rendere pubblici altri milioni di documenti legati al caso. Molti repubblicani sono però pronti a voltargli le spalle, già oggi alla Camera",
-   "pub_ts": 1797580038,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "'Il ponte di Crimea nuovamente attaccato, bloccato il traffico'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
-   "description": "Droni e missili ucraini hanno colpito nella notte la Crimea, occupata dalla Russia: l’attacco aveva come obiettivo il ponte sullo stretto di Kerch. L’infrastruttura collega il territorio russo alla Crimea. Non si conoscono le conseguenze di questo nuovo raid: il capo dell’amministrazione della Crimea, Serghei Aksyonov, ha riferito alle agenzie russe che “il traffico dei […] L'articolo Kiev…",
-   "pub_ts": 1797579637,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Regno Unito, la svolta di Burnham parte dall'addio alla Camera dei lord",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/gran-bretagna-burnham-lancia-il-piano-decennale-societa-idriche-in-mani-pubbliche_baad5c9d-a629-45c5-8241-25608cb5cc85.html",
-   "description": "Il primo ministro ha presentato il suo piano decennale per governare fino al 2036 e rivoltare il Paese: la Camera dei Lord rimpiazzata da un Senato regionale, nazionalizzazioni, 60 miliardi per le case popolari, tetto ai biglietti dei treni e il possibile ritorno in Ue “con un...",
-   "pub_ts": 1797534653,
+   "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+   "description": "\"Buona occasione per un cessate il fuoco permanente\", dice il leader di Kiev. Sul ponte di Crimea traffico sospeso e poi riaperto. Inaugurati i cluster di adesione dell'Ucraina all'UE. La Svezia stanzia altri 63 milioni di euro di aiuti militari",
+   "pub_ts": 1797605400,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', si torna al tavolo",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/18/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-si-torna-al-tavolo_c6f0e87e-1c63-404d-a71c-dfd903b6cc7d.html",
-   "description": "Nuove modifiche della presidenza irlandese per arrivare ad una ultima proposta di mediazione: aperture a Giappone e Corea del Sud e più flessibilità sulle emissioni. Appuntamento questa mattina alle 10.00. Senza accordo se ne discuterà ad anno nuovo",
-   "pub_ts": 1797565415,
+   "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
+   "description": "Israele, notte di proteste contro il neo-governo, 25 arresti. Il premier israeliano: \"Forze israele resteranno a Gaza per molto tempo, obiettivi non ancora raggiunti\". Media: Iran colpisce 8 petroliere a Hormuz",
+   "pub_ts": 1797600355,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, Eisenkot non cambia: via libera a nuovi coloni in Cisgiordania",
-   "link": "https://www.repubblica.it/esteri/2026/12/18/news/israele_eisenkot_nuove_case_insediamenti-425804835/?rss",
-   "description": "(Adnkronos) - La premier ha insistito sull’urgenza di garantire a Gaza un accesso umanitario pieno e senza ostacoli, dando completa attuazione al Piano di pace. Il primo ministro israeliano: \"Grazie per costante sostegno e posizione contro sanzioni\"",
-   "pub_ts": 1797552000,
+   "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati",
+   "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
+   "description": "Una bomba che non ha ancora finito di esplodere. Dopo che, con un voto plebiscitario, il Congresso ha superato il veto di Donald Trump alla legge che impone la pubblicazione di ulteriori documenti sul caso Jeffrey Epstein, lo stesso tycoon ha cercato di prendere (di nuovo) le distanze dal finanziere pedofilo, morto suicida in carcere. […] L'articolo Caso Epstein, Trump dice: “Non era un mio…",
+   "pub_ts": 1797598361,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "L’IA ha ricomposto le carte triturate di Epstein. Uno studente è riuscito dove l’FBI si era fermata",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/gpt_astra_ia_documenti_triturati_epstein_fbi-425803087/?rss",
-   "description": "Uno studente di Stanford ha usato GPT-6.3 Astra per ricostruire migliaia di frammenti di carta sequestrati nel 2019 sull’isola privata di Jeffrey Epstein. Il progetto permette di leggere documenti finora incompleti e mostra le nuove capacità dell’intelligenza artificiale...",
-   "pub_ts": 1797536880,
-   "source": "Repubblica Tecnologia",
+   "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace",
+   "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
+   "description": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
+   "pub_ts": 1797526940,
+   "source": "Adnkronos Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
+   "description": "Aveva tra i 4 e 5 anni. Il suo corpo sulla riva di Cala Francese. «I miei occhi per oggi hanno visto abbastanza», ha commentato il sindaco dell’isola, Filippo Mannino.",
+   "pub_ts": 1797601785,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
+   "description": "I fatti sono iniziati nel 2025, è la prima accusa al chatbot per omicidio colposo",
+   "pub_ts": 1797604916,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Google ritira l'obbligo dell'IA nelle scuole, 'impatto positivo su apprendimento'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/18/google-ritira-lobbligo-dellia-nelle-scuole-impatto-positivo-su-apprendimento_ed39c2fa-d10d-47fb-8641-b8f57471a709.html",
+   "description": "Anche i genitori potranno attivare una versione della ricerca senza funzioni generative. Patteggiamento da un miliardo di dollari con la Federal Trade Commission degli Stati Uniti",
+   "pub_ts": 1797596985,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -674,7 +666,7 @@
    "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
    "description": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
-   "pub_ts": 1797528502,
+   "pub_ts": 1797589497,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -689,110 +681,92 @@
    "section": "tech"
   },
   {
-   "title": "A Venezia verrà tolta l’IMU a chi non affitta casa ai turisti",
-   "link": "https://www.ilpost.it/2026/12/18/venezia-imu-affitti-residenti-turisti/",
-   "description": "È un tentativo per favorire gli abitanti, che da anni se ne stanno andando dal centro storico",
-   "pub_ts": 1797580582,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Justin Timberlake ha raccontato di aver subito abusi sessuali quando aveva tre anni, nell’asilo di una chiesa a Memphis",
-   "link": "https://www.ilpost.it/2026/12/18/justin-timberlake-abusi-sessuali/",
-   "description": "L'artista: \"Spero che le vicende personali\" raccontate possano rappresentare \"un faro di luce per le persone che, nella loro vita, si trovano ad affrontare situazioni ancora più difficili\"",
-   "pub_ts": 1797572143,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
-   "description": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
-   "pub_ts": 1797510570,
+   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
+   "description": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
+   "pub_ts": 1797589963,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 17 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/17/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_17_dicembre-425798977/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797516000,
+   "title": "Steven Spielberg, 80 anni con un western all'orizzonte",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
+   "description": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
+   "pub_ts": 1797586774,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
+   "description": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
+   "pub_ts": 1797604443,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Cinecittà accende la magia del Natale, tre giorni gratuiti tra luci e mostre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/17/cinecitta-accende-la-magia-del-natale-tre-giorni-gratuiti-tra-luci_e3f53dbf-da19-4e86-8146-a5c6def7f18a.html",
-   "description": "L'ad Cacciamani: 'Cinecittà è un cassetto di sogni, il nostro compito è farli viaggiare'",
-   "pub_ts": 1797542790,
-   "source": "ANSA Cinema",
+   "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1797602400,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Cda Rai, esaminate le Linee guida del Budget 2027 e della Fiction",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/17/cda-rai-ok-alle-linee-guida-del-budget-2027-esaminato-il-nuovo_710d5c0d-e28c-4868-9b7f-0bf2e202579c.html",
-   "description": "Presentato il nuovo sito Corporate, aggiornamenti sul Piano immobiliare",
-   "pub_ts": 1797533978,
-   "source": "ANSA Cultura",
+   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
+   "description": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
+   "pub_ts": 1797545069,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Come è cambiata la musica dal 2016 a oggi, quattro protagonisti raccontano",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/17/come-e-cambiata-la-musica-dal-2016-a-oggi-quattro-protagonisti-raccontano_8e64e868-eaa0-4ca2-9842-a43262514113.html",
-   "description": "All'Auditorium Tommaso Paradiso, Fulminacci, Ditonellapiaga, Sick Luke",
-   "pub_ts": 1797531469,
-   "source": "ANSA Cultura",
+   "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE",
+   "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
+   "description": "Un film che ci riporta nel 2009 quando il regista di Dune aveva raccontato una tragedia che aveva segnato il Québec. Ora in streaming sulla piattaforma di MYmovies.",
+   "pub_ts": 1797587335,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
-  },
-  {
-   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-   "description": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
-   "pub_ts": 1797527028,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
   },
   {
    "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
    "link": "https://www.ansa.it/sito/notizie/ansa_incontra/2026/12/17/diabete-un-ansa-incontra-su-come-le-cure-innovative-migliorano-la-vita-dei-pazienti_6df10753-407f-43d4-8469-b51b03186dac.html",
-   "description": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno. In streaming alle ore 14 di venerdì 18 dicembre",
-   "pub_ts": 1797523245,
+   "description": "Attesa la formulazione settimanale di insulina e semaglutide, da 1000 a 52 iniezioni/anno",
+   "pub_ts": 1797601188,
    "source": "ANSA",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Nuovo ricorso alla Consulta sul fine vita, 'violati obblighi'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/16/ansa-focusnuovo-ricorso-alla-consulta-sul-fine-vita-violati-obblighi_0af40c55-3aa5-49e4-9bc9-bc45f6801ce3.html",
-   "description": "Associazione Coscioni: 'Il testo subito in Aula'. La Russa: 'Serve una legge'",
-   "pub_ts": 1797553818,
+   "title": "In Florida uno scimpanzè riceve un pacemaker, è la prima volta",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/in-florida-uno-scimpanze-riceve-un-pacemaker-e-la-prima-volta_5553aa29-1362-4cc4-8d90-c3cb23b29683.html",
+   "description": "Salvato nel 2002 da un laboratorio di ricerca biomedica, il primate di 35 anni soffriva di una grave patologia cardiaca. L’intervento, eseguito in Florida da un’équipe di cardiologi e veterinari, apre nuove prospettive per la cura delle grandi scimmie antropomorfe",
+   "pub_ts": 1797589619,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
+   "description": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
+   "pub_ts": 1797586399,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "PRIME PAGINE | Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/18/prime-pagine-schiaffo-atrumpsui-file-epstein-il-congresso-si-ribella-e-annulla-il-veto_201bd63a-5202-406c-bab7-bcf44f353ea2.html",
-   "description": "Il Congresso supera il veto del presidente Usa e approva la legge che impone la diffusione di nuovi documenti sul caso del finanziere pedofilo. Decisivo il voto dei repubblicani",
-   "pub_ts": 1797575623,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "cronaca"
-  },
-  {
-   "title": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_63f6c62d-648c-448e-92de-879a7d49e91a.html",
-   "description": "Mobilitate pure le forze armate impegnate nel trasporto (sia aereo sia via terra) dei soccorritori e degli aiuti umanitari",
-   "pub_ts": 1797574269,
-   "source": "ANSA",
+   "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini",
+   "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
+   "description": "Continuano le operazioni di ricerca e soccorso, coordinate dalla Guardia Costiera, a seguito di un naufragio verificatosi questa notte lungo la costa di Lampedusa. Un gruppo di migranti, dopo che il gommone sul quale navigavano ha urtato una scogliera, è riuscito a raggiungere autonomamente la terraferma dove, intorno alle ore 00:50, in località Cala Maluk, […] L'articolo Gommone di migranti…",
+   "pub_ts": 1797605054,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "cronaca"
   }
