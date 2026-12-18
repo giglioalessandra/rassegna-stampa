@@ -1,6 +1,6 @@
 {
- "generated_at": 1797605571,
- "updated_at": 1797605571,
+ "generated_at": 1797622622,
+ "updated_at": 1797622622,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -10,53 +10,118 @@
  "items": [
   {
    "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
+   "summary": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la frase scatena le polemiche",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
+   "pub_ts": 1797618660,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
+     "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/michelle-obama-racconta-consigli-dalle-mie-figlie-su-quale-vibratore-usare_d8152e61-695f-4b8f-a673-73bf50785f68.html",
+     "title": "Michelle Obama racconta, consigli dalle mie figlie su quale vibratore usare"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/michelle-obama-vibratori-figlie_1UrYZexbrqy3FcExXfy8Ob",
+     "title": "Michelle Obama: \"Le mie figlie mi hanno dato consigli su quali vibratori usare e io ho preso appunti\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/",
+     "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    },
+    {
+     "tema": "Ministero della Cultura",
+     "testo": "Il ministero della Cultura gestisce musei, patrimonio e fondi per cinema e spettacolo. Il ministro è Alessandro Giuli, in carica da settembre 2024."
+    }
+   ],
+   "area": "italia",
+   "title": "Condono, salta la riapertura della sanatoria 2003: ripreso il voto sulla manovra",
+   "summary": "La riformulazione di un emendamento alla manovra di FdI ammette le domande “inammissibili, respinte o non presentate” ventitré anni fa. Il regalo elettorale della destra a Campania e Marche. Via libera di Giuli: in linea con i vincoli paesaggistici",
+   "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+   "pub_ts": 1797622380,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "title": "Condono, salta la riapertura della sanatoria 2003: ripreso il voto sulla manovra"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/18/manovra-condono-edilizio-2003-riapertura-italia-domande-marzo-2027/",
+     "title": "Manovra, il blitz del governo sul condono edilizio, poi il dietrofront: salta la riapertura della sanatoria 2003"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/18/news/condono_governo_riapertura_sanatoria_2003_berlusconi_italia-425807528/",
+     "title": "Ultimo blitz sul condono: il governo riapre la sanatoria 2003 di Berlusconi in tutta l’Italia"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/condono-campania-il-traguardo-via-libera-cultura-AJKLtGqC",
+     "title": "Stop al condono in Campania, salta l’emendamento sulla sanatoria 2003"
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "contesto": [
     {
      "tema": "Guerra in Ucraina",
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
-   "area": "mondo",
-   "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
-   "summary": "\"Buona occasione per un cessate il fuoco permanente\", dice il leader di Kiev. Sul ponte di Crimea traffico sospeso e poi riaperto. Inaugurati i cluster di adesione dell'Ucraina all'UE. La Svezia stanzia altri 63 milioni di euro di aiuti militari",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
-   "pub_ts": 1797605400,
-   "n_sources": 6,
+   "area": "italia",
+   "title": "Campo largo, Avs: “Ancora stallo ma si va avanti, non esiste altra alleanza”. Contatti Schlein-Conte",
+   "summary": "Conferenza stampa di Bonelli e Fratoianni dopo che il no alla loro proposta di mediazione da parte di Conte. La leader dem sente l’alleato 5S: l’intenzione, fanno sapere dagli staff, è sciogliere “gli ultimi nodi programmatici” rimasti",
+   "link": "https://www.repubblica.it/politica/2026/12/18/news/pd_m5s_schlein_conte_campo_largo_mediazione_avs-425806590/",
+   "pub_ts": 1797613226,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
-     "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/massiccio_raid_ucraino_viadotto_kerch_crimea-425805780/?rss",
-     "title": "Massiccio raid ucraino contro il viadotto di Kerch in Crimea, traffico sospeso"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html",
-     "title": "Crimea, raid ucraino sul ponte di Kerch. Zelensky: \"La tregua di Natale estesa al mar Nero\""
-    },
-    {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/massiccio_raid_ucraino_viadotto_kerch_crimea-425805780/",
-     "title": "Massiccio raid ucraino contro il viadotto di Kerch in Crimea, traffico sospeso"
+     "link": "https://www.repubblica.it/politica/2026/12/18/news/pd_m5s_schlein_conte_campo_largo_mediazione_avs-425806590/",
+     "title": "Campo largo, Avs: “Ancora stallo ma si va avanti, non esiste altra alleanza”. Contatti Schlein-Conte"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-news-oggi-18-dicembre_IrdRv8wL8edIb5ePsQIFm",
-     "title": "Ucraina, nuovo attacco con droni e missili al ponte Kerch in Crimea: traffico sospeso"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/newsletter/0bfe8e8380bf8f1db8a53bfbf19bab19/",
+     "title": "Montecit. – Nella stanza di Conte e di Schlein"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/aggiornamenti-conflitto-ucraina-nuovo-attacco-ponte-di-crimea-russia-18-dicembre-xnd3sikf",
-     "title": "Attacco ucraino sul ponte di Crimea, è stato ripristinato il traffico ferroviario"
+     "link": "https://www.editorialedomani.it/politica/italia/campo-largo-sostegno-militare-ucraina-m5s-pd-avs-cosa-succede-programma-h0p6hw8z",
+     "title": "Conte boccia pure Avs. Schlein verso il sì sul «sostegno a Kiev»"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/schlein-conte-e-le-divisioni-del-campo-largo-che-ne-pensano-gli-italiani-lanalisi/",
+     "title": "Schlein, Conte e le divisioni del Campo Largo: che ne pensano gli italiani? L’analisi"
     }
    ]
   },
@@ -73,37 +138,22 @@
     }
    ],
    "area": "mondo",
-   "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno",
-   "summary": "Israele, notte di proteste contro il neo-governo, 25 arresti. Il premier israeliano: \"Forze israele resteranno a Gaza per molto tempo, obiettivi non ancora raggiunti\". Media: Iran colpisce 8 petroliere a Hormuz",
+   "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni",
+   "summary": "(Adnkronos) - La scorsa settimana, nel sud della Striscia, era deceduto un neonato di 11 giorni sempre a causa del gelo",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-   "pub_ts": 1797600355,
-   "n_sources": 6,
+   "pub_ts": 1797620542,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-     "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/gelo_inondazioni_fango_neonata_morta_di_freddo_gaza_terza_vittima_in_un_mese-425806586/?rss",
-     "title": "Gelo, inondazioni e fango: neonata morta di freddo a Gaza, è la terza vittima nell’ultimo mese"
+     "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni"
     },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html",
      "title": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/il-giallo-sui-contenuti-dei-colloqui-tra-eisenkot-e-meloni-iran-pizzaballa-netanyahu-proteste-houthi--30651910-cd39-43a4-a6b2-38beb592d97e.html",
-     "title": "Neonata muore di freddo a Gaza. Eisenkot: \"Proteste sono un diritto ma condanno violenze\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/gelo_inondazioni_fango_neonata_morta_di_freddo_gaza_terza_vittima_in_un_mese-425806586/",
-     "title": "Gelo, inondazioni e fango: neonata morta di freddo a Gaza, è la terza vittima nell’ultimo mese"
     },
     {
      "name": "Adnkronos Esteri",
@@ -116,107 +166,92 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati",
-   "summary": "Una bomba che non ha ancora finito di esplodere. Dopo che, con un voto plebiscitario, il Congresso ha superato il veto di Donald Trump alla legge che impone la pubblicazione di ulteriori documenti sul caso Jeffrey Epstein, lo stesso tycoon ha cercato di prendere (di nuovo) le distanze dal finanziere pedofilo, morto suicida in carcere. […] L'articolo Caso Epstein, Trump dice: “Non era un mio…",
-   "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
-   "pub_ts": 1797598361,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
-     "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-non-ho-nulla-da-nascondere-epstein-non-era-un-mio-amico_1686e55c-0cc5-4c91-80b1-e41f9799f2ae.html",
-     "title": "Trump, non ho nulla da nascondere, Epstein non era un mio amico"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/",
-     "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/trump--veto-epstein-flies-congresso-repubblicani-voto-camera-smxmevq5",
-     "title": "Trump mette il veto alla pubblicazione di nuovi file su Epstein"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/trump-veto-epstein-files/",
-     "title": "Trump ha messo il veto alla pubblicazione di altri documenti sul caso Epstein"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/18/caso-epstein-trump-documenti-secretati-notizie/8606905/",
-     "title": "Caso Epstein, Trump dice: “Non era un mio amico”. Ma si sono frequentati fino al 2004. Due milioni le pagine dei file ancora secretate"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "italia",
-   "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace",
-   "summary": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
-   "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
-   "pub_ts": 1797526940,
+   "title": "\"Russia deve usare le armi nucleari contro l'Ucraina?\", il sondaggio segreto di Putin",
+   "summary": "Il Moscow Times ha esaminato le schermate del questionario del VTsIOM, l’istituto statale russo. Le domande sono rivolte a un gruppo di 1.800 persone",
+   "link": "https://www.adnkronos.com/internazionale/esteri/russia-ucraina-putin-armi-nucleari-sondaggio_4hx2wZ8slYbLDsujdAPpSQ",
+   "pub_ts": 1797602194,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
-     "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/abolire-camera-lord-ecco-misure-piano-10-anni-burnham-ridare-speranza-AJpoB6oC",
-     "title": "Abolire la Camera dei Lord: ecco le misure del piano in 10 anni di Burnham per “ridare speranza”"
+     "link": "https://www.adnkronos.com/internazionale/esteri/russia-ucraina-putin-armi-nucleari-sondaggio_4hx2wZ8slYbLDsujdAPpSQ",
+     "title": "\"Russia deve usare le armi nucleari contro l'Ucraina?\", il sondaggio segreto di Putin"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/regno-unito-camera-dei-lord-abolizione/",
-     "title": "Il governo britannico vuole abolire la Camera dei Lord"
+     "link": "https://www.ilpost.it/2026/12/17/armi-ucraina-segreto-copasir-decreto-meloni-zelensky/",
+     "title": "Com’è che l’Italia mantiene il segreto sulle armi date all’Ucraina"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/la-russia-chiede-ai-cittadini-usiamo-latomica-in-ucraina-il-sondaggio/",
+     "title": "La Russia chiede ai cittadini: usiamo l’atomica in Ucraina? Il sondaggio"
     }
    ]
   },
   {
-   "category": "politica",
+   "category": "tech",
    "contesto": [
     {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
     }
    ],
-   "area": "italia",
-   "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa",
-   "summary": "Aveva tra i 4 e 5 anni. Il suo corpo sulla riva di Cala Francese. «I miei occhi per oggi hanno visto abbastanza», ha commentato il sindaco dell’isola, Filippo Mannino.",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
-   "pub_ts": 1797601785,
+   "area": null,
+   "title": "Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'",
+   "summary": "The King of Hollywood ha 20 episodi, c'è anche Bettie Page con l'intelligenza artificiale",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_f4b47df7-0ed5-4e1f-b901-370d982581d7.html",
+   "pub_ts": 1797616126,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
-     "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_f4b47df7-0ed5-4e1f-b901-370d982581d7.html",
+     "title": "Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'"
+    },
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_5575bc52-857f-48f1-b632-837ca87bb0f9.html",
+     "title": "Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
+   "summary": "A pochi giorni dal lancio del nuovo modello di intelligenza artificiale, sui social si moltiplicano gli esperimenti che mostrerebbero come sia possibile ricostruire informazioni riservate attraverso immagini e filmati. A preoccupare è la capacità della tecnologia di interpretare dettagli che normalmente non consideriamo una minaccia per la nostra privacy L'articolo Le paure con l’ultimo modello…",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+   "pub_ts": 1797610823,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+     "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/18/naufragio-lampedusa-vittime-bambino-felpa-hope/",
-     "title": "Naufragio a Lampedusa, tra le vittime un bimbo con la scritta «hope» sulla felpa"
+     "link": "https://www.open.online/2026/12/18/openai-privacy-video-virali-pin-labiale-the-verge/",
+     "title": "Le paure con l’ultimo modello di OpenAI, il labiale letto da Gpt-6.3 Astra e le chiavi di casa copiate: i dubbi e i rischi – I video"
     }
    ]
   },
@@ -267,53 +302,30 @@
    ]
   },
   {
-   "category": "tech",
+   "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
-   "summary": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
-   "pub_ts": 1797589497,
-   "n_sources": 2,
+   "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
+   "summary": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
+   "pub_ts": 1797616628,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
-     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_51173cfb-5145-4dd0-b6c5-0bf99cf76542.html",
-     "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari",
-   "summary": "L’accordo con le autorità americane nasce dalle accuse di violazione della privacy dei bambini sotto i 13 anni. Scuole e genitori, anche in Italia, potranno disattivare le funzioni di intelligenza artificiale del motore di ricerca",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
-   "pub_ts": 1797509853,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
-     "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
+     "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/google-studenti-intelligenza-artificiale-ricerca/",
-     "title": "Google permetterà alle scuole di usare il suo motore di ricerca senza l’AI"
+     "link": "https://www.ilpost.it/2026/12/18/justin-timberlake-abusi-sessuali/",
+     "title": "Justin Timberlake ha raccontato di aver subito abusi sessuali quando aveva tre anni, nell’asilo di una chiesa a Memphis"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617/?rss",
+     "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”"
     }
    ]
   },
@@ -321,60 +333,27 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
-   "summary": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
-   "pub_ts": 1797589963,
+   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
+   "summary": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+   "pub_ts": 1797548400,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
-     "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/istat-italia-piu-vecchia-e-al-minimo-storico-di-figli-per-donna_001b6418-d36e-4598-880d-f16d5d009e93.html",
-     "title": "Figli al minimo e ultima in Europa per nozze, l'Italia invecchia"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/rubriche/tg2italia/video/2026/12/TG2-Italia-Europa-del-18122026-019ca6eb-df06-49e2-a083-efb932095b20.html",
-     "title": "TG2 Italia Europa del 18/12/2026"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
-   "area": null,
-   "title": "Steven Spielberg, 80 anni con un western all'orizzonte",
-   "summary": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
-   "pub_ts": 1797586774,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
-     "title": "Steven Spielberg, 80 anni con un western all'orizzonte"
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+     "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
-     "title": "Il film di cui Steven Spielberg parla meno volentieri"
+     "link": "https://www.ilpost.it/newsletter/5d64eb4603bab5ba1b15d4bb3b690fef/",
+     "title": "Un regalo di Natale al giorno -7"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/18/news/steven_spielberg_80_anni_dieci_film_lo_squalo_jurassic_park-425806106/?rss",
-     "title": "Steven Spielberg compie 80 anni: tra squali, alieni e dinosauri i suoi dieci film più belli"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/lopera-monumentale-together-di-lorenzo-quinn-a-villa-bardini-a-firenze_1Fx8W8vWoNkxoYbpND0TWf",
+     "title": "L’opera monumentale 'Together' di Lorenzo Quinn a Villa Bardini a Firenze"
     }
    ]
   },
@@ -385,7 +364,7 @@
    "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
    "summary": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
    "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
-   "pub_ts": 1797604443,
+   "pub_ts": 1797612885,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -398,6 +377,29 @@
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/",
      "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
+   "summary": "L’amore per i classici, un disco in preparazione, il nuovo recital in scena a marzo. A 83 anni il cantautore si racconta: “Inseguo ancora la canzone perfetta, il cruccio è che la vita sfugge alle parole e alla poesia”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+   "pub_ts": 1797611516,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+     "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/",
+     "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”"
     }
    ]
   },
@@ -453,25 +455,25 @@
    ]
   },
   {
-   "category": "cultura",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE",
-   "summary": "Un film che ci riporta nel 2009 quando il regista di Dune aveva raccontato una tragedia che aveva segnato il Québec. Ora in streaming sulla piattaforma di MYmovies.",
-   "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
-   "pub_ts": 1797587335,
+   "title": "Tumore al seno, per una paziente su due il rischio di recidiva resta poco chiaro",
+   "summary": "Il dato che emerge dall’indagine “Il vissuto delle pazienti ‘N zero’ ad alto rischio” condotta da Iqvia per Europa donna mette in luce il bisogno di più informazioni e di un confronto aperto con gli specialisti",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/tumore-al-seno-per-una-paziente-su-due-il-rischio-di-recidiva-resta-poco_279e6c0f-963e-4468-b405-dbd80d27a1ae.html",
+   "pub_ts": 1797612610,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
-     "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/tumore-al-seno-per-una-paziente-su-due-il-rischio-di-recidiva-resta-poco_279e6c0f-963e-4468-b405-dbd80d27a1ae.html",
+     "title": "Tumore al seno, per una paziente su due il rischio di recidiva resta poco chiaro"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/denis-villeneuve/",
-     "title": "I blockbuster d’autore di Denis Villeneuve"
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/18/news/tumore-seno-indagine-no-alto-rischio-europa-donna-425808112/?rss",
+     "title": "Tumore al seno, ancora poca chiarezza sul rischio recidive"
     }
    ]
   },
@@ -522,29 +524,6 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
-   "summary": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-   "pub_ts": 1797586399,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-     "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/vaccini/2026/12/18/news/dalla_gravidanza_alla_terza_eta_come_cambia_il_nuovo_calendario_vaccinale-425806315/?rss",
-     "title": "Dalla gravidanza alla terza età, come cambia il nuovo calendario vaccinale"
-    }
-   ]
-  },
-  {
    "category": "cronaca",
    "contesto": [
     {
@@ -553,32 +532,37 @@
     }
    ],
    "area": null,
-   "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini",
-   "summary": "Continuano le operazioni di ricerca e soccorso, coordinate dalla Guardia Costiera, a seguito di un naufragio verificatosi questa notte lungo la costa di Lampedusa. Un gruppo di migranti, dopo che il gommone sul quale navigavano ha urtato una scogliera, è riuscito a raggiungere autonomamente la terraferma dove, intorno alle ore 00:50, in località Cala Maluk, […] L'articolo Gommone di migranti…",
-   "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
-   "pub_ts": 1797605054,
-   "n_sources": 7,
+   "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
+   "summary": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
+   "pub_ts": 1797621651,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
+     "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/18/lampedusa-strage-bambini-naufragio-gommone/",
+     "title": "La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video"
+    },
+    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
-     "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini"
+     "link": "https://www.rainews.it/video/2026/12/lampedusa-la-strage-di-donne-e-bambini-in-acqua-per-ore-ha-visto-suo-figlio-sparire-86b87c31-0fb2-4703-ba6b-a9eb37b36fe1.html",
+     "title": "Lampedusa, la strage di donne e bambini: \"In acqua per ore, ha visto suo figlio sparire\""
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/fatti/naufragio-lampedusa-18-dicembre-morti-dispersi-minori-donne-cosa-e-successo-dati-morti-rotta-mediterraneo-2026-bmkgxpjw",
-     "title": "Naufragio di migranti a Lampedusa: almeno 15 vittime. Tutti i minori a bordo sono morti o dispersi"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/",
-     "title": "Il grave naufragio a Lampedusa"
+     "title": "La strage dei bambini: Lampedusa piange altri morti in mare"
     },
     {
      "name": "la Repubblica",
      "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
-     "title": "Gommone di migranti contro gli scogli a Lampedusa: morti in 14, 6 erano bambini fra i 5 e i 10 anni"
+     "title": "Gommone di migranti contro gli scogli a Lampedusa: 15 morti, 7 erano bambini"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -593,56 +577,107 @@
     {
      "name": "Il Sole 24 Ore Società",
      "link": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
-     "title": "Gommone di migranti naufraga al largo di Lampedusa, almeno 15 vittime. Domani Piantedosi sull’isola"
+     "title": "Strage di migranti sulle coste di Lampedusa, 15 vittime, proseguono le ricerche. Domani Piantedosi sull’isola. Le reazioni"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "Incidente aliscafo, un membro dell'equipaggio indagato",
+   "summary": "Uno dei sette componenti dell’equipaggio dell’aliscafo Rigel della società Laziomar, affondato nella notte tra mercoledì e giovedì in prossimità dello Scoglio Rosso a Ponza, è stato iscritto nel registro degli indagati della procura di Cassino guidata da Carlo Fucci. Ipotizza i reati di naufragio colposo, lesioni personali colpose, inosservanza delle norme sulla sicurezza della navigazione. […]…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
+   "pub_ts": 1797620585,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
+     "title": "Incidente aliscafo, un membro dell'equipaggio indagato"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/",
+     "title": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/ponza-recuperata-la-scatola-nera-dellaliscafo-rigel-il-vdr-alla-procura-a7dea259-a9b1-4b66-9e3e-49678e5e1de0.html",
+     "title": "Ponza, recuperata la scatola nera dell'aliscafo Rigel"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/18/aliscafo-affondato-a-ponza-disattivata-unapparecchiatura-avrebbe-evitato-il-naufragio-ce-un-indagato/8607335/",
+     "title": "Aliscafo affondato a Ponza: “Disattivata un’apparecchiatura, avrebbe evitato il naufragio”. C’è un indagato"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
-   "description": "\"Buona occasione per un cessate il fuoco permanente\", dice il leader di Kiev. Sul ponte di Crimea traffico sospeso e poi riaperto. Inaugurati i cluster di adesione dell'Ucraina all'UE. La Svezia stanzia altri 63 milioni di euro di aiuti militari",
-   "pub_ts": 1797605400,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Una neonata muore di freddo a Gaza, è la terza vittima quest'inverno",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-   "description": "Israele, notte di proteste contro il neo-governo, 25 arresti. Il premier israeliano: \"Forze israele resteranno a Gaza per molto tempo, obiettivi non ancora raggiunti\". Media: Iran colpisce 8 petroliere a Hormuz",
-   "pub_ts": 1797600355,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Verbali, email, documenti: sono due milioni i file non ancora pubblicati",
-   "link": "https://www.repubblica.it/esteri/2026/12/18/news/epstein_files_non_pubblicati_verbali_mail_documenti-425805229/?rss",
-   "description": "Una bomba che non ha ancora finito di esplodere. Dopo che, con un voto plebiscitario, il Congresso ha superato il veto di Donald Trump alla legge che impone la pubblicazione di ulteriori documenti sul caso Jeffrey Epstein, lo stesso tycoon ha cercato di prendere (di nuovo) le distanze dal finanziere pedofilo, morto suicida in carcere. […] L'articolo Caso Epstein, Trump dice: “Non era un mio…",
-   "pub_ts": 1797598361,
+   "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
+   "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
+   "description": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la frase scatena le polemiche",
+   "pub_ts": 1797618660,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Regno Unito, Burnham annuncia un piano per abolire la Camera dei Lord. Il monito di Buckingham Palace",
-   "link": "https://www.adnkronos.com/internazionale/esteri/regno-unito-burnham-piano-abolizione-camera-lord_5FJwp4h3QzdzvfCEyDrJcj",
-   "description": "LONDRA - Andy Burnham svela le sue carte: il premier britannico ha presentato oggi in Parlamento il suo atteso “piano decennale” per trasformare la Gran Bretagna e mettere fine, nelle...",
-   "pub_ts": 1797526940,
+   "title": "Condono, salta la riapertura della sanatoria 2003: ripreso il voto sulla manovra",
+   "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+   "description": "La riformulazione di un emendamento alla manovra di FdI ammette le domande “inammissibili, respinte o non presentate” ventitré anni fa. Il regalo elettorale della destra a Campania e Marche. Via libera di Giuli: in linea con i vincoli paesaggistici",
+   "pub_ts": 1797622380,
+   "source": "Rai News",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Campo largo, Avs: “Ancora stallo ma si va avanti, non esiste altra alleanza”. Contatti Schlein-Conte",
+   "link": "https://www.repubblica.it/politica/2026/12/18/news/pd_m5s_schlein_conte_campo_largo_mediazione_avs-425806590/",
+   "description": "Conferenza stampa di Bonelli e Fratoianni dopo che il no alla loro proposta di mediazione da parte di Conte. La leader dem sente l’alleato 5S: l’intenzione, fanno sapere dagli staff, è sciogliere “gli ultimi nodi programmatici” rimasti",
+   "pub_ts": 1797613226,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
+   "description": "(Adnkronos) - La scorsa settimana, nel sud della Striscia, era deceduto un neonato di 11 giorni sempre a causa del gelo",
+   "pub_ts": 1797620542,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "\"Russia deve usare le armi nucleari contro l'Ucraina?\", il sondaggio segreto di Putin",
+   "link": "https://www.adnkronos.com/internazionale/esteri/russia-ucraina-putin-armi-nucleari-sondaggio_4hx2wZ8slYbLDsujdAPpSQ",
+   "description": "Il Moscow Times ha esaminato le schermate del questionario del VTsIOM, l’istituto statale russo. Le domande sono rivolte a un gruppo di 1.800 persone",
+   "pub_ts": 1797602194,
    "source": "Adnkronos Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Meloni, cordoglio per le vittime del tragico naufragio a Lampedusa",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/meloni-cordoglio-per-le-vittime-del-tragico-naufragio-a-lampedusa_d319679b-02e8-430f-84bf-4f3b7e90a4c5.html",
-   "description": "Aveva tra i 4 e 5 anni. Il suo corpo sulla riva di Cala Francese. «I miei occhi per oggi hanno visto abbastanza», ha commentato il sindaco dell’isola, Filippo Mannino.",
-   "pub_ts": 1797601785,
-   "source": "ANSA Politica",
+   "title": "Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_f4b47df7-0ed5-4e1f-b901-370d982581d7.html",
+   "description": "The King of Hollywood ha 20 episodi, c'è anche Bettie Page con l'intelligenza artificiale",
+   "pub_ts": 1797616126,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
-   "section": "politica"
+   "section": "tech"
+  },
+  {
+   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+   "description": "A pochi giorni dal lancio del nuovo modello di intelligenza artificiale, sui social si moltiplicano gli esperimenti che mostrerebbero come sia possibile ricostruire informazioni riservate attraverso immagini e filmati. A preoccupare è la capacità della tecnologia di interpretare dettagli che normalmente non consideriamo una minaccia per la nostra privacy L'articolo Le paure con l’ultimo modello…",
+   "pub_ts": 1797610823,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
   },
   {
    "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio",
@@ -663,38 +698,20 @@
    "section": "tech"
   },
   {
-   "title": "Cresce l'uso dell'IA nel giornalismo, per under 40 fonti digitali prima scelta",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/17/cresce-luso-dellia-nel-giornalismo-per-under-40-fonti-digitali-prima_9fe3f4f9-1c46-416f-9c8b-db3bb85e2c4a.html",
-   "description": "Osservatorio Agcom, in testa motori di ricerca (78,1%) e messaggistica istantanea (67,6%)",
-   "pub_ts": 1797589497,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Google permetterà alle scuole di disattivare l'IA e pagherà un miliardo di dollari",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/17/news/google_disattivare_ia_scuole-425803216/?rss",
-   "description": "L’accordo con le autorità americane nasce dalle accuse di violazione della privacy dei bambini sotto i 13 anni. Scuole e genitori, anche in Italia, potranno disattivare le funzioni di intelligenza artificiale del motore di ricerca",
-   "pub_ts": 1797509853,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Tre nomi di Florence Knapp è l'esordio straniero più venduto in Italia nel 2026",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/17/tre-nomi-di-florence-knapp-e-lesordio-straniero-piu-venduto-in-italia-nel_2ef8e831-ca1c-45d3-9941-c3a079e04e8d.html",
-   "description": "75mila copie vendute e 13 edizioni dalla pubblicazione a febbraio 2026 per Garzanti",
-   "pub_ts": 1797589963,
-   "source": "ANSA Cultura",
+   "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
+   "description": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
+   "pub_ts": 1797616628,
+   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Steven Spielberg, 80 anni con un western all'orizzonte",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/14/spielberg-80-anni-con-un-western-allorizzonte_145a8e14-87a7-4b30-a425-e5b259f43ae9.html",
-   "description": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
-   "pub_ts": 1797586774,
-   "source": "ANSA",
+   "title": "Grande opera di Quinn a Firenze, regalo Natale Fondazione Cr alla città",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/17/grande-opera-di-quinn-a-firenze-regalo-natale-fondazione-cr-alla-citta_c352f1b0-d6ae-4aa6-886f-8b04144de343.html",
+   "description": "(Adnkronos) - Il regalo di Natale della Fondazione CR Firenze alla città: dal 23 dicembre al 30 marzo 2027 nella Terrazza Panoramica. Al tramonto la scultura si illumina e diventa visibile dai Lungarni",
+   "pub_ts": 1797548400,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -702,7 +719,16 @@
    "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
    "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
    "description": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
-   "pub_ts": 1797604443,
+   "pub_ts": 1797612885,
+   "source": "Repubblica Spettacoli",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+   "description": "L’amore per i classici, un disco in preparazione, il nuovo recital in scena a marzo. A 83 anni il cantautore si racconta: “Inseguo ancora la canzone perfetta, il cruccio è che la vita sfugge alle parole e alla poesia”",
+   "pub_ts": 1797611516,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
@@ -726,13 +752,13 @@
    "section": "cultura"
   },
   {
-   "title": "Polytechnique, alle origini del cinema di Denis Villeneuve. Su MYmovies ONE",
-   "link": "https://www.repubblica.it/spettacoli/mymovies-one/2026/12/18/news/polytechnique-425806370/?rss",
-   "description": "Un film che ci riporta nel 2009 quando il regista di Dune aveva raccontato una tragedia che aveva segnato il Québec. Ora in streaming sulla piattaforma di MYmovies.",
-   "pub_ts": 1797587335,
-   "source": "Repubblica Spettacoli",
+   "title": "Tumore al seno, per una paziente su due il rischio di recidiva resta poco chiaro",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/tumore-al-seno-per-una-paziente-su-due-il-rischio-di-recidiva-resta-poco_279e6c0f-963e-4468-b405-dbd80d27a1ae.html",
+   "description": "Il dato che emerge dall’indagine “Il vissuto delle pazienti ‘N zero’ ad alto rischio” condotta da Iqvia per Europa donna mette in luce il bisogno di più informazioni e di un confronto aperto con gli specialisti",
+   "pub_ts": 1797612610,
+   "source": "ANSA Salute",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
   },
   {
    "title": "Diabete, un ANSA Incontra su come le cure innovative migliorano la vita dei pazienti",
@@ -753,20 +779,20 @@
    "section": "scienza"
   },
   {
-   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-   "description": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
-   "pub_ts": 1797586399,
-   "source": "ANSA Salute",
+   "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
+   "description": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
+   "pub_ts": 1797621651,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "cronaca"
   },
   {
-   "title": "Gommone di migranti contro una scogliera a Lampedusa, morte 15 persone: 8 donne e 7 bambini",
-   "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
-   "description": "Continuano le operazioni di ricerca e soccorso, coordinate dalla Guardia Costiera, a seguito di un naufragio verificatosi questa notte lungo la costa di Lampedusa. Un gruppo di migranti, dopo che il gommone sul quale navigavano ha urtato una scogliera, è riuscito a raggiungere autonomamente la terraferma dove, intorno alle ore 00:50, in località Cala Maluk, […] L'articolo Gommone di migranti…",
-   "pub_ts": 1797605054,
-   "source": "Rai News",
+   "title": "Incidente aliscafo, un membro dell'equipaggio indagato",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
+   "description": "Uno dei sette componenti dell’equipaggio dell’aliscafo Rigel della società Laziomar, affondato nella notte tra mercoledì e giovedì in prossimità dello Scoglio Rosso a Ponza, è stato iscritto nel registro degli indagati della procura di Cassino guidata da Carlo Fucci. Ipotizza i reati di naufragio colposo, lesioni personali colpose, inosservanza delle norme sulla sicurezza della navigazione. […]…",
+   "pub_ts": 1797620585,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
   }
