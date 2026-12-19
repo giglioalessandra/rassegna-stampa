@@ -1,6 +1,6 @@
 {
- "generated_at": 1797636536,
- "updated_at": 1797636536,
+ "generated_at": 1797655548,
+ "updated_at": 1797655548,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -24,8 +24,8 @@
    "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
    "summary": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "pub_ts": 1797633015,
-   "n_sources": 6,
+   "pub_ts": 1797654248,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
@@ -50,8 +50,13 @@
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/18/news/condono_governo_riapertura_sanatoria_2003_berlusconi_italia-425807528/",
-     "title": "Ultimo blitz sul condono, poi il dietrofront. Salta la riapertura della sanatoria 2003 di Berlusconi"
+     "link": "https://www.repubblica.it/economia/2026/12/18/diretta/manovra_voto_camera_condono_campania_ia_governo_meloni-425806965/",
+     "title": "Manovra, rush finale alla Camera. Ok al condono con il silenzio-assenso, passa la norma sulle dighe"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/manovra-notte-di-trattative-passa-lidroelettrico-condono-ridimensionato/",
+     "title": "Manovra, notte di trattative: passa l’idroelettrico, condono ridimensionato"
     },
     {
      "name": "Il Sole 24 Ore Società",
@@ -65,10 +70,10 @@
    "contesto": [],
    "area": "mondo",
    "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
-   "summary": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la frase scatena le polemiche",
+   "summary": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la...",
    "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
    "pub_ts": 1797625878,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -85,11 +90,6 @@
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/michelle-obama-confessione-sex-toys_zazlrITpuS0bB6hXg1JNa",
      "title": "Michelle Obama, la confessione: \"Le mie figlie mi danno consigli sui sex toys: prendo appunti\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/",
-     "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”"
     }
    ]
   },
@@ -167,31 +167,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Hezbollah e Libano",
-     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
    "area": "italia",
-   "title": "Beirut in fiamme, l'ira di Hezbollah scuote la fragile convivenza del Libano",
-   "summary": "La capitale libanese è militarizzata e da giorni i sostenitori di Hezbollah assediano le sedi governative e diversi quartieri della città, accusando il governo di piegarsi ai diktat americani e israeliani. Linea dura dell’esecutivo, ma il paese sfinito dalla guerra e dalla crisi economica rischia di spaccarsi",
-   "link": "https://www.rainews.it/video/2026/12/beirut-in-fiamme-ira-hezbollah-scuote-la-fragile-convivenza-del-libano-lucia-goracci-reportage-tg3-8e26fc90-1598-4012-9b44-59e12550b130.html",
-   "pub_ts": 1797619260,
-   "n_sources": 2,
+   "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini",
+   "summary": "Bonelli ruvido sull’ex premier: «Difendere gli ospedali è pacifista». I rossoverdi consultano tutti gli alleati: «Lavoriamo per l’unità»",
+   "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
+   "pub_ts": 1797638400,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/beirut-in-fiamme-ira-hezbollah-scuote-la-fragile-convivenza-del-libano-lucia-goracci-reportage-tg3-8e26fc90-1598-4012-9b44-59e12550b130.html",
-     "title": "Beirut in fiamme, l'ira di Hezbollah scuote la fragile convivenza del Libano"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
+     "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/newsletter/0bfe8e8380bf8f1db8a53bfbf19bab19/",
+     "title": "Montecit. – Nella stanza di Conte e di Schlein"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/libano-straziato-hezbollah-piazza-governo-trincea-beirut-militarizzata-vp2jthp1",
-     "title": "Il Libano straziato: Hezbollah in piazza, governo in trincea, Beirut militarizzata"
+     "link": "https://www.editorialedomani.it/politica/italia/campo-largo-sostegno-militare-ucraina-m5s-pd-avs-cosa-succede-programma-h0p6hw8z",
+     "title": "Conte boccia pure Avs. Schlein verso il sì sul «sostegno a Kiev»"
     }
    ]
   },
@@ -299,7 +304,7 @@
    "title": "Luigi Mangione condannato a poco più di 35 anni di carcere",
    "summary": "Luigi Mangione è stato condannato a poco più di 35 anni di carcere, per l’esattezza 425 mesi, per l’omicidio dell’amministratore delegato di UnitedHealthCare Brian Thompson. Il 28enne ha ascoltato la sentenza in piedi, accanto ai suoi avvocati, in un’aula gremita e sotto gli occhi della sua famiglia e di quella della vittima. La condanna delude […] L'articolo Luigi Mangione condannato a oltre 35…",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-   "pub_ts": 1797633374,
+   "pub_ts": 1797634821,
    "n_sources": 11,
    "documented": true,
    "sources": [
@@ -336,7 +341,7 @@
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson-oggi_XfqH6lg6BATUoUNvfA7vV",
-     "title": "Luigi Mangione condannato a 35 anni e 4 mesi di carcere: uccise l'amministratore delegato di UnitedHealthcare"
+     "title": "Luigi Mangione condannato a 35 anni e mezzo di carcere: uccise l'amministratore delegato di UnitedHealthcare"
     },
     {
      "name": "Open",
@@ -392,45 +397,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
-   "summary": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
-   "pub_ts": 1797612885,
+   "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\"",
+   "summary": "Da ventun anni è al timone dello show che domani celebra il finale di stagione. Qui la conduttrice fa un bilancio. E si racconta. “Il profumogate una ‘ mariottata’. Maria De Filippi è bravissima: per sua fortuna è anche produttrice dei suoi programmi”",
+   "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
+   "pub_ts": 1797639900,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
-     "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
+     "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\""
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/",
-     "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
-   "summary": "L’amore per i classici, un disco in preparazione, il nuovo recital in scena a marzo. A 83 anni il cantautore si racconta: “Inseguo ancora la canzone perfetta, il cruccio è che la vita sfugge alle parole e alla poesia”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
-   "pub_ts": 1797611516,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
-     "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/",
-     "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/milly_carlucci_ballando_intervista_finale-425804210/?rss",
+     "title": "Milly Carlucci: “Ballando? Una terapia di gruppo. Io non mollerò mai”"
     }
    ]
   },
@@ -486,6 +468,34 @@
    ]
   },
   {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
+    }
+   ],
+   "area": null,
+   "title": "Il film di cui Steven Spielberg parla meno volentieri",
+   "summary": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
+   "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
+   "pub_ts": 1797586774,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
+     "title": "Il film di cui Steven Spielberg parla meno volentieri"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/18/news/steven_spielberg_80_anni_dieci_film_lo_squalo_jurassic_park-425806106/?rss",
+     "title": "Steven Spielberg compie 80 anni: tra squali, alieni e dinosauri i suoi dieci film più belli"
+    }
+   ]
+  },
+  {
    "category": "scienza",
    "contesto": [],
    "area": null,
@@ -510,24 +520,24 @@
   },
   {
    "category": "scienza",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
    "area": null,
-   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
-   "summary": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-   "pub_ts": 1797586399,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Parkinson, approvate le Linee di indirizzo nazionali sui percorsi di cura",
+   "summary": "Assegnati 10 milioni stanziati dalla manovra 2026, riconosciuto ruolo di pazienti",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/parkinson-approvate-le-linee-di-indirizzo-nazionali-sui-percorsi-di-cura_d5518019-193c-472b-832f-8c68cac22714.html",
+   "pub_ts": 1797617688,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-     "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/vaccini/2026/12/18/news/dalla_gravidanza_alla_terza_eta_come_cambia_il_nuovo_calendario_vaccinale-425806315/?rss",
-     "title": "Dalla gravidanza alla terza età, come cambia il nuovo calendario vaccinale"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/parkinson-approvate-le-linee-di-indirizzo-nazionali-sui-percorsi-di-cura_d5518019-193c-472b-832f-8c68cac22714.html",
+     "title": "Parkinson, approvate le Linee di indirizzo nazionali sui percorsi di cura"
     }
    ]
   },
@@ -535,22 +545,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
-   "summary": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-   "pub_ts": 1797527028,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
+   "summary": "Esame isola la proteina Tau cerebrale e distingue la malattia dalla Sla",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
+   "pub_ts": 1797607997,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-     "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/17/news/tumore_al_seno_cosi_si_riducono_le_vampate_di_calore_causate_dalle_terapie-425804528/?rss",
-     "title": "Tumore al seno, così si riducono le vampate di calore causate dalle terapie"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
+     "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue"
     }
    ]
   },
@@ -566,14 +571,24 @@
    "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
    "summary": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-   "pub_ts": 1797629018,
-   "n_sources": 9,
+   "pub_ts": 1797638400,
+   "n_sources": 10,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
      "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/le-tragedie-del-mare-nel-2013-oltre-360-morti-a-lampedusa_86e3950e-303d-4dbd-a18a-042da4705be5.html",
+     "title": "Le tragedie del mare, nel 2013 oltre 360 morti a Lampedusa"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_strage_migranti_donne_e_bambini_morti-425809133/",
+     "title": "Donne e bambini morti a Lampedusa,la strage del mare alle porte d’Europa"
     },
     {
      "name": "Rai News",
@@ -596,11 +611,6 @@
      "title": "Il grave naufragio a Lampedusa"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/gommone_di_migranti_contro_una_scogliera_a_lampedusa_morti_in_4-425805822/",
-     "title": "Gommone di migranti contro gli scogli a Lampedusa: 15 morti, 7 erano bambini"
-    },
-    {
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/12/18/hope-la-scritta-sulla-felpa-di-uno-dei-bambini-morti-nellultima-strage-di-lampedusa-limmagine-ha-commosso-anche-poliziotti-e-finanzieri/8607386/",
      "title": "“Hope”: la scritta sulla felpa di uno dei bambini morti nell’ultima strage di Lampedusa. L’immagine ha commosso anche poliziotti e finanzieri"
@@ -619,34 +629,43 @@
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
    "area": null,
-   "title": "Incidente aliscafo, un membro dell'equipaggio indagato",
-   "summary": "Uno dei sette componenti dell’equipaggio dell’aliscafo Rigel della società Laziomar, affondato nella notte tra mercoledì e giovedì in prossimità dello Scoglio Rosso a Ponza, è stato iscritto nel registro degli indagati della procura di Cassino guidata da Carlo Fucci. Ipotizza i reati di naufragio colposo, lesioni personali colpose, inosservanza delle norme sulla sicurezza della navigazione. […]…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
-   "pub_ts": 1797620585,
+   "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
+   "summary": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento...",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
+   "pub_ts": 1797638400,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
-     "title": "Incidente aliscafo, un membro dell'equipaggio indagato"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
+     "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/",
+     "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/comandante-aliscafo-ponza-indagato-naufragio-colposo/",
-     "title": "Il comandante dell’aliscafo affondato a Ponza è indagato per naufragio colposo"
+     "link": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/",
+     "title": "Il veto di Trump sugli “Epstein files” è stato ribaltato dal Congresso"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/ponza-recuperata-la-scatola-nera-dellaliscafo-rigel-il-vdr-alla-procura-a7dea259-a9b1-4b66-9e3e-49678e5e1de0.html",
-     "title": "Ponza, recuperata la scatola nera dell'aliscafo Rigel"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/18/aliscafo-affondato-a-ponza-disattivata-unapparecchiatura-avrebbe-evitato-il-naufragio-ce-un-indagato/8607335/",
-     "title": "Aliscafo affondato a Ponza: “Disattivata un’apparecchiatura, avrebbe evitato il naufragio”. C’è un indagato"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-18-dicembre-2026/",
+     "title": "Trump e gli Epstein Files, vi raccontano balle: ecco la verità sulla “sconfitta” di Donald"
     }
    ]
   }
@@ -656,7 +675,7 @@
    "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
    "description": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
-   "pub_ts": 1797633015,
+   "pub_ts": 1797654248,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -664,7 +683,7 @@
   {
    "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
    "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
-   "description": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la frase scatena le polemiche",
+   "description": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la...",
    "pub_ts": 1797625878,
    "source": "Repubblica Esteri",
    "source_priority": 1,
@@ -689,11 +708,11 @@
    "section": "politica"
   },
   {
-   "title": "Beirut in fiamme, l'ira di Hezbollah scuote la fragile convivenza del Libano",
-   "link": "https://www.rainews.it/video/2026/12/beirut-in-fiamme-ira-hezbollah-scuote-la-fragile-convivenza-del-libano-lucia-goracci-reportage-tg3-8e26fc90-1598-4012-9b44-59e12550b130.html",
-   "description": "La capitale libanese è militarizzata e da giorni i sostenitori di Hezbollah assediano le sedi governative e diversi quartieri della città, accusando il governo di piegarsi ai diktat americani e israeliani. Linea dura dell’esecutivo, ma il paese sfinito dalla guerra e dalla crisi economica rischia di spaccarsi",
-   "pub_ts": 1797619260,
-   "source": "Rai News",
+   "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini",
+   "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
+   "description": "Bonelli ruvido sull’ex premier: «Difendere gli ospedali è pacifista». I rossoverdi consultano tutti gli alleati: «Lavoriamo per l’unità»",
+   "pub_ts": 1797638400,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "politica"
   },
@@ -737,7 +756,7 @@
    "title": "Luigi Mangione condannato a poco più di 35 anni di carcere",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
    "description": "Luigi Mangione è stato condannato a poco più di 35 anni di carcere, per l’esattezza 425 mesi, per l’omicidio dell’amministratore delegato di UnitedHealthCare Brian Thompson. Il 28enne ha ascoltato la sentenza in piedi, accanto ai suoi avvocati, in un’aula gremita e sotto gli occhi della sua famiglia e di quella della vittima. La condanna delude […] L'articolo Luigi Mangione condannato a oltre 35…",
-   "pub_ts": 1797633374,
+   "pub_ts": 1797634821,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
@@ -752,20 +771,11 @@
    "section": "cultura"
   },
   {
-   "title": "Quando un maiale in volo bloccò il traffico aereo: la pazza storia della copertina di “Animals”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/animals_pink_floyd_copertina_maiale_battersea-425806973/?rss",
-   "description": "A cinquant’anni dal capolavoro dei Pink Floyd, il libretto accluso al maxicofanetto celebrativo in uscita a gennaio svela come fu realizzata, a Londra, la sua mitica cover. Con l’epopea del suino gonfiabile che, sotto lo sguardo dei cecchini della polizia, arrivò a seimila metri d’altezza",
-   "pub_ts": 1797612885,
-   "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
-   "description": "L’amore per i classici, un disco in preparazione, il nuovo recital in scena a marzo. A 83 anni il cantautore si racconta: “Inseguo ancora la canzone perfetta, il cruccio è che la vita sfugge alle parole e alla poesia”",
-   "pub_ts": 1797611516,
-   "source": "Repubblica Spettacoli",
+   "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\"",
+   "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
+   "description": "Da ventun anni è al timone dello show che domani celebra il finale di stagione. Qui la conduttrice fa un bilancio. E si racconta. “Il profumogate una ‘ mariottata’. Maria De Filippi è bravissima: per sua fortuna è anche produttrice dei suoi programmi”",
+   "pub_ts": 1797639900,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -788,6 +798,15 @@
    "section": "cultura"
   },
   {
+   "title": "Il film di cui Steven Spielberg parla meno volentieri",
+   "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
+   "description": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
+   "pub_ts": 1797586774,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
    "title": "Tumore al seno, per una paziente su due il rischio di recidiva resta poco chiaro",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/tumore-al-seno-per-una-paziente-su-due-il-rischio-di-recidiva-resta-poco_279e6c0f-963e-4468-b405-dbd80d27a1ae.html",
    "description": "Il dato che emerge dall’indagine “Il vissuto delle pazienti ‘N zero’ ad alto rischio” condotta da Iqvia per Europa donna mette in luce il bisogno di più informazioni e di un confronto aperto con gli specialisti",
@@ -797,19 +816,19 @@
    "section": "scienza"
   },
   {
-   "title": "Intesa sul nuovo Calendario vaccinale, anche Anti-Covid e virus respiratorio sinciziale nei bambini",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/17/intesa-sul-nuovo-calendario-vaccinale-anche-anti-covid-e-virus-sinciziale_1dc4275c-dfb6-4597-85ef-8d1c4e3b97a3.html",
-   "description": "Via libera in Conferenza Stato-Regioni al documento che sostituisce lo schema del 2023 e cambia nome per includere, tra le altre cose, gli anticorpi monoclonali, il vaccino anti-VRS in gravidanza e il richiamo anti-Covid per fragili",
-   "pub_ts": 1797586399,
+   "title": "Parkinson, approvate le Linee di indirizzo nazionali sui percorsi di cura",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/parkinson-approvate-le-linee-di-indirizzo-nazionali-sui-percorsi-di-cura_d5518019-193c-472b-832f-8c68cac22714.html",
+   "description": "Assegnati 10 milioni stanziati dalla manovra 2026, riconosciuto ruolo di pazienti",
+   "pub_ts": 1797617688,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Tumore del seno, Aifa approva farmaco per vampate di calore indotte dalle terapie",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/17/tumore-del-seno-aifa-approva-farmaco-per-vampate-di-calore-indotte_c63c83a2-3833-47d8-8be5-520f7bd9f73d.html",
-   "description": "Via libera alla rimborsabilità di elinzanetant, il primo trattamento non ormonale per contrastare i sintomi della menopausa indotta dalle cure endocrine adiuvanti, presenti nel 70% delle pazienti",
-   "pub_ts": 1797527028,
+   "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
+   "description": "Esame isola la proteina Tau cerebrale e distingue la malattia dalla Sla",
+   "pub_ts": 1797607997,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
@@ -818,17 +837,17 @@
    "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
    "description": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
-   "pub_ts": 1797629018,
+   "pub_ts": 1797638400,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Incidente aliscafo, un membro dell'equipaggio indagato",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/incidente-aliscafo-un-membro-dellequipaggio-indagato_f9357862-f194-4da4-83ea-e43b3cfb1dd6.html",
-   "description": "Uno dei sette componenti dell’equipaggio dell’aliscafo Rigel della società Laziomar, affondato nella notte tra mercoledì e giovedì in prossimità dello Scoglio Rosso a Ponza, è stato iscritto nel registro degli indagati della procura di Cassino guidata da Carlo Fucci. Ipotizza i reati di naufragio colposo, lesioni personali colpose, inosservanza delle norme sulla sicurezza della navigazione. […]…",
-   "pub_ts": 1797620585,
-   "source": "ANSA Cronaca",
+   "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
+   "description": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento...",
+   "pub_ts": 1797638400,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   }
