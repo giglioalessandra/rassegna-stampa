@@ -1,6 +1,6 @@
 {
- "generated_at": 1797709201,
- "updated_at": 1797709201,
+ "generated_at": 1797720819,
+ "updated_at": 1797720819,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -21,13 +21,18 @@
     }
    ],
    "area": "mondo",
-   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
+   "title": "La Romania: 'Droni russi contro tre navi mercantili'. Allerta nel Mar Nero",
    "summary": "Un caccia F-16 romeno ha abbattuto un drone nello spazio aereo del Paese, sopra il Mar Nero. Lo ha reso noto il ministero della Difesa, dopo che il presidente Nicusor Dan ha attribuito alla Russia la responsabilità di attacchi contro navi mercantili e di un’intensificazione delle ostilità. La Romania, Stato membro della Nato, condivide un […] L'articolo Attacchi contro navi mercantili nel Mar…",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
-   "pub_ts": 1797705988,
-   "n_sources": 6,
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+   "pub_ts": 1797713248,
+   "n_sources": 8,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+     "title": "La Romania: 'Droni russi contro tre navi mercantili'. Allerta nel Mar Nero"
+    },
     {
      "name": "ANSA Europa",
      "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
@@ -37,6 +42,16 @@
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/droni-russi-sulle-navi-rumene-macron-denuncia-lescalation-di-mosca_376f104c-1cc3-469f-86b3-8e9444ea302e.html",
      "title": "Droni russi sulle navi rumene, Macron denuncia l'escalation di Mosca"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/europa/romania-certa-mosca-droni-navi-ue-reagisce-er3hi2ov",
+     "title": "La Romania: «È certo» che sia Mosca ad attaccare le navi coi droni. L’Ue reagisce"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/droni-su-tre-mercantili-al-largo-della-romania-un-capitano-disperso-bucarest-accusa-mosca-c590a944-25a0-40d1-91bd-eedce1e9bdac.html",
+     "title": "Droni su tre mercantili al largo della Romania, un capitano disperso. Bucarest accusa Mosca"
     },
     {
      "name": "Il Post",
@@ -49,14 +64,61 @@
      "title": "Guerra in Ucraina, la Romania accusa la Russia di attacchi con droni nel Mar Nero: \"Ci sono le prove\""
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/raid-russi-su-zaporizhzhia-un-morto-e-tre-feriti-tra-cui-una-bambina-wr3v7inb",
-     "title": "Droni attaccano navi sul Mar Nero al largo della Romania, Bucarest accusa Mosca"
-    },
-    {
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/12/19/mar-nero-drone-abbattuto-romania-notizie/8608054/",
      "title": "Attacchi contro navi mercantili nel Mar Nero, la Romania: “E’ opera della Russia”. E abbatte un drone. Macron: “Mosca sceglie l’escalation”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”",
+   "summary": "Il generale 53enne, diventato il volto della resistenza ucraina nei primi due anni guerra, ha presentato le dimissioni senza discuterne con il presidente che ha appreso la notizia dalla stampa. Il suo ritorno a Kiev può essere legato a una discesa in campo in politica, nei sondaggi è davanti al leader",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
+   "pub_ts": 1797718260,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
+     "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html",
+     "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/-romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi-_68816ad1-4acb-4a54-82af-8b31e33aa94e.html",
+     "title": "++ Romania, 'ad attaccare le navi mercantili sono stati droni russi' ++"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-0b11523f-2d47-444d-b9ce-fcd375b94c82.html",
+     "title": "Droni russi su 3 cargo in acque romene. L'ex generale Zaluzhny si dimette da ambasciatore a Londra"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/",
+     "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/raid-russi-su-zaporizhzhia-un-morto-e-tre-feriti-tra-cui-una-bambina-wr3v7inb",
+     "title": "Droni attaccano navi sul Mar Nero al largo della Romania, Bucarest accusa Mosca"
     }
    ]
   },
@@ -116,22 +178,22 @@
     }
    ],
    "area": "italia",
-   "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
+   "title": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro",
    "summary": "Critiche da Scalfarotto di Italia Viva che denuncia uno «squilibrio nella rappresentanza delle diverse culture bioetiche» e sottolinea che tra gli undici nuovi componenti non c’è nessun esponente della tradizione laica e liberale",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
-   "pub_ts": 1797704949,
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
+   "pub_ts": 1797709847,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
+     "title": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro"
+    },
+    {
      "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
      "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
-     "title": "Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente, entra Susanna Tamaro"
     },
     {
      "name": "Domani",
@@ -149,64 +211,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
     }
    ],
-   "area": "mondo",
-   "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
-   "summary": "Lo dice il New York Times. Zaluzhny si dimette da ambasciatore ucraino a Londra. Tre cargo rumeni attaccati nel Mar Nero da droni russi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-   "pub_ts": 1797705547,
+   "area": "italia",
+   "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
+   "summary": "Ok sul silenzio-assenso: gettito fino a 8,63 miliardi, ritirati i 5 emendamenti su cui le opposizioni avevano alzato le barricate. Taglio dell'Irpef del 30% per gli under 30 alla prima assunzione. Accordo sulle pensioni per Quota64",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+   "pub_ts": 1797709768,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-     "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/19/esplosioni-serbia-intelligence-statunitense-russia/",
-     "title": "Per l’intelligence statunitense dietro l’esplosione in Serbia c’è la Russia"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/19/diretta/guerra_ucraina_russia_news_oggi-425809212/",
-     "title": "Guerra Ucraina - Russia. Per l’intelligence Usa c’è Mosca dietro all’esplosione in Serbia"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    }
-   ],
-   "area": "italia",
-   "title": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
-   "summary": "Tra gli emendamenti anche carta Venezia ed estensione fondo Valore ad adottati e affidi",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
-   "pub_ts": 1797706367,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
-     "title": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+     "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_2a288289-f907-4605-8c99-b2edc805b09a.html",
-     "title": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "title": "Manovra: salta la riapertura del condono 2003. Meloni: \"Nessuna sanatoria dopo nuovi abusi\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/bilancio-meloni-difende-la-norma-sul-condono-nessuna-nuova-moratoria-u6gwfryu",
+     "title": "Bilancio, Meloni difende la norma sul condono: «Nessuna nuova moratoria»"
     }
    ]
   },
@@ -322,6 +356,34 @@
   },
   {
    "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?",
+   "summary": "Stasera su Rai 1 lo show condotto da Milly Carlucci, in cui si proclamerà il vincitore. Sette coppie in gara, il pubblico potrà sostenerle da casa attraverso RaiPlay, i cuoricini sui social e il televoto",
+   "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
+   "pub_ts": 1797720600,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
+     "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/ballando_con_le_stelle_finale_ultima_sfida_regolamento-425810278/?rss",
+     "title": "Ballando con le stelle, la finale. Si azzera tutto, notte all’ultima sfida: ecco il regolamento"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
    "contesto": [],
    "area": null,
    "title": "Márta Mészáros, morta la grande regista ungherese. Suo padre fu vittima delle purghe staliniane",
@@ -391,34 +453,6 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
      "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
-   "area": null,
-   "title": "Il film di cui Steven Spielberg parla meno volentieri",
-   "summary": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
-   "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
-   "pub_ts": 1797586774,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
-     "title": "Il film di cui Steven Spielberg parla meno volentieri"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/18/news/steven_spielberg_80_anni_dieci_film_lo_squalo_jurassic_park-425806106/?rss",
-     "title": "Steven Spielberg compie 80 anni: tra squali, alieni e dinosauri i suoi dieci film più belli"
     }
    ]
   },
@@ -506,39 +540,39 @@
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+    }
+   ],
    "area": null,
-   "title": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione' ",
+   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
    "summary": "Stamattina all'alba erano riprese le ricerche dei dispersi dopo il naufragio nelle acque di Cala Maluk. Il sindaco Mannino: “Evitare polemiche mentre recuperiamo i morti”. Piantedosi: “Non abbiamo sottovalutato, è stata una tragedia”",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-   "pub_ts": 1797708051,
-   "n_sources": 6,
+   "pub_ts": 1797719948,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-     "title": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione' "
+     "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/lampedusa-altri-morti-piantedosi-shock-non-sbagliamo-niente-ulstu26l",
+     "title": "Lampedusa, altri morti. Piantedosi shock «Non sbagliamo niente»"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/piantedosi-nessuna-sottovalutazione-momento-di-dolore-per-le-vittime-e-stata-una-tragedia-7ad2a3b8-e86e-4498-a0f6-f666f1d21b89.html",
-     "title": "Piantedosi: \"Nessuna sottovalutazione, momento di dolore per le vittime, è stata una tragedia\""
+     "link": "https://www.rainews.it/video/2026/12/naufragio-a-lampedusa-il-bilancio-sale-a-19-tra-loro-altri-bambini-b9232783-ca02-45eb-8f4a-bc001653255e.html",
+     "title": "Naufragio a Lampedusa: il bilancio sale a 19, tra loro altri bambini"
     },
     {
      "name": "la Repubblica",
      "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/",
      "title": "Lampedusa, trovati altri corpi fra cui due bambini: sale a 19 morti il bilancio del naufragio"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/la-strage-dei-bambini-giorno-di-lutto-a-lampedusa-nella-notte-soccorse-133-persone-rrwj3qma",
-     "title": "Sale a 19 il bilancio delle vittime nel naufragio di Lampedusa. Piantedosi: «Non stiamo sbagliando nulla»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/",
-     "title": "Il grave naufragio a Lampedusa"
     },
     {
      "name": "Nicola Porro",
@@ -550,11 +584,20 @@
  ],
  "articles": [
   {
-   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
+   "title": "La Romania: 'Droni russi contro tre navi mercantili'. Allerta nel Mar Nero",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
    "description": "Un caccia F-16 romeno ha abbattuto un drone nello spazio aereo del Paese, sopra il Mar Nero. Lo ha reso noto il ministero della Difesa, dopo che il presidente Nicusor Dan ha attribuito alla Russia la responsabilità di attacchi contro navi mercantili e di un’intensificazione delle ostilità. La Romania, Stato membro della Nato, condivide un […] L'articolo Attacchi contro navi mercantili nel Mar…",
-   "pub_ts": 1797705988,
-   "source": "ANSA Europa",
+   "pub_ts": 1797713248,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
+   "description": "Il generale 53enne, diventato il volto della resistenza ucraina nei primi due anni guerra, ha presentato le dimissioni senza discuterne con il presidente che ha appreso la notizia dalla stampa. Il suo ritorno a Kiev può essere legato a una discesa in campo in politica, nei sondaggi è davanti al leader",
+   "pub_ts": 1797718260,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -568,28 +611,19 @@
    "section": "politica"
   },
   {
-   "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
+   "title": "Meloni rinnova il Comitato di bioetica, entra Susanna Tamaro",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
    "description": "Critiche da Scalfarotto di Italia Viva che denuncia uno «squilibrio nella rappresentanza delle diverse culture bioetiche» e sottolinea che tra gli undici nuovi componenti non c’è nessun esponente della tradizione laica e liberale",
-   "pub_ts": 1797704949,
-   "source": "ANSA Politica",
+   "pub_ts": 1797709847,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-   "description": "Lo dice il New York Times. Zaluzhny si dimette da ambasciatore ucraino a Londra. Tre cargo rumeni attaccati nel Mar Nero da droni russi",
-   "pub_ts": 1797705547,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
-   "description": "Tra gli emendamenti anche carta Venezia ed estensione fondo Valore ad adottati e affidi",
-   "pub_ts": 1797706367,
+   "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+   "description": "Ok sul silenzio-assenso: gettito fino a 8,63 miliardi, ritirati i 5 emendamenti su cui le opposizioni avevano alzato le barricate. Taglio dell'Irpef del 30% per gli under 30 alla prima assunzione. Accordo sulle pensioni per Quota64",
+   "pub_ts": 1797709768,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -640,6 +674,15 @@
    "section": "cultura"
   },
   {
+   "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?",
+   "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
+   "description": "Stasera su Rai 1 lo show condotto da Milly Carlucci, in cui si proclamerà il vincitore. Sette coppie in gara, il pubblico potrà sostenerle da casa attraverso RaiPlay, i cuoricini sui social e il televoto",
+   "pub_ts": 1797720600,
+   "source": "Rai News",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
    "title": "Márta Mészáros, morta la grande regista ungherese. Suo padre fu vittima delle purghe staliniane",
    "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/marta_meszaros_morta_la_grande_regista_ungherese-425809718/?rss",
    "description": "È morta a Budapest a 95 anni Márta Mészáros, una delle voci più importanti del cinema europeo e la prima regista donna a vincere l’Orso d’oro, nel 1975 con “Adozione”. Era nata il 19 settembre 1931 a Kispest, alla periferia della capitale ungherese. Il padre, lo scultore László Mészáros, è stato arrestato e ucciso nel […] L'articolo È morta Márta Mészáros, la regista è stata la prima donna a…",
@@ -663,15 +706,6 @@
    "description": "La popstar si confessa nella docuserie su Apple tv",
    "pub_ts": 1797620100,
    "source": "ANSA",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Il film di cui Steven Spielberg parla meno volentieri",
-   "link": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
-   "description": "Nato il 18 dicembre 1946, il regista festeggia i suoi ottant’anni. In occasione di questo compleanno speciale, abbiamo chiesto al nostro critico cinematografico di segnalarci i suoi capolavori assoluti: da “Duel” a “The Post” passando da Indiana Jones, E.T. e Jurassic Park, ecco...",
-   "pub_ts": 1797586774,
-   "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -712,10 +746,10 @@
    "section": "scienza"
   },
   {
-   "title": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione' ",
+   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
    "description": "Stamattina all'alba erano riprese le ricerche dei dispersi dopo il naufragio nelle acque di Cala Maluk. Il sindaco Mannino: “Evitare polemiche mentre recuperiamo i morti”. Piantedosi: “Non abbiamo sottovalutato, è stata una tragedia”",
-   "pub_ts": 1797708051,
+   "pub_ts": 1797719948,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
