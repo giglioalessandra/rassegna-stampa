@@ -1,6 +1,6 @@
 {
- "generated_at": 1797676448,
- "updated_at": 1797676448,
+ "generated_at": 1797695128,
+ "updated_at": 1797695128,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,42 +12,46 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "italia",
-   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
-   "summary": "Dopo una notte tra fascicoli, riformulazioni e stop and go, votazioni e pareri da verificare, è giunto il via libera in Commissione Bilancio della Camera per l’approdo in Aula della Manovra, con il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) e Saverio Romano (Nm). La maratona per l’esame degli emendamenti […] L'articolo Manovra, via libera in Commissione…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "pub_ts": 1797675814,
+   "area": "mondo",
+   "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'",
+   "summary": "Antonio Costa: “Azioni sconsiderate di Mosca”. Incendio in un ospedale militare in Russia, morti 7 soldati. Raid su Zaporizhzhia: un morto, tra i feriti una bimba. Attacco ucraino su Rostov, centinaia di evacuati, 3 feriti. Zaluzhny si dimette da ambasciatore ucraino a Londra",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html",
+   "pub_ts": 1797692507,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-     "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html",
+     "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_95d96b4e-62d3-40b8-acc2-b8df7f80eab0.html",
-     "title": "Ok della commissione Bilancio alla manovra, domani in Aula"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/-romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi-_68816ad1-4acb-4a54-82af-8b31e33aa94e.html",
+     "title": "++ Romania, 'ad attaccare le navi mercantili sono stati droni russi' ++"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/",
+     "title": "La Romania ha accusato la Russia di avere colpito tre navi mercantili nelle sue acque territoriali"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/raid-russi-su-zaporizhzhia-un-morto-e-tre-feriti-tra-cui-una-bambina-wr3v7inb",
+     "title": "Raid russi su Zaporizhzhia: un morto e tre feriti. Droni attaccano navi sul Mar Nero, al largo della Romania"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
-     "title": "Manovra, ok alla Camera dopo maratona di 17 ore. Condono con il silenzio-assenso, pensioni: quota 64 da maggio. Il testo domani in aula"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/18/manovra-condono-edilizio-2003-riapertura-italia-domande-marzo-2027/",
-     "title": "Manovra, salta la riapertura del condono edilizio del 2003: ritirato l’emendamento di FdI. Ma passa il silenzio-assenso: cosa prevede"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/manovra-2027-commissione-bilancio-pensioni-notizie/8607633/",
-     "title": "Manovra, via libera in Commissione dopo una maratona di 17 ore: condono edilizio con silenzio assenso, pensioni a quota 64 e fondo per Crans-Montana"
+     "link": "https://www.repubblica.it/esteri/2026/12/19/diretta/guerra_ucraina_russia_news_oggi-425809212/",
+     "title": "Guerra Ucraina - Russia. Colpite navi romene nel Mar Nero, l’accusa di Bucarest: “Sono stati i droni russi”"
     }
    ]
   },
@@ -55,107 +59,74 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     }
    ],
    "area": "mondo",
-   "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
-   "summary": "Il 22 dicembre è previsto a Mar-a-Lago l’incontro tra Donald Trump e il neo premier israeliano Gadi Eisenkot. E a quattro giorni dalla prima visita negli Stati Uniti del successore di Netanyahu si scatenano le polemiche nel Congresso Usa: l’amministrazione Trump ha spinto l’iter per la fornitura a Israele di armamenti per lo più offensivi […] L'articolo Dagli Usa armi a Israele per 7 miliardi di…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
-   "pub_ts": 1797675473,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
-     "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html",
-     "title": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-news-oggi-19-dicembre-2026_Od3q9FRSapMfGi3XuVfhR",
-     "title": "Israele, da Usa vendita di armi offensive per 7 miliardi: dem contro Trump"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-922da56a-8a70-4d6a-b748-84f83b0a51dd.html",
-     "title": "Amministrazione Trump: ok a 7 miliardi in armi a Israele"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/armi-usa-israele-trump-congresso-notizie/8607704/",
-     "title": "Dagli Usa armi a Israele per 7 miliardi di dollari: l’iter avviato prima del cambio di maggioranza al Congresso"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata",
-   "summary": "Dalle storiche notti olimpiche di Calgary 1988 alle 50 vittorie in Coppa del Mondo: lo sport italiano festeggia l'icona che ha reso lo sci popolare",
-   "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
-   "pub_ts": 1797676298,
+   "title": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni",
+   "summary": "Una lettera inviata la mattina del 18 dicembre al Ministero degli Esteri e indirizzata anche al presidente, in via Bankova 11. Così Valery Zaluzhny, ex comandante in capo dell’esercito ucraino, si è dimesso dalla carica di ambasciatore di Kiev nel Regno Unito. Figura molto popolare e considerata da molti un rivale politico di Volodymyr Zelensky, […] L'articolo Zaluzhny si dimette da ambasciatore…",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/?rss",
+   "pub_ts": 1797690437,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
-     "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/?rss",
+     "title": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/19/alberto-tomba-60-anni-foto/",
-     "title": "Un po’ di foto di Alberto Tomba, che ha 60 anni"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_ef0bfdf7-5c17-407e-aa38-2caa2ad7ad67.html",
+     "title": "Si dimette Zaluzhny ambasciatore ucraino a Londra, considerato rivale di Zelensky"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/sport/sci/2026/12/19/news/alberto_tomba_60_anni_cosa_fa_oggi-425809380/",
-     "title": "I 60 anni di Alberto Tomba, il mito che stregò gli italiani. La vita tra i colli, l’olio, Tombaland"
+     "link": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/",
+     "title": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/sessantanni-a-tutta-velocita-buon-compleanno-ad-alberto-la-bomba-tomba-66d1eb75-27f8-45f0-962d-e77eeb6d81ff.html",
-     "title": "Sessant'anni a tutta velocità: buon compleanno ad Alberto \"la Bomba\" Tomba"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/zaluzhny-dimissioni-ambasciatore-londra-notizie/8607914/",
+     "title": "Zaluzhny si dimette da ambasciatore a Londra e allunga la sua ombra sul futuro di Zelensky"
     }
    ]
   },
   {
    "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
-   "summary": "I militanti del centro sociale Askatasuna hanno marciato per le vie blindate del quartiere Vanchiglia a Torino a un anno di distanza dallo sgombero del centro sociale. “In un solo anno, sono stati spesi undici milioni di euro per militarizzare la zona – denunciano gli attivisti – e i bambini continuano a giocare circondati da […] L'articolo Torino, fuochi d’artificio, cariche e lacrimogeni per…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
-   "pub_ts": 1797670988,
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    },
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": "italia",
+   "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+   "summary": "Salta l’emendamento che avrebbe escluso Amazon, Microsoft e Google dalle forniture di intelligenza artificiale nei settori strategici dello Stato. La proposta, ora ritirata, riservava alle imprese europee indipendenti da gruppi extra Ue le commesse più delicate per la sicurezza nazionale",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_7476b2f4-9198-4987-97d1-3e60f32f4c91.html",
+   "pub_ts": 1797694865,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
-     "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_7476b2f4-9198-4987-97d1-3e60f32f4c91.html",
+     "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/torino-fuochi-dartificio-cariche-e-lacrimogeni-per-lanniversario-dello-sgombero-di-askatasuna-gli-attivisti-in-un-anno-spesi-undici-milioni-per-militarizzare-il-quartier/8607610/",
-     "title": "Torino, fuochi d’artificio, cariche e lacrimogeni per l’anniversario dello sgombero di Askatasuna. Gli attivisti: “In un anno spesi undici milioni per militarizzare il quartiere”"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/via-libera-in-commissione-alla-manovra-dopo-una-maratona-di-17-ore-wp7zpfog",
+     "title": "Via libera in commissione alla manovra dopo una maratona di 17 ore"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/torino-20-minuti-lacrimogeni-e-razzi-corteo-askatasuna-AJDe1wqC",
-     "title": "Torino, 20 minuti di lacrimogeni e razzi al corteo per Askatasuna"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
+     "title": "Manovra, ok alla Camera dopo maratona di 17 ore. Condono con il silenzio-assenso, pensioni: quota 64 da maggio. Il testo domani in aula"
     }
    ]
   },
@@ -168,22 +139,60 @@
     }
    ],
    "area": "italia",
-   "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'",
-   "summary": "“Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-   "pub_ts": 1797675671,
-   "n_sources": 2,
+   "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
+   "summary": "C’è anche la scrittrice Susanna Tamaro tra i nuovi componenti del Comitato nazionale per la bioetica che è stato rinnovato oggi con decreto del Presidente del Consiglio dei Ministri. L’ingresso...",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
+   "pub_ts": 1797693494,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-     "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
+     "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-confermato-presidente-entra-susanna-tamaro_d0764ad0-a1a8-40cf-9cbc-472ced255276.html",
+     "title": "Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente, entra Susanna Tamaro"
     },
     {
      "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC",
-     "title": "Meloni: nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere"
+     "link": "https://www.ilsole24ore.com/art/meloni-rinnova-comitato-bioetica-vescovi-confermato-presidente-AJ6C0arC",
+     "title": "Meloni rinnova il Comitato di bioetica, Vescovi confermato presidente"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
+   "area": "italia",
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+   "summary": "Una Manovra da 26 miliardi. Taglio Irpef, fino a 500 euro per il ceto medio; pensioni, quota 64 per 40mila lavoratori; una tantum di 300 euro spesa sanitaria over 75; via il bollo auto fino a 80 kw, sconto su superbollo",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "pub_ts": 1797691496,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_18ae8fda-5ed2-48e7-912a-db3d34e352b2.html",
+     "title": "Manovra, via libera al taglio Irpef del 30% per under 30 al primo posto fisso"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-dal-taglio-irpef-a-quota-64-76f6c760-8e70-43a6-9977-0909da6f9bce.html",
+     "title": "Tutte le misure della Manovra, dal taglio Irpef a Quota 64"
     }
    ]
   },
@@ -242,6 +251,24 @@
    "category": "tech",
    "contesto": [],
    "area": null,
+   "title": "Google Helium: efficienza e velocità nelle attività agentiche",
+   "summary": "Gemini Helium è il nuovo modello di Google che offre prestazioni superiori al precedente Hydrogen nella programmazione agentica con costi inferiori.",
+   "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+   "pub_ts": 1797678566,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+     "title": "Google Helium: efficienza e velocità nelle attività agentiche"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
    "title": "Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'",
    "summary": "Ex commissaria Ue Vestager: \"Gli europei chiedono una alternativa\"",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/15/nasce-il-consorzio-europeo-di-piattaforme-social-competere-contro-le-big-tech_6d423e6c-5abf-4d56-b389-c70a456b01fc.html",
@@ -257,37 +284,14 @@
    ]
   },
   {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
-   "summary": "In post social si vedrebbe Astra ricostruire documenti distrutti e individuare password",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-   "pub_ts": 1797604888,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-     "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin"
-    }
-   ]
-  },
-  {
    "category": "cultura",
    "contesto": [],
    "area": null,
    "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
-   "summary": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
+   "summary": "La popstar si confessa nella docuserie su Apple tv",
    "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
    "pub_ts": 1797620100,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -304,39 +308,29 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/18/justin-timberlake-abusi-sessuali/",
      "title": "Justin Timberlake ha raccontato di aver subito abusi sessuali quando aveva tre anni, nell’asilo di una chiesa a Memphis"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617/?rss",
-     "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”"
     }
    ]
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Premi e festival del cinema",
-     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
-   "summary": "Tre volte candidato all'Oscar e premiato nei maggiori festival internazionali, a tre decenni dall'addio continua a essere un punto di riferimento inimitabile per il grande schermo",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
-   "pub_ts": 1797671894,
+   "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv",
+   "summary": "Mazzi, 'Niente di più potente del cinema per raccontare l'Italia. Grazie a Siani e Bisio'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_11584db2-4386-47f9-8dd1-383e2e685de4.html",
+   "pub_ts": 1797681835,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
-     "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema"
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_11584db2-4386-47f9-8dd1-383e2e685de4.html",
+     "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/trentanni-senza-marcello-mastroianni-il-mito-eterno-del-cinema-italiano-d4efecd2-4622-4525-b898-bde404b73a0d.html",
-     "title": "Trent'anni senza Marcello Mastroianni, il mito eterno del cinema italiano"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_c15066bd-7bc8-4b57-b186-d4a3b1829ed9.html",
+     "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv"
     }
    ]
   },
@@ -344,45 +338,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
-   "summary": "Le origini al Giambellino tra amici in galera oppure morti per droga. La recitazione scoperta per caso. E poi le esperienze sul set con grandi registi, da Avati a Salvatores, senza prendersi troppo sul serio. Confessioni di un attore che ancora si diverte. “Non mi sono mai spaccato la schiena né mi sono mai sentito un eroe come chi si alza presto e va a faticare”",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
-   "pub_ts": 1797652800,
+   "title": "Márta Mészáros, morta la grande regista ungherese. Suo padre fu vittima delle purghe staliniane",
+   "summary": "È morta a Budapest a 95 anni Márta Mészáros, una delle voci più importanti del cinema europeo e la prima regista donna a vincere l’Orso d’oro, nel 1975 con “Adozione”. Era nata il 19 settembre 1931 a Kispest, alla periferia della capitale ungherese. Il padre, lo scultore László Mészáros, è stato arrestato e ucciso nel […] L'articolo È morta Márta Mészáros, la regista è stata la prima donna a…",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/marta_meszaros_morta_la_grande_regista_ungherese-425809718/?rss",
+   "pub_ts": 1797694425,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
-     "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/marta_meszaros_morta_la_grande_regista_ungherese-425809718/?rss",
+     "title": "Márta Mészáros, morta la grande regista ungherese. Suo padre fu vittima delle purghe staliniane"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/?rss",
-     "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\"",
-   "summary": "Da ventun anni è al timone dello show che domani celebra il finale di stagione. Qui la conduttrice fa un bilancio. E si racconta. “Il profumogate una ‘ mariottata’. Maria De Filippi è bravissima: per sua fortuna è anche produttrice dei suoi programmi”",
-   "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
-   "pub_ts": 1797639900,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
-     "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\""
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/milly_carlucci_ballando_intervista_finale-425804210/?rss",
-     "title": "Milly Carlucci: “Ballando? Una terapia di gruppo. Io non mollerò mai”"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/e-morta-marta-meszaros-la-regista-e-stata-la-prima-donna-a-vincere-lorso-doro-a-berlino-il-suo-cinema-intreccio-storia-privata-e-storia-deuropa/8608031/",
+     "title": "È morta Márta Mészáros, la regista è stata la prima donna a vincere l’Orso d’oro a Berlino. Il suo cinema intrecciò storia privata e storia d’Europa"
     }
    ]
   },
@@ -395,22 +366,45 @@
     }
    ],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre",
+   "title": "Stasera in TV: film, programmi e serie di oggi sabato 19 dicembre",
    "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
-   "pub_ts": 1797602400,
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/stasera_in_tv_film_programmi_serie_di_oggi_sabato_19_dicembre-425805877/?rss",
+   "pub_ts": 1797688800,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/stasera_in_tv_film_programmi_serie_di_oggi_sabato_19_dicembre-425805877/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi sabato 19 dicembre"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/venerdi-18-dicembre-3/",
-     "title": "Venerdì 18 dicembre"
+     "link": "https://www.ilpost.it/2026/12/19/foto-sabato-19-dicembre/",
+     "title": "Sabato 19 dicembre"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
+   "summary": "Il 18 marzo, dal Teatro Storchi di Modena, prende il via “Ancora Sogni…”, il tour 2027 di Roberto Vecchioni. Uno spettacolo che intreccia canzoni e narrazione attorno a un tema centrale: il sogno come atto di resistenza, desiderio e condivisione. Il titolo si muove su un doppio registro: da un lato una domanda intima rivolta […] L'articolo Roberto Vecchioni: “Ho smesso di fumare da 11 mesi. Ho…",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+   "pub_ts": 1797686115,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+     "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/roberto-vecchioni-ho-smesso-di-fumare-da-11-mesi-ho-rinunciato-anche-allultimo-vizio-guardo-le-donne-ma-niente-pensieri-peccaminosi-a-83-anni-che-vuoi-pensare/8607892/",
+     "title": "Roberto Vecchioni: “Ho smesso di fumare da 11 mesi. Ho rinunciato anche all’ultimo vizio. Guardo le donne, ma niente pensieri peccaminosi. A 83 anni, che vuoi pensare”"
     }
    ]
   },
@@ -439,6 +433,29 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/18/news/steven_spielberg_80_anni_dieci_film_lo_squalo_jurassic_park-425806106/?rss",
      "title": "Steven Spielberg compie 80 anni: tra squali, alieni e dinosauri i suoi dieci film più belli"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Un pacemaker per lo scimpanzé Roger: è la prima volta nella storia",
+   "summary": "È avvenuto in Florida, nell’oasi “Save the Chimps” di Fort Pierce, il primo intervento per impiantare in uno scimpanzé di 35 anni un pacemaker. Ad averne avuto bisogno è stato Roger e lo si è scoperto grazie a uno dei regolari controlli che gli animali presenti in questa area svolgono. “Il nostro team comportamentale ha […] L'articolo Primo impianto della storia di un pacemaker su uno scimpianzé:…",
+   "link": "https://www.repubblica.it/green-and-blue/2026/12/18/news/pacemaker_scimpanze_roger_prima_volta_nella_storia-425806564/?rss",
+   "pub_ts": 1797689889,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2026/12/18/news/pacemaker_scimpanze_roger_prima_volta_nella_storia-425806564/?rss",
+     "title": "Un pacemaker per lo scimpanzé Roger: è la prima volta nella storia"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/primo-impianto-della-storia-di-un-pacemaker-su-uno-scimpianze-in-florida-lintervento-per-mettere-in-salvo-roger/8607136/",
+     "title": "Primo impianto della storia di un pacemaker su uno scimpianzé: in Florida l’intervento per mettere in salvo Roger"
     }
    ]
   },
@@ -489,53 +506,55 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia",
-   "summary": "Ogni inverno vicino a Rovaniemi scultori e operai rifanno da zero la struttura, solo con neve e ghiaccio: camere, bar e ristorante gelati, più venti saune",
-   "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
-   "pub_ts": 1797665040,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
-     "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia"
-    }
-   ]
-  },
-  {
    "category": "cronaca",
    "contesto": [],
    "area": null,
-   "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
-   "summary": "Tre ragazzi sono morti e altri due sono rimasti feriti in un incidente stradale avvenuto alle 2 di notte del 19 dicembre a Carignano, in provincia di Torino. I cinque viaggiavano a bordo di una Peugeot 208, quando, all’altezza di una rotonda in prossimità della provinciale, il conducente ha perso il controllo dell’auto che si […] L'articolo Morti tre ragazzi in un incidente stradale nel Torinese:…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
-   "pub_ts": 1797675400,
-   "n_sources": 4,
+   "title": "Naufragio a Lampedusa: oggi recuperati altri quattro corpi. Piantedosi sull'isola: 'Non stiamo sbagliando nulla, lavoriamo per annullare partenze'",
+   "summary": "Stamattina all'alba erano riprese le ricerche dei dispersi dopo il naufragio nelle acque di Cala Maluk. Il sindaco Mannino: “Evitare polemiche mentre recuperiamo i morti”. Piantedosi: “Non abbiamo sottovalutato, è stata una tragedia”",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+   "pub_ts": 1797694642,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
-     "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+     "title": "Naufragio a Lampedusa: oggi recuperati altri quattro corpi. Piantedosi sull'isola: 'Non stiamo sbagliando nulla, lavoriamo per annullare partenze'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/-ragazzi-morti-in-incidente-stradale-nel-torinese-carignano-03600bb6-16c9-44d3-b20d-207a4c369373.html",
-     "title": "Tre ragazzi tra 16 e 19 anni morti in incidente stradale nel Torinese"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-lampedusa-oggi-lutto-cittadino-alle-pelagie_3034083c-7896-43c2-924d-25c3c6efa93f.html",
+     "title": "Naufragio Lampedusa, oggi lutto cittadino alle Pelagie"
     },
     {
      "name": "la Repubblica",
-     "link": "https://torino.repubblica.it/cronaca/2026/12/19/news/carignanotorinese_auto_ribalta_morti_tre_ragazzi-425809366/",
-     "title": "Tragedia nel Torinese, auto si ribalta alla rotonda, morti tre ragazzi tra i 16 e i 19 anni"
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/",
+     "title": "Lampedusa, trovati altri corpi fra cui due bambini: sale a 19 morti il bilancio del naufragio"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/incidente-stradale-carignano-ragazzi-morti-notizie/8607691/",
-     "title": "Morti tre ragazzi in un incidente stradale nel Torinese: tra le vittime una 16enne"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/la-strage-dei-bambini-giorno-di-lutto-a-lampedusa-nella-notte-soccorse-133-persone-rrwj3qma",
+     "title": "Sale a 19 il bilancio delle vittime nel naufragio di Lampedusa. Piantedosi: «Non stiamo sbagliando nulla»"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti-d5b6a1b0-522e-43d2-b8cd-a953ddbcf1ed.html",
+     "title": "Notte di sbarchi a Lampedusa, arrivati sull'isola 133 migranti"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/",
+     "title": "Il grave naufragio a Lampedusa"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/piantedosi-g7-trafficanti-responsabili-tragedie-come-quella-lampedusa-AJcaPJrC",
+     "title": "Lampedusa, si aggrava il bilancio: altri quattro corpi recuperati in mare. Oggi Piantedosi sull’isola"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/lampedusa-gommone-sugli-scogli-almeno-14-morti-tra-loro-sei-bambini/",
+     "title": "Lampedusa, gommone sugli scogli. Almeno 14 morti, tra loro sei bambini"
     }
    ]
   },
@@ -544,78 +563,73 @@
    "contesto": [],
    "area": null,
    "title": "Incendio in un'abitazione a Livorno, morti marito e moglie",
-   "summary": "I soccorritori hanno provato a rianimarli appena hanno aperto le porte dell’appartamento, dove era ancora in corso un incendio. Due persone sono morte in un incendio divampato in un appartamento in piazza Santi Pietro e Paolo a Livorno. Le vittime sono un uomo di 74 anni e una donna di 67, entrambi trovati all’interno dell’abitazione […] L'articolo Livorno, scoppia incendio in una casa in centro:…",
+   "summary": "I morti erano marito e moglie, di 74 e 67 anni, ed erano conosciuti e stimati nel quartiere, nei pressi di piazza Cavour (zona centrale della città)",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
-   "pub_ts": 1797674068,
-   "n_sources": 4,
+   "pub_ts": 1797691020,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
+     "name": "ANSA Cronaca",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
      "title": "Incendio in un'abitazione a Livorno, morti marito e moglie"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/incendio-in-abitazione-a-livorno-morti-marito-e-moglie_c93c4053-c962-4590-bdd5-333649639485.html",
-     "title": "Incendio in abitazione a Livorno, morti marito e moglie"
-    },
-    {
      "name": "Rai News",
      "link": "https://www.rainews.it/articoli/2026/12/incendio-in-unabitazione-a-livorno-morti-marito-e-moglie-6c41d919-e0f9-44dc-8665-d42b50ef1c18.html",
-     "title": "Incendio in un'abitazione a Livorno, morti marito e moglie"
+     "title": "Incendio in appartamento, morti marito e moglie: ipotesi cortocircuito"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/incendio-livorno-appartamento-morti-notizie/8607657/",
-     "title": "Livorno, scoppia incendio in una casa in centro: morti un uomo di 74 anni e una donna di 67"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/19/incendio-livorno-uomo-donna-morti/",
+     "title": "Due persone sono morte a Livorno nell’incendio del loro appartamento"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "description": "Dopo una notte tra fascicoli, riformulazioni e stop and go, votazioni e pareri da verificare, è giunto il via libera in Commissione Bilancio della Camera per l’approdo in Aula della Manovra, con il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) e Saverio Romano (Nm). La maratona per l’esame degli emendamenti […] L'articolo Manovra, via libera in Commissione…",
-   "pub_ts": 1797675814,
-   "source": "ANSA",
+   "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_332c7451-88b4-4793-b019-4509f2330799.html",
+   "description": "Antonio Costa: “Azioni sconsiderate di Mosca”. Incendio in un ospedale militare in Russia, morti 7 soldati. Raid su Zaporizhzhia: un morto, tra i feriti una bimba. Attacco ucraino su Rostov, centinaia di evacuati, 3 feriti. Zaluzhny si dimette da ambasciatore ucraino a Londra",
+   "pub_ts": 1797692507,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
-   "description": "Il 22 dicembre è previsto a Mar-a-Lago l’incontro tra Donald Trump e il neo premier israeliano Gadi Eisenkot. E a quattro giorni dalla prima visita negli Stati Uniti del successore di Netanyahu si scatenano le polemiche nel Congresso Usa: l’amministrazione Trump ha spinto l’iter per la fornitura a Israele di armamenti per lo più offensivi […] L'articolo Dagli Usa armi a Israele per 7 miliardi di…",
-   "pub_ts": 1797675473,
-   "source": "ANSA",
+   "title": "Zaluzhny si dimette da ambasciatore a Londra: prepara la strada per sfidare Zelensky alle elezioni",
+   "link": "https://www.repubblica.it/esteri/2026/12/19/news/ucraina_zaluzhny_si_dimette_ambasciatore_a_londra_prepara_strada_per_sfidare_zelensky_elezioni-425810300/?rss",
+   "description": "Una lettera inviata la mattina del 18 dicembre al Ministero degli Esteri e indirizzata anche al presidente, in via Bankova 11. Così Valery Zaluzhny, ex comandante in capo dell’esercito ucraino, si è dimesso dalla carica di ambasciatore di Kiev nel Regno Unito. Figura molto popolare e considerata da molti un rivale politico di Volodymyr Zelensky, […] L'articolo Zaluzhny si dimette da ambasciatore…",
+   "pub_ts": 1797690437,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata",
-   "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
-   "description": "Dalle storiche notti olimpiche di Calgary 1988 alle 50 vittorie in Coppa del Mondo: lo sport italiano festeggia l'icona che ha reso lo sci popolare",
-   "pub_ts": 1797676298,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
-   "description": "I militanti del centro sociale Askatasuna hanno marciato per le vie blindate del quartiere Vanchiglia a Torino a un anno di distanza dallo sgombero del centro sociale. “In un solo anno, sono stati spesi undici milioni di euro per militarizzare la zona – denunciano gli attivisti – e i bambini continuano a giocare circondati da […] L'articolo Torino, fuochi d’artificio, cariche e lacrimogeni per…",
-   "pub_ts": 1797670988,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-   "description": "“Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...",
-   "pub_ts": 1797675671,
+   "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_7476b2f4-9198-4987-97d1-3e60f32f4c91.html",
+   "description": "Salta l’emendamento che avrebbe escluso Amazon, Microsoft e Google dalle forniture di intelligenza artificiale nei settori strategici dello Stato. La proposta, ora ritirata, riservava alle imprese europee indipendenti da gruppi extra Ue le commesse più delicate per la sicurezza nazionale",
+   "pub_ts": 1797694865,
    "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_0cb69f68-024e-4a06-8d1f-13c8cfe26fab.html",
+   "description": "C’è anche la scrittrice Susanna Tamaro tra i nuovi componenti del Comitato nazionale per la bioetica che è stato rinnovato oggi con decreto del Presidente del Consiglio dei Ministri. L’ingresso...",
+   "pub_ts": 1797693494,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "description": "Una Manovra da 26 miliardi. Taglio Irpef, fino a 500 euro per il ceto medio; pensioni, quota 64 per 40mila lavoratori; una tantum di 300 euro spesa sanitaria over 75; via il bollo auto fino a 80 kw, sconto su superbollo",
+   "pub_ts": 1797691496,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -638,6 +652,15 @@
    "section": "tech"
   },
   {
+   "title": "Google Helium: efficienza e velocità nelle attività agentiche",
+   "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+   "description": "Gemini Helium è il nuovo modello di Google che offre prestazioni superiori al precedente Hydrogen nella programmazione agentica con costi inferiori.",
+   "pub_ts": 1797678566,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/15/nasce-il-consorzio-europeo-di-piattaforme-social-competere-contro-le-big-tech_6d423e6c-5abf-4d56-b389-c70a456b01fc.html",
    "description": "Ex commissaria Ue Vestager: \"Gli europei chiedono una alternativa\"",
@@ -647,55 +670,46 @@
    "section": "tech"
   },
   {
-   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-   "description": "In post social si vedrebbe Astra ricostruire documenti distrutti e individuare password",
-   "pub_ts": 1797604888,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
    "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
-   "description": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
+   "description": "La popstar si confessa nella docuserie su Apple tv",
    "pub_ts": 1797620100,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
-   "description": "Tre volte candidato all'Oscar e premiato nei maggiori festival internazionali, a tre decenni dall'addio continua a essere un punto di riferimento inimitabile per il grande schermo",
-   "pub_ts": 1797671894,
+   "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_11584db2-4386-47f9-8dd1-383e2e685de4.html",
+   "description": "Mazzi, 'Niente di più potente del cinema per raccontare l'Italia. Grazie a Siani e Bisio'",
+   "pub_ts": 1797681835,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
-   "description": "Le origini al Giambellino tra amici in galera oppure morti per droga. La recitazione scoperta per caso. E poi le esperienze sul set con grandi registi, da Avati a Salvatores, senza prendersi troppo sul serio. Confessioni di un attore che ancora si diverte. “Non mi sono mai spaccato la schiena né mi sono mai sentito un eroe come chi si alza presto e va a faticare”",
-   "pub_ts": 1797652800,
-   "source": "la Repubblica",
+   "title": "Márta Mészáros, morta la grande regista ungherese. Suo padre fu vittima delle purghe staliniane",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/marta_meszaros_morta_la_grande_regista_ungherese-425809718/?rss",
+   "description": "È morta a Budapest a 95 anni Márta Mészáros, una delle voci più importanti del cinema europeo e la prima regista donna a vincere l’Orso d’oro, nel 1975 con “Adozione”. Era nata il 19 settembre 1931 a Kispest, alla periferia della capitale ungherese. Il padre, lo scultore László Mészáros, è stato arrestato e ucciso nel […] L'articolo È morta Márta Mészáros, la regista è stata la prima donna a…",
+   "pub_ts": 1797694425,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Ballando con le Stelle, Milly Carlucci: \"Sarà una finale al cardiopalma, che vinca il migliore\"",
-   "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-milly-carlucci-sara-una-finale-al-cardiopalma-che-vinca-il-migliore-9ec7a060-38da-47e7-809c-1d17b377575f.html",
-   "description": "Da ventun anni è al timone dello show che domani celebra il finale di stagione. Qui la conduttrice fa un bilancio. E si racconta. “Il profumogate una ‘ mariottata’. Maria De Filippi è bravissima: per sua fortuna è anche produttrice dei suoi programmi”",
-   "pub_ts": 1797639900,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Stasera in TV: film, programmi e serie di oggi venerdì 18 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/18/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_18_dicembre-425802276/?rss",
+   "title": "Stasera in TV: film, programmi e serie di oggi sabato 19 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/stasera_in_tv_film_programmi_serie_di_oggi_sabato_19_dicembre-425805877/?rss",
    "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797602400,
+   "pub_ts": 1797688800,
+   "source": "Repubblica Spettacoli",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Vecchioni: “A 83 anni sono felice. Il mio vizio? Basta sigari ma guardo le donne, sono come statue”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/roberto_vecchioni_sogna_ragazzo_non_smettere_mai_di_amare_l_utopia-425807982/?rss",
+   "description": "Il 18 marzo, dal Teatro Storchi di Modena, prende il via “Ancora Sogni…”, il tour 2027 di Roberto Vecchioni. Uno spettacolo che intreccia canzoni e narrazione attorno a un tema centrale: il sogno come atto di resistenza, desiderio e condivisione. Il titolo si muove su un doppio registro: da un lato una domanda intima rivolta […] L'articolo Roberto Vecchioni: “Ho smesso di fumare da 11 mesi. Ho…",
+   "pub_ts": 1797686115,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
@@ -708,6 +722,15 @@
    "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
+  },
+  {
+   "title": "Un pacemaker per lo scimpanzé Roger: è la prima volta nella storia",
+   "link": "https://www.repubblica.it/green-and-blue/2026/12/18/news/pacemaker_scimpanze_roger_prima_volta_nella_storia-425806564/?rss",
+   "description": "È avvenuto in Florida, nell’oasi “Save the Chimps” di Fort Pierce, il primo intervento per impiantare in uno scimpanzé di 35 anni un pacemaker. Ad averne avuto bisogno è stato Roger e lo si è scoperto grazie a uno dei regolari controlli che gli animali presenti in questa area svolgono. “Il nostro team comportamentale ha […] L'articolo Primo impianto della storia di un pacemaker su uno scimpianzé:…",
+   "pub_ts": 1797689889,
+   "source": "Repubblica Ambiente",
+   "source_priority": 1,
+   "section": "scienza"
   },
   {
    "title": "Tumore al seno, per una paziente su due il rischio di recidiva resta poco chiaro",
@@ -728,19 +751,10 @@
    "section": "scienza"
   },
   {
-   "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia",
-   "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
-   "description": "Ogni inverno vicino a Rovaniemi scultori e operai rifanno da zero la struttura, solo con neve e ghiaccio: camere, bar e ristorante gelati, più venti saune",
-   "pub_ts": 1797665040,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
-   "description": "Tre ragazzi sono morti e altri due sono rimasti feriti in un incidente stradale avvenuto alle 2 di notte del 19 dicembre a Carignano, in provincia di Torino. I cinque viaggiavano a bordo di una Peugeot 208, quando, all’altezza di una rotonda in prossimità della provinciale, il conducente ha perso il controllo dell’auto che si […] L'articolo Morti tre ragazzi in un incidente stradale nel Torinese:…",
-   "pub_ts": 1797675400,
+   "title": "Naufragio a Lampedusa: oggi recuperati altri quattro corpi. Piantedosi sull'isola: 'Non stiamo sbagliando nulla, lavoriamo per annullare partenze'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/notte-di-sbarchi-a-lampedusa-arrivati-sullisola-133-migranti_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+   "description": "Stamattina all'alba erano riprese le ricerche dei dispersi dopo il naufragio nelle acque di Cala Maluk. Il sindaco Mannino: “Evitare polemiche mentre recuperiamo i morti”. Piantedosi: “Non abbiamo sottovalutato, è stata una tragedia”",
+   "pub_ts": 1797694642,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
@@ -748,9 +762,9 @@
   {
    "title": "Incendio in un'abitazione a Livorno, morti marito e moglie",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
-   "description": "I soccorritori hanno provato a rianimarli appena hanno aperto le porte dell’appartamento, dove era ancora in corso un incendio. Due persone sono morte in un incendio divampato in un appartamento in piazza Santi Pietro e Paolo a Livorno. Le vittime sono un uomo di 74 anni e una donna di 67, entrambi trovati all’interno dell’abitazione […] L'articolo Livorno, scoppia incendio in una casa in centro:…",
-   "pub_ts": 1797674068,
-   "source": "ANSA",
+   "description": "I morti erano marito e moglie, di 74 e 67 anni, ed erano conosciuti e stimati nel quartiere, nei pressi di piazza Cavour (zona centrale della città)",
+   "pub_ts": 1797691020,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
   }
