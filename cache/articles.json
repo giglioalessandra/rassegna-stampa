@@ -1,6 +1,6 @@
 {
- "generated_at": 1797655548,
- "updated_at": 1797655548,
+ "generated_at": 1797676448,
+ "updated_at": 1797676448,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -14,29 +14,30 @@
     {
      "tema": "Manovra di bilancio",
      "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    },
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     }
    ],
    "area": "italia",
-   "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-   "summary": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "pub_ts": 1797654248,
-   "n_sources": 7,
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
+   "summary": "Dopo una notte tra fascicoli, riformulazioni e stop and go, votazioni e pareri da verificare, è giunto il via libera in Commissione Bilancio della Camera per l’approdo in Aula della Manovra, con il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) e Saverio Romano (Nm). La maratona per l’esame degli emendamenti […] L'articolo Manovra, via libera in Commissione…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "pub_ts": 1797675814,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-     "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
-     "title": "Manovra: salta la riapertura del condono 2003. Ok sul silenzio assenso, gettito fino a 8,63 miliardi"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_95d96b4e-62d3-40b8-acc2-b8df7f80eab0.html",
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
+     "title": "Manovra, ok alla Camera dopo maratona di 17 ore. Condono con il silenzio-assenso, pensioni: quota 64 da maggio. Il testo domani in aula"
     },
     {
      "name": "Open",
@@ -44,85 +45,9 @@
      "title": "Manovra, salta la riapertura del condono edilizio del 2003: ritirato l’emendamento di FdI. Ma passa il silenzio-assenso: cosa prevede"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/manovra-spacca-lega-fallisce-blitz-condono-legge-bilancio-governo-meloni-kyf15uxl",
-     "title": "La manovra spacca la Lega: fallisce il blitz sul condono"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/18/diretta/manovra_voto_camera_condono_campania_ia_governo_meloni-425806965/",
-     "title": "Manovra, rush finale alla Camera. Ok al condono con il silenzio-assenso, passa la norma sulle dighe"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/manovra-notte-di-trattative-passa-lidroelettrico-condono-ridimensionato/",
-     "title": "Manovra, notte di trattative: passa l’idroelettrico, condono ridimensionato"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/condono-campania-il-traguardo-via-libera-cultura-AJKLtGqC",
-     "title": "Stop al condono in Campania, salta l’emendamento sulla sanatoria 2003"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
-   "summary": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la...",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
-   "pub_ts": 1797625878,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
-     "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/michelle-obama-racconta-consigli-dalle-mie-figlie-su-quale-vibratore-usare_d8152e61-695f-4b8f-a673-73bf50785f68.html",
-     "title": "Michelle Obama racconta, consigli dalle mie figlie su quale vibratore usare"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/michelle-obama-confessione-sex-toys_zazlrITpuS0bB6hXg1JNa",
-     "title": "Michelle Obama, la confessione: \"Le mie figlie mi danno consigli sui sex toys: prendo appunti\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "Media, 'Trump ha mandato unità speciali in Europa per stretta sui visti'",
-   "summary": "L’amministrazione Trump ha dispiegato in Europa 60 agenti dell’immigrazione con il compito di esaminare, e potenzialmente negare, le richieste di visto già approvate dai funzionari consolari americani. Gli agenti sono...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/media-trump-ha-mandato-unita-speciali-in-europa-per-stretta-sui-visti_4d93b944-93f6-41fc-8aef-482b691b5a65.html",
-   "pub_ts": 1797622740,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/media-trump-ha-mandato-unita-speciali-in-europa-per-stretta-sui-visti_4d93b944-93f6-41fc-8aef-482b691b5a65.html",
-     "title": "Media, 'Trump ha mandato unità speciali in Europa per stretta sui visti'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/trump-manda-60-agenti-speciali-in-europa-per-la-stretta-sui-visti-gia-approvati-d30fd686-2cf2-44b8-8dc7-cb0016578775.html",
-     "title": "Trump manda 60 agenti speciali in Europa per la stretta sui visti già approvati"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/usa-stretta-visti-dall-europa-ora-verranno-analizzati-anche-agenti-dell-immigrazione-AJOjqGqC",
-     "title": "Usa, stretta sui visti dall’Europa: ora verranno analizzati anche da agenti dell’immigrazione"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/manovra-2027-commissione-bilancio-pensioni-notizie/8607633/",
+     "title": "Manovra, via libera in Commissione dopo una maratona di 17 ore: condono edilizio con silenzio assenso, pensioni a quota 64 e fondo per Crans-Montana"
     }
    ]
   },
@@ -139,27 +64,98 @@
     }
    ],
    "area": "mondo",
-   "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni",
-   "summary": "(Adnkronos) - La scorsa settimana, nel sud della Striscia, era deceduto un neonato di 11 giorni sempre a causa del gelo",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-   "pub_ts": 1797620542,
-   "n_sources": 3,
+   "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
+   "summary": "Il 22 dicembre è previsto a Mar-a-Lago l’incontro tra Donald Trump e il neo premier israeliano Gadi Eisenkot. E a quattro giorni dalla prima visita negli Stati Uniti del successore di Netanyahu si scatenano le polemiche nel Congresso Usa: l’amministrazione Trump ha spinto l’iter per la fornitura a Israele di armamenti per lo più offensivi […] L'articolo Dagli Usa armi a Israele per 7 miliardi di…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
+   "pub_ts": 1797675473,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-     "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
+     "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/18/media-neonata-muore-di-freddo-a-gaza-la-terza-vittima-questinverno_b075a0b8-684d-484a-be0d-019944a2f296.html",
-     "title": "Media, neonata muore di freddo a Gaza, la terza vittima quest'inverno"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_92ff880a-fcae-4f4c-b867-65cc07b721c6.html",
+     "title": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/gaza-neonata-morta-freddo_6tuxZpVDr2aiTQQr1ooFS",
-     "title": "Gaza, ministero Salute: \"Neonata di 33 giorni morta per il freddo, è la terza vittima di questo inverno\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-news-oggi-19-dicembre-2026_Od3q9FRSapMfGi3XuVfhR",
+     "title": "Israele, da Usa vendita di armi offensive per 7 miliardi: dem contro Trump"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-922da56a-8a70-4d6a-b748-84f83b0a51dd.html",
+     "title": "Amministrazione Trump: ok a 7 miliardi in armi a Israele"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/armi-usa-israele-trump-congresso-notizie/8607704/",
+     "title": "Dagli Usa armi a Israele per 7 miliardi di dollari: l’iter avviato prima del cambio di maggioranza al Congresso"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata",
+   "summary": "Dalle storiche notti olimpiche di Calgary 1988 alle 50 vittorie in Coppa del Mondo: lo sport italiano festeggia l'icona che ha reso lo sci popolare",
+   "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
+   "pub_ts": 1797676298,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
+     "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/19/alberto-tomba-60-anni-foto/",
+     "title": "Un po’ di foto di Alberto Tomba, che ha 60 anni"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/sport/sci/2026/12/19/news/alberto_tomba_60_anni_cosa_fa_oggi-425809380/",
+     "title": "I 60 anni di Alberto Tomba, il mito che stregò gli italiani. La vita tra i colli, l’olio, Tombaland"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/sessantanni-a-tutta-velocita-buon-compleanno-ad-alberto-la-bomba-tomba-66d1eb75-27f8-45f0-962d-e77eeb6d81ff.html",
+     "title": "Sessant'anni a tutta velocità: buon compleanno ad Alberto \"la Bomba\" Tomba"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
+   "summary": "I militanti del centro sociale Askatasuna hanno marciato per le vie blindate del quartiere Vanchiglia a Torino a un anno di distanza dallo sgombero del centro sociale. “In un solo anno, sono stati spesi undici milioni di euro per militarizzare la zona – denunciano gli attivisti – e i bambini continuano a giocare circondati da […] L'articolo Torino, fuochi d’artificio, cariche e lacrimogeni per…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
+   "pub_ts": 1797670988,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
+     "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/torino-fuochi-dartificio-cariche-e-lacrimogeni-per-lanniversario-dello-sgombero-di-askatasuna-gli-attivisti-in-un-anno-spesi-undici-milioni-per-militarizzare-il-quartier/8607610/",
+     "title": "Torino, fuochi d’artificio, cariche e lacrimogeni per l’anniversario dello sgombero di Askatasuna. Gli attivisti: “In un anno spesi undici milioni per militarizzare il quartiere”"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/torino-20-minuti-lacrimogeni-e-razzi-corteo-askatasuna-AJDe1wqC",
+     "title": "Torino, 20 minuti di lacrimogeni e razzi al corteo per Askatasuna"
     }
    ]
   },
@@ -167,36 +163,27 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini",
-   "summary": "Bonelli ruvido sull’ex premier: «Difendere gli ospedali è pacifista». I rossoverdi consultano tutti gli alleati: «Lavoriamo per l’unità»",
-   "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
-   "pub_ts": 1797638400,
-   "n_sources": 3,
+   "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'",
+   "summary": "“Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+   "pub_ts": 1797675671,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
-     "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+     "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/newsletter/0bfe8e8380bf8f1db8a53bfbf19bab19/",
-     "title": "Montecit. – Nella stanza di Conte e di Schlein"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/campo-largo-sostegno-militare-ucraina-m5s-pd-avs-cosa-succede-programma-h0p6hw8z",
-     "title": "Conte boccia pure Avs. Schlein verso il sì sul «sostegno a Kiev»"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/meloni-nessun-condono-nuovi-abusi-solo-ordine-dove-altri-finsero-non-vedere-AJ8X0NrC",
+     "title": "Meloni: nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere"
     }
    ]
   },
@@ -225,34 +212,6 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_5575bc52-857f-48f1-b632-837ca87bb0f9.html",
      "title": "Clark Gable rivive con l'IA per una miniserie, 'mio padre sarebbe onorato'"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
-   "summary": "A pochi giorni dal lancio del nuovo modello di intelligenza artificiale, sui social si moltiplicano gli esperimenti che mostrerebbero come sia possibile ricostruire informazioni riservate attraverso immagini e filmati. A preoccupare è la capacità della tecnologia di interpretare dettagli che normalmente non consideriamo una minaccia per la nostra privacy L'articolo Le paure con l’ultimo modello…",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-   "pub_ts": 1797610823,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-     "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/18/openai-privacy-video-virali-pin-labiale-the-verge/",
-     "title": "Le paure con l’ultimo modello di OpenAI, il labiale letto da Gpt-6.3 Astra e le chiavi di casa copiate: i dubbi e i rischi – I video"
     }
    ]
   },
@@ -298,70 +257,25 @@
    ]
   },
   {
-   "category": "cultura",
-   "contesto": [],
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
-   "title": "Luigi Mangione condannato a poco più di 35 anni di carcere",
-   "summary": "Luigi Mangione è stato condannato a poco più di 35 anni di carcere, per l’esattezza 425 mesi, per l’omicidio dell’amministratore delegato di UnitedHealthCare Brian Thompson. Il 28enne ha ascoltato la sentenza in piedi, accanto ai suoi avvocati, in un’aula gremita e sotto gli occhi della sua famiglia e di quella della vittima. La condanna delude […] L'articolo Luigi Mangione condannato a oltre 35…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-   "pub_ts": 1797634821,
-   "n_sources": 11,
-   "documented": true,
+   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
+   "summary": "In post social si vedrebbe Astra ricostruire documenti distrutti e individuare password",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+   "pub_ts": 1797604888,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-     "title": "Luigi Mangione condannato a poco più di 35 anni di carcere"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/mangione_condannato_a_oltre_35_anni_di_carcere-425809158/?rss",
-     "title": "Mangione condannato a oltre 35 anni di carcere"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_626885bf-cf42-4e23-9631-1fb060f1840f.html",
-     "title": "Luigi Mangione condannato a 35 anni di carcere"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/18/dopo-20-anni-torna-i-love-abruzzo-in-mostra-oltre-20-artisti_ab84f363-1997-4070-93a9-ebc1f02f4ea3.html",
-     "title": "Dopo 20 anni torna 'I Love Abruzzo', in mostra oltre 20 artisti"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/new-york-luigi-mangione-condannato-a-35-anni-io-non-sono-un-eroe-chiedo-scusa-a-tutti-bdbbf8ff-ece8-4b3c-a2cc-7a694d7f9292.html",
-     "title": "New York, Luigi Mangione condannato a 35 anni: \"Non sono un eroe, chiedo scusa a tutti\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/luigi-mangione-condannato-35-anni-l-uccisione-ceo-unitedhealthcare-AJLf40qC",
-     "title": "Luigi Mangione condannato a 35 anni per l’uccisione del ceo di UnitedHealthCare"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/luigi-mangione-processo-omicidio-ad-brian-thompson-oggi_XfqH6lg6BATUoUNvfA7vV",
-     "title": "Luigi Mangione condannato a 35 anni e mezzo di carcere: uccise l'amministratore delegato di UnitedHealthcare"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/18/luigi-mangione-sentenza-omicidio-brian-thompson-video/",
-     "title": "Luigi Mangione è stato condannato a oltre 35 anni di carcere, la giudice: «Due famiglie distrutte» – Il video"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/18/news/mangione_condannato_a_oltre_35_anni_di_carcere-425809158/",
-     "title": "Mangione condannato a oltre 35 anni di carcere"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/luigi-mangione-condanna-stalking/",
-     "title": "Luigi Mangione è stato condannato a più di 35 anni di carcere"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/18/luigi-mangione-condanna-omicidio-thompson-notizie/8607572/",
-     "title": "Luigi Mangione condannato a oltre 35 anni di carcere. In aula le scuse: “Non sono un eroe”. Ma qualcuno grida: “We love you”"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+     "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin"
     }
    ]
   },
@@ -371,11 +285,16 @@
    "area": null,
    "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
    "summary": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
-   "pub_ts": 1797616628,
-   "n_sources": 3,
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
+   "pub_ts": 1797620100,
+   "n_sources": 4,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
+     "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'"
+    },
     {
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
@@ -390,6 +309,57 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617/?rss",
      "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Premi e festival del cinema",
+     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
+    }
+   ],
+   "area": null,
+   "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
+   "summary": "Tre volte candidato all'Oscar e premiato nei maggiori festival internazionali, a tre decenni dall'addio continua a essere un punto di riferimento inimitabile per il grande schermo",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
+   "pub_ts": 1797671894,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
+     "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/trentanni-senza-marcello-mastroianni-il-mito-eterno-del-cinema-italiano-d4efecd2-4622-4525-b898-bde404b73a0d.html",
+     "title": "Trent'anni senza Marcello Mastroianni, il mito eterno del cinema italiano"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
+   "summary": "Le origini al Giambellino tra amici in galera oppure morti per droga. La recitazione scoperta per caso. E poi le esperienze sul set con grandi registi, da Avati a Salvatores, senza prendersi troppo sul serio. Confessioni di un attore che ancora si diverte. “Non mi sono mai spaccato la schiena né mi sono mai sentito un eroe come chi si alza presto e va a faticare”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
+   "pub_ts": 1797652800,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
+     "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/?rss",
+     "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”"
     }
    ]
   },
@@ -441,29 +411,6 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/18/venerdi-18-dicembre-3/",
      "title": "Venerdì 18 dicembre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
-   "summary": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
-   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
-   "pub_ts": 1797545069,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
-     "title": "Il rapper Luchè lancia DVLA, il suo brand di moda"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_1da64a95-9698-43b3-8c4d-7239c0214158.html",
-     "title": "Il rapper Luchè lancia DVLA, il suo brand di moda"
     }
    ]
   },
@@ -545,174 +492,130 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
-   "summary": "Esame isola la proteina Tau cerebrale e distingue la malattia dalla Sla",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
-   "pub_ts": 1797607997,
+   "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia",
+   "summary": "Ogni inverno vicino a Rovaniemi scultori e operai rifanno da zero la struttura, solo con neve e ghiaccio: camere, bar e ristorante gelati, più venti saune",
+   "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
+   "pub_ts": 1797665040,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
-     "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": null,
-   "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
-   "summary": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-   "pub_ts": 1797638400,
-   "n_sources": 10,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-     "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/le-tragedie-del-mare-nel-2013-oltre-360-morti-a-lampedusa_86e3950e-303d-4dbd-a18a-042da4705be5.html",
-     "title": "Le tragedie del mare, nel 2013 oltre 360 morti a Lampedusa"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_strage_migranti_donne_e_bambini_morti-425809133/",
-     "title": "Donne e bambini morti a Lampedusa,la strage del mare alle porte d’Europa"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/naufragio-a-lampedusa-quindici-morti-tra-donne-e-bambini-ricerche-e-inchiesta-cdf7b4ea-3e6e-493d-966e-e4897e65a7be.html",
-     "title": "Naufragio a Lampedusa: quindici morti tra donne e bambini, le ricerche e l'inchiesta"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/18/lampedusa-strage-bambini-naufragio-gommone/",
-     "title": "La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/naufragio-lampedusa-18-dicembre-morti-dispersi-minori-donne-cosa-e-successo-dati-morti-rotta-mediterraneo-2026-bmkgxpjw",
-     "title": "La strage dei bambini: Lampedusa piange altri morti in mare"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/",
-     "title": "Il grave naufragio a Lampedusa"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/18/hope-la-scritta-sulla-felpa-di-uno-dei-bambini-morti-nellultima-strage-di-lampedusa-limmagine-ha-commosso-anche-poliziotti-e-finanzieri/8607386/",
-     "title": "“Hope”: la scritta sulla felpa di uno dei bambini morti nell’ultima strage di Lampedusa. L’immagine ha commosso anche poliziotti e finanzieri"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/lampedusa-gommone-sugli-scogli-almeno-14-morti-tra-loro-sei-bambini/",
-     "title": "Lampedusa, gommone sugli scogli. Almeno 14 morti, tra loro sei bambini"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
-     "title": "Lampedusa, gommone di migranti contro una scogliera: strage di donne e bambini"
+     "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
+     "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
-   "summary": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento...",
-   "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
-   "pub_ts": 1797638400,
+   "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
+   "summary": "Tre ragazzi sono morti e altri due sono rimasti feriti in un incidente stradale avvenuto alle 2 di notte del 19 dicembre a Carignano, in provincia di Torino. I cinque viaggiavano a bordo di una Peugeot 208, quando, all’altezza di una rotonda in prossimità della provinciale, il conducente ha perso il controllo dell’auto che si […] L'articolo Morti tre ragazzi in un incidente stradale nel Torinese:…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+   "pub_ts": 1797675400,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
-     "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+     "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/-ragazzi-morti-in-incidente-stradale-nel-torinese-carignano-03600bb6-16c9-44d3-b20d-207a4c369373.html",
+     "title": "Tre ragazzi tra 16 e 19 anni morti in incidente stradale nel Torinese"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/",
-     "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto"
+     "link": "https://torino.repubblica.it/cronaca/2026/12/19/news/carignanotorinese_auto_ribalta_morti_tre_ragazzi-425809366/",
+     "title": "Tragedia nel Torinese, auto si ribalta alla rotonda, morti tre ragazzi tra i 16 e i 19 anni"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/17/stati-uniti-camera-supera-veto-trump-epstein-files/",
-     "title": "Il veto di Trump sugli “Epstein files” è stato ribaltato dal Congresso"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/incidente-stradale-carignano-ragazzi-morti-notizie/8607691/",
+     "title": "Morti tre ragazzi in un incidente stradale nel Torinese: tra le vittime una 16enne"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "Incendio in un'abitazione a Livorno, morti marito e moglie",
+   "summary": "I soccorritori hanno provato a rianimarli appena hanno aperto le porte dell’appartamento, dove era ancora in corso un incendio. Due persone sono morte in un incendio divampato in un appartamento in piazza Santi Pietro e Paolo a Livorno. Le vittime sono un uomo di 74 anni e una donna di 67, entrambi trovati all’interno dell’abitazione […] L'articolo Livorno, scoppia incendio in una casa in centro:…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
+   "pub_ts": 1797674068,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
+     "title": "Incendio in un'abitazione a Livorno, morti marito e moglie"
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-18-dicembre-2026/",
-     "title": "Trump e gli Epstein Files, vi raccontano balle: ecco la verità sulla “sconfitta” di Donald"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/incendio-in-abitazione-a-livorno-morti-marito-e-moglie_c93c4053-c962-4590-bdd5-333649639485.html",
+     "title": "Incendio in abitazione a Livorno, morti marito e moglie"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/incendio-in-unabitazione-a-livorno-morti-marito-e-moglie-6c41d919-e0f9-44dc-8665-d42b50ef1c18.html",
+     "title": "Incendio in un'abitazione a Livorno, morti marito e moglie"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/incendio-livorno-appartamento-morti-notizie/8607657/",
+     "title": "Livorno, scoppia incendio in una casa in centro: morti un uomo di 74 anni e una donna di 67"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "description": "La maggioranza ritira i cinque emendamenti sui quali le opposizioni erano scese sul piede di guerra. Le pratiche ancora pendenti dalle ultime tre sanatorie potranno essere chiuse dopo 12 o 24 mesi senza una risposta dei Comuni",
-   "pub_ts": 1797654248,
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono. Le novità",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "description": "Dopo una notte tra fascicoli, riformulazioni e stop and go, votazioni e pareri da verificare, è giunto il via libera in Commissione Bilancio della Camera per l’approdo in Aula della Manovra, con il mandato ai relatori, Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) e Saverio Romano (Nm). La maratona per l’esame degli emendamenti […] L'articolo Manovra, via libera in Commissione…",
+   "pub_ts": 1797675814,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "La rivelazione di Michelle Obama: “Ho preso consigli dalle mie figlie su quale vibratore usare”",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/michelle_obama_vinratore_consigli_figlie_sasha_malia-425805187/?rss",
-   "description": "L’ex first lady americana ha raccontato in un podcast di aver ascoltato le conversazione di Sasha e Malia con le loro amiche e di essersi ispirata a loro. “Mi piace che le giovani donne di questa generazione si sentano a proprio agio nel parlare di come procurarsi piacere”. E la...",
-   "pub_ts": 1797625878,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Media, 'Trump ha mandato unità speciali in Europa per stretta sui visti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/media-trump-ha-mandato-unita-speciali-in-europa-per-stretta-sui-visti_4d93b944-93f6-41fc-8aef-482b691b5a65.html",
-   "description": "L’amministrazione Trump ha dispiegato in Europa 60 agenti dell’immigrazione con il compito di esaminare, e potenzialmente negare, le richieste di visto già approvate dai funzionari consolari americani. Gli agenti sono...",
-   "pub_ts": 1797622740,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Nuova tragedia a Gaza, uccisa dal freddo a soli 33 giorni",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/una-neonata-muore-di-freddo-a-gaza-e-la-terza-vittima-questinverno_8ba60b36-6897-4df2-a30e-0f0a5de125c2.html",
-   "description": "(Adnkronos) - La scorsa settimana, nel sud della Striscia, era deceduto un neonato di 11 giorni sempre a causa del gelo",
-   "pub_ts": 1797620542,
+   "title": "Il Nyt: 'L'amministrazione Trump spinge l'iter per 7 miliardi in armi a Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/il-nyt-lamministrazione-trump-spinge-liter-per-7-miliardi-in-armi-a-israele_40abe017-7d84-486d-abcd-7966b8072a86.html",
+   "description": "Il 22 dicembre è previsto a Mar-a-Lago l’incontro tra Donald Trump e il neo premier israeliano Gadi Eisenkot. E a quattro giorni dalla prima visita negli Stati Uniti del successore di Netanyahu si scatenano le polemiche nel Congresso Usa: l’amministrazione Trump ha spinto l’iter per la fornitura a Israele di armamenti per lo più offensivi […] L'articolo Dagli Usa armi a Israele per 7 miliardi di…",
+   "pub_ts": 1797675473,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Schlein e Conte distanti: per l’intesa serve tempo. E spunta il lodo Bettini",
-   "link": "https://www.repubblica.it/politica/2026/12/19/news/schlein_conte_intesa_campo_largo_lodo_bettini-425809119/",
-   "description": "Bonelli ruvido sull’ex premier: «Difendere gli ospedali è pacifista». I rossoverdi consultano tutti gli alleati: «Lavoriamo per l’unità»",
-   "pub_ts": 1797638400,
-   "source": "la Repubblica",
+   "title": "Vittorie e allegria: auguri Alberto Tomba, 60 anni di vita esagerata",
+   "link": "https://www.ansa.it/sito/notizie/sport/sci/2026/12/18/tomba-brinda-ai-suoi-591-dai-fan-ancora-grazie-alberto_060553c6-f4e3-4df1-9a1e-fa5107ff7dc6.html",
+   "description": "Dalle storiche notti olimpiche di Calgary 1988 alle 50 vittorie in Coppa del Mondo: lo sport italiano festeggia l'icona che ha reso lo sci popolare",
+   "pub_ts": 1797676298,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Tensioni a Torino, lanciati lacrimogeni e razzi al corteo per Askatasuna",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/tensioni-a-torino-lanciati-lacrimogeni-e-razzi-al-corteo-per-askatasuna_1b3d7cca-095b-4544-b748-dc52f9fbc421.html",
+   "description": "I militanti del centro sociale Askatasuna hanno marciato per le vie blindate del quartiere Vanchiglia a Torino a un anno di distanza dallo sgombero del centro sociale. “In un solo anno, sono stati spesi undici milioni di euro per militarizzare la zona – denunciano gli attivisti – e i bambini continuano a giocare circondati da […] L'articolo Torino, fuochi d’artificio, cariche e lacrimogeni per…",
+   "pub_ts": 1797670988,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Meloni: 'Nessun condono per nuovi abusi, solo ordine dove altri finsero di non vedere'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
+   "description": "“Oltre 4 milioni di pratiche ferme da decenni, anche da quarant’anni. Una situazione assurda, che nessuno prima di noi aveva avuto il coraggio di affrontare. Nessun condono e nessuna sanatoria...",
+   "pub_ts": 1797675671,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
@@ -721,15 +624,6 @@
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/clark-gable-rivive-con-lia-per-una-miniserie-mio-padre_f4b47df7-0ed5-4e1f-b901-370d982581d7.html",
    "description": "The King of Hollywood ha 20 episodi, c'è anche Bettie Page con l'intelligenza artificiale",
    "pub_ts": 1797616126,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
-   "description": "A pochi giorni dal lancio del nuovo modello di intelligenza artificiale, sui social si moltiplicano gli esperimenti che mostrerebbero come sia possibile ricostruire informazioni riservate attraverso immagini e filmati. A preoccupare è la capacità della tecnologia di interpretare dettagli che normalmente non consideriamo una minaccia per la nostra privacy L'articolo Le paure con l’ultimo modello…",
-   "pub_ts": 1797610823,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -753,20 +647,38 @@
    "section": "tech"
   },
   {
-   "title": "Luigi Mangione condannato a poco più di 35 anni di carcere",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-   "description": "Luigi Mangione è stato condannato a poco più di 35 anni di carcere, per l’esattezza 425 mesi, per l’omicidio dell’amministratore delegato di UnitedHealthCare Brian Thompson. Il 28enne ha ascoltato la sentenza in piedi, accanto ai suoi avvocati, in un’aula gremita e sotto gli occhi della sua famiglia e di quella della vittima. La condanna delude […] L'articolo Luigi Mangione condannato a oltre 35…",
-   "pub_ts": 1797634821,
+   "title": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/18/polemiche-su-openai-ultimo-modello-sarebbe-usato-per-leggere-labiale-e-scoprire_eecd6df1-bed1-4190-b829-8c4932b1618a.html",
+   "description": "In post social si vedrebbe Astra ricostruire documenti distrutti e individuare password",
+   "pub_ts": 1797604888,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
+   "description": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
+   "pub_ts": 1797620100,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
-   "description": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”",
-   "pub_ts": 1797616628,
-   "source": "ANSA Cinema",
+   "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
+   "description": "Tre volte candidato all'Oscar e premiato nei maggiori festival internazionali, a tre decenni dall'addio continua a essere un punto di riferimento inimitabile per il grande schermo",
+   "pub_ts": 1797671894,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770/",
+   "description": "Le origini al Giambellino tra amici in galera oppure morti per droga. La recitazione scoperta per caso. E poi le esperienze sul set con grandi registi, da Avati a Salvatores, senza prendersi troppo sul serio. Confessioni di un attore che ancora si diverte. “Non mi sono mai spaccato la schiena né mi sono mai sentito un eroe come chi si alza presto e va a faticare”",
+   "pub_ts": 1797652800,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -785,15 +697,6 @@
    "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
    "pub_ts": 1797602400,
    "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Il rapper Luchè lancia DVLA, il suo brand di moda",
-   "link": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
-   "description": "Influenze underground, riferimenti vintage e suggestioni futuristiche",
-   "pub_ts": 1797545069,
-   "source": "ANSA",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -825,29 +728,29 @@
    "section": "scienza"
   },
   {
-   "title": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
-   "description": "Esame isola la proteina Tau cerebrale e distingue la malattia dalla Sla",
-   "pub_ts": 1797607997,
-   "source": "ANSA Salute",
+   "title": "Come fare una sauna nel ghiaccio all'interno di un hotel artico in Lapponia",
+   "link": "https://www.rainews.it/video/2026/12/come-fare-una-sauna-sulla-neve-allinterno-dellhotel-artico-costruito-interamente-con-neve-e-ghia-3a960a9a-8894-4d25-8d3b-c23d370aa3dd.html",
+   "description": "Ogni inverno vicino a Rovaniemi scultori e operai rifanno da zero la struttura, solo con neve e ghiaccio: camere, bar e ristorante gelati, più venti saune",
+   "pub_ts": 1797665040,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Gommone contro gli scogli a Lampedusa, strage di donne e bambini",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-contro-gli-scogli-a-lampedusa-strage-di-donne-e-bambini_96342136-aa0e-4895-a866-eb2905301958.html",
-   "description": "I corpi dei naufraghi individuati tra le acque di Cala Maluk, dove c'è stato l'impatto, e Cala Francese. Nessun minore vivo. La procura di Agrigento apre un'indagine. Sabato mattina Piantedosi raggiungerà l'isola. Meloni: «Necessario fermare i trafficanti di esseri umani» L'articolo La strage di donne e bambini a Lampedusa, affonda gommone di migranti: 15 morti. Cosa sappiamo – Il video proviene…",
-   "pub_ts": 1797638400,
+   "title": "Tre ragazzi tra i 16 e i 19 anni morti in un incidente stradale nel Torinese",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html",
+   "description": "Tre ragazzi sono morti e altri due sono rimasti feriti in un incidente stradale avvenuto alle 2 di notte del 19 dicembre a Carignano, in provincia di Torino. I cinque viaggiavano a bordo di una Peugeot 208, quando, all’altezza di una rotonda in prossimità della provinciale, il conducente ha perso il controllo dell’auto che si […] L'articolo Morti tre ragazzi in un incidente stradale nel Torinese:…",
+   "pub_ts": 1797675400,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
-   "link": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/?rss",
-   "description": "Il presidente Usa aveva imposto il divieto alla legge per la trasparenza sui documenti del milionario pedofilo. Il voto – 415 favorevoli e 5 contrari – è un segnale di debolezza per il tycoon: il suo partito non lo segue più ciecamente e aumentano i dubbi sul suo coinvolgimento...",
-   "pub_ts": 1797638400,
-   "source": "Repubblica Esteri",
+   "title": "Incendio in un'abitazione a Livorno, morti marito e moglie",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/-incendio-in-abitazione-a-livorno-morti-marito-e-moglie_7d1f78fa-c901-4163-9213-54fd5f0eba4d.html",
+   "description": "I soccorritori hanno provato a rianimarli appena hanno aperto le porte dell’appartamento, dove era ancora in corso un incendio. Due persone sono morte in un incendio divampato in un appartamento in piazza Santi Pietro e Paolo a Livorno. Le vittime sono un uomo di 74 anni e una donna di 67, entrambi trovati all’interno dell’abitazione […] L'articolo Livorno, scoppia incendio in una casa in centro:…",
+   "pub_ts": 1797674068,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   }
