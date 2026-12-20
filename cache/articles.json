@@ -1,6 +1,6 @@
 {
- "generated_at": 1797793864,
- "updated_at": 1797793864,
+ "generated_at": 1797808632,
+ "updated_at": 1797808632,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,48 +8,6 @@
   "scienza": 3
  },
  "items": [
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": "italia",
-   "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
-   "summary": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
-   "pub_ts": 1797790320,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
-     "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
-     "title": "Domani Eisenkot da Trump. In Libano grande manifestazione pro-Hezbollah contro il governo"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/20/hezbollah-manifestazione-beirut/",
-     "title": "Hezbollah ha bloccato il centro di Beirut con un’altra manifestazione contro il governo"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-proteste-manifestazioni-contro-governo-eisenkot-sabato-bilancio-arresti-feriti-scontri-uoqb3tj9",
-     "title": "Israele, la destra assedia il governo Eisenkot: 45 arresti e 43 agenti feriti negli scontri di Tel Aviv"
-    }
-   ]
-  },
   {
    "category": "politica",
    "contesto": [
@@ -63,22 +21,37 @@
     }
    ],
    "area": "mondo",
-   "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'",
-   "summary": "Droni russi sul mercato di Zaporizhzhia: due morti. Tre navi colpite nel Mar Nero, gli Usa accusano gli 007 di Mosca per l'esplosione nella fabbrica serba di Barič. Zelensky annuncia quasi 10 miliardi dall'Ue, per Rubio la pace resta lontana",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html",
-   "pub_ts": 1797791640,
-   "n_sources": 3,
+   "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
+   "summary": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
+   "pub_ts": 1797794825,
+   "n_sources": 6,
    "documented": true,
    "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
+     "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio"
+    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html",
      "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/kiev-colpisce-la-ferrovia-sul-ponte-di-kerch-interrotti-i-collegamenti-con-la-crimea-occupata-548a4b34-67a1-4573-bf24-3d1785d24b29.html",
-     "title": "Kiev colpisce la ferrovia sul ponte di Kerch: interrotti i collegamenti con la Crimea occupata"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/",
+     "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/lucraina-colpisce-ancora-il-ponte-di-crimea-ci-sara-sicuramente-un-seguito-w70qjuhd",
+     "title": "L’Ucraina colpisce ancora il ponte di Crimea: «Ci sarà sicuramente un seguito»"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/20/lucraina-ha-condotto-un-nuovo-attacco-contro-il-ponte-di-kerch/",
+     "title": "L’Ucraina ha condotto un nuovo attacco contro il ponte di Kerch"
     },
     {
      "name": "Adnkronos Esteri",
@@ -99,28 +72,66 @@
      "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "mondo",
-   "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”",
-   "summary": "Il Patriarca latino di Gerusalemme celebra Messa nella Chiesa della Sacra Famiglia, nella Striscia. Ieri sera scontri e arresti tra sostenitori di Netanyahu, che protestavano contro il governo Eisenkot, e forze dell'ordine",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
-   "pub_ts": 1797773588,
+   "area": "italia",
+   "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+   "summary": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
+   "pub_ts": 1797804720,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
+     "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
+     "title": "Oggi Eisenkot da Trump. In Libano grande manifestazione pro-Hezbollah contro il governo"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-violenze-netanyahu-estrema-destra-eisenkot-trump-golan-s7dy8wb8",
+     "title": "La «intifada di Netanyahu» per stroncare il governo di Eisenkot, che incontra Trump"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/20/hezbollah-manifestazione-beirut/",
+     "title": "Hezbollah ha bloccato il centro di Beirut con un’altra manifestazione contro il governo"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "italia",
+   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
+   "summary": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
+   "pub_ts": 1797801334,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
-     "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”"
+     "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
+     "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_6de9bab7-da60-4c3d-b6f1-60ce60ae6c0f.html",
-     "title": "Pizzaballa a Gaza, 'spero che possiamo immaginare un futuro diverso'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html",
+     "title": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/pizzaballa-a-gaza-invita-i-cristiani-a-guardare-avanti-alta-tensione-politica-in-israele-a7576907-ac7b-4a75-8432-a3c322293c38.html",
-     "title": "Pizzaballa a Gaza invita i cristiani a guardare avanti. Alta tensione politica in Israele"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/",
+     "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”"
     }
    ]
   },
@@ -165,27 +176,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "italia",
-   "title": "La manovra tornerà in Commissione per un aggiustamento tecnico",
-   "summary": "La commissione Bilancio della Camera approva il testo: ci sono Quota 104 e la stabilizzazione dei precari del Cnr, l’exit tax e un fondo per i feriti di Crans-Montana. Il governo fa un passo indietro sul condono, ma non sull’idroelettrico",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-   "pub_ts": 1797784591,
-   "n_sources": 2,
+   "area": "mondo",
+   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
+   "summary": "Il presidente romeno Dan attribuisce alla Russia l’attacco di venerdì a tre mercantili, nel frattempo si aggiungono ulteriori incursioni aeree. Macron interviene parlando di «escalation» di Mosca e anche von der Leyen non ha dubbi: «Condanno fermamente gli attacchi della Russia»",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
+   "pub_ts": 1797713248,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-     "title": "La manovra tornerà in Commissione per un aggiustamento tecnico"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
+     "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/via-libera-in-commissione-alla-manovra-dopo-una-maratona-di-17-ore-wp7zpfog",
-     "title": "Via libera in commissione alla manovra dopo una maratona di 17 ore"
+     "link": "https://www.editorialedomani.it/politica/europa/romania-certa-mosca-droni-navi-ue-reagisce-er3hi2ov",
+     "title": "La Romania: «È certo» che sia Mosca ad attaccare le navi coi droni. L’Ue reagisce"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-romania-accusa-russia-attacchi-droni-mar-nero_1p384DN4w0IvulHbXtjHE0",
+     "title": "Guerra in Ucraina, la Romania accusa la Russia di attacchi con droni nel Mar Nero: \"Ci sono le prove\""
     }
    ]
   },
@@ -418,29 +438,6 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
-   "summary": "Un intervento mai tentato prima in Italia da donatore \"a cuore fermo\" date le condizioni dei due pazienti. A poche settimane di distanza entrambi stanno già bene",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
-   "pub_ts": 1797788094,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
-     "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/torino-doppio-trapianto-di-fegatocon-tecnica-split-salva-la-vita-a-un-bimbo-e-a-un-uomo-8a30d2a3-1a8b-4a1b-bd84-0aa7e7b3e127.html",
-     "title": "Doppio trapianto di fegato con tecnica \"split\" salva la vita a un bimbo e a un uomo"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
    "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
    "summary": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
@@ -464,6 +461,24 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
+   "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "summary": "Operazione record all'ospedale Molinette di Torino: 'Mai tentata, prima in Italia'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+   "pub_ts": 1797788094,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+     "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
    "title": "Al San Martino chirurgia più precisa e personalizzata con nuova Piastra robotica",
    "summary": "Al robot Ion sono stati aggiunti i nuovi sistemi Da Vinci 5 e Da Vinci Single Port",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/al-san-martino-chirurgia-piu-precisa-e-personalizzata-con-nuova-piastra-robotica_fc258e14-d196-4213-9c6a-7ee696e11c42.html",
@@ -480,39 +495,6 @@
   },
   {
    "category": "cronaca",
-   "contesto": [],
-   "area": null,
-   "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti",
-   "summary": "La carambola tra automezzi in direzione Verona, tra Desenzano e Sirmione. A bordo del furgone poi colpito da un'auto c'erano sei persone di nazionalità bulgara. L'autostrada è rimasta chiusa per quasi sei ore in direzione Verona",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
-   "pub_ts": 1797772380,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
-     "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/furgone-si-schianta-contro-un-mezzo-fermo-tragedia-tra-desenzano-e-sirmione-c6af51b1-3b2d-47d9-8f19-e712ef354251.html",
-     "title": "Furgone si schianta contro un mezzo fermo: tragedia tra Desenzano e Sirmione"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/20/incidente-a4-camion-furgone-morti-feriti/",
-     "title": "Furgone contro un camion fermo in autostrada, lo schianto nella notte sulla A4: tre morti e nove feriti, grave anche un bambino di 9 anni"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://milano.repubblica.it/cronaca/2026/12/20/news/brescia_furgone_camion_a4_morti_feriti-425812356/",
-     "title": "Brescia, furgone contro camion fermo in A4: tre morti e nove feriti"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
    "contesto": [
     {
      "tema": "Opposizione",
@@ -523,7 +505,7 @@
    "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
    "summary": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. I gommoni continuano ad arrivare. Ieri la visita del ministro Piantedosi",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-   "pub_ts": 1797786780,
+   "pub_ts": 1797795000,
    "n_sources": 3,
    "documented": true,
    "sources": [
@@ -547,28 +529,28 @@
  ],
  "articles": [
   {
+   "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
+   "description": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
+   "pub_ts": 1797794825,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
    "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
    "description": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
-   "pub_ts": 1797790320,
+   "pub_ts": 1797804720,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html",
-   "description": "Droni russi sul mercato di Zaporizhzhia: due morti. Tre navi colpite nel Mar Nero, gli Usa accusano gli 007 di Mosca per l'esplosione nella fabbrica serba di Barič. Zelensky annuncia quasi 10 miliardi dall'Ue, per Rubio la pace resta lontana",
-   "pub_ts": 1797791640,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
-   "description": "Il Patriarca latino di Gerusalemme celebra Messa nella Chiesa della Sacra Famiglia, nella Striscia. Ieri sera scontri e arresti tra sostenitori di Netanyahu, che protestavano contro il governo Eisenkot, e forze dell'ordine",
-   "pub_ts": 1797773588,
+   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
+   "description": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
+   "pub_ts": 1797801334,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
@@ -583,11 +565,11 @@
    "section": "politica"
   },
   {
-   "title": "La manovra tornerà in Commissione per un aggiustamento tecnico",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-   "description": "La commissione Bilancio della Camera approva il testo: ci sono Quota 104 e la stabilizzazione dei precari del Cnr, l’exit tax e un fondo per i feriti di Crans-Montana. Il governo fa un passo indietro sul condono, ma non sull’idroelettrico",
-   "pub_ts": 1797784591,
-   "source": "ANSA",
+   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
+   "description": "Il presidente romeno Dan attribuisce alla Russia l’attacco di venerdì a tre mercantili, nel frattempo si aggiungono ulteriori incursioni aeree. Macron interviene parlando di «escalation» di Mosca e anche von der Leyen non ha dubbi: «Condanno fermamente gli attacchi della Russia»",
+   "pub_ts": 1797713248,
+   "source": "ANSA Europa",
    "source_priority": 1,
    "section": "politica"
   },
@@ -682,19 +664,19 @@
    "section": "cultura"
   },
   {
-   "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
-   "description": "Un intervento mai tentato prima in Italia da donatore \"a cuore fermo\" date le condizioni dei due pazienti. A poche settimane di distanza entrambi stanno già bene",
-   "pub_ts": 1797788094,
+   "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+   "description": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
+   "pub_ts": 1797766163,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
-   "description": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
-   "pub_ts": 1797766163,
+   "title": "Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+   "description": "Operazione record all'ospedale Molinette di Torino: 'Mai tentata, prima in Italia'",
+   "pub_ts": 1797788094,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
@@ -709,19 +691,10 @@
    "section": "scienza"
   },
   {
-   "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
-   "description": "La carambola tra automezzi in direzione Verona, tra Desenzano e Sirmione. A bordo del furgone poi colpito da un'auto c'erano sei persone di nazionalità bulgara. L'autostrada è rimasta chiusa per quasi sei ore in direzione Verona",
-   "pub_ts": 1797772380,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "cronaca"
-  },
-  {
    "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
    "description": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. I gommoni continuano ad arrivare. Ieri la visita del ministro Piantedosi",
-   "pub_ts": 1797786780,
+   "pub_ts": 1797795000,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
