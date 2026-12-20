@@ -1,6 +1,6 @@
 {
- "generated_at": 1797720819,
- "updated_at": 1797720819,
+ "generated_at": 1797731124,
+ "updated_at": 1797731124,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -86,7 +86,7 @@
    "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”",
    "summary": "Il generale 53enne, diventato il volto della resistenza ucraina nei primi due anni guerra, ha presentato le dimissioni senza discuterne con il presidente che ha appreso la notizia dalla stampa. Il suo ritorno a Kiev può essere legato a una discesa in campo in politica, nei sondaggi è davanti al leader",
    "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
-   "pub_ts": 1797718260,
+   "pub_ts": 1797723060,
    "n_sources": 6,
    "documented": true,
    "sources": [
@@ -106,6 +106,11 @@
      "title": "++ Romania, 'ad attaccare le navi mercantili sono stati droni russi' ++"
     },
     {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/zaluzhny-zelensky-elezioni-presidente-ucraina_2xBZQxIDRGOqO9Wd1wSp0P",
+     "title": "Ucraina, un avversario per Zelensky: Zaluzhny si dimette da ambasciatore a Londra, sfida il presidente?"
+    },
+    {
      "name": "Rai News",
      "link": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-0b11523f-2d47-444d-b9ce-fcd375b94c82.html",
      "title": "Droni russi su 3 cargo in acque romene. L'ex generale Zaluzhny si dimette da ambasciatore a Londra"
@@ -114,58 +119,6 @@
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/",
      "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/raid-russi-su-zaporizhzhia-un-morto-e-tre-feriti-tra-cui-una-bambina-wr3v7inb",
-     "title": "Droni attaccano navi sul Mar Nero al largo della Romania, Bucarest accusa Mosca"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "Oklahoma primo Stato Usa a far causa all'amministrazione Trump sugli Esptein File",
-   "summary": "Il procuratore generale dello Stato (storicamente repubblicano) cita in giudizio il governo di Washington, chiedendo l'immediato rilascio dei documenti secretati. E commenta: \"La causa non ha nulla a che fare con la politica\"",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/oklahoma-primo-stato-usa-a-far-causa-allamministrazione-trump-sugli-esptein_b5a4b336-8943-49b1-be05-b426c36fc5c8.html",
-   "pub_ts": 1797707100,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/oklahoma-primo-stato-usa-a-far-causa-allamministrazione-trump-sugli-esptein_b5a4b336-8943-49b1-be05-b426c36fc5c8.html",
-     "title": "Oklahoma primo Stato Usa a far causa all'amministrazione Trump sugli Esptein File"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/19/news/michael_wolff_intervista_file_epstein_trump_altre_inchieste-425808666/?rss",
-     "title": "Wolff: “Quei file Epstein scottano ma ora Trump deve guardarsi soprattutto dalle altre inchieste”"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/epstein-file-oklahoma-primo-stato-usa-far-causa-trump-AJVSXorC",
-     "title": "Epstein file, Oklahoma primo stato Usa a far causa a Trump"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/epstein-files-loklahoma-e-il-primo-stato-usa-a-far-causa-allamministrazione-trump-52432c7a-1554-442d-88ef-115d38aedec3.html",
-     "title": "Epstein files, l'Oklahoma è il primo Stato Usa a far causa all'amministrazione Trump"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-18-dicembre-2026/",
-     "title": "Trump e gli Epstein Files, vi raccontano balle: ecco la verità sulla “sconfitta” di Donald"
     }
    ]
   },
@@ -209,38 +162,62 @@
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    },
-    {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
-    }
-   ],
-   "area": "italia",
-   "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
-   "summary": "Ok sul silenzio-assenso: gettito fino a 8,63 miliardi, ritirati i 5 emendamenti su cui le opposizioni avevano alzato le barricate. Taglio dell'Irpef del 30% per gli under 30 alla prima assunzione. Accordo sulle pensioni per Quota64",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-   "pub_ts": 1797709768,
+   "contesto": [],
+   "area": "mondo",
+   "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni",
+   "summary": "È morta all’età di 85 anni Ersilia Salvato, storica esponente della sinistra italiana, parlamentare per sette legislature consecutive e vicepresidente del senato dal 1996 al 2001. Una delle fondatrici di Rifondazione comunista, è stata la prima donna a ricoprire la carica di sindaco a Castellamare di Stabia, sua città natale. Nel corso della sua carrirera […] L'articolo È morta Ersilia Salvato,…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
+   "pub_ts": 1797711487,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-     "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
-     "title": "Manovra: salta la riapertura del condono 2003. Meloni: \"Nessuna sanatoria dopo nuovi abusi\""
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
+     "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/bilancio-meloni-difende-la-norma-sul-condono-nessuna-nuova-moratoria-u6gwfryu",
-     "title": "Bilancio, Meloni difende la norma sul condono: «Nessuna nuova moratoria»"
+     "link": "https://www.editorialedomani.it/fatti/e-morta-ersilia-salvato-una-signora-del-garantismo-di-sinistra-q7cj50hg",
+     "title": "È morta Ersilia Salvato, una signora del garantismo di sinistra"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/ersilia-salvato-morte-rifondazione-comunista-notizie/8608094/",
+     "title": "È morta Ersilia Salvato, ex vicepresidente del Senato e storica esponente della sinistra. Fu tra le fondatrici di Rifondazione comunista"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
+   "area": "italia",
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+   "summary": "La commissione Bilancio della Camera approva il testo: ci sono Quota 104 e la stabilizzazione dei precari del Cnr, l’exit tax e un fondo per i feriti di Crans-Montana. Il governo fa un passo indietro sul condono, ma non sull’idroelettrico",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "pub_ts": 1797703110,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/via-libera-in-commissione-alla-manovra-dopo-una-maratona-di-17-ore-wp7zpfog",
+     "title": "Via libera in commissione alla manovra dopo una maratona di 17 ore"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
+     "title": "Manovra, ok alla Camera dopo maratona di 17 ore. Condono con il silenzio-assenso, pensioni: quota 64 da maggio. Il testo domani in aula"
     }
    ]
   },
@@ -276,47 +253,6 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio",
-   "summary": "I fatti sono iniziati nel 2025, è la prima accusa al chatbot per omicidio colposo",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
-   "pub_ts": 1797604916,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
-     "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_2ae6efab-eca0-4c15-94d3-560ef69055b1.html",
-     "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Neel Nanda lascia Google: serve un freno all'IA per creare sistemi di controllo",
-   "summary": "Sul Guardian l'esperto avverte sui rischi degli agenti autonomi, vicina la linea di Amodei ma senza allarmismi catastrofisti",
-   "link": "https://www.rainews.it/video/2026/12/neel-nanda-lascia-google-serve-un-freno-allia-per-creare-sistemi-di-controllo-7546ed6d-d0b5-4a09-8e57-7139a75b78a3.html",
-   "pub_ts": 1797705300,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/neel-nanda-lascia-google-serve-un-freno-allia-per-creare-sistemi-di-controllo-7546ed6d-d0b5-4a09-8e57-7139a75b78a3.html",
-     "title": "Neel Nanda lascia Google: serve un freno all'IA per creare sistemi di controllo"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
    "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
    "summary": "",
    "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
@@ -328,6 +264,93 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
      "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Google Helium: efficienza e velocità nelle attività agentiche",
+   "summary": "Gemini Helium è il nuovo modello di Google che offre prestazioni superiori al precedente Hydrogen nella programmazione agentica con costi inferiori.",
+   "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+   "pub_ts": 1797678566,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+     "title": "Google Helium: efficienza e velocità nelle attività agentiche"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'",
+   "summary": "Ex commissaria Ue Vestager: \"Gli europei chiedono una alternativa\"",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/15/nasce-il-consorzio-europeo-di-piattaforme-social-competere-contro-le-big-tech_6d423e6c-5abf-4d56-b389-c70a456b01fc.html",
+   "pub_ts": 1797605083,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/15/nasce-il-consorzio-europeo-di-piattaforme-social-competere-contro-le-big-tech_6d423e6c-5abf-4d56-b389-c70a456b01fc.html",
+     "title": "Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Libri, mostre, musica e film: su Robinson il meglio del 2026",
+   "summary": "Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli",
+   "link": "https://www.repubblica.it/robinson/2026/12/19/news/libri_mostre_musica_film_su_robinson_il_meglio_del_2026-425808555/?rss",
+   "pub_ts": 1797727221,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Cultura",
+     "link": "https://www.repubblica.it/robinson/2026/12/19/news/libri_mostre_musica_film_su_robinson_il_meglio_del_2026-425808555/?rss",
+     "title": "Libri, mostre, musica e film: su Robinson il meglio del 2026"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/rubriche/tg2achablibri/video/2026/12/TG2-Achab-Libri-del-19122026-8037e867-4376-410c-983b-d256910dc087.html",
+     "title": "TG2 Achab Libri del 19/12/2026"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti",
+   "summary": "Manuela Moreno e Carlo Aloia si aggiudicano il premio \"Aiello\" per il maggior numero di spareggi, Noemi Bocchi e Giovanni Pernice il premio speciale della giuria e Monica Guerritore e Luca Urso il premio \"Paolo Rossi\"",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/?rss",
+   "pub_ts": 1797730678,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/?rss",
+     "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-noemi-bocchi-e-giovanni-pernice-vincono-la-21esima-edizione-d4f631de-095a-4668-b6cc-1277e9e68c29.html",
+     "title": "Ballando con le Stelle, Noemi Bocchi e Giovanni Pernice vincono la 21esima edizione"
     }
    ]
   },
@@ -351,34 +374,6 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_c15066bd-7bc8-4b57-b186-d4a3b1829ed9.html",
      "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?",
-   "summary": "Stasera su Rai 1 lo show condotto da Milly Carlucci, in cui si proclamerà il vincitore. Sette coppie in gara, il pubblico potrà sostenerle da casa attraverso RaiPlay, i cuoricini sui social e il televoto",
-   "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
-   "pub_ts": 1797720600,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
-     "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/19/news/ballando_con_le_stelle_finale_ultima_sfida_regolamento-425810278/?rss",
-     "title": "Ballando con le stelle, la finale. Si azzera tutto, notte all’ultima sfida: ecco il regolamento"
     }
    ]
   },
@@ -453,24 +448,6 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_14948576-4c99-4020-a96f-09e2831af332.html",
      "title": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'",
-   "summary": "\"Presenteremo il progetto ai Comuni italiani con Anci\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-   "pub_ts": 1797699244,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-     "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'"
     }
    ]
   },
@@ -551,7 +528,7 @@
    "summary": "Stamattina all'alba erano riprese le ricerche dei dispersi dopo il naufragio nelle acque di Cala Maluk. Il sindaco Mannino: “Evitare polemiche mentre recuperiamo i morti”. Piantedosi: “Non abbiamo sottovalutato, è stata una tragedia”",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
    "pub_ts": 1797719948,
-   "n_sources": 5,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -565,19 +542,9 @@
      "title": "Lampedusa, altri morti. Piantedosi shock «Non sbagliamo niente»"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/naufragio-a-lampedusa-il-bilancio-sale-a-19-tra-loro-altri-bambini-b9232783-ca02-45eb-8f4a-bc001653255e.html",
-     "title": "Naufragio a Lampedusa: il bilancio sale a 19, tra loro altri bambini"
-    },
-    {
      "name": "la Repubblica",
      "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/lampedusa_trovati_i_corpi_di_una_donna_e_un_bambino_sale_a_17_morti_il_bilancio_del_naufragio-425809639/",
      "title": "Lampedusa, trovati altri corpi fra cui due bambini: sale a 19 morti il bilancio del naufragio"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/lampedusa-gommone-sugli-scogli-almeno-14-morti-tra-loro-sei-bambini/",
-     "title": "Lampedusa, gommone sugli scogli. Almeno 14 morti, tra loro sei bambini"
     }
    ]
   }
@@ -596,17 +563,8 @@
    "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”",
    "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
    "description": "Il generale 53enne, diventato il volto della resistenza ucraina nei primi due anni guerra, ha presentato le dimissioni senza discuterne con il presidente che ha appreso la notizia dalla stampa. Il suo ritorno a Kiev può essere legato a una discesa in campo in politica, nei sondaggi è davanti al leader",
-   "pub_ts": 1797718260,
+   "pub_ts": 1797723060,
    "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Oklahoma primo Stato Usa a far causa all'amministrazione Trump sugli Esptein File",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/oklahoma-primo-stato-usa-a-far-causa-allamministrazione-trump-sugli-esptein_b5a4b336-8943-49b1-be05-b426c36fc5c8.html",
-   "description": "Il procuratore generale dello Stato (storicamente repubblicano) cita in giudizio il governo di Washington, chiedendo l'immediato rilascio dei documenti secretati. E commenta: \"La causa non ha nulla a che fare con la politica\"",
-   "pub_ts": 1797707100,
-   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
@@ -620,11 +578,20 @@
    "section": "politica"
   },
   {
-   "title": "Meloni difende il condono, sul Ponte l'ultimo scontro della manovra",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_aaa32bfc-b2ce-4a94-ae23-409efe45b707.html",
-   "description": "Ok sul silenzio-assenso: gettito fino a 8,63 miliardi, ritirati i 5 emendamenti su cui le opposizioni avevano alzato le barricate. Taglio dell'Irpef del 30% per gli under 30 alla prima assunzione. Accordo sulle pensioni per Quota64",
-   "pub_ts": 1797709768,
+   "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
+   "description": "È morta all’età di 85 anni Ersilia Salvato, storica esponente della sinistra italiana, parlamentare per sette legislature consecutive e vicepresidente del senato dal 1996 al 2001. Una delle fondatrici di Rifondazione comunista, è stata la prima donna a ricoprire la carica di sindaco a Castellamare di Stabia, sua città natale. Nel corso della sua carrirera […] L'articolo È morta Ersilia Salvato,…",
+   "pub_ts": 1797711487,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Da Quota 64 al taglio Irpef per gli under 30: le novità",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-da-quota-64-al-taglio-irpef_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "description": "La commissione Bilancio della Camera approva il testo: ci sono Quota 104 e la stabilizzazione dei precari del Cnr, l’exit tax e un fondo per i feriti di Crans-Montana. Il governo fa un passo indietro sul condono, ma non sull’idroelettrico",
+   "pub_ts": 1797703110,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
@@ -638,24 +605,6 @@
    "section": "tech"
   },
   {
-   "title": "Causa negli Usa contro Grok, l'IA di X avrebbe spinto un uomo al gioco e al suicidio",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/18/causa-negli-usa-contro-grok-lia-di-x-avrebbe-spinto-un-uomo-al-gioco_45baca0d-264a-4d0e-a2d0-3edb9bd2f748.html",
-   "description": "I fatti sono iniziati nel 2025, è la prima accusa al chatbot per omicidio colposo",
-   "pub_ts": 1797604916,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Neel Nanda lascia Google: serve un freno all'IA per creare sistemi di controllo",
-   "link": "https://www.rainews.it/video/2026/12/neel-nanda-lascia-google-serve-un-freno-allia-per-creare-sistemi-di-controllo-7546ed6d-d0b5-4a09-8e57-7139a75b78a3.html",
-   "description": "Sul Guardian l'esperto avverte sui rischi degli agenti autonomi, vicina la linea di Amodei ma senza allarmismi catastrofisti",
-   "pub_ts": 1797705300,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
    "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
    "description": "",
@@ -665,20 +614,47 @@
    "section": "tech"
   },
   {
+   "title": "Google Helium: efficienza e velocità nelle attività agentiche",
+   "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
+   "description": "Gemini Helium è il nuovo modello di Google che offre prestazioni superiori al precedente Hydrogen nella programmazione agentica con costi inferiori.",
+   "pub_ts": 1797678566,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Nasce il consorzio europeo delle piattaforme social, 'competere contro le Big tech'",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/15/nasce-il-consorzio-europeo-di-piattaforme-social-competere-contro-le-big-tech_6d423e6c-5abf-4d56-b389-c70a456b01fc.html",
+   "description": "Ex commissaria Ue Vestager: \"Gli europei chiedono una alternativa\"",
+   "pub_ts": 1797605083,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Libri, mostre, musica e film: su Robinson il meglio del 2026",
+   "link": "https://www.repubblica.it/robinson/2026/12/19/news/libri_mostre_musica_film_su_robinson_il_meglio_del_2026-425808555/?rss",
+   "description": "Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli",
+   "pub_ts": 1797727221,
+   "source": "Repubblica Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/?rss",
+   "description": "Manuela Moreno e Carlo Aloia si aggiudicano il premio \"Aiello\" per il maggior numero di spareggi, Noemi Bocchi e Giovanni Pernice il premio speciale della giuria e Monica Guerritore e Luca Urso il premio \"Paolo Rossi\"",
+   "pub_ts": 1797730678,
+   "source": "Repubblica Spettacoli",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
    "title": "'Bentornati al Sud' accende il turismo, lo spot del MiTur arriva in sale, stazioni, tv",
    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/19/bentornati-al-sud-accende-il-turismo-lo-spot-del-mitur-arriva-in-sale-stazioni_11584db2-4386-47f9-8dd1-383e2e685de4.html",
    "description": "Mazzi, 'Niente di più potente del cinema per raccontare l'Italia. Grazie a Siani e Bisio'",
    "pub_ts": 1797681835,
    "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Ballando con le stelle, la finale: sette coppie in pista, quale sarà la regina?",
-   "link": "https://www.rainews.it/maratona/2026/12/ballando-con-le-stelle-stasera-la-finale-ecco-le-sette-coppie-in-pista-milly-carlucci-vincitori-1f9e4395-08ae-441d-9cb4-8de86a4411ef.html",
-   "description": "Stasera su Rai 1 lo show condotto da Milly Carlucci, in cui si proclamerà il vincitore. Sette coppie in gara, il pubblico potrà sostenerle da casa attraverso RaiPlay, i cuoricini sui social e il televoto",
-   "pub_ts": 1797720600,
-   "source": "Rai News",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -706,15 +682,6 @@
    "description": "La popstar si confessa nella docuserie su Apple tv",
    "pub_ts": 1797620100,
    "source": "ANSA",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-   "description": "\"Presenteremo il progetto ai Comuni italiani con Anci\"",
-   "pub_ts": 1797699244,
-   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
