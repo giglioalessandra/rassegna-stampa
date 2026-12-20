@@ -1,6 +1,6 @@
 {
- "generated_at": 1797753013,
- "updated_at": 1797753013,
+ "generated_at": 1797776082,
+ "updated_at": 1797776082,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,75 +12,46 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": "mondo",
-   "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
-   "summary": "Gli apparati di intelligence degli Stati Uniti sostengono che il servizio di spionaggio militare russo, noto come Gru, è stato responsabile dell’esplosione della fabbrica di Prva Iskra, a Baric, in Serbia. Lo riporta il New York Times citando funzionari americani. L’incidente nello stabilimento, uno dei maggiori produttori di tritolo in Europa, ha causato la morte […] L'articolo Esplosione…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-   "pub_ts": 1797750553,
+   "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”",
+   "summary": "Una parrocchia stracolma, festante nonostante il dramma, ha accolto il cardinale Pierbattista Pizzaballa, patriarca di Gerusalemme, per la messa di Natale nella chiesa della Sacra Famiglia di Gaza. Durante la celebrazione, momento centrale della sua missione nella Striscia iniziata giovedì, il Patriarca ha anche impartito i sacramenti ad alcuni bambini che hanno ricevuto la Prima […] L'articolo…",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
+   "pub_ts": 1797773588,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-     "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
+     "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/esplosioni-fabbrica-serbia-servizi-usa-ruolo-russia_561Kn7fQZsmZcR97glEDas",
-     "title": "Esplosione fabbrica in Serbia, intelligence Usa: \"Dietro ci sono spie di Mosca\""
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_31258443-4036-4156-8f96-93bb46fd21a2.html",
+     "title": "Pizzaballa a Gaza: 'Spero che possiamo immaginare un futuro diverso'"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_6de9bab7-da60-4c3d-b6f1-60ce60ae6c0f.html",
+     "title": "Pizzaballa a Gaza, 'spero che possiamo immaginare un futuro diverso'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/nyt-lombra-dellintelligence-russa-su-esplosione-della-fabbrica-di-armi-serba-la-guerra-in-ucraina-c6c99eaa-47a9-445b-9547-5a18e8718079.html",
-     "title": "Nyt, l'ombra dell'intelligence russa sull'esplosione della fabbrica di armi serba"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/19/esplosioni-serbia-intelligence-statunitense-russia/",
-     "title": "Per l’intelligence statunitense dietro l’esplosione in Serbia c’è la Russia"
+     "link": "https://www.rainews.it/video/2026/12/pizzaballa-a-gaza-invita-i-cristiani-a-guardare-avanti-alta-tensione-politica-in-israele-a7576907-ac7b-4a75-8432-a3c322293c38.html",
+     "title": "Pizzaballa a Gaza invita i cristiani a guardare avanti. Alta tensione politica in Israele"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/esplosione-serbia-sabotaggio-gru-notizie/8608178/",
-     "title": "Esplosione fabbrica in Serbia, 007 Usa: “E’ opera dei servizi militari di Mosca”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni",
-   "summary": "È morta all’età di 85 anni Ersilia Salvato, storica esponente della sinistra italiana, parlamentare per sette legislature consecutive e vicepresidente del senato dal 1996 al 2001. Una delle fondatrici di Rifondazione comunista, è stata la prima donna a ricoprire la carica di sindaco a Castellamare di Stabia, sua città natale. Nel corso della sua carrirera […] L'articolo È morta Ersilia Salvato,…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
-   "pub_ts": 1797748647,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
-     "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/20/morta-ersilia-salvato-politica-comunista/",
-     "title": "È morta Ersilia Salvato, parlamentare per 25 anni e fondatrice di Rifondazione Comunista"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/e-morta-ersilia-salvato-una-signora-del-garantismo-di-sinistra-q7cj50hg",
-     "title": "È morta Ersilia Salvato, una signora del garantismo di sinistra"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/ersilia-salvato-morte-rifondazione-comunista-notizie/8608094/",
-     "title": "È morta Ersilia Salvato, ex vicepresidente del Senato e storica esponente della sinistra. Fu tra le fondatrici di Rifondazione comunista"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/20/pizzaballa-gaza-natale-sacra-famiglia-notizie/8608497/",
+     "title": "Pizzaballa a Gaza, il Patriarca celebra la messa di Natale alla Sacra Famiglia: “Non siete abbandonati”"
     }
    ]
   },
@@ -88,41 +59,46 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "italia",
-   "title": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro",
-   "summary": "La commissione Bilancio della Camera approva la proposta di Fratelli d'Italia. Il Comune potrà aumentare il contributo per i visitatori giornalieri, ma il rincaro non sarà automatico. Il Pd attacca: «Rischia di diventare un parco tematico a pagamento»",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html",
-   "pub_ts": 1797724800,
-   "n_sources": 4,
+   "area": "mondo",
+   "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
+   "summary": "Ha preso spunto da uno dei pochi risultati raggiunti dalla diplomazia per chiedere a Russia e Ucraina nuovi sforzi per arrivare alla pace. Lo ha fatto Papa Leone XIV, partendo dalla tregua natalizia concordata da Mosca e Kiev: “Ho accolto con speranza l’annuncio di una cessazione delle ostilità accettata dalle autorità della Federazione russa e […] L'articolo Papa Leone XIV: “La tregua natalizia…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
+   "pub_ts": 1797773141,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html",
-     "title": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
+     "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2026/12/20/news/maxicondono_tregua_fiscale_quota_64_fondo_nuovi_nati_manovra_2027-425811766/",
-     "title": "Dal maxicondono alla tregua fiscale. Cosa cambia nella manovra 2027"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html",
+     "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/19/venezia-ticket-20-euro-manovra-cosa-cambia/",
-     "title": "Venezia, il ticket d’ingresso potrà salire fino a 20 euro: via libera all’emendamento in manovra. Cosa cambia per i turisti"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/il-papa-allangelus-accolgo-con-speranza-la-tregua-tra-russia-e-ucraina-dmitriev-in-vaticano-b080db63-4b90-448a-997b-51ee1e54cd08.html",
+     "title": "Il Papa all'Angelus: \"Accolgo con speranza la tregua tra Russia e Ucraina\". Dmitriev in Vaticano"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/via-libera-in-commissione-alla-manovra-dopo-una-maratona-di-17-ore-wp7zpfog",
-     "title": "Via libera in commissione alla manovra dopo una maratona di 17 ore"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre_3lzr4HfWVHowQgbjI5b8na",
+     "title": "Ucraina, Russia: \"Nuovo attacco di Kiev al ponte di Kerch in Crimea\". Leone XIV: \"Tregua apra a cessate il fuoco definitivo\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/20/papa-leone-xiv-tregua-natalizia-russia-ucraina-notizie/8608665/",
+     "title": "Papa Leone XIV: “La tregua natalizia tra Russia e Ucraina apra la via a un cessate il fuoco definitivo”"
     }
    ]
   },
@@ -207,6 +183,57 @@
    ]
   },
   {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "italia",
+   "title": "Eisenkot dopo notte scontri delle destre, 'non cederemo alla violenza'",
+   "summary": "(Adnkronos) - Centinaia di persone si sono scontrate con la polizia, ferendo diversi agenti, e hanno preso d'assalto l'autostrada e i binari ferroviari adiacenti, bloccando il traffico per ore",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-dopo-notte-scontri-delle-destre-non-cederemo-alla-violenza_9ff877ab-b422-49ff-805e-37e25b5c59ad.html",
+   "pub_ts": 1797756218,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-dopo-notte-scontri-delle-destre-non-cederemo-alla-violenza_9ff877ab-b422-49ff-805e-37e25b5c59ad.html",
+     "title": "Eisenkot dopo notte scontri delle destre, 'non cederemo alla violenza'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-proteste-contro-govenro-eisenkot_6agE5IpJ5Eg8eRClHbb8l6",
+     "title": "Proteste contro il governo in Israele, ristabilito l'ordine: 45 arresti. Eisenkot: \"Non cederemo alla violenza\""
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
+   "summary": "Garante, non fornire dati personali e non cliccare d'istinto ma riflettere",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/giocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_b2782b06-46c3-40d2-976e-f7baa47f876c.html",
+   "pub_ts": 1797772746,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/giocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_b2782b06-46c3-40d2-976e-f7baa47f876c.html",
+     "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy"
+    },
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
+     "title": ">>>ANSA/Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy"
+    }
+   ]
+  },
+  {
    "category": "tech",
    "contesto": [],
    "area": null,
@@ -221,6 +248,24 @@
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/20/da-pescara-app-ia-gratuite-per-controllare-costi-e-margini_e4ead84d-2270-43c5-ade0-3f2d0f5224cf.html",
      "title": "Da Pescara app IA gratuite per controllare costi e margini"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Truffe con l’AI: quattro cose da fare subito per difendersi",
+   "summary": "A causa dell'AI, le interruzioni improvvise dei servizi e le frodi mirate diventeranno sempre più frequenti. Ma difendersi è possibile.",
+   "link": "https://www.punto-informatico.it/truffe-ai-4-cose-fare-subito-difendersi/",
+   "pub_ts": 1797755455,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/truffe-ai-4-cose-fare-subito-difendersi/",
+     "title": "Truffe con l’AI: quattro cose da fare subito per difendersi"
     }
    ]
   },
@@ -243,50 +288,14 @@
    ]
   },
   {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
-   "summary": "Anche il Covid-19 tra le malattie prevedibili. Il Disease Forecasting Hub svela il sistema con sei modelli per anticipare i picchi: deep e machine learning per le previsioni",
-   "link": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
-   "pub_ts": 1797741360,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
-     "title": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
-   "summary": "",
-   "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
-   "pub_ts": 1797704802,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
-     "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI"
-    }
-   ]
-  },
-  {
    "category": "cultura",
    "contesto": [],
    "area": null,
    "title": "Libri, mostre, musica e film: su Robinson il meglio del 2026",
-   "summary": "Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli",
+   "summary": "Quello che abbiamo letto, visto, ascoltato o quello che ci siamo persi e possiamo ancora recuperare. In edicola da domenica 20 dicembre",
    "link": "https://www.repubblica.it/robinson/2026/12/19/news/libri_mostre_musica_film_su_robinson_il_meglio_del_2026-425808555/?rss",
-   "pub_ts": 1797727221,
-   "n_sources": 3,
+   "pub_ts": 1797771894,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -296,13 +305,8 @@
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/rubriche/tg2achablibri/video/2026/12/TG2-Achab-Libri-del-19122026-8037e867-4376-410c-983b-d256910dc087.html",
-     "title": "TG2 Achab Libri del 19/12/2026"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cultura/2026/12/20/news/libri_2026_regali_natale_roth_barnes_hustvedt_whitehead_gabriele_romagnoli-425810946/",
-     "title": "I libri più belli del 2026 da recuperare (o regalare) durante le feste"
+     "link": "https://www.rainews.it/rubriche/tg1libri/video/2026/12/TG1-Libri-del-20122026-8a86ef3b-c5d9-49e9-8a39-74bcafb91e53.html",
+     "title": "TG1 Libri del 20/12/2026"
     }
    ]
   },
@@ -310,50 +314,68 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Ballando con le stelle, Noemi Bocchi batte Aurora Ramazzotti in finale",
-   "summary": "L'imprenditrice romana trionfa con Giovanni Pernice con il 52% dei voti, battendo la conduttrice e influencer in coppia con Nikita Perotti. Terzo Alberto Ravagnani con Erika Martinelli, polemiche per l'esclusione dal podio di Monica Guerritore",
-   "link": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html",
-   "pub_ts": 1797734220,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html",
-     "title": "Ballando con le stelle, Noemi Bocchi batte Aurora Ramazzotti in finale"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/?rss",
-     "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/",
-     "title": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Le pazze hit di questo Natale: da Morissette a Sal Da Claus",
-   "summary": "Non solo “Last Christmas” quest’anno, più che mai, le star sfornano canzoni a tema festivo. Troppe? A voi lettori l’ardua sentenza",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/questo_grosso_grasso_natale_assediato_dalle_stelle_del_pop-425810672/",
-   "pub_ts": 1797739200,
+   "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
+   "summary": "L'omicidio quattro giorni fa nel Casertano. Carcere confermato dopo convalida del fermo",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
+   "pub_ts": 1797764200,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/questo_grosso_grasso_natale_assediato_dalle_stelle_del_pop-425810672/",
-     "title": "Le pazze hit di questo Natale: da Morissette a Sal Da Claus"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
+     "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video"
     },
     {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_47b19376-47c3-4bb4-befd-240f318e982d.html",
+     "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”",
+   "summary": "Dai palchi di tutta Italia agli studios di Hollywood fino al costume da cowboy nel parco parigino. Parla il coautore insieme a Max Pezzali dei successi degli anni ‘90. Che ora svela: “Mi sono dimesso all'insaputa di mia madre. Il tempo è galantuomo”",
+   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
+   "pub_ts": 1797772668,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/questo_grosso_grasso_natale_assediato_dalle_stelle_del_pop-425810672/?rss",
-     "title": "Le pazze hit di questo Natale: da Morissette a Sal Da Claus"
+     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
+     "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/",
+     "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”",
+   "summary": "La compagna di Totti, che ha trionfato nello show, si racconta: “Ho ritrovato la sicurezza che avevo perso, sono felice se oggi, anche uno su dieci ha cambiato idea su di me”",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
+   "pub_ts": 1797769199,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
+     "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/",
+     "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”"
     }
    ]
   },
@@ -409,20 +431,48 @@
    ]
   },
   {
-   "category": "cultura",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'",
-   "summary": "\"Presenteremo il progetto ai Comuni italiani con Anci\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-   "pub_ts": 1797699244,
-   "n_sources": 1,
-   "documented": false,
+   "title": ">>>ANSA/ Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "summary": "Un intervento mai tentato prima in Italia da donatore \"a cuore fermo\" date le condizioni dei due pazienti. A poche settimane di distanza entrambi stanno già bene",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+   "pub_ts": 1797772030,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-     "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+     "title": ">>>ANSA/ Un fegato diviso per due, salvati un uomo e un bimbo di tre anni"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/torino-doppio-trapianto-di-fegatocon-tecnica-split-salva-la-vita-a-un-bimbo-e-a-un-uomo-8a30d2a3-1a8b-4a1b-bd84-0aa7e7b3e127.html",
+     "title": "Doppio trapianto di fegato con tecnica \"split\" salva la vita a un bimbo e a un uomo"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
+   "summary": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+   "pub_ts": 1797766163,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+     "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'"
+    },
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_a8743aea-51bb-468d-a6d3-ed64a95d746f.html",
+     "title": "Influenza, infettivologo 'circola insieme a variante canadese del Covid'"
     }
    ]
   },
@@ -445,38 +495,35 @@
    ]
   },
   {
-   "category": "scienza",
+   "category": "cronaca",
    "contesto": [],
    "area": null,
-   "title": "Natale 'amaro' in corsia, il 73% degli ospedali è sotto pressione",
-   "summary": "Internisti (Fadoi), 81% carente di medici. Ambulatori ridotti o chiusi per il 70% nosocomi",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/19/natale-amaro-in-corsia-il-73-degli-ospedali-e-sotto-pressione_1a5b84cb-7ef2-426d-96ab-a81a32fd5443.html",
-   "pub_ts": 1797704461,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti",
+   "summary": "La carambola tra automezzi in direzione Verona, tra Desenzano e Sirmione. A bordo del furgone poi colpito da un'auto c'erano sei persone di nazionalità bulgara. L'autostrada è rimasta chiusa per quasi sei ore in direzione Verona",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
+   "pub_ts": 1797772380,
+   "n_sources": 4,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/19/natale-amaro-in-corsia-il-73-degli-ospedali-e-sotto-pressione_1a5b84cb-7ef2-426d-96ab-a81a32fd5443.html",
-     "title": "Natale 'amaro' in corsia, il 73% degli ospedali è sotto pressione"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "TG1 Medicina del 20/12/2026",
-   "summary": "",
-   "link": "https://www.rainews.it/rubriche/tg1medicina/video/2026/12/TG1-Medicina-del-20122026-61b367db-eb12-4ce3-b808-0c8de102d26d.html",
-   "pub_ts": 1797752225,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
+     "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti"
+    },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/rubriche/tg1medicina/video/2026/12/TG1-Medicina-del-20122026-61b367db-eb12-4ce3-b808-0c8de102d26d.html",
-     "title": "TG1 Medicina del 20/12/2026"
+     "link": "https://www.rainews.it/video/2026/12/furgone-si-schianta-contro-un-mezzo-fermo-tragedia-tra-desenzano-e-sirmione-c6af51b1-3b2d-47d9-8f19-e712ef354251.html",
+     "title": "Furgone si schianta contro un mezzo fermo: tragedia tra Desenzano e Sirmione"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/20/incidente-a4-camion-furgone-morti-feriti/",
+     "title": "Furgone contro un camion fermo in autostrada, lo schianto nella notte sulla A4: tre morti e nove feriti, grave anche un bambino di 9 anni"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://milano.repubblica.it/cronaca/2026/12/20/news/brescia_furgone_camion_a4_morti_feriti-425812356/",
+     "title": "Brescia, furgone contro camion fermo in A4: tre morti e nove feriti"
     }
    ]
   },
@@ -484,79 +531,51 @@
    "category": "cronaca",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
     }
    ],
    "area": null,
-   "title": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
-   "summary": "Bucarest indica lanci dalla Crimea, un capitano disperso al largo di Sulina. F-16 abbattono altro drone, l'Ue prepara misure d'emergenza. Lo strappo all'insaputa di Zelensky apre alla sfida presidenziale. Raid a Zaporizhzhia: 2 morti e 9 feriti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
-   "pub_ts": 1797752561,
-   "n_sources": 6,
+   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
+   "summary": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. Superstiti ancora in hotspot per le cattive condizioni del mare. Ieri la visita del ministro Piantedosi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+   "pub_ts": 1797770520,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
-     "title": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea_cff95928-f45f-4a6e-a3ca-ae9975681f7b.html",
-     "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/?rss",
-     "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”"
-    },
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/-romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi-_68816ad1-4acb-4a54-82af-8b31e33aa94e.html",
-     "title": "++ Romania, 'ad attaccare le navi mercantili sono stati droni russi' ++"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+     "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-0b11523f-2d47-444d-b9ce-fcd375b94c82.html",
-     "title": "Mosca, nuovo attacco ucraino al ponte di Kerch in Crimea. Droni russi su 3 cargo in acque romene"
+     "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
+     "title": "Lampedusa, gommone di migranti contro gli scogli: trovati altri corpi, il bilancio sale a 19 morti"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/diretta/guerra_ucraina_russia_news_oggi-425811934/",
-     "title": "Guerra Ucraina - Russia, le news di oggi. Un nuovo attacco contro il ponte di Crimea"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/lampedusa-altri-morti-piantedosi-shock-non-sbagliamo-niente-ulstu26l",
+     "title": "Lampedusa, altri morti. Piantedosi shock: «Non sbagliamo niente»"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_8f3a65d5-3037-485e-9330-f54f6b915bf4.html",
-   "description": "Gli apparati di intelligence degli Stati Uniti sostengono che il servizio di spionaggio militare russo, noto come Gru, è stato responsabile dell’esplosione della fabbrica di Prva Iskra, a Baric, in Serbia. Lo riporta il New York Times citando funzionari americani. L’incidente nello stabilimento, uno dei maggiori produttori di tritolo in Europa, ha causato la morte […] L'articolo Esplosione…",
-   "pub_ts": 1797750553,
-   "source": "ANSA Mondo",
+   "title": "Pizzaballa a Gaza per la messa di Natale: “Spero in un futuro diverso”",
+   "link": "https://www.repubblica.it/esteri/2026/12/20/news/pizzaballa_gaza_messa_natale-425812704/?rss",
+   "description": "Una parrocchia stracolma, festante nonostante il dramma, ha accolto il cardinale Pierbattista Pizzaballa, patriarca di Gerusalemme, per la messa di Natale nella chiesa della Sacra Famiglia di Gaza. Durante la celebrazione, momento centrale della sua missione nella Striscia iniziata giovedì, il Patriarca ha anche impartito i sacramenti ad alcuni bambini che hanno ricevuto la Prima […] L'articolo…",
+   "pub_ts": 1797773588,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "È morta Ersilia Salvato, la comunista femminista che sfidava i compagni",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/e-morta-ersilia-salvato-e-stata-vicepresidente-del-senato-_557ffcb8-d2d2-41ad-b705-7e0b7b7970cf.html",
-   "description": "È morta all’età di 85 anni Ersilia Salvato, storica esponente della sinistra italiana, parlamentare per sette legislature consecutive e vicepresidente del senato dal 1996 al 2001. Una delle fondatrici di Rifondazione comunista, è stata la prima donna a ricoprire la carica di sindaco a Castellamare di Stabia, sua città natale. Nel corso della sua carrirera […] L'articolo È morta Ersilia Salvato,…",
-   "pub_ts": 1797748647,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_ae4c91a7-15a6-455e-9887-77f0995ca4ad.html",
-   "description": "La commissione Bilancio della Camera approva la proposta di Fratelli d'Italia. Il Comune potrà aumentare il contributo per i visitatori giornalieri, ma il rincaro non sarà automatico. Il Pd attacca: «Rischia di diventare un parco tematico a pagamento»",
-   "pub_ts": 1797724800,
+   "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
+   "description": "Ha preso spunto da uno dei pochi risultati raggiunti dalla diplomazia per chiedere a Russia e Ucraina nuovi sforzi per arrivare alla pace. Lo ha fatto Papa Leone XIV, partendo dalla tregua natalizia concordata da Mosca e Kiev: “Ho accolto con speranza l’annuncio di una cessazione delle ostilità accettata dalle autorità della Federazione russa e […] L'articolo Papa Leone XIV: “La tregua natalizia…",
+   "pub_ts": 1797773141,
    "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
@@ -580,11 +599,38 @@
    "section": "politica"
   },
   {
+   "title": "Eisenkot dopo notte scontri delle destre, 'non cederemo alla violenza'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-dopo-notte-scontri-delle-destre-non-cederemo-alla-violenza_9ff877ab-b422-49ff-805e-37e25b5c59ad.html",
+   "description": "(Adnkronos) - Centinaia di persone si sono scontrate con la polizia, ferendo diversi agenti, e hanno preso d'assalto l'autostrada e i binari ferroviari adiacenti, bloccando il traffico per ore",
+   "pub_ts": 1797756218,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/giocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_b2782b06-46c3-40d2-976e-f7baa47f876c.html",
+   "description": "Garante, non fornire dati personali e non cliccare d'istinto ma riflettere",
+   "pub_ts": 1797772746,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "Da Pescara app IA gratuite per controllare costi e margini",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/20/da-pescara-app-ia-gratuite-per-controllare-costi-e-margini_e4ead84d-2270-43c5-ade0-3f2d0f5224cf.html",
    "description": "Soluzioni per ristoranti, B, stabilimenti balneari e ricerca di appalti",
    "pub_ts": 1797751208,
    "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Truffe con l’AI: quattro cose da fare subito per difendersi",
+   "link": "https://www.punto-informatico.it/truffe-ai-4-cose-fare-subito-difendersi/",
+   "description": "A causa dell'AI, le interruzioni improvvise dei servizi e le frodi mirate diventeranno sempre più frequenti. Ma difendersi è possibile.",
+   "pub_ts": 1797755455,
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
@@ -598,47 +644,38 @@
    "section": "tech"
   },
   {
-   "title": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
-   "link": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
-   "description": "Anche il Covid-19 tra le malattie prevedibili. Il Disease Forecasting Hub svela il sistema con sei modelli per anticipare i picchi: deep e machine learning per le previsioni",
-   "pub_ts": 1797741360,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Anthropic vuole limitare Claude per evitare che acceleri lo sviluppo delle AI",
-   "link": "https://www.ilpost.it/2026/12/19/anthropic-limitazione-sviluppo-intelligenza-artificiale/",
-   "description": "",
-   "pub_ts": 1797704802,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Libri, mostre, musica e film: su Robinson il meglio del 2026",
    "link": "https://www.repubblica.it/robinson/2026/12/19/news/libri_mostre_musica_film_su_robinson_il_meglio_del_2026-425808555/?rss",
-   "description": "Le novità in libreria ,le classifiche e le segnalazioni per una buona lettura: ospite ogni settimana un autore. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura di Carola Carulli",
-   "pub_ts": 1797727221,
+   "description": "Quello che abbiamo letto, visto, ascoltato o quello che ci siamo persi e possiamo ancora recuperare. In edicola da domenica 20 dicembre",
+   "pub_ts": 1797771894,
    "source": "Repubblica Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Ballando con le stelle, Noemi Bocchi batte Aurora Ramazzotti in finale",
-   "link": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html",
-   "description": "L'imprenditrice romana trionfa con Giovanni Pernice con il 52% dei voti, battendo la conduttrice e influencer in coppia con Nikita Perotti. Terzo Alberto Ravagnani con Erika Martinelli, polemiche per l'esclusione dal podio di Monica Guerritore",
-   "pub_ts": 1797734220,
-   "source": "Rai News",
+   "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
+   "description": "L'omicidio quattro giorni fa nel Casertano. Carcere confermato dopo convalida del fermo",
+   "pub_ts": 1797764200,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Le pazze hit di questo Natale: da Morissette a Sal Da Claus",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/questo_grosso_grasso_natale_assediato_dalle_stelle_del_pop-425810672/",
-   "description": "Non solo “Last Christmas” quest’anno, più che mai, le star sfornano canzoni a tema festivo. Troppe? A voi lettori l’ardua sentenza",
-   "pub_ts": 1797739200,
-   "source": "la Repubblica",
+   "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”",
+   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
+   "description": "Dai palchi di tutta Italia agli studios di Hollywood fino al costume da cowboy nel parco parigino. Parla il coautore insieme a Max Pezzali dei successi degli anni ‘90. Che ora svela: “Mi sono dimesso all'insaputa di mia madre. Il tempo è galantuomo”",
+   "pub_ts": 1797772668,
+   "source": "Repubblica Spettacoli",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
+   "description": "La compagna di Totti, che ha trionfato nello show, si racconta: “Ho ritrovato la sicurezza che avevo perso, sono felice se oggi, anche uno su dieci ha cambiato idea su di me”",
+   "pub_ts": 1797769199,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -661,13 +698,22 @@
    "section": "cultura"
   },
   {
-   "title": "D'Orazio, 'una rete nazionale di capitali d'arte a partire da Gibellina'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/19/dorazio-una-rete-nazionale-di-capitali-darte-a-partire-da-gibellina_fcf8aca6-0045-44cd-95a4-f4e19fc95578.html",
-   "description": "\"Presenteremo il progetto ai Comuni italiani con Anci\"",
-   "pub_ts": 1797699244,
-   "source": "ANSA Cultura",
+   "title": ">>>ANSA/ Un fegato diviso per due, salvati un uomo e un bimbo di tre anni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/ansa-un-fegato-diviso-per-due-salvati-un-uomo-e-un-bimbo-di-tre-anni_127ed7fe-606c-46d2-ac1f-d67ddd8e9663.html",
+   "description": "Un intervento mai tentato prima in Italia da donatore \"a cuore fermo\" date le condizioni dei due pazienti. A poche settimane di distanza entrambi stanno già bene",
+   "pub_ts": 1797772030,
+   "source": "ANSA Salute",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
+  },
+  {
+   "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+   "description": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
+   "pub_ts": 1797766163,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
   },
   {
    "title": "Al San Martino chirurgia più precisa e personalizzata con nuova Piastra robotica",
@@ -679,29 +725,20 @@
    "section": "scienza"
   },
   {
-   "title": "Natale 'amaro' in corsia, il 73% degli ospedali è sotto pressione",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/19/natale-amaro-in-corsia-il-73-degli-ospedali-e-sotto-pressione_1a5b84cb-7ef2-426d-96ab-a81a32fd5443.html",
-   "description": "Internisti (Fadoi), 81% carente di medici. Ambulatori ridotti o chiusi per il 70% nosocomi",
-   "pub_ts": 1797704461,
-   "source": "ANSA Salute",
+   "title": "Furgone contro un camion fermo in A4, tre morti e nove feriti",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/furgone-contro-un-camion-fermo-in-a4-tre-morti-e-nove-feriti_dc47fd66-2e99-4bc9-be9f-df9f28e5fd32.html",
+   "description": "La carambola tra automezzi in direzione Verona, tra Desenzano e Sirmione. A bordo del furgone poi colpito da un'auto c'erano sei persone di nazionalità bulgara. L'autostrada è rimasta chiusa per quasi sei ore in direzione Verona",
+   "pub_ts": 1797772380,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "cronaca"
   },
   {
-   "title": "TG1 Medicina del 20/12/2026",
-   "link": "https://www.rainews.it/rubriche/tg1medicina/video/2026/12/TG1-Medicina-del-20122026-61b367db-eb12-4ce3-b808-0c8de102d26d.html",
-   "description": "",
-   "pub_ts": 1797752225,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
-   "description": "Bucarest indica lanci dalla Crimea, un capitano disperso al largo di Sulina. F-16 abbattono altro drone, l'Ue prepara misure d'emergenza. Lo strappo all'insaputa di Zelensky apre alla sfida presidenziale. Raid a Zaporizhzhia: 2 morti e 9 feriti",
-   "pub_ts": 1797752561,
-   "source": "ANSA",
+   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
+   "description": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. Superstiti ancora in hotspot per le cattive condizioni del mare. Ieri la visita del ministro Piantedosi",
+   "pub_ts": 1797770520,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
   }
