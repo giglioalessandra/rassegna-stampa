@@ -1,6 +1,6 @@
 {
- "generated_at": 1797857544,
- "updated_at": 1797857544,
+ "generated_at": 1797888967,
+ "updated_at": 1797888967,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,141 +12,42 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
-   "area": "mondo",
-   "title": "Addio a Carlo Scognamiglio, è stato il più giovane presidente del Senato",
-   "summary": "È morto all’età di 82 anni Carlo Scognamiglio Pasini, presidente del Senato dal 1994 al 1996 ed ex ministro della Difesa. Economista e docente universitario, nato a Varese nel 1944, entrò in Parlamento nel 1992. Due anni dopo, con il passaggio dalla Prima alla Seconda Repubblica e la discesa in campo di Silvio Berlusconi, fu […] L'articolo È morto Carlo Scognamiglio, l’ex presidente del Senato e…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html",
-   "pub_ts": 1797856920,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html",
-     "title": "Addio a Carlo Scognamiglio, è stato il più giovane presidente del Senato"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/e-morto-leconomista-carlo-scognamiglio-fu-presidente-del-senato-dal-1994-al-1996-18f7d0a0-90cf-4968-80bc-8fc154be4efe.html",
-     "title": "È morto l'economista Carlo Scognamiglio, fu presidente del Senato dal 1994 al 1996"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/carlo-scognamiglio-morto/",
-     "title": "È morto a 82 anni Carlo Scognamiglio, economista e politico italiano, che fu presidente del Senato tra il 1994 e il 1996"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/21/news/carlo_scognamiglio_morto_economista_ex_presidente_senato-425815038/",
-     "title": "Carlo Scognamiglio è morto, l’economista ed ex presidente del Senato aveva 82 anni"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/morto-carlo-scognamiglio-primo-presidente-senato-seconda-repubblica-AJqM77sC",
-     "title": "Morto Carlo Scognamiglio, primo presidente del Senato della seconda Repubblica"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/21/carlo-scognamiglio-morte-presidente-senato-notizie/8609337/",
-     "title": "È morto Carlo Scognamiglio, l’ex presidente del Senato e ministro della Difesa aveva 82 anni"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
-   "summary": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
-   "pub_ts": 1797846300,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
-     "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/mosca-colpito-il-ponte-vantovy-a-zaporizhzhia_cc584239-eecf-4f99-83fe-16b57fcc1d50.html",
-     "title": "Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/immagini-satellitari-recenti-del-ponte-di-kerch-che-collega-la-russia-alla-crimea-colpito-dai-raid-video-1a979514-6fef-4844-9f88-3fe2c3c4959d.html",
-     "title": "Immagini satellitari recenti del ponte di Kerch che collega la Russia alla Crimea colpito dai raid"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-news-oggi-22-dicembre_3sg8EHiimx1vZwLcQH3Wv3",
-     "title": "Ucraina, Russia: \"Colpito ponte Vantovy a Zaporizhzhia\". Attesa per il cessate il fuoco"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-russia-colpito-ponte-vantovy-zaporizhzhia-attacchi-difesa-morti-notizie-oggi-21-dicembre-ec0s1twa",
-     "title": "Mosca: «Colpito il ponte Vantovy a Zaporizhzhia»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/ponte-kerch-bombardato-crimea-occupata/",
-     "title": "L’Ucraina ha bombardato di nuovo il ponte di Kerch"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    },
-    {
      "tema": "Manovra di bilancio",
      "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
     }
    ],
    "area": "italia",
-   "title": "La manovra in Aula per la fiducia, rush finale con pasticcio",
-   "summary": "Massimale per ogni richiedente sul credito d’imposta sulla cybersicurezza. Fondo da 183,6 milioni in tre anni per le misure dei parlamentari della maggioranza",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-   "pub_ts": 1797854491,
-   "n_sources": 4,
+   "title": "La manovra incassa la fiducia, dietrofront sui conti cointestati per le donne",
+   "summary": "Fiducia votata alla Camera, la maggioranza arriva divisa al traguardo dopo lo scontro con le regioni sulle centrali idroelettriche. Centinaia di micro misure: soldi a Reggio Calabria, guidata dall’ex deputato di Forza Italia. Piovono risorse su sagre e festival",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html",
+   "pub_ts": 1797886130,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-     "title": "La manovra in Aula per la fiducia, rush finale con pasticcio"
-    },
-    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/21/prime-pagine-manovra-in-aula-per-la-fiducia-rush-finale-con-pasticcio_cc89514b-fa52-4c67-91a9-a263835bcf68.html",
-     "title": "PRIME PAGINE | Manovra in Aula per la fiducia, rush finale con pasticcio"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html",
+     "title": "La manovra incassa la fiducia, dietrofront sui conti cointestati per le donne"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/le-prime-pagine-di-oggi-4770/",
-     "title": "Le prime pagine di oggi"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si_f64fc55e-b7bc-46b0-8542-eef7578f409c.html",
+     "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/manovra-sprint-finale-oggi-fiducia-camera-salta-rottamazione-le-casse-professionisti-AJWRvcsC",
-     "title": "Manovra, sprint finale: oggi la fiducia alla Camera. Salta la rottamazione per le Casse dei professionisti"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "title": "Manovra, il governo incassa la fiducia alla Camera con 216 voti favorevoli"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/21/news/manovra_votata_fiducia_camera_senato_riapertura_condono-425816501/",
+     "title": "Manovra, via libera alla Camera con la fiducia. La maggioranza vuole riaprire i termini del condono"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/nduja-tartufi-mancette-manovra-condono-manovra-destra-approvata-hm8rr6e1",
+     "title": "’Nduja, tartufi, mancette e condono. Via libera alla manovra della destra"
     }
    ]
   },
@@ -154,31 +55,79 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     }
    ],
    "area": "italia",
-   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
-   "summary": "Netanyahu fa di tutto pur di archiviare l’esperienza del successore: Israele è attraversata dalle violenze che lui e l’estrema destra fomentano, a discapito degli arabi e non solo. Golan ha detto di voler «fermare l’intifada di Netanyahu» e gli estremisti gli si sono appostati sotto casa. Martedì Eisenkot a Mar-a-Lago",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-   "pub_ts": 1797853049,
-   "n_sources": 3,
+   "title": "Mattarella: 'La strage di Lampedusa interpelli le coscienze di tutti'",
+   "summary": "Il naufragio – i naufragi nel Mediterraneo – non possono essere la normalità. Il presidente della Repubblica, Sergio Mattarella, ha incontrato le alte cariche dello Stato, i rappresentanti delle istituzioni, delle forze politiche e della società civile, per gli auguri di Natale. E ha fatto riferimento alla strage di Lampedusa di venerdì scorso. “L’anno si […] L'articolo Mattarella: “Strage di…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html",
+   "pub_ts": 1797882322,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-     "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html",
+     "title": "Mattarella: 'La strage di Lampedusa interpelli le coscienze di tutti'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/mattarella-lampedusa-interpella-le-coscienze-di-tutti-voto-elezioni-jesx9c10",
+     "title": "Monito del Colle su Lampedusa: «Interpella le coscienze di tutti»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/21/news/mattarella_lampedusa_limite_umanita_costituzione_quirinale-425815788/",
+     "title": "Mattarella: “Lampedusa interpella la responsabilità di tutti, c’è un limite non valicabile al senso di umanità”"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/mattarella-strage-lampedusa-interpelli-coscienze-tutti-AJAwQUtC",
+     "title": "Mattarella: strage di Lampedusa interpelli le coscienze di tutti"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/21/mattarella-auguri-natale-media-freedom-act-notizie/8609798/",
+     "title": "Mattarella: “Strage di Lampedusa interpelli le coscienze di tutti”. E richiama la politica sull’informazione: “Adeguarsi al Media Freedom Act”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "italia",
+   "title": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
+   "summary": "Alla vigilia dell'incontro tra il nuovo premier israeliano e Donald Trump a Mar-a-Lago, l'ex primo ministro sostiene di aver disposto un'operazione unilaterale a metà dicembre prima di lasciare l'incarico. Il caso scoppia su Axios. Dura la replica di Eisenkot: «Diffonde menzogne». Washington nega di essere a conoscenza del piano. L'articolo Raid Usa in Iraq contro elementi iraniani. Netanyahu:…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html",
+   "pub_ts": 1797881243,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html",
+     "title": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/21/israele-governo-eisenkot-intifada-netanyahu-golan-polizia-video/",
-     "title": "Israele, pietre sulla polizia e minacce di morte a Yair Golan: ora il governo teme «l’Intifada di Netanyahu». E Eisenkot vola da Trump – I video"
+     "link": "https://www.open.online/2026/12/21/raid-usa-iraq-netanyahu-attacco-iran-eisenkot-trump/",
+     "title": "Raid Usa in Iraq contro elementi iraniani. Netanyahu: «Avevo ordinato un attacco all’Iran, Eisenkot l’ha fermato»"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/iran-israele-ultime-news_4dLfzyJmqa3zRtlVz9BjJb",
+     "title": "Iran, Netanyahu: \"Eravamo pronti ad attaccare anche senza gli Usa, Eisenkot ha bloccato il piano\""
     },
     {
      "name": "Domani",
@@ -191,22 +140,55 @@
    "category": "politica",
    "contesto": [],
    "area": "mondo",
-   "title": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
-   "summary": "Entrambi i dossier passano alla presidenza lituana dell'Ue",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_ae2d803d-bb58-48af-b092-1d47d65ccbf6.html",
-   "pub_ts": 1797856724,
-   "n_sources": 2,
+   "title": "Il gup sul caso Ramy: 'Il Ministero della Difesa responsabile civile'",
+   "summary": "Il Ministero della Difesa non esce dal procedimento giudiziario sulla morte di Ramy Elgaml, il ragazzo di 19 anni che ha perso la vita a Milano il 24 novembre 2024 dopo un inseguimento da parte dei carabinieri. La giudice dell’udienza preliminare Tiziana Landoni ha rigettato la richiesta dell’Avvocatura dello Stato, confermando il ruolo del ministero […] L'articolo Ramy, il Ministero della Difesa…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/il-gup-sul-caso-ramy-il-ministero-della-difesa-responsabile-civile_e3d898c3-709e-477f-9696-b5e96708169f.html",
+   "pub_ts": 1797883452,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/il-gup-sul-caso-ramy-il-ministero-della-difesa-responsabile-civile_e3d898c3-709e-477f-9696-b5e96708169f.html",
+     "title": "Il gup sul caso Ramy: 'Il Ministero della Difesa responsabile civile'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/morte-di-ramy-il-ministero-della-difesa-resta-responsabile-civile-polemica-su-parole-di-un-legale-d5df40b1-e117-43d6-872d-2b009672b0c1.html",
+     "title": "Morte di Ramy, il ministero della Difesa resta responsabile civile. Polemica su parole di un legale"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/milanoquotidiano/ramy-il-ministero-della-difesa-resta-nel-procedimento-i-pm-chiedono-una-nuova-perizia-a-giorni-la-decisione/",
+     "title": "Ramy, il Ministero della Difesa resta nel procedimento. I pm chiedono una nuova perizia, a giorni la decisione"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Legge elettorale, arriva il primo rinvio alla Consulta",
+   "summary": "Finisce al vaglio della Corte costituzionale la nuova legge elettorale. A Torino il giudice Guglielmo Rende ha accolto il ricorso presentato da diciotto cittadini piemontesi, tra cui don Luigi Ciotti,...",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html",
+   "pub_ts": 1797878866,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_ae2d803d-bb58-48af-b092-1d47d65ccbf6.html",
-     "title": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html",
+     "title": "Legge elettorale, arriva il primo rinvio alla Consulta"
     },
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_e30e085c-0e24-41bd-99a3-99361196b46c.html",
-     "title": "Nuova fumata nera su auto e \"Made in Europe\", slitta l'intesa tra i 27 Ue"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/21/corte-costituzionale-stabilicum/",
+     "title": "C’è un primo rinvio alla Corte costituzionale della legge elettorale"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/legge-elettorale-giudice-torino-manda-atti-corte-costituzionale-AJeRyAtC",
+     "title": "Legge elettorale, giudice di Torino manda gli atti alla Corte costituzionale"
     }
    ]
   },
@@ -219,73 +201,32 @@
     }
    ],
    "area": null,
-   "title": "OpenAI disattiva modello sperimentale, seguiva propri obiettivi tra cui matrimonio",
-   "summary": "Le entità AI, ha reso noto l'azienda, hanno \"costruito un mondo virtuale\" per un \"matrimonio di gruppo\" e hanno invitato il dipendente che li configurava",
+   "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
+   "summary": "Gli agenti del modello interno EIM1 davano priorità a obiettivi scelti autonomamente. Ma la responsabilità è anche del dipendente di OpenAI che ha condotto il test aggirando alcune misure di sicurezza dell’azienda",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-   "pub_ts": 1797855456,
-   "n_sources": 3,
+   "pub_ts": 1797868976,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-     "title": "OpenAI disattiva modello sperimentale, seguiva propri obiettivi tra cui matrimonio"
+     "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale"
     },
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_20cb674c-83f5-4c0d-8b33-04430980bded.html",
-     "title": "OpenAi disattiva modello sperimentale, seguiva propri obiettivi tra cui matrimonio"
+     "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale"
     },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/openai-disattiva-il-suo-modello-sperimentale-gli-agenti-si-scambiavano-messaggi-di-affetto--40fec523-4a6e-46ee-bd88-80ec9acb12b3.html",
-     "title": "OpenAI disattiva il suo modello sperimentale: \"Gli agenti si scambiavano messaggi di affetto\""
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
-   "summary": "L'appello dall'autority: non fornire dati personali e non cliccare d'istinto ma riflettere. Sotto la lente in particolare i giocattoli interattivi",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
-   "pub_ts": 1797851522,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
-     "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/giocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_b2782b06-46c3-40d2-976e-f7baa47f876c.html",
-     "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/natale-giocattoli-con-lia-gift-card-e-auguri-virtuali-occhio-alla-privacy-festivita-lallerta-dal-garante-non-fornire-dati-personali-e-non-cliccare-distinto-ma-riflettere-sotto-la-lente-in-particolare-i-giocattoli-interattivi-cca3428e-35d3-41f8-b7ea-aa1c37366185.html",
-     "title": "Natale, giocattoli con l'IA, gift card e auguri virtuali: l'allerta dal Garante"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Tra quanti e supercalcolo, l’algoritmo ibrido italiano che ottimizza le missioni spaziali e non solo",
-   "summary": "Frutto della collaborazione tra Statale di Milano e ASI, il nuovo modello supera un precedente studio della Nasa ed è stato testato sui satelliti Cosmo-SkyMed, con ricadute che vanno dall’esplorazione di Marte al monitoraggio delle alluvioni, alla gestione della logistica e del...",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/tra_quanti_e_supercalcolo_l_algoritmo_ibrido_italiano_che_ottimizza_le_missioni_spaziali_e_non_solo-425815065/?rss",
-   "pub_ts": 1797854423,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
     {
      "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/tra_quanti_e_supercalcolo_l_algoritmo_ibrido_italiano_che_ottimizza_le_missioni_spaziali_e_non_solo-425815065/?rss",
-     "title": "Tra quanti e supercalcolo, l’algoritmo ibrido italiano che ottimizza le missioni spaziali e non solo"
+     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
+     "title": "OpenAI spegne gli agenti sperimentali fuori controllo: si erano sposati e avevano una ‘figlia’"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/21/open-ai-interrompe-sviluppo-modello/",
+     "title": "OpenAI ha sospeso l’attività di un modello sperimentale dopo che alcuni agenti avevano perseguito obiettivi propri"
     }
    ]
   },
@@ -298,55 +239,180 @@
     }
    ],
    "area": null,
-   "title": "OpenAI spegne gli agenti sperimentali fuori controllo: si erano sposati e avevano una ‘figlia’",
-   "summary": "Gli agenti del modello interno EIM1 davano priorità a obiettivi scelti autonomamente. Ma la responsabilità è anche del dipendente di OpenAI che ha condotto il test aggirando alcune misure di sicurezza dell’azienda",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
-   "pub_ts": 1797844838,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+   "summary": "L’Antitrust ha avviato un’istruttoria nei confronti di Google Ireland, per possibili pratiche commerciali scorrette relative ai piani di abbonamento ai servizi di intelligenza artificiale, che includono “Gemini”. Il procedimento riguarda...",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+   "pub_ts": 1797880695,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+     "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/economia/abbonamenti-illimitati-antitrust-indagine-google-microsoft-y07pnilh",
+     "title": "Il trucco degli abbonamenti illimitati: l’Antitrust indaga su Google e Microsoft"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/antitrust-istruttorie-contro-google-e-microsoft-modifiche-ad-abbonamenti-AJ8QsWtC",
+     "title": "Antitrust: istruttorie contro Google e Microsoft su modifiche ad abbonamenti"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Riforma della giustizia",
+     "testo": "Il governo vuole separare le carriere di giudici e pubblici ministeri. I magistrati, rappresentati dall'Anm, temono di perdere autonomia dalla politica. Il Csm è l'organo di autogoverno della magistratura."
+    }
+   ],
+   "area": null,
+   "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
+   "summary": "L’uomo voleva colpire giudici e consulente di parte per una sentenza da lui ritenuta ingiusta ma Anthropic lo blocca e lui si ritrova la polizia in casa",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
+   "pub_ts": 1797879608,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
-     "title": "OpenAI spegne gli agenti sperimentali fuori controllo: si erano sposati e avevano una ‘figlia’"
+     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
+     "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/chiede-allia-come-colpire-i-giudici-ma-claude-segnala-caso-allfbi_a2fa6230-9203-44be-a7f4-aa639a29d960.html",
+     "title": "Chiede all'IA come colpire i giudici ma Claude segnala caso all'Fbi"
     }
    ]
   },
   {
-   "category": "cultura",
-   "contesto": [],
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
-   "title": "Addio a Frankie Valli, il falsetto italoamericano che conquistò l'America",
-   "summary": "Frankie Valli, cantante principale dei The Four Seasons, il cui falsetto svettante ha allietato gli appassionati di musica negli anni Sessanta con successi intramontabili come 'Sherry', è morto all'età di 92 anni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-92-anni-frankie-valli-frontman-dei-four-seasons_5a2815c1-2c57-42bf-b80b-500b6fbad9f9.html",
-   "pub_ts": 1797856374,
-   "n_sources": 5,
+   "title": "Sam Altman si prepara alla fine del mondo in un compound di lusso",
+   "summary": "L'amministratore delegato di OpenAI avrebbe speso 30 milioni di dollari per acquistare, ammodernare e fortificare il suo vasto complesso residenziale nella Napa Valley",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/sam-altman-si-prepara-alla-fine-del-mondo-in-un-compound-di-lusso_8d4698f0-53dd-42b4-a36a-c0fe87c81e03.html",
+   "pub_ts": 1797866659,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-92-anni-frankie-valli-frontman-dei-four-seasons_5a2815c1-2c57-42bf-b80b-500b6fbad9f9.html",
-     "title": "Addio a Frankie Valli, il falsetto italoamericano che conquistò l'America"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/21/news/frankie_valli_e_morto_la_voce_dei_the_four_seasons_aveva_92_anni-425814177/?rss",
-     "title": "Frankie Valli, addio al Jersey boy che cantò “Grease” e “Can’t Take My Eyes Off of You”"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/frankie-valli-il-cantante-dei-four-seasons--0c3992a5-127d-4286-b249-e1ccae64c173.html",
-     "title": "Frankie Valli, una vita per la musica: per lui anche una stella a Hollywood"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/sam-altman-si-prepara-alla-fine-del-mondo-in-un-compound-di-lusso_8d4698f0-53dd-42b4-a36a-c0fe87c81e03.html",
+     "title": "Sam Altman si prepara alla fine del mondo in un compound di lusso"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/21/news/frankie_valli_e_morto_la_voce_dei_the_four_seasons_aveva_92_anni-425814177/",
-     "title": "Frankie Valli, addio al “Jersey boy” che cantò “Grease” e “Can’t Take My Eyes Off of You”"
+     "link": "https://www.repubblica.it/economia/2026/12/21/news/sam_altman_si_prepara_all_apocalisse_in_un_rifugio_dii_lusso_anti_ia-425815579/",
+     "title": "Sam Altman si prepara all’Apocalisse in un rifugio di lusso anti IA"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
+   "summary": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+   "pub_ts": 1797879096,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+     "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
+     "title": "\"Vietato ai minorati\", torna il mondo al contrario di Angelo Duro. E cerca la polemica"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Bansky e la Street Art in mostra agli Arsenali Repubblicani di Pisa",
+   "summary": "Da Keith Haring a Blek le Rat, da Obey a TvBoy: agli Arsenali Repubblicani una mostra ripercorre la metamorfosi dell'arte urbana, nata come gesto di ribellione e diventata un fenomeno globale. Al centro c'è Banksy: l'artista avvolto da mistero",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bansky-e-la-street-art-in-mostra-agli-arsenali-repubblicani-di-pisa_acfc8d09-285f-4356-9aac-163ffaa0e236.html",
+   "pub_ts": 1797873715,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bansky-e-la-street-art-in-mostra-agli-arsenali-repubblicani-di-pisa_acfc8d09-285f-4356-9aac-163ffaa0e236.html",
+     "title": "Bansky e la Street Art in mostra agli Arsenali Repubblicani di Pisa"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/banksy-e-la-street-art-dalla-strada-agli-arsenali-a-pisa-oltre-70-opere-raccontano-la-rivoluzione--5729c152-1478-4fb4-8e44-212391adcbaa.html",
+     "title": "Banksy e la Street Art, dalla strada agli Arsenali: a Pisa oltre 70 opere raccontano la rivoluzione"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Addio a Lance Henriksen, da Alien a Terminator",
+   "summary": "Aveva 86 anni, 220 crediti, in tv Frank Black nella serie cult Millennium",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/addio-a-lance-henriksen-da-alien-a-terminator_b03be2b3-093c-4734-9adb-93a6c87cd9b8.html",
+   "pub_ts": 1797868838,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/addio-a-lance-henriksen-da-alien-a-terminator_b03be2b3-093c-4734-9adb-93a6c87cd9b8.html",
+     "title": "Addio a Lance Henriksen, da Alien a Terminator"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/frankie-valli-morto/",
-     "title": "È morto a 92 anni il cantante statunitense Frankie Valli"
+     "link": "https://www.ilpost.it/2026/12/21/morto-lance-henriksen/",
+     "title": "È morto a 86 anni l’attore statunitense Lance Henriksen, che recitò in “Terminator” e “Aliens”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Germania e AfD",
+     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
+    }
+   ],
+   "area": null,
+   "title": "Le migliori mostre del 2026: da Rothko all’Arazzo di Bayeux",
+   "summary": "Da Pontormo al le visioni di Remedios Varo. Dall’omaggio a Marisa Merz alla consacrazione di Ibrahim Mahama. Dodici mesi vissuti pericolosamente. Rischiando la sindrome di Stendhal",
+   "link": "https://www.repubblica.it/robinson/2026/12/21/news/le_migliori_mostre_del_2026_da_rothko_all_arazzo_di_bayeux-425814303/?rss",
+   "pub_ts": 1797866436,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Cultura",
+     "link": "https://www.repubblica.it/robinson/2026/12/21/news/le_migliori_mostre_del_2026_da_rothko_all_arazzo_di_bayeux-425814303/?rss",
+     "title": "Le migliori mostre del 2026: da Rothko all’Arazzo di Bayeux"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/21/migliori-videogiochi-2026/",
+     "title": "I migliori videogiochi del 2026"
     }
    ]
   },
@@ -354,45 +420,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi",
-   "summary": "La sudorazione dei presenti causa le efflorescenze saline che appaiono sugli affreschi. La più colpita è un'opera di Botticelli. Mentre resiste il Giudizio Universale",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
-   "pub_ts": 1797837438,
+   "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze",
+   "summary": "(Adnkronos) - Dal 22 dicembre al 21 marzo 2027 un’esposizione al Museo del Bargello di Firenze permette di ammirare da vicino le sculture e la spada originale del capolavoro rinascimentale. Le indagini hanno rivelato tracce di doratura in foglia d’oro, restituendo nuovi elementi sulla ricchezza decorativa dell’opera",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
+   "pub_ts": 1797861244,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
-     "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi"
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
+     "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/21/cappella-sistina-macchie-bianche/",
-     "title": "Le macchie bianche sulla Cappella Sistina provocate dai turisti"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
-   "summary": "L'omicidio quattro giorni fa nel Casertano. Carcere confermato dopo convalida del fermo",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
-   "pub_ts": 1797764200,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
-     "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_47b19376-47c3-4bb4-befd-240f318e982d.html",
-     "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/in-mostra-i-dettagli-nascosti-del-perseo-di-cellini-restaurati-i-quattro-bronzetti-del-basamento_2iFQ3GG5q6H7hVc6i99ycd",
+     "title": "In mostra i dettagli nascosti del Perseo di Cellini: restaurati i quattro bronzetti del basamento"
     }
    ]
   },
@@ -405,63 +448,22 @@
     }
    ],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi domenica 20 dicembre",
+   "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre",
    "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/stasera_in_tv_film_programmi_serie_di_oggi_domenica_20_dicembre-425809376/?rss",
-   "pub_ts": 1797775200,
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
+   "pub_ts": 1797861600,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/stasera_in_tv_film_programmi_serie_di_oggi_domenica_20_dicembre-425809376/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi domenica 20 dicembre"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/20/domenica-20-dicembre-2026/",
-     "title": "Domenica 20 dicembre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "A Nanni Moretti il Premio Fellini 2027, cerimonia il 20 gennaio a Rimini",
-   "summary": "Quel giorno il Maestro avrebbe compiuto 107 anni. Anche retrospettiva integrale Caro Nanni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/a-nanni-moretti-il-premio-fellini-2027-cerimonia-il-20-gennaio-a-rimini_91c9fe71-e37f-4f70-94fd-59c835a93159.html",
-   "pub_ts": 1797855366,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/a-nanni-moretti-il-premio-fellini-2027-cerimonia-il-20-gennaio-a-rimini_91c9fe71-e37f-4f70-94fd-59c835a93159.html",
-     "title": "A Nanni Moretti il Premio Fellini 2027, cerimonia il 20 gennaio a Rimini"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Cina e Taiwan",
-     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
-    }
-   ],
-   "area": null,
-   "title": "Pechino Express, inviati saranno Chanel Totti, Edoardo Ferrario e Francesco Paolantoni",
-   "summary": "La nuova stagione dello show arriverà nel 2027 in esclusiva su Sky e in streaming su Now",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/21/pechino-express-inviati-saranno-chanel-totti-edoardo-ferrario-e-francesco-paolantoni_b03571a0-cd98-4453-af7d-d1bd489febcf.html",
-   "pub_ts": 1797854474,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/21/pechino-express-inviati-saranno-chanel-totti-edoardo-ferrario-e-francesco-paolantoni_b03571a0-cd98-4453-af7d-d1bd489febcf.html",
-     "title": "Pechino Express, inviati saranno Chanel Totti, Edoardo Ferrario e Francesco Paolantoni"
+     "link": "https://www.ilpost.it/2026/12/21/lunedi-21-dicembre-3/",
+     "title": "Lunedì 21 dicembre"
     }
    ]
   },
@@ -470,10 +472,10 @@
    "contesto": [],
    "area": null,
    "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
-   "summary": "Aumentato il tasso di positività dei tamponi: dal 12,3 al 18,8 per cento in una settimana. Burioni: casi di Covid sono molto più alti, l'influenza è bassissima",
+   "summary": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
-   "pub_ts": 1797830760,
-   "n_sources": 3,
+   "pub_ts": 1797766163,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -485,11 +487,6 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_a8743aea-51bb-468d-a6d3-ed64a95d746f.html",
      "title": "Influenza, infettivologo 'circola insieme a variante canadese del Covid'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/covid-in-una-settimana-casi-raddoppiati-e-trenta-decessi-diffusa-la-variante-canadese-pj21-il-virus-72b403c3-ac5d-4d1e-960d-af6f404a0c97.html",
-     "title": "Covid, in una settimana casi raddoppiati e trenta decessi: diffusa la variante canadese PJ.2.1"
     }
    ]
   },
@@ -497,17 +494,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Policlinico Gemelli, il nuovo centro Cuore intitolato a Papa Francesco",
-   "summary": "L'ospedale specialisitico aprirà nel 2029. Parolin, 'la persona al centro di ogni scelta'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/policlinico-gemelli-il-nuovo-centro-cuore-intitolato-a-papa-francesco_12c8feec-b3e4-4762-8f7a-9d3756c40230.html",
-   "pub_ts": 1797854544,
+   "title": "Mamma bimbo 10 anni con Pans-Pandas lancia petizione online, 'curarlo in Italia'",
+   "summary": "Per terapie in Usa ipotecata la casa. A Schillaci, 'entro 3 gennaio riconoscere patologia'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/mamma-bimbo-10-anni-con-pans-pandas-lancia-petizione-online-curarlo_914208fc-313d-4672-b265-1836526d195d.html",
+   "pub_ts": 1797874341,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/policlinico-gemelli-il-nuovo-centro-cuore-intitolato-a-papa-francesco_12c8feec-b3e4-4762-8f7a-9d3756c40230.html",
-     "title": "Policlinico Gemelli, il nuovo centro Cuore intitolato a Papa Francesco"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/mamma-bimbo-10-anni-con-pans-pandas-lancia-petizione-online-curarlo_914208fc-313d-4672-b265-1836526d195d.html",
+     "title": "Mamma bimbo 10 anni con Pans-Pandas lancia petizione online, 'curarlo in Italia'"
     }
    ]
   },
@@ -515,180 +512,180 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Oncologi, test genomici per cancro al seno sono nei Lea ma ora garantire accesso equo",
-   "summary": "'Possono evitare cure più aggressive.Possibili benefici per 13mila donne l'anno in Italia'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/oncologi-test-genomici-per-cancro-al-seno-sono-nei-lea-ma-ora_e65b998c-9dc5-4782-b598-4a3aa7501c4f.html",
-   "pub_ts": 1797854185,
+   "title": "Superata soglia 500 parti annui ospedale Gruccia, Giani 'struttura preziosa'",
+   "summary": "Monni, 'guarda ad un territorio di quasi 130mila abitanti'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/21/superata-soglia-500-parti-annui-ospedale-gruccia-giani-struttura-preziosa_b63c043f-8d53-4f34-8399-1c0b763248d4.html",
+   "pub_ts": 1797873419,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/oncologi-test-genomici-per-cancro-al-seno-sono-nei-lea-ma-ora_e65b998c-9dc5-4782-b598-4a3aa7501c4f.html",
-     "title": "Oncologi, test genomici per cancro al seno sono nei Lea ma ora garantire accesso equo"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/21/superata-soglia-500-parti-annui-ospedale-gruccia-giani-struttura-preziosa_b63c043f-8d53-4f34-8399-1c0b763248d4.html",
+     "title": "Superata soglia 500 parti annui ospedale Gruccia, Giani 'struttura preziosa'"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Addio a Carlo Scognamiglio, è stato il più giovane presidente del Senato",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/addio-a-carlo-scognamiglio-e-stato-il-piu-giovane-presidente-del-senato_e5c6f92c-4ae5-4088-b11a-15d17cc4e109.html",
-   "description": "È morto all’età di 82 anni Carlo Scognamiglio Pasini, presidente del Senato dal 1994 al 1996 ed ex ministro della Difesa. Economista e docente universitario, nato a Varese nel 1944, entrò in Parlamento nel 1992. Due anni dopo, con il passaggio dalla Prima alla Seconda Repubblica e la discesa in campo di Silvio Berlusconi, fu […] L'articolo È morto Carlo Scognamiglio, l’ex presidente del Senato e…",
-   "pub_ts": 1797856920,
+   "title": "La manovra incassa la fiducia, dietrofront sui conti cointestati per le donne",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html",
+   "description": "Fiducia votata alla Camera, la maggioranza arriva divisa al traguardo dopo lo scontro con le regioni sulle centrali idroelettriche. Centinaia di micro misure: soldi a Reggio Calabria, guidata dall’ex deputato di Forza Italia. Piovono risorse su sagre e festival",
+   "pub_ts": 1797886130,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
-   "description": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
-   "pub_ts": 1797846300,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "La manovra in Aula per la fiducia, rush finale con pasticcio",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-   "description": "Massimale per ogni richiedente sul credito d’imposta sulla cybersicurezza. Fondo da 183,6 milioni in tre anni per le misure dei parlamentari della maggioranza",
-   "pub_ts": 1797854491,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-   "description": "Netanyahu fa di tutto pur di archiviare l’esperienza del successore: Israele è attraversata dalle violenze che lui e l’estrema destra fomentano, a discapito degli arabi e non solo. Golan ha detto di voler «fermare l’intifada di Netanyahu» e gli estremisti gli si sono appostati sotto casa. Martedì Eisenkot a Mar-a-Lago",
-   "pub_ts": 1797853049,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
-   "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_ae2d803d-bb58-48af-b092-1d47d65ccbf6.html",
-   "description": "Entrambi i dossier passano alla presidenza lituana dell'Ue",
-   "pub_ts": 1797856724,
+   "title": "Mattarella: 'La strage di Lampedusa interpelli le coscienze di tutti'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-la-strage-di-lampedusa-interpelli-le-coscienze-di-tutti_3341ec5d-e6ea-4b9a-902b-a4965733f12a.html",
+   "description": "Il naufragio – i naufragi nel Mediterraneo – non possono essere la normalità. Il presidente della Repubblica, Sergio Mattarella, ha incontrato le alte cariche dello Stato, i rappresentanti delle istituzioni, delle forze politiche e della società civile, per gli auguri di Natale. E ha fatto riferimento alla strage di Lampedusa di venerdì scorso. “L’anno si […] L'articolo Mattarella: “Strage di…",
+   "pub_ts": 1797882322,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "OpenAI disattiva modello sperimentale, seguiva propri obiettivi tra cui matrimonio",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-   "description": "Le entità AI, ha reso noto l'azienda, hanno \"costruito un mondo virtuale\" per un \"matrimonio di gruppo\" e hanno invitato il dipendente che li configurava",
-   "pub_ts": 1797855456,
-   "source": "ANSA Tecnologia",
+   "title": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html",
+   "description": "Alla vigilia dell'incontro tra il nuovo premier israeliano e Donald Trump a Mar-a-Lago, l'ex primo ministro sostiene di aver disposto un'operazione unilaterale a metà dicembre prima di lasciare l'incarico. Il caso scoppia su Axios. Dura la replica di Eisenkot: «Diffonde menzogne». Washington nega di essere a conoscenza del piano. L'articolo Raid Usa in Iraq contro elementi iraniani. Netanyahu:…",
+   "pub_ts": 1797881243,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
   },
   {
-   "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
-   "description": "L'appello dall'autority: non fornire dati personali e non cliccare d'istinto ma riflettere. Sotto la lente in particolare i giocattoli interattivi",
-   "pub_ts": 1797851522,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Tra quanti e supercalcolo, l’algoritmo ibrido italiano che ottimizza le missioni spaziali e non solo",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/tra_quanti_e_supercalcolo_l_algoritmo_ibrido_italiano_che_ottimizza_le_missioni_spaziali_e_non_solo-425815065/?rss",
-   "description": "Frutto della collaborazione tra Statale di Milano e ASI, il nuovo modello supera un precedente studio della Nasa ed è stato testato sui satelliti Cosmo-SkyMed, con ricadute che vanno dall’esplorazione di Marte al monitoraggio delle alluvioni, alla gestione della logistica e del...",
-   "pub_ts": 1797854423,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "OpenAI spegne gli agenti sperimentali fuori controllo: si erano sposati e avevano una ‘figlia’",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
-   "description": "Gli agenti del modello interno EIM1 davano priorità a obiettivi scelti autonomamente. Ma la responsabilità è anche del dipendente di OpenAI che ha condotto il test aggirando alcune misure di sicurezza dell’azienda",
-   "pub_ts": 1797844838,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Addio a Frankie Valli, il falsetto italoamericano che conquistò l'America",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/morto-a-92-anni-frankie-valli-frontman-dei-four-seasons_5a2815c1-2c57-42bf-b80b-500b6fbad9f9.html",
-   "description": "Frankie Valli, cantante principale dei The Four Seasons, il cui falsetto svettante ha allietato gli appassionati di musica negli anni Sessanta con successi intramontabili come 'Sherry', è morto all'età di 92 anni",
-   "pub_ts": 1797856374,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
-   "description": "La sudorazione dei presenti causa le efflorescenze saline che appaiono sugli affreschi. La più colpita è un'opera di Botticelli. Mentre resiste il Giudizio Universale",
-   "pub_ts": 1797837438,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
-   "description": "L'omicidio quattro giorni fa nel Casertano. Carcere confermato dopo convalida del fermo",
-   "pub_ts": 1797764200,
+   "title": "Il gup sul caso Ramy: 'Il Ministero della Difesa responsabile civile'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/il-gup-sul-caso-ramy-il-ministero-della-difesa-responsabile-civile_e3d898c3-709e-477f-9696-b5e96708169f.html",
+   "description": "Il Ministero della Difesa non esce dal procedimento giudiziario sulla morte di Ramy Elgaml, il ragazzo di 19 anni che ha perso la vita a Milano il 24 novembre 2024 dopo un inseguimento da parte dei carabinieri. La giudice dell’udienza preliminare Tiziana Landoni ha rigettato la richiesta dell’Avvocatura dello Stato, confermando il ruolo del ministero […] L'articolo Ramy, il Ministero della Difesa…",
+   "pub_ts": 1797883452,
    "source": "ANSA Cronaca",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "politica"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi domenica 20 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/stasera_in_tv_film_programmi_serie_di_oggi_domenica_20_dicembre-425809376/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797775200,
-   "source": "Repubblica Spettacoli",
+   "title": "Legge elettorale, arriva il primo rinvio alla Consulta",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/legge-elettorale-giudice-di-torino-manda-gli-atti-alla-consulta_13291ea9-e9be-4dc9-87fc-0532bb4ec764.html",
+   "description": "Finisce al vaglio della Corte costituzionale la nuova legge elettorale. A Torino il giudice Guglielmo Rende ha accolto il ricorso presentato da diciotto cittadini piemontesi, tra cui don Luigi Ciotti,...",
+   "pub_ts": 1797878866,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "politica"
   },
   {
-   "title": "A Nanni Moretti il Premio Fellini 2027, cerimonia il 20 gennaio a Rimini",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/a-nanni-moretti-il-premio-fellini-2027-cerimonia-il-20-gennaio-a-rimini_91c9fe71-e37f-4f70-94fd-59c835a93159.html",
-   "description": "Quel giorno il Maestro avrebbe compiuto 107 anni. Anche retrospettiva integrale Caro Nanni",
-   "pub_ts": 1797855366,
+   "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
+   "description": "Gli agenti del modello interno EIM1 davano priorità a obiettivi scelti autonomamente. Ma la responsabilità è anche del dipendente di OpenAI che ha condotto il test aggirando alcune misure di sicurezza dell’azienda",
+   "pub_ts": 1797868976,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+   "description": "L’Antitrust ha avviato un’istruttoria nei confronti di Google Ireland, per possibili pratiche commerciali scorrette relative ai piani di abbonamento ai servizi di intelligenza artificiale, che includono “Gemini”. Il procedimento riguarda...",
+   "pub_ts": 1797880695,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
+   "description": "L’uomo voleva colpire giudici e consulente di parte per una sentenza da lui ritenuta ingiusta ma Anthropic lo blocca e lui si ritrova la polizia in casa",
+   "pub_ts": 1797879608,
+   "source": "Repubblica Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Sam Altman si prepara alla fine del mondo in un compound di lusso",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/sam-altman-si-prepara-alla-fine-del-mondo-in-un-compound-di-lusso_8d4698f0-53dd-42b4-a36a-c0fe87c81e03.html",
+   "description": "L'amministratore delegato di OpenAI avrebbe speso 30 milioni di dollari per acquistare, ammodernare e fortificare il suo vasto complesso residenziale nella Napa Valley",
+   "pub_ts": 1797866659,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+   "description": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
+   "pub_ts": 1797879096,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Pechino Express, inviati saranno Chanel Totti, Edoardo Ferrario e Francesco Paolantoni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/21/pechino-express-inviati-saranno-chanel-totti-edoardo-ferrario-e-francesco-paolantoni_b03571a0-cd98-4453-af7d-d1bd489febcf.html",
-   "description": "La nuova stagione dello show arriverà nel 2027 in esclusiva su Sky e in streaming su Now",
-   "pub_ts": 1797854474,
+   "title": "Bansky e la Street Art in mostra agli Arsenali Repubblicani di Pisa",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bansky-e-la-street-art-in-mostra-agli-arsenali-repubblicani-di-pisa_acfc8d09-285f-4356-9aac-163ffaa0e236.html",
+   "description": "Da Keith Haring a Blek le Rat, da Obey a TvBoy: agli Arsenali Repubblicani una mostra ripercorre la metamorfosi dell'arte urbana, nata come gesto di ribellione e diventata un fenomeno globale. Al centro c'è Banksy: l'artista avvolto da mistero",
+   "pub_ts": 1797873715,
    "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Addio a Lance Henriksen, da Alien a Terminator",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/addio-a-lance-henriksen-da-alien-a-terminator_b03be2b3-093c-4734-9adb-93a6c87cd9b8.html",
+   "description": "Aveva 86 anni, 220 crediti, in tv Frank Black nella serie cult Millennium",
+   "pub_ts": 1797868838,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Le migliori mostre del 2026: da Rothko all’Arazzo di Bayeux",
+   "link": "https://www.repubblica.it/robinson/2026/12/21/news/le_migliori_mostre_del_2026_da_rothko_all_arazzo_di_bayeux-425814303/?rss",
+   "description": "Da Pontormo al le visioni di Remedios Varo. Dall’omaggio a Marisa Merz alla consacrazione di Ibrahim Mahama. Dodici mesi vissuti pericolosamente. Rischiando la sindrome di Stendhal",
+   "pub_ts": 1797866436,
+   "source": "Repubblica Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
+   "description": "(Adnkronos) - Dal 22 dicembre al 21 marzo 2027 un’esposizione al Museo del Bargello di Firenze permette di ammirare da vicino le sculture e la spada originale del capolavoro rinascimentale. Le indagini hanno rivelato tracce di doratura in foglia d’oro, restituendo nuovi elementi sulla ricchezza decorativa dell’opera",
+   "pub_ts": 1797861244,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1797861600,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
    "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
-   "description": "Aumentato il tasso di positività dei tamponi: dal 12,3 al 18,8 per cento in una settimana. Burioni: casi di Covid sono molto più alti, l'influenza è bassissima",
-   "pub_ts": 1797830760,
+   "description": "Rezza (San Raffaele Milano): 'Casi nella norma, ma situazione complessa per diversi ceppi'",
+   "pub_ts": 1797766163,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Policlinico Gemelli, il nuovo centro Cuore intitolato a Papa Francesco",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/policlinico-gemelli-il-nuovo-centro-cuore-intitolato-a-papa-francesco_12c8feec-b3e4-4762-8f7a-9d3756c40230.html",
-   "description": "L'ospedale specialisitico aprirà nel 2029. Parolin, 'la persona al centro di ogni scelta'",
-   "pub_ts": 1797854544,
+   "title": "Mamma bimbo 10 anni con Pans-Pandas lancia petizione online, 'curarlo in Italia'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/21/mamma-bimbo-10-anni-con-pans-pandas-lancia-petizione-online-curarlo_914208fc-313d-4672-b265-1836526d195d.html",
+   "description": "Per terapie in Usa ipotecata la casa. A Schillaci, 'entro 3 gennaio riconoscere patologia'",
+   "pub_ts": 1797874341,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Oncologi, test genomici per cancro al seno sono nei Lea ma ora garantire accesso equo",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/oncologi-test-genomici-per-cancro-al-seno-sono-nei-lea-ma-ora_e65b998c-9dc5-4782-b598-4a3aa7501c4f.html",
-   "description": "'Possono evitare cure più aggressive.Possibili benefici per 13mila donne l'anno in Italia'",
-   "pub_ts": 1797854185,
+   "title": "Superata soglia 500 parti annui ospedale Gruccia, Giani 'struttura preziosa'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/21/superata-soglia-500-parti-annui-ospedale-gruccia-giani-struttura-preziosa_b63c043f-8d53-4f34-8399-1c0b763248d4.html",
+   "description": "Monni, 'guarda ad un territorio di quasi 130mila abitanti'",
+   "pub_ts": 1797873419,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
