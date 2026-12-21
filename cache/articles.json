@@ -1,6 +1,6 @@
 {
- "generated_at": 1797808632,
- "updated_at": 1797808632,
+ "generated_at": 1797829214,
+ "updated_at": 1797829214,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -24,7 +24,7 @@
    "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
    "summary": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
    "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
-   "pub_ts": 1797794825,
+   "pub_ts": 1797824280,
    "n_sources": 6,
    "documented": true,
    "sources": [
@@ -39,9 +39,9 @@
      "title": "Mosca, 'nuovo attacco ucraino al ponte di Kerch in Crimea'"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/",
-     "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/sospeso-oggi-traffico-su-ponte-che-collega-russia-a-crimea-a9c01d17-ec1b-40de-88f6-1c5f556a92b0.html",
+     "title": "Attacco ucraino al Ponte della Crimea: resta sospeso il traffico"
     },
     {
      "name": "Domani",
@@ -64,6 +64,39 @@
    "category": "politica",
    "contesto": [
     {
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+    }
+   ],
+   "area": "italia",
+   "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+   "summary": "Una persona è state uccisa al termine della grande manifestazione che oggi ha portato decine di migliaia di sostenitori di Hezbollah in piazza a Beirut. Un uomo che stava rientrando dall’evento è stato colpito da un arma da fuoco in un quartiere a maggioranza sunnita. Nella sparatoria sono rimaste ferite altre quattro persone. Secondo Al […] L'articolo Beirut, 150mila persone in piazza contro il…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html",
+   "pub_ts": 1797811200,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html",
+     "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/scontri-a-beirut-un-mortale-e-tre-feriti-durante-una-protesta-di-hezbollah-contro-il-governo-2b64198d-b100-40ec-a89e-a4566311aebc.html",
+     "title": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/20/beirut-sparatoria-hezbollah-libano-notizie/8608812/",
+     "title": "Beirut, 150mila persone in piazza contro il disarmo di Hezbollah. Spari dopo la manifestazione: almeno un morto"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
      "tema": "Guerra a Gaza",
      "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
@@ -73,21 +106,16 @@
     }
    ],
    "area": "italia",
-   "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+   "title": "Oggi Eisenkot da Trump. In Libano grande manifestazione pro-Hezbollah contro il governo",
    "summary": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
-   "pub_ts": 1797804720,
-   "n_sources": 4,
+   "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-395354e1-37b6-4a88-a608-7c9020a6d9d9.html",
+   "pub_ts": 1797819300,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
-     "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
+     "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-395354e1-37b6-4a88-a608-7c9020a6d9d9.html",
      "title": "Oggi Eisenkot da Trump. In Libano grande manifestazione pro-Hezbollah contro il governo"
     },
     {
@@ -106,32 +134,27 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Germania e AfD",
+     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
     }
    ],
-   "area": "italia",
-   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
-   "summary": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-   "pub_ts": 1797801334,
-   "n_sources": 3,
+   "area": "mondo",
+   "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric",
+   "summary": "Germania, Polonia, Serbia e l’Italia: c’è il Gru dietro agli attentati degli ultimi mesi. La mappa ricostruita dalle intelligence",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/?rss",
+   "pub_ts": 1797811200,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-     "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html",
-     "title": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'"
+     "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/?rss",
+     "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/",
-     "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”"
+     "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/",
+     "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric"
     }
    ]
   },
@@ -139,73 +162,27 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
-   "area": "mondo",
-   "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
-   "summary": "Ha preso spunto da uno dei pochi risultati raggiunti dalla diplomazia per chiedere a Russia e Ucraina nuovi sforzi per arrivare alla pace. Lo ha fatto Papa Leone XIV, partendo dalla tregua natalizia concordata da Mosca e Kiev: “Ho accolto con speranza l’annuncio di una cessazione delle ostilità accettata dalle autorità della Federazione russa e […] L'articolo Papa Leone XIV: “La tregua natalizia…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
-   "pub_ts": 1797773141,
-   "n_sources": 3,
+   "area": "italia",
+   "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+   "summary": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/?rss",
+   "pub_ts": 1797811200,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
-     "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/?rss",
+     "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/il-papa-allangelus-accolgo-con-speranza-la-tregua-tra-russia-e-ucraina-dmitriev-in-vaticano-b080db63-4b90-448a-997b-51ee1e54cd08.html",
-     "title": "Il Papa all'Angelus: \"Accolgo con speranza la tregua tra Russia e Ucraina\". Dmitriev in Vaticano"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/20/papa-leone-xiv-tregua-natalizia-russia-ucraina-notizie/8608665/",
-     "title": "Papa Leone XIV: “La tregua natalizia tra Russia e Ucraina apra la via a un cessate il fuoco definitivo”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
-   "summary": "Il presidente romeno Dan attribuisce alla Russia l’attacco di venerdì a tre mercantili, nel frattempo si aggiungono ulteriori incursioni aeree. Macron interviene parlando di «escalation» di Mosca e anche von der Leyen non ha dubbi: «Condanno fermamente gli attacchi della Russia»",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
-   "pub_ts": 1797713248,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
-     "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/romania-certa-mosca-droni-navi-ue-reagisce-er3hi2ov",
-     "title": "La Romania: «È certo» che sia Mosca ad attaccare le navi coi droni. L’Ue reagisce"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-romania-accusa-russia-attacchi-droni-mar-nero_1p384DN4w0IvulHbXtjHE0",
-     "title": "Guerra in Ucraina, la Romania accusa la Russia di attacchi con droni nel Mar Nero: \"Ci sono le prove\""
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/",
+     "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto"
     }
    ]
   },
@@ -229,6 +206,29 @@
      "name": "ANSA Cronaca",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/giocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_b2782b06-46c3-40d2-976e-f7baa47f876c.html",
      "title": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "OpenAI disattiva un modello sperimentale: “Agiva in autonomia”",
+   "summary": "Gli agenti del modello EIM1 davano priorità a obiettivi scelti in violazione dei protocolli di sicurezza",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
+   "pub_ts": 1797827218,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
+     "title": "OpenAI disattiva un modello sperimentale: “Agiva in autonomia”"
     }
    ]
   },
@@ -269,24 +269,6 @@
    ]
   },
   {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Dario Amodei, persona dell’AI",
-   "summary": "",
-   "link": "https://www.ilpost.it/episodes/dario-amodei-persona-dellai/",
-   "pub_ts": 1797750053,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/dario-amodei-persona-dellai/",
-     "title": "Dario Amodei, persona dell’AI"
-    }
-   ]
-  },
-  {
    "category": "cultura",
    "contesto": [],
    "area": null,
@@ -306,80 +288,6 @@
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_47b19376-47c3-4bb4-befd-240f318e982d.html",
      "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Pierluigi Diaco, il giorno della verità: domani il responso dell’audit interno Rai",
-   "summary": "Dopo le polemiche e gli accertamenti di viale Mazzini, il conduttore è stato convocato dalla direzione Daytime",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/pierluigi_diaco_responso_audit_interno_rai-425813279/",
-   "pub_ts": 1797788468,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/pierluigi_diaco_responso_audit_interno_rai-425813279/",
-     "title": "Pierluigi Diaco, il giorno della verità: domani il responso dell’audit interno Rai"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/pierluigi_diaco_responso_audit_interno_rai-425813279/?rss",
-     "title": "Pierluigi Diaco, il giorno della verità: domani il responso dell’audit interno Rai"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”",
-   "summary": "Dai palchi di tutta Italia agli studios di Hollywood fino al costume da cowboy nel parco parigino. Parla il coautore insieme a Max Pezzali dei successi degli anni ‘90. Che ora svela: “Mi sono dimesso all'insaputa di mia madre. Il tempo è galantuomo”",
-   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
-   "pub_ts": 1797787752,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
-     "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/",
-     "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Santi Francesi: “Abbiamo sofferto l’omologazione, non rinneghiamo nulla e ora ripartiamo dai club”",
-   "summary": "Vincitori di X Factor 2022, a Sanremo nel 2024 tornano con il nuovo album “I nostri muri le montagne”: “Nell’ultimo anno ha deciso di disinnescare la macchina della fama che ci voleva come tutti”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/santi_francesi_intervista_nuovo_album_i_nostri_muri_le_montagne-425813165/",
-   "pub_ts": 1797785420,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/santi_francesi_intervista_nuovo_album_i_nostri_muri_le_montagne-425813165/",
-     "title": "Santi Francesi: “Abbiamo sofferto l’omologazione, non rinneghiamo nulla e ora ripartiamo dai club”"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/santi_francesi_intervista_nuovo_album_i_nostri_muri_le_montagne-425813165/?rss",
-     "title": "Santi Francesi: “Abbiamo sofferto l’omologazione, non rinneghiamo nulla e ora ripartiamo dai club”"
     }
    ]
   },
@@ -415,22 +323,71 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”",
-   "summary": "La compagna di Totti, che ha trionfato nello show, si racconta: “Ho ritrovato la sicurezza che avevo perso, sono felice se oggi, anche uno su dieci ha cambiato idea su di me”",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
-   "pub_ts": 1797769199,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Muti lancia l'appello: 'I bambini vivano la musica come arricchimento, la musica unisce'",
+   "summary": "Il maestro, ospite al Senato, ha anche chiesto al governo di sostenere le bande musicali",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/muti-lancia-lappello-i-bambini-vivano-la-musica-come-arricchimento-la-musica-unisce_246aae79-60cb-4937-b277-50b384532c8c.html",
+   "pub_ts": 1797799796,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
-     "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”"
-    },
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/muti-lancia-lappello-i-bambini-vivano-la-musica-come-arricchimento-la-musica-unisce_246aae79-60cb-4937-b277-50b384532c8c.html",
+     "title": "Muti lancia l'appello: 'I bambini vivano la musica come arricchimento, la musica unisce'"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi",
+   "summary": "Salvo il Giudizio Universale appena restaurato, si valuta nuovo intervento di manutenzione",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
+   "pub_ts": 1797795723,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/",
-     "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
+     "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Da Malkovich all'Odissea, a Capri,Hollywood 2500 giovani filmmakers",
+   "summary": "Dal 27 dicembre 31esima edizione, chairman Erri De Luca e presidente Riotta",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/20/da-malkovich-allodissea-a-caprihollywood-2500-giovani-filmmakers_5f4df352-ffe2-4d62-92eb-5f54df270317.html",
+   "pub_ts": 1797772527,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/20/da-malkovich-allodissea-a-caprihollywood-2500-giovani-filmmakers_5f4df352-ffe2-4d62-92eb-5f54df270317.html",
+     "title": "Da Malkovich all'Odissea, a Capri,Hollywood 2500 giovani filmmakers"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Noemi Bocchi a Domenica In: \"Sono semplice, mi sento parte del mondo quotidiano\"",
+   "summary": "La compagna di Francesco Totti ha scelto di spogliarsi dell'immagine distante con cui spesso viene raccontata dalle cronache rosa, mettendo al centro le sue fragilità",
+   "link": "https://www.rainews.it/video/2026/12/noemi-bocchi-a-domenica-in-sono-semplice-mi-sento-parte-del-mondo-quotidiano-ff648358-db33-44f9-95ac-2d10b5da3b32.html",
+   "pub_ts": 1797814260,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/noemi-bocchi-a-domenica-in-sono-semplice-mi-sento-parte-del-mondo-quotidiano-ff648358-db33-44f9-95ac-2d10b5da3b32.html",
+     "title": "Noemi Bocchi a Domenica In: \"Sono semplice, mi sento parte del mondo quotidiano\""
     }
    ]
   },
@@ -477,52 +434,28 @@
   },
   {
    "category": "scienza",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
    "area": null,
-   "title": "Al San Martino chirurgia più precisa e personalizzata con nuova Piastra robotica",
-   "summary": "Al robot Ion sono stati aggiunti i nuovi sistemi Da Vinci 5 e Da Vinci Single Port",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/al-san-martino-chirurgia-piu-precisa-e-personalizzata-con-nuova-piastra-robotica_fc258e14-d196-4213-9c6a-7ee696e11c42.html",
-   "pub_ts": 1797750526,
+   "title": "Carrello della spesa in tilt: +27% per cibi e bevande dal 2022",
+   "summary": "Non solo il Natale ma i rincari sono ormai complessivi per l'aumento dei costi alimentari. 1500 euro in più all'anno per famiglia dopo la guerra in Ucraina e in Iran",
+   "link": "https://www.rainews.it/articoli/2026/12/carrello-della-spesa-in-tilt-27-per-cibi-e-bevande-dal-2022-259871e5-7c3e-4994-9286-802dac27c017.html",
+   "pub_ts": 1797812760,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/al-san-martino-chirurgia-piu-precisa-e-personalizzata-con-nuova-piastra-robotica_fc258e14-d196-4213-9c6a-7ee696e11c42.html",
-     "title": "Al San Martino chirurgia più precisa e personalizzata con nuova Piastra robotica"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
-    }
-   ],
-   "area": null,
-   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
-   "summary": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. I gommoni continuano ad arrivare. Ieri la visita del ministro Piantedosi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-   "pub_ts": 1797795000,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-     "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/gommone-di-migranti-contro-scogliera-a-lampedusa-morti-b902120e-44d0-4916-8b1f-13f6ddf7aee1.html",
-     "title": "Lampedusa, gommone di migranti contro gli scogli: trovati altri corpi, il bilancio sale a 19 morti"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/lampedusa-altri-morti-piantedosi-shock-non-sbagliamo-niente-ulstu26l",
-     "title": "Lampedusa, altri morti. Piantedosi shock: «Non sbagliamo niente»"
+     "link": "https://www.rainews.it/articoli/2026/12/carrello-della-spesa-in-tilt-27-per-cibi-e-bevande-dal-2022-259871e5-7c3e-4994-9286-802dac27c017.html",
+     "title": "Carrello della spesa in tilt: +27% per cibi e bevande dal 2022"
     }
    ]
   }
@@ -532,44 +465,44 @@
    "title": "L’Ucraina attacca ancora: colpito il ponte di Kerch. La Crimea isolata e al buio",
    "link": "https://www.repubblica.it/esteri/2026/12/20/news/ucraina_attacca_ancora_colpito_ponte_kerch_crimea_isolata_e_al_buio-425813667/?rss",
    "description": "Kiev rivendica il nuovo raid con i missili Flamingo sulla struttura voluta da Putin. La Romania accusa la Russia di aver attaccato tre imbarcazioni commerciali, mentre cresce il sospetto di un coinvolgimento del Cremlino nel sabotaggio della fabbrica di esplosivi in Serbia. Intanto la pace, alla vigilia delle tregue di Natale, resta lontana",
-   "pub_ts": 1797794825,
+   "pub_ts": 1797824280,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
-   "description": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
-   "pub_ts": 1797804720,
+   "title": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_48f8ea00-014d-4f7d-a02e-82b573dcbd12.html",
+   "description": "Una persona è state uccisa al termine della grande manifestazione che oggi ha portato decine di migliaia di sostenitori di Hezbollah in piazza a Beirut. Un uomo che stava rientrando dall’evento è stato colpito da un arma da fuoco in un quartiere a maggioranza sunnita. Nella sparatoria sono rimaste ferite altre quattro persone. Secondo Al […] L'articolo Beirut, 150mila persone in piazza contro il…",
+   "pub_ts": 1797811200,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Israele, la piazza di Netanyahu condannata dal governo Eisenkot: “Guidata da una banda di fascisti”",
-   "link": "https://www.repubblica.it/esteri/2026/12/20/news/israele_piazza_netanyahu_condannata_da_governo_eisenkot_banda_di_fascisti-425813925/?rss",
-   "description": "Il ministro dell’Interno Golan denuncia i cortei dell’estrema destra e accusa l’ex premier di volere “un’intifada interna”. 51 arrestati",
-   "pub_ts": 1797801334,
+   "title": "Oggi Eisenkot da Trump. In Libano grande manifestazione pro-Hezbollah contro il governo",
+   "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-395354e1-37b6-4a88-a608-7c9020a6d9d9.html",
+   "description": "La manifestazione contro il nuovo esecutivo, sostenuto anche dagli 8 parlamentari del partito arabo Ra’am, degenera in una notte di violenze. Occupati l’autostrada Ayalon e i binari ferroviari, traffico paralizzato per ore. Netanyahu attacca il premier e il ministro Golan, che lo accusa di alimentare l’odio. Eisenkot: «Non ci arrenderemo alla violenza»",
+   "pub_ts": 1797819300,
+   "source": "Rai News",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Guerra ibrida, l’allarme dei servizi: la mano russa da Colleferro a Baric",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/guerra_ibrida_allarme_dei_servizi_la_mano_russa_da_colleferro_a_baric-425813966/?rss",
+   "description": "Germania, Polonia, Serbia e l’Italia: c’è il Gru dietro agli attentati degli ultimi mesi. La mappa ricostruita dalle intelligence",
+   "pub_ts": 1797811200,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_8d07a69a-ad2e-4676-9cef-88414d3fbda4.html",
-   "description": "Ha preso spunto da uno dei pochi risultati raggiunti dalla diplomazia per chiedere a Russia e Ucraina nuovi sforzi per arrivare alla pace. Lo ha fatto Papa Leone XIV, partendo dalla tregua natalizia concordata da Mosca e Kiev: “Ho accolto con speranza l’annuncio di una cessazione delle ostilità accettata dalle autorità della Federazione russa e […] L'articolo Papa Leone XIV: “La tregua natalizia…",
-   "pub_ts": 1797773141,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": ">>>ANSA/La Romania, 'droni russi contro tre navi mercantili'. E' allerta nel Mar Nero",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/19/ansala-romania-droni-russi-contro-tre-navi-mercantili.-e-allerta-nel_e7306aee-0813-45fe-b0d6-254dfb85f913.html",
-   "description": "Il presidente romeno Dan attribuisce alla Russia l’attacco di venerdì a tre mercantili, nel frattempo si aggiungono ulteriori incursioni aeree. Macron interviene parlando di «escalation» di Mosca e anche von der Leyen non ha dubbi: «Condanno fermamente gli attacchi della Russia»",
-   "pub_ts": 1797713248,
-   "source": "ANSA Europa",
+   "title": "Meloni corre ai ripari, l’incontro con i libici e il viaggio di Crosetto",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/caso_libia_meloni_corre_ai_ripari_viaggio_di_crosetto_tripolitania-425813559/?rss",
+   "description": "Oggi a Roma Abd Alsalam Al Zoubi, vice alla Difesa di Dbeibah. A gennaio il ministro della Difesa volerà in Tripolitania",
+   "pub_ts": 1797811200,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -579,6 +512,15 @@
    "description": "Garante: non fornire dati personali e non cliccare d'istinto ma riflettere",
    "pub_ts": 1797788175,
    "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "OpenAI disattiva un modello sperimentale: “Agiva in autonomia”",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
+   "description": "Gli agenti del modello EIM1 davano priorità a obiettivi scelti in violazione dei protocolli di sicurezza",
+   "pub_ts": 1797827218,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -601,47 +543,11 @@
    "section": "tech"
   },
   {
-   "title": "Dario Amodei, persona dell’AI",
-   "link": "https://www.ilpost.it/episodes/dario-amodei-persona-dellai/",
-   "description": "",
-   "pub_ts": 1797750053,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
    "description": "L'omicidio quattro giorni fa nel Casertano. Carcere confermato dopo convalida del fermo",
    "pub_ts": 1797764200,
    "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Pierluigi Diaco, il giorno della verità: domani il responso dell’audit interno Rai",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/pierluigi_diaco_responso_audit_interno_rai-425813279/",
-   "description": "Dopo le polemiche e gli accertamenti di viale Mazzini, il conduttore è stato convocato dalla direzione Daytime",
-   "pub_ts": 1797788468,
-   "source": "la Repubblica",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Mauro Repetto, l’annuncio dell’ex 883: “Mi sono licenziato dalla Disney. Torno (anche) a cantare”",
-   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mauro_repetto_883_licenziato_disney_cantare-425812632/?rss",
-   "description": "Dai palchi di tutta Italia agli studios di Hollywood fino al costume da cowboy nel parco parigino. Parla il coautore insieme a Max Pezzali dei successi degli anni ‘90. Che ora svela: “Mi sono dimesso all'insaputa di mia madre. Il tempo è galantuomo”",
-   "pub_ts": 1797787752,
-   "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Santi Francesi: “Abbiamo sofferto l’omologazione, non rinneghiamo nulla e ora ripartiamo dai club”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/santi_francesi_intervista_nuovo_album_i_nostri_muri_le_montagne-425813165/",
-   "description": "Vincitori di X Factor 2022, a Sanremo nel 2024 tornano con il nuovo album “I nostri muri le montagne”: “Nell’ultimo anno ha deciso di disinnescare la macchina della fama che ci voleva come tutti”",
-   "pub_ts": 1797785420,
-   "source": "la Repubblica",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -655,11 +561,38 @@
    "section": "cultura"
   },
   {
-   "title": "Noemi Bocchi: “Francesco decisivo dopo l’infortunio, ho dato tutto e vinto. Ora spero nelle nozze”",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/ballando_con_le_stelle_noemi_bocchi_infortunio_francesco_totti-425812652/?rss",
-   "description": "La compagna di Totti, che ha trionfato nello show, si racconta: “Ho ritrovato la sicurezza che avevo perso, sono felice se oggi, anche uno su dieci ha cambiato idea su di me”",
-   "pub_ts": 1797769199,
-   "source": "Repubblica Spettacoli",
+   "title": "Muti lancia l'appello: 'I bambini vivano la musica come arricchimento, la musica unisce'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/muti-lancia-lappello-i-bambini-vivano-la-musica-come-arricchimento-la-musica-unisce_246aae79-60cb-4937-b277-50b384532c8c.html",
+   "description": "Il maestro, ospite al Senato, ha anche chiesto al governo di sostenere le bande musicali",
+   "pub_ts": 1797799796,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Nuove macchie bianche nella Cappella Sistina, verifiche sugli affreschi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/macchie-bianche-nella-cappella-sistina-verifiche-sugli-affreschi-_dfbe7cc3-c974-44ee-9be1-6092c701011d.html",
+   "description": "Salvo il Giudizio Universale appena restaurato, si valuta nuovo intervento di manutenzione",
+   "pub_ts": 1797795723,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Da Malkovich all'Odissea, a Capri,Hollywood 2500 giovani filmmakers",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/20/da-malkovich-allodissea-a-caprihollywood-2500-giovani-filmmakers_5f4df352-ffe2-4d62-92eb-5f54df270317.html",
+   "description": "Dal 27 dicembre 31esima edizione, chairman Erri De Luca e presidente Riotta",
+   "pub_ts": 1797772527,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Noemi Bocchi a Domenica In: \"Sono semplice, mi sento parte del mondo quotidiano\"",
+   "link": "https://www.rainews.it/video/2026/12/noemi-bocchi-a-domenica-in-sono-semplice-mi-sento-parte-del-mondo-quotidiano-ff648358-db33-44f9-95ac-2d10b5da3b32.html",
+   "description": "La compagna di Francesco Totti ha scelto di spogliarsi dell'immagine distante con cui spesso viene raccontata dalle cronache rosa, mettendo al centro le sue fragilità",
+   "pub_ts": 1797814260,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -682,22 +615,13 @@
    "section": "scienza"
   },
   {
-   "title": "Al San Martino chirurgia più precisa e personalizzata con nuova Piastra robotica",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/20/al-san-martino-chirurgia-piu-precisa-e-personalizzata-con-nuova-piastra-robotica_fc258e14-d196-4213-9c6a-7ee696e11c42.html",
-   "description": "Al robot Ion sono stati aggiunti i nuovi sistemi Da Vinci 5 e Da Vinci Single Port",
-   "pub_ts": 1797750526,
-   "source": "ANSA Salute",
+   "title": "Carrello della spesa in tilt: +27% per cibi e bevande dal 2022",
+   "link": "https://www.rainews.it/articoli/2026/12/carrello-della-spesa-in-tilt-27-per-cibi-e-bevande-dal-2022-259871e5-7c3e-4994-9286-802dac27c017.html",
+   "description": "Non solo il Natale ma i rincari sono ormai complessivi per l'aumento dei costi alimentari. 1500 euro in più all'anno per famiglia dopo la guerra in Ucraina e in Iran",
+   "pub_ts": 1797812760,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "scienza"
-  },
-  {
-   "title": "Piantedosi a Lampedusa: 'Nessuna sottovalutazione'. Il bilancio sale a 19 morti",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-   "description": "I sopravvissuti parlano di altri dispersi: due bambini e un adulto. Ricerche sospese. Una donna soccorsa da Ocean Vikin muore a Palermo. I gommoni continuano ad arrivare. Ieri la visita del ministro Piantedosi",
-   "pub_ts": 1797795000,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "cronaca"
   }
  ]
 }
