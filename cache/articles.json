@@ -1,6 +1,6 @@
 {
- "generated_at": 1797938117,
- "updated_at": 1797938117,
+ "generated_at": 1797966103,
+ "updated_at": 1797966103,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,22 +12,79 @@
    "category": "politica",
    "contesto": [
     {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie",
+   "summary": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
+   "pub_ts": 1797960676,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
+     "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/flashes/video-elly-schlein-campo-largo/",
+     "title": "Il video di Elly Schlein che annuncia l’accordo sul programma del Campo largo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/campo-largo-conte-testo-comune-su-ucraina-poi-va-interpretato-e-inevitabile-09a32c9f-0e62-493a-8a41-6c90d8d5e73c.html",
+     "title": "Campo largo, Conte: \"Testo comune su Ucraina poi va interpretato, è inevitabile\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/intesa-campo-largo-schlein-pd-grande-risultato-politico-unita-programma-ucraina-hcf1iw5r",
+     "title": "Intesa nel campo largo, Schlein: «Grande risultato politico». +Europa: «Senza armi a Kiev noi fuori dall’alleanza»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/22/news/piu_europa_campo_largo_accordo_inaccettabile_kiev-425817339/",
+     "title": "Campo largo, l’ultimo braccio di ferro su Kiev, +Europa rompe. Conte esulta: “ un no alle armi”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-perche-ha-vinto-conte/",
+     "title": "Campo Largo, perché ha vinto Conte"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/campo-largo-kiev-mani-libere-conte-patrimoniale-oltre-30-milioni-AJDtqztC",
+     "title": "Campo largo: su Kiev mani libere per Conte, patrimoniale oltre 30 milioni"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
      "tema": "Germania e AfD",
      "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
     }
    ],
    "area": "mondo",
-   "title": "Merz respinge la commissione di verifica del Senato per il veto su Afd",
-   "summary": "“Un gruppo di lavoro del genere, fra Stato e Regioni, non ci sarà“. Il cancelliere tedesco Friedrich Merz respinge in maniera netta la decisione del Senato federale di istituire una Commissione per verificare la procedura di messa al bando del partito di ultradestra di AfD. Il Bundesrat aveva approvato venerdì scorso questa opzione, su richiesta […] L'articolo Merz contro la Commissione…",
+   "title": "No alla commissione per mettere al bando Afd, bufera su Merz",
+   "summary": "Il cancelliere tedesco ha respinto la decisione del Senato di istituire un gruppo di lavoro per verificare la procedura di divieto del partito di ultradestra",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-   "pub_ts": 1797937840,
-   "n_sources": 8,
+   "pub_ts": 1797964810,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-     "title": "Merz respinge la commissione di verifica del Senato per il veto su Afd"
+     "title": "No alla commissione per mettere al bando Afd, bufera su Merz"
     },
     {
      "name": "Repubblica Esteri",
@@ -43,21 +100,6 @@
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/germania-afd-commissione-bando-merz_G2VLMEHIm400oHotkBNCl",
      "title": "Germania, Merz si oppone alla commissione per la messa al bando di Afd"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/22/news/germania_no_di_merz_a_commissione_per_messa_al_bando_afd-425817261/",
-     "title": "Germania, no di Merz alla commissione per la messa al bando di Afd"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/europa/germania-merz-contro-commissione-esplorativa-messa-al-bando-afd-bundesrat-up8nbplo",
-     "title": "Germania, Merz si schiera contro la commissione sulla messa al bando di AfD"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/22/merz-bando-afd-bundesrat-contrario-notizie/8610311/",
-     "title": "Merz contro la Commissione federale-statale per la messa al bando di Afd: “Se vogliono, i Länder possono agire da soli”"
     },
     {
      "name": "Nicola Porro",
@@ -79,47 +121,37 @@
     }
    ],
    "area": "italia",
-   "title": "Accordo nel campo largo ma +Europa si smarca: 'Inaccettabile rinvio su Kiev'",
-   "summary": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-alle-primarie_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-   "pub_ts": 1797937687,
-   "n_sources": 7,
+   "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'",
+   "summary": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
+   "pub_ts": 1797959723,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-alle-primarie_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-     "title": "Accordo nel campo largo ma +Europa si smarca: 'Inaccettabile rinvio su Kiev'"
-    },
-    {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma.-cosa-e-stato-deciso-nella_e11ae75e-44d3-4648-b098-7846714b8904.html",
-     "title": "Il campo largo trova l'intesa sul programma. Cosa è stato deciso nella serata"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/intesa-campo-largo-schlein-pd-grande-risultato-politico-unita-programma-ucraina-hcf1iw5r",
-     "title": "Intesa nel campo largo, Schlein: «Grande risultato politico». +Europa: «Senza armi a Kiev noi fuori dall’alleanza»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/22/news/piu_europa_campo_largo_accordo_inaccettabile_kiev-425817339/",
-     "title": "Campo largo, l’ultimo braccio di ferro su Kiev, +Europa rompe: “Noi fuori dall’alleanza se vince il No alle armi”"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
+     "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/22/testo-programma-campo-largo-ucraina/",
-     "title": "Il testo integrale del programma del campo largo sull’Ucraina"
+     "link": "https://www.ilpost.it/2026/12/22/ucraina-accordo-campo-largo-primarie/",
+     "title": "Sull’Ucraina il Campo largo ha deciso di non decidere"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/21/news/conte_schlein_campo_largo_programma_accordo_ucraina-425815321/",
+     "title": "Campo largo, c’è l’intesa sul programma di coalizione: “Sostegno ai civili ucraini”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/22/campo-largo-renzi-accordo-ucraina-notizie/8610955/",
+     "title": "Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita elettorale. Accordo sull’Ucraina? L’unico possibile”"
     },
     {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-e-subito-scontro-europa-si-tira-fuori-su-kiev-inaccettabile/",
-     "title": "Campo Largo, è subito scontro. +Europa si tira fuori: “Su Kiev inaccettabile”"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/campo-largo-accordo-programma-sostegno-kiev-e-contributo-super-ricchi-AJGH7wtC",
-     "title": "Campo largo, accordo sul programma: sostegno a Kiev e contributo super ricchi"
+     "link": "https://www.nicolaporro.it/milanoquotidiano/milano-2027-lok-al-tavolo-nazionale-del-campo-largo-lascia-aperte-due-ipotesi-primarie-a-inizio-marzo-o-tavolo-nazionale-per-decidere-se-tenerle-o-meno/",
+     "title": "Milano 2027, l’ok al tavolo nazionale del campo largo lascia aperte due ipotesi: primarie a inizio marzo o tavolo nazionale per decidere se tenerle o meno"
     }
    ]
   },
@@ -136,37 +168,37 @@
     }
    ],
    "area": "mondo",
-   "title": "Mosca, nuovo bombardamento su un ponte a Zaporizhzhia",
-   "summary": "Nella notte tra il 20 e il 21 dicembre, l’esercito russo ha sferrato attacchi con droni contro il ponte sospeso della città ucraina. Alcuni servizi di sicurezza europei stanno nascondendo agli Usa gli attacchi pianificati da Kiev contro la Russia",
+   "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'",
+   "summary": "Media: “Dall’Italia aiuti militari per due miliardi, anche 12 Eurofighter”. Sventato attentato in Germania contro produttore di componente di droni per l’Ucraina. Via libera della Commissione Ue ad altri 10 miliardi per Kiev",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-   "pub_ts": 1797927856,
+   "pub_ts": 1797954786,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-     "title": "Mosca, nuovo bombardamento su un ponte a Zaporizhzhia"
+     "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_e01640de-83a9-435e-a6b5-86b3d4e5c2b0.html",
-     "title": "Mosca, nuovo bombardamento su un ponte a Zaporizhzhia"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/22/zelensky-parla-con-trump-grazie-per-i-progressi-sugli-intercettori-per_13095c46-aad2-4186-a613-626c137fd936.html",
+     "title": "Zelensky parla con Trump, 'grazie per i progressi sugli intercettori per la difesa'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/mosca-attacchi-ucraina-ponte-zaporizhzhia-morti-feriti-skc2t86f",
-     "title": "Mosca bombarda di nuovo un ponte nella città ucraina di Zaporizhzhia"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/22/ucraina-colloquio-trump-zelensky-missili-intercettori-tregua-feste/",
+     "title": "Ucraina, colloquio Trump-Zelensky: «In arrivo missili intercettori e tregua per le feste»"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-news-oggi-22-dicembre_3sg8EHiimx1vZwLcQH3Wv3",
-     "title": "Ucraina, Russia: \"Colpito ponte Vantovy a Zaporizhzhia\". Attesa per il cessate il fuoco"
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-22-dicembre_51fEz1q3j2FZeZsOX1dg8d",
+     "title": "Ucraina, Zelensky: \"Ho parlato con Trump, prepariamo tregua per Natale e Capodanno\""
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/ponte-kerch-bombardato-crimea-occupata/",
-     "title": "L’Ucraina ha bombardato di nuovo il ponte di Kerch"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/22/diretta/guerra_ucraina_russia_news_oggi-425816814/",
+     "title": "Guerra Ucraina - Russia, news. Zelensky sente Trump: “Grazie per i progressi sugli intercettori”"
     }
    ]
   },
@@ -178,70 +210,37 @@
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     }
    ],
-   "area": "mondo",
-   "title": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
-   "summary": "L’America intende proteggere l’Ucraina, dopo la fine della guerra con la Russia, a patto che l’Europa sia disponibile a trattare con la Russia per disegnare un nuovo ordine di sicurezza per il Vecchio Continente, volto a prevenire futuri conflitti nella regione. E’ l’indicazione consegnata a Politico da Jared Kushner, genero di Trump e figura chiave […] L'articolo Russia-Ucraina, gli Stati Uniti…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html",
-   "pub_ts": 1797932052,
+   "area": "italia",
+   "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”",
+   "summary": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
+   "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
+   "pub_ts": 1797965067,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html",
-     "title": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-kushner-ultime-news_2k9aQ7DBZZmVLwDZ4bIBAF",
-     "title": "Ucraina, Kushner avverte l'Europa: \"Garanzie Usa solo dopo intesa con la Russia sulla sicurezza\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/putin-sfida-g20-quella-ucraina-non-e-un-invasione-l-europa-critica-AJybjqlC",
-     "title": "Putin sfida il G20: «Quella in Ucraina non è un’invasione». L’Europa lo critica"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/22/guerra-ucraina-kushner-garanzie-usa-russia-notizie/8610227/",
-     "title": "Russia-Ucraina, gli Stati Uniti dettano le condizioni all’Europa: accordo di sicurezza con Putin o non proteggeremo Kiev"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
-    }
-   ],
-   "area": "italia",
-   "title": "Gli auguri di Mattarella ai contingenti militari italiani nelle operazioni internazionali",
-   "summary": "L'appuntamento tradizionale degli auguri per ringraziare i contingenti impegnati nelle operazioni internazionali",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/gli-auguri-di-mattarella-ai-contingenti-militari-italiani-nelle-operazioni-internazionali_c08886cc-4b76-444c-9e2a-6ea03e880073.html",
-   "pub_ts": 1797933838,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/gli-auguri-di-mattarella-ai-contingenti-militari-italiani-nelle-operazioni-internazionali_c08886cc-4b76-444c-9e2a-6ea03e880073.html",
-     "title": "Gli auguri di Mattarella ai contingenti militari italiani nelle operazioni internazionali"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-crisi-demografica-e-giovani-allestero-impoverimento-per-litalia_333b5f7f-8a57-49e6-ab47-a9567ef6b3ad.html",
-     "title": "Mattarella, crisi demografica e giovani all'estero impoverimento per l'Italia"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
+     "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/mattarella-oggi-gli-auguri-di-natale-ai-militari-italiani-impegnati-nelle-missioni-allestero-56ca51a3-1909-4fb5-939b-7279dd43fd10.html",
-     "title": "Mattarella a militari all'estero: \"Sacrificio passare il Natale via da casa, lo fate per l'Italia\""
+     "link": "https://www.rainews.it/articoli/2026/12/lincontro-a-mar-a-lago-tra-trump-e-eisenkot-cosa-ce-sul-tavolo--4bd8a1ad-04e3-4348-a39b-aba4cfe10b74.html",
+     "title": "L'incontro a Mar-A-Lago tra Trump e Eisenkot, Gaza e Iran cosa c'è sul tavolo"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/commenti/trump-eisenkot-ombre-iraniane-su-mar-a-lago-iu5reqm8",
+     "title": "Trump-Eisenkot: ombre iraniane su Mar-a-Lago"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff",
+     "title": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele"
     }
    ]
   },
@@ -325,7 +324,7 @@
     {
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/esportazione-chip-congresso-approva-tre-leggi-ue-protesta/",
-     "title": "Esportazione chip: Congresso approva tre leggi, l’UE protesta"
+     "title": "Esportazione chip: Congresso approva tre leggi, l’UE protesta (update)"
     },
     {
      "name": "Adnkronos Esteri",
@@ -336,44 +335,6 @@
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/il-congresso-usa-approva-controlli-l-export-chip-l-ia-AJ2SLltC",
      "title": "Il Congresso Usa approva nuovi controlli sull’export di chip per l’Ia, nel mirino anche società estere"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
-   "summary": "L’Antitrust ha avviato un’istruttoria nei confronti di Google Ireland, per possibili pratiche commerciali scorrette relative ai piani di abbonamento ai servizi di intelligenza artificiale, che includono “Gemini”. Il procedimento riguarda...",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-   "pub_ts": 1797930447,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-     "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/abbonamenti-gemini-xbox-indagini-google-microsoft/",
-     "title": "Abbonamenti Gemini e XBOX: indagini per Google e Microsoft"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/economia/abbonamenti-illimitati-antitrust-indagine-google-microsoft-y07pnilh",
-     "title": "Il trucco degli abbonamenti illimitati: l’Antitrust indaga su Google e Microsoft"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/antitrust-istruttorie-contro-google-e-microsoft-modifiche-ad-abbonamenti-AJ8QsWtC",
-     "title": "Antitrust: istruttorie contro Google e Microsoft su modifiche ad abbonamenti"
     }
    ]
   },
@@ -411,6 +372,29 @@
    ]
   },
   {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
+   "summary": "Vendite online sospese per precauzione proprio nel periodo clou dell'anno",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
+   "pub_ts": 1797939569,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
+     "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale"
+    },
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_4dd174fd-2d22-449f-ac4f-5b91723dbb26.html",
+     "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale"
+    }
+   ]
+  },
+  {
    "category": "cultura",
    "contesto": [
     {
@@ -419,13 +403,18 @@
     }
    ],
    "area": null,
-   "title": "I migliori film del 2026: l’Odissea ha ucciso l’Uomo ragno",
+   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
    "summary": "“Sentimental Value” di Trier è il titolo migliore di un anno dominato dalla pellicola di Nolan tratta dal classico di Omero. Che al botteghino ha superato il nuovo episodio di “Spiderman”. Ma il fil rouge del 2026 sul grande schermo è stata l’angoscia",
-   "link": "https://www.repubblica.it/cultura/2026/12/22/news/migliori_film_del_2026_odissea_spiderman_omero_feste_natale-425817076/?rss",
-   "pub_ts": 1797934856,
-   "n_sources": 2,
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+   "pub_ts": 1797954798,
+   "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+     "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety"
+    },
     {
      "name": "Repubblica Cultura",
      "link": "https://www.repubblica.it/cultura/2026/12/22/news/migliori_film_del_2026_odissea_spiderman_omero_feste_natale-425817076/?rss",
@@ -442,68 +431,55 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán",
-   "summary": "Nel 2027 un anno di musica con 20 concerti e nove composizioni inedite",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_812eb523-4a7d-491c-9cc0-85e425a7b82a.html",
-   "pub_ts": 1797897512,
-   "n_sources": 2,
+   "title": "Mogol potrà utilizzare liberamente i diritti dei brani con Battisti",
+   "summary": "Dagli spot pubblicitari alle colonne sonore dei film, l’autore potrebbe tornare a decidere sul destino commerciale dei suoi capolavori. La Corte d’appello di Roma conferma la risoluzione dei contratti con Acqua Azzurra, respinte le richieste del figlio del cantante. Resta la...",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/mogol-potra-utilizzare-liberamente-i-diritti-dei-brani-con-battisti_9da47c0f-2a12-48aa-838d-505195bce3b8.html",
+   "pub_ts": 1797953364,
+   "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_812eb523-4a7d-491c-9cc0-85e425a7b82a.html",
-     "title": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán"
-    },
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_4a4698c9-afea-478f-a1e2-f6cfeb4cebea.html",
-     "title": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
-   "summary": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-   "pub_ts": 1797879096,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-     "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati"
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/mogol-potra-utilizzare-liberamente-i-diritti-dei-brani-con-battisti_9da47c0f-2a12-48aa-838d-505195bce3b8.html",
+     "title": "Mogol potrà utilizzare liberamente i diritti dei brani con Battisti"
     },
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
-     "title": "\"Vietato ai minorati\", torna il mondo al contrario di Angelo Duro. E cerca la polemica"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Mogol ha di nuovo i diritti sulle canzoni che scrisse per Lucio Battisti",
-   "summary": "Al centro del contenzioso giudiziario tutti i brani dei due artisti che hanno fatto la storia della canzone italiana",
-   "link": "https://www.ilpost.it/2026/12/22/mogol-diritti-canzoni-battisti/",
-   "pub_ts": 1797925802,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
+     "link": "https://roma.repubblica.it/cronaca/2026/12/22/news/sentenza_mogol_battisti_diritti_canzoni_cosa_cambia-425818019/?rss",
+     "title": "Mogol, vittoria in tribunale sui diritti delle canzoni scritte per Battisti: ecco cosa cambia"
+    },
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/22/mogol-diritti-canzoni-battisti/",
      "title": "Mogol ha di nuovo i diritti sulle canzoni che scrisse per Lucio Battisti"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Germania e AfD",
+     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
+    }
+   ],
+   "area": null,
+   "title": "Da 200 euro a un milione, ritrovati dipinti senesi razziati dai nazisti",
+   "summary": "(Adnkronos) - Ritrovate per caso in un catalogo online, le due tavole sono state attribuite ad Andrea Vanni e appartenevano alla collezione dell'imprenditore ebreo Harry Fuld. Saranno vendute da Christie's a New York il 3 febbraio 2027, con una stima di 400-600mila dollari ciascuna",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/22/da-200-euro-a-un-milione-ritrovati-dipinti-senesi-razziati-dai-nazisti_79bece03-d992-43a4-9f56-1bb5bbc3c6bf.html",
+   "pub_ts": 1797960642,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/22/da-200-euro-a-un-milione-ritrovati-dipinti-senesi-razziati-dai-nazisti_79bece03-d992-43a4-9f56-1bb5bbc3c6bf.html",
+     "title": "Da 200 euro a un milione, ritrovati dipinti senesi razziati dai nazisti"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/2026/12/21/news/mogol_battisti_sentenza_diritti_acqua_azzurra_canzoni-425816772/?rss",
-     "title": "Mogol riconquista i suoi diritti sulle canzoni di Battisti"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/due-dipinti-senesi-del-trecento-riemergono-in-germania-erano-stati-trafugati-dai-nazisti_5TMdvwbWvKXXrS3auBVt3f",
+     "title": "Due dipinti senesi del Trecento riemergono in Germania: erano stati trafugati dai nazisti"
     }
    ]
   },
@@ -511,22 +487,45 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze",
-   "summary": "(Adnkronos) - Dal 22 dicembre al 21 marzo 2027 un’esposizione al Museo del Bargello di Firenze permette di ammirare da vicino le sculture e la spada originale del capolavoro rinascimentale. Le indagini hanno rivelato tracce di doratura in foglia d’oro, restituendo nuovi elementi sulla ricchezza decorativa dell’opera",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
-   "pub_ts": 1797861244,
+   "title": "Tosca conquista Parigi: teatro pieno, applausi e tre bis per 'Feminae a teatro'",
+   "summary": "L’artista romana ha portato al Théâtre de la Ville della capitale francese lo spettacolo “Feminae”, in tour fino al prossimo 8 marzo: canzoni, coreografie e tanti autori, da Battiato a Manu Chao",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/tosca-conquista-parigi-teatro-pieno-applausi-e-tre-bis-per-feminae_0463c129-4e45-4a28-94f0-8f196af14131.html",
+   "pub_ts": 1797950730,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
-     "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze"
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/tosca-conquista-parigi-teatro-pieno-applausi-e-tre-bis-per-feminae_0463c129-4e45-4a28-94f0-8f196af14131.html",
+     "title": "Tosca conquista Parigi: teatro pieno, applausi e tre bis per 'Feminae a teatro'"
     },
     {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/in-mostra-i-dettagli-nascosti-del-perseo-di-cellini-restaurati-i-quattro-bronzetti-del-basamento_2iFQ3GG5q6H7hVc6i99ycd",
-     "title": "In mostra i dettagli nascosti del Perseo di Cellini: restaurati i quattro bronzetti del basamento"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/22/news/tosca_a_parigi_la_voce_in_cui_ne_convivono_mille_altre_feminae_concerto-425817569/?rss",
+     "title": "Tosca conquista Parigi: “La voce in cui ne convivono mille altre”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Dopo 10 anni Vasco torna a Modena Park, il 30 maggio la Data Zero del Giubileo Rock",
+   "summary": "Dopo il sold out delle dieci date all’Olimpico, con oltre 550mila biglietti venduti, il Blasco sorprende tutti con il ritorno al Parco Enzo Ferrari: il soundcheck riservato ai fan il 29 maggio, poi il concerto il 30 maggio, prima del Giubileo rock a Roma",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/dopo-10-anni-vasco-torna-a-modena-park-il-30-maggio-la-data-zero-del_8481fdbb-13c9-4b1b-a9ee-f8fa723f4384.html",
+   "pub_ts": 1797944179,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/dopo-10-anni-vasco-torna-a-modena-park-il-30-maggio-la-data-zero-del_8481fdbb-13c9-4b1b-a9ee-f8fa723f4384.html",
+     "title": "Dopo 10 anni Vasco torna a Modena Park, il 30 maggio la Data Zero del Giubileo Rock"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/22/news/vasco_rossi_data_zero_giubileo_modena_park_tour_fan_club_blasco-425818098/?rss",
+     "title": "Vasco Rossi annuncia la data zero del suo “Giubileo” e torna a Modena Park: “La storia continua!”"
     }
    ]
   },
@@ -539,22 +538,22 @@
     }
    ],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre",
+   "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre",
    "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
-   "pub_ts": 1797861600,
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
+   "pub_ts": 1797948000,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/lunedi-21-dicembre-3/",
-     "title": "Lunedì 21 dicembre"
+     "link": "https://www.ilpost.it/2026/12/22/martedi-22-dicembre-3/",
+     "title": "Martedì 22 dicembre"
     }
    ]
   },
@@ -562,17 +561,22 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
-   "summary": "'Soddisfazione per la decisione dell'Aifa'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
-   "pub_ts": 1797936289,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
+   "summary": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+   "pub_ts": 1797963015,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
-     "title": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+     "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/giovanni-truppi-la-verita-su-babbo-natale-e-il-nuovo-singolo-a-sorpresa-per-le-feste_25f79005-bbe5-410d-9425-f96d17219674.html",
+     "title": "Giovanni Truppi, La verità su Babbo Natale è il nuovo singolo a sorpresa per le feste"
     }
    ]
   },
@@ -580,17 +584,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Impennata casi Covid, mascherina e un solo visitatore negli ospedali spezzini",
-   "summary": "Introdotte limitazioni all'accesso dei visitatori",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/impennata-casi-covid-mascherina-e-un-solo-visitatore-negli-ospedali-spezzini_b9e8c67e-46f2-4cbd-8539-12813c6aba82.html",
-   "pub_ts": 1797933992,
+   "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni",
+   "summary": "A Pescara su paziente 29enne affetto dalla forma grave della malattia",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/emofilia-b-in-abruzzo-la-prima-terapia-genica-con-farmaco-da-2-milioni_c0871251-f993-48f2-ae7e-a40735956249.html",
+   "pub_ts": 1797964521,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/impennata-casi-covid-mascherina-e-un-solo-visitatore-negli-ospedali-spezzini_b9e8c67e-46f2-4cbd-8539-12813c6aba82.html",
-     "title": "Impennata casi Covid, mascherina e un solo visitatore negli ospedali spezzini"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/emofilia-b-in-abruzzo-la-prima-terapia-genica-con-farmaco-da-2-milioni_c0871251-f993-48f2-ae7e-a40735956249.html",
+     "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni"
     }
    ]
   },
@@ -598,64 +602,97 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Ospedale Galliera, entrato in funzione il robot 'da Vinci 5'",
-   "summary": "Per la chirurgia mininvasiva. Nicolò: \"Migliora la qualità delle cure\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/ospedale-galliera-entrato-in-funzione-il-robot-da-vinci-5_a96717a4-c978-4217-bfce-7aac454368c8.html",
-   "pub_ts": 1797932620,
+   "title": "Il Servizio sanitario nazionale compie 48 anni. Sindacati, 'vecchio ma non terminale, riforme subito'",
+   "summary": "'Intervenire in Milleproroghe o pronti a proteste estreme'. Riconosciuto come pilastro della coesione sociale",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/ansail-ssn-compie-48-anni.-sindacati-vecchio-ma-non-terminale-riforme-subito_5b398e49-dfb8-45b7-8edb-46dadab74830.html",
+   "pub_ts": 1797959062,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/ospedale-galliera-entrato-in-funzione-il-robot-da-vinci-5_a96717a4-c978-4217-bfce-7aac454368c8.html",
-     "title": "Ospedale Galliera, entrato in funzione il robot 'da Vinci 5'"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/ansail-ssn-compie-48-anni.-sindacati-vecchio-ma-non-terminale-riforme-subito_5b398e49-dfb8-45b7-8edb-46dadab74830.html",
+     "title": "Il Servizio sanitario nazionale compie 48 anni. Sindacati, 'vecchio ma non terminale, riforme subito'"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
+   "summary": "Si cercano ancora due dispersi, il bilancio delle vittime del tragico naufragio sale quindi a 20 morti. Continuano gli interrogatori dei superstiti. I dubbi degli inquirenti: come è possibile che Frontex non abbia intercettato il gommone?",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+   "pub_ts": 1797964152,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+     "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/22/lampedusa-recuperato-corpo-bimba-sei-anni-dispersi-interrogatori/",
+     "title": "Il Natale amaro di Lampedusa: recuperato un altro corpo. È di una bimba di sei anni"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/recuperato-il-20esimo-corpo-nelle-acque-di-lampedusa-e-un-bimbo-di-3-anni-si-cercano-gli-scafisti-1ef1630e-2ac6-43f0-be4e-c3334ce04b3e.html",
+     "title": "Recuperato il 20esimo corpo nelle acque di Lampedusa, è un bimbo di 3 anni. Si cercano gli scafisti"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/22/recuperato-corpo-bambino-lampedusa/",
+     "title": "È stato recuperato il corpo di un bambino morto nell’ultimo naufragio a Lampedusa"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Merz respinge la commissione di verifica del Senato per il veto su Afd",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-   "description": "“Un gruppo di lavoro del genere, fra Stato e Regioni, non ci sarà“. Il cancelliere tedesco Friedrich Merz respinge in maniera netta la decisione del Senato federale di istituire una Commissione per verificare la procedura di messa al bando del partito di ultradestra di AfD. Il Bundesrat aveva approvato venerdì scorso questa opzione, su richiesta […] L'articolo Merz contro la Commissione…",
-   "pub_ts": 1797937840,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Accordo nel campo largo ma +Europa si smarca: 'Inaccettabile rinvio su Kiev'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-alle-primarie_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+   "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
    "description": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "pub_ts": 1797937687,
+   "pub_ts": 1797960676,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "No alla commissione per mettere al bando Afd, bufera su Merz",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
+   "description": "Il cancelliere tedesco ha respinto la decisione del Senato di istituire un gruppo di lavoro per verificare la procedura di divieto del partito di ultradestra",
+   "pub_ts": 1797964810,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Mosca, nuovo bombardamento su un ponte a Zaporizhzhia",
+   "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
+   "description": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
+   "pub_ts": 1797959723,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-   "description": "Nella notte tra il 20 e il 21 dicembre, l’esercito russo ha sferrato attacchi con droni contro il ponte sospeso della città ucraina. Alcuni servizi di sicurezza europei stanno nascondendo agli Usa gli attacchi pianificati da Kiev contro la Russia",
-   "pub_ts": 1797927856,
+   "description": "Media: “Dall’Italia aiuti militari per due miliardi, anche 12 Eurofighter”. Sventato attentato in Germania contro produttore di componente di droni per l’Ucraina. Via libera della Commissione Ue ad altri 10 miliardi per Kiev",
+   "pub_ts": 1797954786,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Politico, 'ultimatum Usa all'Europa, fate accordo con Putin o non proteggeremo Kiev'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/21/politico-ultimatum-usa-alleuropa-fate-accordo-con-putin-o-non-proteggeremo_2a04590b-7e79-448f-8bf3-837f00af53a5.html",
-   "description": "L’America intende proteggere l’Ucraina, dopo la fine della guerra con la Russia, a patto che l’Europa sia disponibile a trattare con la Russia per disegnare un nuovo ordine di sicurezza per il Vecchio Continente, volto a prevenire futuri conflitti nella regione. E’ l’indicazione consegnata a Politico da Jared Kushner, genero di Trump e figura chiave […] L'articolo Russia-Ucraina, gli Stati Uniti…",
-   "pub_ts": 1797932052,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Gli auguri di Mattarella ai contingenti militari italiani nelle operazioni internazionali",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/gli-auguri-di-mattarella-ai-contingenti-militari-italiani-nelle-operazioni-internazionali_c08886cc-4b76-444c-9e2a-6ea03e880073.html",
-   "description": "L'appuntamento tradizionale degli auguri per ringraziare i contingenti impegnati nelle operazioni internazionali",
-   "pub_ts": 1797933838,
-   "source": "ANSA",
+   "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”",
+   "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
+   "description": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
+   "pub_ts": 1797965067,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -678,15 +715,6 @@
    "section": "tech"
   },
   {
-   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-   "description": "L’Antitrust ha avviato un’istruttoria nei confronti di Google Ireland, per possibili pratiche commerciali scorrette relative ai piani di abbonamento ai servizi di intelligenza artificiale, che includono “Gemini”. Il procedimento riguarda...",
-   "pub_ts": 1797930447,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
    "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
    "description": "Un commercialista di Trieste, dopo una condanna in primo grado, avrebbe interrogato Claude su come colpire due magistrati e un consulente. Anthropic ha bloccato l’account e l’allerta è arrivata in Italia. Sequestrati alcuni coltelli",
@@ -696,85 +724,103 @@
    "section": "tech"
   },
   {
-   "title": "I migliori film del 2026: l’Odissea ha ucciso l’Uomo ragno",
-   "link": "https://www.repubblica.it/cultura/2026/12/22/news/migliori_film_del_2026_odissea_spiderman_omero_feste_natale-425817076/?rss",
-   "description": "“Sentimental Value” di Trier è il titolo migliore di un anno dominato dalla pellicola di Nolan tratta dal classico di Omero. Che al botteghino ha superato il nuovo episodio di “Spiderman”. Ma il fil rouge del 2026 sul grande schermo è stata l’angoscia",
-   "pub_ts": 1797934856,
-   "source": "Repubblica Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Messico, l'italiano Scarano lancia 'Beethoven 200' con la Sinfonica dello Yucatán",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/messico-litaliano-scarano-lancia-beethoven-200-con-la-sinfonica-dello-yucatan_812eb523-4a7d-491c-9cc0-85e425a7b82a.html",
-   "description": "Nel 2027 un anno di musica con 20 concerti e nove composizioni inedite",
-   "pub_ts": 1797897512,
+   "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
+   "description": "Vendite online sospese per precauzione proprio nel periodo clou dell'anno",
+   "pub_ts": 1797939569,
    "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "tech"
   },
   {
-   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-   "description": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
-   "pub_ts": 1797879096,
+   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+   "description": "“Sentimental Value” di Trier è il titolo migliore di un anno dominato dalla pellicola di Nolan tratta dal classico di Omero. Che al botteghino ha superato il nuovo episodio di “Spiderman”. Ma il fil rouge del 2026 sul grande schermo è stata l’angoscia",
+   "pub_ts": 1797954798,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Mogol ha di nuovo i diritti sulle canzoni che scrisse per Lucio Battisti",
-   "link": "https://www.ilpost.it/2026/12/22/mogol-diritti-canzoni-battisti/",
-   "description": "Al centro del contenzioso giudiziario tutti i brani dei due artisti che hanno fatto la storia della canzone italiana",
-   "pub_ts": 1797925802,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Bronzetti basamento del Perseo di Benvenuto Cellini in mostra a Firenze",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/21/bronzetti-basamento-del-perseo-di-benvenuto-cellini-in-mostra-a-firenze_a2e59df9-5b71-4edd-8170-1eb033822168.html",
-   "description": "(Adnkronos) - Dal 22 dicembre al 21 marzo 2027 un’esposizione al Museo del Bargello di Firenze permette di ammirare da vicino le sculture e la spada originale del capolavoro rinascimentale. Le indagini hanno rivelato tracce di doratura in foglia d’oro, restituendo nuovi elementi sulla ricchezza decorativa dell’opera",
-   "pub_ts": 1797861244,
+   "title": "Mogol potrà utilizzare liberamente i diritti dei brani con Battisti",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/mogol-potra-utilizzare-liberamente-i-diritti-dei-brani-con-battisti_9da47c0f-2a12-48aa-838d-505195bce3b8.html",
+   "description": "Dagli spot pubblicitari alle colonne sonore dei film, l’autore potrebbe tornare a decidere sul destino commerciale dei suoi capolavori. La Corte d’appello di Roma conferma la risoluzione dei contratti con Acqua Azzurra, respinte le richieste del figlio del cantante. Resta la...",
+   "pub_ts": 1797953364,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi lunedì 21 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/21/news/stasera_in_tv_film_programmi_serie_di_oggi_lunedi_21_dicembre-425813086/?rss",
+   "title": "Da 200 euro a un milione, ritrovati dipinti senesi razziati dai nazisti",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/22/da-200-euro-a-un-milione-ritrovati-dipinti-senesi-razziati-dai-nazisti_79bece03-d992-43a4-9f56-1bb5bbc3c6bf.html",
+   "description": "(Adnkronos) - Ritrovate per caso in un catalogo online, le due tavole sono state attribuite ad Andrea Vanni e appartenevano alla collezione dell'imprenditore ebreo Harry Fuld. Saranno vendute da Christie's a New York il 3 febbraio 2027, con una stima di 400-600mila dollari ciascuna",
+   "pub_ts": 1797960642,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Tosca conquista Parigi: teatro pieno, applausi e tre bis per 'Feminae a teatro'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/tosca-conquista-parigi-teatro-pieno-applausi-e-tre-bis-per-feminae_0463c129-4e45-4a28-94f0-8f196af14131.html",
+   "description": "L’artista romana ha portato al Théâtre de la Ville della capitale francese lo spettacolo “Feminae”, in tour fino al prossimo 8 marzo: canzoni, coreografie e tanti autori, da Battiato a Manu Chao",
+   "pub_ts": 1797950730,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Dopo 10 anni Vasco torna a Modena Park, il 30 maggio la Data Zero del Giubileo Rock",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/dopo-10-anni-vasco-torna-a-modena-park-il-30-maggio-la-data-zero-del_8481fdbb-13c9-4b1b-a9ee-f8fa723f4384.html",
+   "description": "Dopo il sold out delle dieci date all’Olimpico, con oltre 550mila biglietti venduti, il Blasco sorprende tutti con il ritorno al Parco Enzo Ferrari: il soundcheck riservato ai fan il 29 maggio, poi il concerto il 30 maggio, prima del Giubileo rock a Roma",
+   "pub_ts": 1797944179,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
    "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797861600,
+   "pub_ts": 1797948000,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Gli oncologi: 'Tumore al pancreas, nessun vincolo al test molecolare per il farmaco daraxonrasib'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/aiom-tumore-pancreas-nessun-vincolo-a-test-per-avvio-farmaco-daraxonrasib_d2b0d3e4-584a-4821-8d2e-da8c7ce154fe.html",
-   "description": "'Soddisfazione per la decisione dell'Aifa'",
-   "pub_ts": 1797936289,
+   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+   "description": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
+   "pub_ts": 1797963015,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Impennata casi Covid, mascherina e un solo visitatore negli ospedali spezzini",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/impennata-casi-covid-mascherina-e-un-solo-visitatore-negli-ospedali-spezzini_b9e8c67e-46f2-4cbd-8539-12813c6aba82.html",
-   "description": "Introdotte limitazioni all'accesso dei visitatori",
-   "pub_ts": 1797933992,
+   "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/emofilia-b-in-abruzzo-la-prima-terapia-genica-con-farmaco-da-2-milioni_c0871251-f993-48f2-ae7e-a40735956249.html",
+   "description": "A Pescara su paziente 29enne affetto dalla forma grave della malattia",
+   "pub_ts": 1797964521,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Ospedale Galliera, entrato in funzione il robot 'da Vinci 5'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/22/ospedale-galliera-entrato-in-funzione-il-robot-da-vinci-5_a96717a4-c978-4217-bfce-7aac454368c8.html",
-   "description": "Per la chirurgia mininvasiva. Nicolò: \"Migliora la qualità delle cure\"",
-   "pub_ts": 1797932620,
+   "title": "Il Servizio sanitario nazionale compie 48 anni. Sindacati, 'vecchio ma non terminale, riforme subito'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/ansail-ssn-compie-48-anni.-sindacati-vecchio-ma-non-terminale-riforme-subito_5b398e49-dfb8-45b7-8edb-46dadab74830.html",
+   "description": "'Intervenire in Milleproroghe o pronti a proteste estreme'. Riconosciuto come pilastro della coesione sociale",
+   "pub_ts": 1797959062,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
+  },
+  {
+   "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
+   "description": "Si cercano ancora due dispersi, il bilancio delle vittime del tragico naufragio sale quindi a 20 morti. Continuano gli interrogatori dei superstiti. I dubbi degli inquirenti: come è possibile che Frontex non abbia intercettato il gommone?",
+   "pub_ts": 1797964152,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "cronaca"
   }
  ]
 }
