@@ -24,7 +24,7 @@ jobs:
       - name: Scarica i feed e genera articles.json
         run: python3 build_cache.py cache
 
-      - name: Seleziona la rassegna (10 politica, 4 AI/tech, 5 varie, cronaca solo se grande)
+      - name: Seleziona la rassegna
         run: python3 curate.py cache
 
       - name: Controlla che il file sia stato creato
@@ -48,6 +48,28 @@ jobs:
           git commit -m "Rassegna aggiornata $(date -u '+%d/%m/%Y %H:%M UTC')"
           git push
           echo "Notizie salvate nel deposito."
+
+      - name: Copia articles.json su Altervista (FTP, se configurato)
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: |
+          if [ -z "$FTP_HOST" ]; then echo "FTP non configurato: salto."; exit 0; fi
+          python3 - <<'PY'
+          import ftplib, os
+          h, u, p, d = (os.environ[k] for k in ('FTP_HOST', 'FTP_USER', 'FTP_PASSWORD', 'FTP_DIR'))
+          try:
+              f = ftplib.FTP_TLS(h, timeout=30); f.login(u, p); f.prot_p()
+          except Exception:
+              f = ftplib.FTP(h, timeout=30); f.login(u, p)
+          f.cwd(d or '/')
+          with open('cache/articles.json', 'rb') as fh:
+              f.storbinary('STOR articles.json', fh)
+          print('Caricato articles.json,', f.size('articles.json'), 'byte')
+          f.quit()
+          PY
 
       - name: Riepilogo
         run: |

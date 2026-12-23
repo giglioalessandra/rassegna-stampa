@@ -197,22 +197,34 @@ function mostraErrore(err) {
   }
 }
 
-function carica() {
-  /* XMLHttpRequest invece di fetch: funziona anche su iOS 9 */
+/* Prima si prova il file sullo stesso sito (funziona anche sui Kindle e sui browser
+   vecchi, che non aprono i link HTTPS di GitHub); poi GitHub come riserva. */
+var URL_LOCALI = ['articles.json', 'cache/articles.json'];
+
+function scarica(url, ok, ko) {
   var x = new XMLHttpRequest();
-  x.open('GET', URL_NOTIZIE + '?t=' + new Date().getTime(), true);
+  x.open('GET', url + (url.indexOf('?') < 0 ? '?t=' : '&t=') + new Date().getTime(), true);
   x.onreadystatechange = function () {
     if (x.readyState !== 4) return;
     try {
-      if (x.status !== 200) throw new Error('GitHub ha risposto ' + x.status);
+      if (x.status !== 200) throw new Error('risposta ' + x.status);
       var dati = JSON.parse(x.responseText);
-      if (!dati || !dati.items || !dati.items.length) throw new Error('il file delle notizie è vuoto o in un formato vecchio');
-      salvaLocale(dati);
-      disegna(dati, null);
-    } catch (err) { mostraErrore(err); }
+      if (!dati || !dati.items || !dati.items.length) throw new Error('file vuoto o in un formato vecchio');
+      ok(dati);
+    } catch (err) { ko(err); }
   };
-  x.onerror = function () { mostraErrore(new Error('connessione non riuscita')); };
+  x.onerror = function () { ko(new Error('connessione non riuscita')); };
   x.send();
+}
+
+function carica() {
+  var urls = URL_LOCALI.concat([URL_NOTIZIE]), k = 0, ultimo = null;
+  function prossimo() {
+    if (k >= urls.length) { mostraErrore(ultimo || new Error('nessuna fonte disponibile')); return; }
+    scarica(urls[k++], function (dati) { salvaLocale(dati); disegna(dati, null); },
+            function (err) { ultimo = err; prossimo(); });
+  }
+  prossimo();
 }
 carica();
 </script>
