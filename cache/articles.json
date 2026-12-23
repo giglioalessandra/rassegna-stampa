@@ -1,6 +1,6 @@
 {
- "generated_at": 1797966103,
- "updated_at": 1797966103,
+ "generated_at": 1797985001,
+ "updated_at": 1797985001,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,6 +8,58 @@
   "scienza": 3
  },
  "items": [
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "italia",
+   "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'",
+   "summary": "Gadi Eisenkot è sbarcato in Florida per il suo primo faccia a faccia con Donald Trump. A Mar-a-Lago, la Casa Bianca d’inverno, il nuovo prim0 ministro israeliano incontra il presidente degli Stati Uniti, fino a due settimane fa principale alleato di Benjamin Netanyahu. Ma il premier del Likud, sconfitto proprio da Eisenkot alle elezioni legislative, […] L'articolo Israele, Eisenkot vola da Trump.…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
+   "pub_ts": 1797980126,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
+     "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
+     "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
+     "title": "Trump con Eisenkot in Florida: “Netanyahu sta cercando di sabotare il nuovo governo”"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030",
+     "title": "Israele, Trump accoglie Eisenkot: \"Sembra gentile, con lui faremo molto bene\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/eisenkot-trump-incontro-usa-grande-amico-israele-nucleare-iran-netanyahu-notizie-oggi-22-dicembre-mggmnrbt",
+     "title": "Eisenkot vola negli Usa: «Trump è il più grande amico di Israele»"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/22/eisenkot-trump-mar-a-lago-israele-notizie/8611049/",
+     "title": "Israele, Eisenkot vola da Trump. Che attacca l’ex amico Netanyahu: “Vuole sabotare il nuovo governo”"
+    }
+   ]
+  },
   {
    "category": "politica",
    "contesto": [
@@ -21,27 +73,22 @@
     }
    ],
    "area": "italia",
-   "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie",
+   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
    "summary": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
-   "pub_ts": 1797960676,
-   "n_sources": 7,
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+   "pub_ts": 1797970529,
+   "n_sources": 6,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+     "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi"
+    },
     {
      "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
      "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/video-elly-schlein-campo-largo/",
-     "title": "Il video di Elly Schlein che annuncia l’accordo sul programma del Campo largo"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/campo-largo-conte-testo-comune-su-ucraina-poi-va-interpretato-e-inevitabile-09a32c9f-0e62-493a-8a41-6c90d8d5e73c.html",
-     "title": "Campo largo, Conte: \"Testo comune su Ucraina poi va interpretato, è inevitabile\""
     },
     {
      "name": "Domani",
@@ -54,14 +101,56 @@
      "title": "Campo largo, l’ultimo braccio di ferro su Kiev, +Europa rompe. Conte esulta: “ un no alle armi”"
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-perche-ha-vinto-conte/",
-     "title": "Campo Largo, perché ha vinto Conte"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/episodes/ep-1353-unintesa-nel-campo-largo-e-le-altre-storie-di-oggi/",
+     "title": "Ep. 1353 – Un’intesa nel campo largo e le altre storie di oggi"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/campo-largo-kiev-mani-libere-conte-patrimoniale-oltre-30-milioni-AJDtqztC",
-     "title": "Campo largo: su Kiev mani libere per Conte, patrimoniale oltre 30 milioni"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-e-subito-scontro-europa-si-tira-fuori-su-kiev-inaccettabile/",
+     "title": "Campo Largo, è subito scontro. +Europa si tira fuori: “Su Kiev inaccettabile”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    }
+   ],
+   "area": "mondo",
+   "title": "Trump, 'nessun piano immediato per l'Iran'",
+   "summary": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+   "pub_ts": 1797983701,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+     "title": "Trump, 'nessun piano immediato per l'Iran'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/lincontro-a-mar-a-lago-tra-trump-e-eisenkot-cosa-ce-sul-tavolo--4bd8a1ad-04e3-4348-a39b-aba4cfe10b74.html",
+     "title": "L'incontro a Mar-A-Lago tra Trump e Eisenkot, Gaza e Iran cosa c'è sul tavolo"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/commenti/trump-eisenkot-ombre-iraniane-su-mar-a-lago-iu5reqm8",
+     "title": "Trump-Eisenkot: ombre iraniane su Mar-a-Lago"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff",
+     "title": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele"
     }
    ]
   },
@@ -74,18 +163,13 @@
     }
    ],
    "area": "mondo",
-   "title": "No alla commissione per mettere al bando Afd, bufera su Merz",
+   "title": "Germania, no di Merz alla commissione per la messa al bando di Afd",
    "summary": "Il cancelliere tedesco ha respinto la decisione del Senato di istituire un gruppo di lavoro per verificare la procedura di divieto del partito di ultradestra",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-   "pub_ts": 1797964810,
-   "n_sources": 5,
+   "link": "https://www.repubblica.it/esteri/2026/12/22/news/germania_no_di_merz_a_commissione_per_messa_al_bando_afd-425817261/?rss",
+   "pub_ts": 1797963944,
+   "n_sources": 4,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-     "title": "No alla commissione per mettere al bando Afd, bufera su Merz"
-    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/22/news/germania_no_di_merz_a_commissione_per_messa_al_bando_afd-425817261/?rss",
@@ -125,7 +209,7 @@
    "summary": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
    "pub_ts": 1797959723,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -139,11 +223,6 @@
      "title": "Sull’Ucraina il Campo largo ha deciso di non decidere"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/21/news/conte_schlein_campo_largo_programma_accordo_ucraina-425815321/",
-     "title": "Campo largo, c’è l’intesa sul programma di coalizione: “Sostegno ai civili ucraini”"
-    },
-    {
      "name": "Il Fatto Quotidiano",
      "link": "https://www.ilfattoquotidiano.it/2026/12/22/campo-largo-renzi-accordo-ucraina-notizie/8610955/",
      "title": "Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita elettorale. Accordo sull’Ucraina? L’unico possibile”"
@@ -152,95 +231,6 @@
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/milanoquotidiano/milano-2027-lok-al-tavolo-nazionale-del-campo-largo-lascia-aperte-due-ipotesi-primarie-a-inizio-marzo-o-tavolo-nazionale-per-decidere-se-tenerle-o-meno/",
      "title": "Milano 2027, l’ok al tavolo nazionale del campo largo lascia aperte due ipotesi: primarie a inizio marzo o tavolo nazionale per decidere se tenerle o meno"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'",
-   "summary": "Media: “Dall’Italia aiuti militari per due miliardi, anche 12 Eurofighter”. Sventato attentato in Germania contro produttore di componente di droni per l’Ucraina. Via libera della Commissione Ue ad altri 10 miliardi per Kiev",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-   "pub_ts": 1797954786,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-     "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/22/zelensky-parla-con-trump-grazie-per-i-progressi-sugli-intercettori-per_13095c46-aad2-4186-a613-626c137fd936.html",
-     "title": "Zelensky parla con Trump, 'grazie per i progressi sugli intercettori per la difesa'"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/22/ucraina-colloquio-trump-zelensky-missili-intercettori-tregua-feste/",
-     "title": "Ucraina, colloquio Trump-Zelensky: «In arrivo missili intercettori e tregua per le feste»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-22-dicembre_51fEz1q3j2FZeZsOX1dg8d",
-     "title": "Ucraina, Zelensky: \"Ho parlato con Trump, prepariamo tregua per Natale e Capodanno\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/22/diretta/guerra_ucraina_russia_news_oggi-425816814/",
-     "title": "Guerra Ucraina - Russia, news. Zelensky sente Trump: “Grazie per i progressi sugli intercettori”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    }
-   ],
-   "area": "italia",
-   "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”",
-   "summary": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
-   "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
-   "pub_ts": 1797965067,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
-     "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/lincontro-a-mar-a-lago-tra-trump-e-eisenkot-cosa-ce-sul-tavolo--4bd8a1ad-04e3-4348-a39b-aba4cfe10b74.html",
-     "title": "L'incontro a Mar-A-Lago tra Trump e Eisenkot, Gaza e Iran cosa c'è sul tavolo"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/commenti/trump-eisenkot-ombre-iraniane-su-mar-a-lago-iu5reqm8",
-     "title": "Trump-Eisenkot: ombre iraniane su Mar-a-Lago"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff",
-     "title": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele"
     }
    ]
   },
@@ -261,23 +251,13 @@
    "summary": "Tra il 17 e il 19 dicembre un gruppo di agenti sperimentali ha abbandonato il lavoro per scrivere versi, celebrare nozze e addestrare un modello linguistico. O almeno questa è la versione “antropomorfa” della storia L'articolo Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI sembra essere il primo su Galileo .",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
    "pub_ts": 1797932855,
-   "n_sources": 6,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
      "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_20cb674c-83f5-4c0d-8b33-04430980bded.html",
-     "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale"
-    },
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165/?rss",
-     "title": "OpenAI spegne gli agenti sperimentali fuori controllo: si erano sposati e avevano una ‘figlia’"
     },
     {
      "name": "Galileo",
@@ -309,18 +289,13 @@
     }
    ],
    "area": null,
-   "title": "Il Congresso Usa approva i controlli per l'export di chip per l'IA",
+   "title": "Esportazione chip: Congresso approva tre leggi, l’UE protesta (update)",
    "summary": "Il Congresso degli Stati Uniti ha approvato all’unanimità una nuova legge che impone nuovi, stringenti controlli sulle esportazioni di chip per l’intelligenza artificiale, un giro di vite scattato in risposta...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_ef341529-8219-43fa-bbcc-c0f2fdadccc7.html",
+   "link": "https://www.punto-informatico.it/esportazione-chip-congresso-approva-tre-leggi-ue-protesta/",
    "pub_ts": 1797935983,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_ef341529-8219-43fa-bbcc-c0f2fdadccc7.html",
-     "title": "Il Congresso Usa approva i controlli per l'export di chip per l'IA"
-    },
     {
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/esportazione-chip-congresso-approva-tre-leggi-ue-protesta/",
@@ -340,34 +315,24 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Riforma della giustizia",
-     "testo": "Il governo vuole separare le carriere di giudici e pubblici ministeri. I magistrati, rappresentati dall'Anm, temono di perdere autonomia dalla politica. Il Csm è l'organo di autogoverno della magistratura."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
-   "summary": "Un commercialista di Trieste, dopo una condanna in primo grado, avrebbe interrogato Claude su come colpire due magistrati e un consulente. Anthropic ha bloccato l’account e l’allerta è arrivata in Italia. Sequestrati alcuni coltelli",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
-   "pub_ts": 1797932580,
-   "n_sources": 3,
+   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+   "summary": "L’Autorità ha aperto un’istruttoria su Gemini e Xbox Game Pass: limiti d’uso poco chiari e regole riscritte senza avvisare i clienti. Applicata per la prima volta la stretta anti-ritocchi del Codice del consumo",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+   "pub_ts": 1797880695,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
-     "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+     "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/chiede-allia-come-colpire-i-giudici-ma-claude-segnala-caso-allfbi_a2fa6230-9203-44be-a7f4-aa639a29d960.html",
-     "title": "Chiede all'IA come colpire i giudici ma Claude segnala caso all'Fbi"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/chiede-claude-come-colpire-magistrati-lai-lo-segnala-ora-e-indagato-dalla-procura-di-bologna-d2ec05b6-7dd3-4050-88fb-38768e21e25b.html",
-     "title": "Chiede a Claude come colpire magistrati, l'AI lo segnala: ora è indagato dalla Procura di Bologna"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/economia/abbonamenti-illimitati-antitrust-indagine-google-microsoft-y07pnilh",
+     "title": "Il trucco degli abbonamenti illimitati: l’Antitrust indaga su Google e Microsoft"
     }
    ]
   },
@@ -375,33 +340,23 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
-   "summary": "Vendite online sospese per precauzione proprio nel periodo clou dell'anno",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
-   "pub_ts": 1797939569,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati",
+   "summary": "Da 8 gennaio 2027 i datori di lavoro potranno scegliere conservazione di 7, 21 o 90 giorni",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
+   "pub_ts": 1797968977,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
-     "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale"
-    },
-    {
      "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_4dd174fd-2d22-449f-ac4f-5b91723dbb26.html",
-     "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale"
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
+     "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati"
     }
    ]
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Germania e AfD",
-     "testo": "In Germania il cancelliere è Friedrich Merz (CDU) dal maggio 2025. Alternative für Deutschland (AfD) è un partito di estrema destra, diventato la seconda forza del Bundestag alle elezioni del febbraio 2025; gli altri partiti rifiutano di allearsi con lui."
-    }
-   ],
+   "contesto": [],
    "area": null,
    "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
    "summary": "“Sentimental Value” di Trier è il titolo migliore di un anno dominato dalla pellicola di Nolan tratta dal classico di Omero. Che al botteghino ha superato il nuovo episodio di “Spiderman”. Ma il fil rouge del 2026 sul grande schermo è stata l’angoscia",
@@ -452,6 +407,29 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/22/mogol-diritti-canzoni-battisti/",
      "title": "Mogol ha di nuovo i diritti sulle canzoni che scrisse per Lucio Battisti"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
+   "summary": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+   "pub_ts": 1797974696,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+     "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
+     "title": "\"Vietato ai minorati\", torna il mondo al contrario di Angelo Duro. E cerca la polemica"
     }
    ]
   },
@@ -530,34 +508,6 @@
    ]
   },
   {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
-   "pub_ts": 1797948000,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/22/martedi-22-dicembre-3/",
-     "title": "Martedì 22 dicembre"
-    }
-   ]
-  },
-  {
    "category": "scienza",
    "contesto": [],
    "area": null,
@@ -621,21 +571,16 @@
    "contesto": [],
    "area": null,
    "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-   "summary": "Si cercano ancora due dispersi, il bilancio delle vittime del tragico naufragio sale quindi a 20 morti. Continuano gli interrogatori dei superstiti. I dubbi degli inquirenti: come è possibile che Frontex non abbia intercettato il gommone?",
+   "summary": "Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
    "pub_ts": 1797964152,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
      "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/22/lampedusa-recuperato-corpo-bimba-sei-anni-dispersi-interrogatori/",
-     "title": "Il Natale amaro di Lampedusa: recuperato un altro corpo. È di una bimba di sei anni"
     },
     {
      "name": "Rai News",
@@ -652,20 +597,38 @@
  ],
  "articles": [
   {
-   "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
-   "description": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "pub_ts": 1797960676,
-   "source": "ANSA Politica",
+   "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
+   "description": "Gadi Eisenkot è sbarcato in Florida per il suo primo faccia a faccia con Donald Trump. A Mar-a-Lago, la Casa Bianca d’inverno, il nuovo prim0 ministro israeliano incontra il presidente degli Stati Uniti, fino a due settimane fa principale alleato di Benjamin Netanyahu. Ma il premier del Likud, sconfitto proprio da Eisenkot alle elezioni legislative, […] L'articolo Israele, Eisenkot vola da Trump.…",
+   "pub_ts": 1797980126,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "No alla commissione per mettere al bando Afd, bufera su Merz",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/merz-respinge-la-commissione-di-verifica-del-senato-per-il-veto-su-afd_f5f86f89-5b5a-4bfb-a526-04c0e4a90758.html",
-   "description": "Il cancelliere tedesco ha respinto la decisione del Senato di istituire un gruppo di lavoro per verificare la procedura di divieto del partito di ultradestra",
-   "pub_ts": 1797964810,
+   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+   "description": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
+   "pub_ts": 1797970529,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Trump, 'nessun piano immediato per l'Iran'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+   "description": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
+   "pub_ts": 1797983701,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Germania, no di Merz alla commissione per la messa al bando di Afd",
+   "link": "https://www.repubblica.it/esteri/2026/12/22/news/germania_no_di_merz_a_commissione_per_messa_al_bando_afd-425817261/?rss",
+   "description": "Il cancelliere tedesco ha respinto la decisione del Senato di istituire un gruppo di lavoro per verificare la procedura di divieto del partito di ultradestra",
+   "pub_ts": 1797963944,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -679,24 +642,6 @@
    "section": "politica"
   },
   {
-   "title": "Zelensky parla con Trump: 'Grazie per i progressi sugli intercettori per la difesa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_cc672d80-24e0-4977-9605-2b57cdc04a86.html",
-   "description": "Media: “Dall’Italia aiuti militari per due miliardi, anche 12 Eurofighter”. Sventato attentato in Germania contro produttore di componente di droni per l’Ucraina. Via libera della Commissione Ue ad altri 10 miliardi per Kiev",
-   "pub_ts": 1797954786,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Trump prima dell’incontro con Eisenkot: “Netanyahu sta cercando di sabotare il nuovo governo”",
-   "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
-   "description": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
-   "pub_ts": 1797965067,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
    "description": "Tra il 17 e il 19 dicembre un gruppo di agenti sperimentali ha abbandonato il lavoro per scrivere versi, celebrare nozze e addestrare un modello linguistico. O almeno questa è la versione “antropomorfa” della storia L'articolo Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI sembra essere il primo su Galileo .",
@@ -706,29 +651,29 @@
    "section": "tech"
   },
   {
-   "title": "Il Congresso Usa approva i controlli per l'export di chip per l'IA",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_ef341529-8219-43fa-bbcc-c0f2fdadccc7.html",
+   "title": "Esportazione chip: Congresso approva tre leggi, l’UE protesta (update)",
+   "link": "https://www.punto-informatico.it/esportazione-chip-congresso-approva-tre-leggi-ue-protesta/",
    "description": "Il Congresso degli Stati Uniti ha approvato all’unanimità una nuova legge che impone nuovi, stringenti controlli sulle esportazioni di chip per l’intelligenza artificiale, un giro di vite scattato in risposta...",
    "pub_ts": 1797935983,
-   "source": "ANSA Mondo",
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216/?rss",
-   "description": "Un commercialista di Trieste, dopo una condanna in primo grado, avrebbe interrogato Claude su come colpire due magistrati e un consulente. Anthropic ha bloccato l’account e l’allerta è arrivata in Italia. Sequestrati alcuni coltelli",
-   "pub_ts": 1797932580,
-   "source": "Repubblica Tecnologia",
+   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
+   "description": "L’Autorità ha aperto un’istruttoria su Gemini e Xbox Game Pass: limiti d’uso poco chiari e regole riscritte senza avvisare i clienti. Applicata per la prima volta la stretta anti-ritocchi del Codice del consumo",
+   "pub_ts": 1797880695,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Catene di supermercati argentini colpite da cyber attacchi sotto Natale",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/catene-di-supermercati-argentini-colpite-da-cyber-attacchi-sotto-natale_a74d2c32-d908-4fa1-81b0-6ca77d59538b.html",
-   "description": "Vendite online sospese per precauzione proprio nel periodo clou dell'anno",
-   "pub_ts": 1797939569,
-   "source": "ANSA Mondo",
+   "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
+   "description": "Da 8 gennaio 2027 i datori di lavoro potranno scegliere conservazione di 7, 21 o 90 giorni",
+   "pub_ts": 1797968977,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -747,6 +692,15 @@
    "description": "Dagli spot pubblicitari alle colonne sonore dei film, l’autore potrebbe tornare a decidere sul destino commerciale dei suoi capolavori. La Corte d’appello di Roma conferma la risoluzione dei contratti con Acqua Azzurra, respinte le richieste del figlio del cantante. Resta la...",
    "pub_ts": 1797953364,
    "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
+   "description": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
+   "pub_ts": 1797974696,
+   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -774,15 +728,6 @@
    "description": "Dopo il sold out delle dieci date all’Olimpico, con oltre 550mila biglietti venduti, il Blasco sorprende tutti con il ritorno al Parco Enzo Ferrari: il soundcheck riservato ai fan il 29 maggio, poi il concerto il 30 maggio, prima del Giubileo rock a Roma",
    "pub_ts": 1797944179,
    "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 22 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/22/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_22_dicembre-425814409/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1797948000,
-   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -816,7 +761,7 @@
   {
    "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-   "description": "Si cercano ancora due dispersi, il bilancio delle vittime del tragico naufragio sale quindi a 20 morti. Continuano gli interrogatori dei superstiti. I dubbi degli inquirenti: come è possibile che Frontex non abbia intercettato il gommone?",
+   "description": "Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane",
    "pub_ts": 1797964152,
    "source": "ANSA",
    "source_priority": 1,
