@@ -1,6 +1,6 @@
 {
- "generated_at": 1797985001,
- "updated_at": 1797985001,
+ "generated_at": 1798009159,
+ "updated_at": 1798009159,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,6 +8,68 @@
   "scienza": 3
  },
  "items": [
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
+   "summary": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+   "pub_ts": 1798002866,
+   "n_sources": 8,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+     "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
+     "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/",
+     "title": "Come sarà la patrimoniale del Campo Largo"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/economia/tassa-super-ricchi-lotta-evasione-programma-campo-largo-stima-20-miliardi-g2439ydz",
+     "title": "Tassa ai super ricchi e lotta all’evasione: il campo largo alla ricerca di 20 miliardi"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/22/ucraina-accordo-campo-largo-primarie/",
+     "title": "Sull’Ucraina il Campo largo ha deciso di non decidere"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/22/news/patrimoniale_italiana_proposta_campo_largo_come_funziona_aliquote-425818518/",
+     "title": "La patrimoniale del campo largo. Come funziona la \"Zucman italiana\" sugli ultraricchi"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-perche-ha-vinto-conte/",
+     "title": "Campo Largo, perché ha vinto Conte"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/22/campo-largo-renzi-accordo-ucraina-notizie/8610955/",
+     "title": "Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita elettorale. Accordo sull’Ucraina? L’unico possibile”"
+    }
+   ]
+  },
   {
    "category": "politica",
    "contesto": [
@@ -21,32 +83,22 @@
     }
    ],
    "area": "italia",
-   "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'",
+   "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
    "summary": "Gadi Eisenkot è sbarcato in Florida per il suo primo faccia a faccia con Donald Trump. A Mar-a-Lago, la Casa Bianca d’inverno, il nuovo prim0 ministro israeliano incontra il presidente degli Stati Uniti, fino a due settimane fa principale alleato di Benjamin Netanyahu. Ma il premier del Likud, sconfitto proprio da Eisenkot alle elezioni legislative, […] L'articolo Israele, Eisenkot vola da Trump.…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
-   "pub_ts": 1797980126,
-   "n_sources": 6,
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
+   "pub_ts": 1798006260,
+   "n_sources": 4,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
-     "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'"
-    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
      "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
-     "title": "Trump con Eisenkot in Florida: “Netanyahu sta cercando di sabotare il nuovo governo”"
-    },
-    {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-incontro-trump-eisenkot_4R2U31123ALJcgy3irX030",
-     "title": "Israele, Trump accoglie Eisenkot: \"Sembra gentile, con lui faremo molto bene\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-eisenkot-trump-incontro-ultime-news_7DYYbAwgHKgtsFx5pfvEQR",
+     "title": "Israele-Usa, Eisenkot: \"Trump nostro miglior amico, grazie per contributo a sicurezza nazionale\""
     },
     {
      "name": "Domani",
@@ -64,71 +116,19 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
    "area": "italia",
-   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
-   "summary": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-   "pub_ts": 1797970529,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-     "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_d7074b12-fe88-4841-9b57-6ef729ea987c.html",
-     "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/intesa-campo-largo-schlein-pd-grande-risultato-politico-unita-programma-ucraina-hcf1iw5r",
-     "title": "Intesa nel campo largo, Schlein: «Grande risultato politico». +Europa: «Senza armi a Kiev noi fuori dall’alleanza»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/22/news/piu_europa_campo_largo_accordo_inaccettabile_kiev-425817339/",
-     "title": "Campo largo, l’ultimo braccio di ferro su Kiev, +Europa rompe. Conte esulta: “ un no alle armi”"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/ep-1353-unintesa-nel-campo-largo-e-le-altre-storie-di-oggi/",
-     "title": "Ep. 1353 – Un’intesa nel campo largo e le altre storie di oggi"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/campo-largo-e-subito-scontro-europa-si-tira-fuori-su-kiev-inaccettabile/",
-     "title": "Campo Largo, è subito scontro. +Europa si tira fuori: “Su Kiev inaccettabile”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    }
-   ],
-   "area": "mondo",
    "title": "Trump, 'nessun piano immediato per l'Iran'",
-   "summary": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
+   "summary": "Il presidente americano incontra il nuovo premier israeliano e gela Netanyahu su Teheran. In un’intervista con i media d’Israele indica che Bibi «cerca di sabotare il nuovo governo».",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
-   "pub_ts": 1797983701,
+   "pub_ts": 1798005210,
    "n_sources": 4,
    "documented": true,
    "sources": [
@@ -138,19 +138,19 @@
      "title": "Trump, 'nessun piano immediato per l'Iran'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/lincontro-a-mar-a-lago-tra-trump-e-eisenkot-cosa-ce-sul-tavolo--4bd8a1ad-04e3-4348-a39b-aba4cfe10b74.html",
-     "title": "L'incontro a Mar-A-Lago tra Trump e Eisenkot, Gaza e Iran cosa c'è sul tavolo"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
+     "title": "Trump con Eisenkot in Florida: “Netanyahu sta cercando di sabotare il nuovo governo. Nessun piano immediato per l’Iran”"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/commenti/trump-eisenkot-ombre-iraniane-su-mar-a-lago-iu5reqm8",
-     "title": "Trump-Eisenkot: ombre iraniane su Mar-a-Lago"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/trump-e-eisenkot-nessun-piano-immediato-nuovi-attacchi-all-iran-AJGXWquC",
+     "title": "Trump e Eisenkot: nessun piano immediato per nuovi attacchi all’Iran"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-trump-eisenkot-primo-incontro_2RkweIBQq5f2yl4dT3vLff",
-     "title": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/22/primo-incontro-gadi-eisenkot-donald-trump/",
+     "title": "Il primo incontro tra Gadi Eisenkot e Donald Trump"
     }
    ]
   },
@@ -194,43 +194,29 @@
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "italia",
-   "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'",
-   "summary": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
-   "pub_ts": 1797959723,
-   "n_sources": 4,
+   "contesto": [],
+   "area": "mondo",
+   "title": "Onu, il Consiglio di Sicurezza indica Catherine Pollard come segretaria generale ad interim per due mesi",
+   "summary": "Dopo le spaccature degli ultimi mesi e la bocciatura dei principali candidati, la diplomatica della Guyana ottiene un mandato che durerà fino al 28 febbraio. Ora manca solo la ratifica dell’Assemblea generale",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss",
+   "pub_ts": 1797922179,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
-     "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss",
+     "title": "Onu, il Consiglio di Sicurezza indica Catherine Pollard come segretaria generale ad interim per due mesi"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/onu-interim-catherine-pollard-prima-donna-segretaria-generale-restera-2-mesi-AJoPGytC",
+     "title": "Onu, interim a Catherine Pollard: la prima donna segretaria generale resterà 2 mesi"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/22/ucraina-accordo-campo-largo-primarie/",
-     "title": "Sull’Ucraina il Campo largo ha deciso di non decidere"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/22/campo-largo-renzi-accordo-ucraina-notizie/8610955/",
-     "title": "Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita elettorale. Accordo sull’Ucraina? L’unico possibile”"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/milanoquotidiano/milano-2027-lok-al-tavolo-nazionale-del-campo-largo-lascia-aperte-due-ipotesi-primarie-a-inizio-marzo-o-tavolo-nazionale-per-decidere-se-tenerle-o-meno/",
-     "title": "Milano 2027, l’ok al tavolo nazionale del campo largo lascia aperte due ipotesi: primarie a inizio marzo o tavolo nazionale per decidere se tenerle o meno"
+     "link": "https://www.ilpost.it/2026/12/21/onu-catherine-pollard-segretaria-generale-provvisoria/",
+     "title": "L’ONU ha scelto una segretaria generale provvisoria"
     }
    ]
   },
@@ -251,7 +237,7 @@
    "summary": "Tra il 17 e il 19 dicembre un gruppo di agenti sperimentali ha abbandonato il lavoro per scrivere versi, celebrare nozze e addestrare un modello linguistico. O almeno questa è la versione “antropomorfa” della storia L'articolo Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI sembra essere il primo su Galileo .",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
    "pub_ts": 1797932855,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -263,11 +249,6 @@
      "name": "Galileo",
      "link": "https://www.galileonet.it/agenti-openai-poesie-matrimoni-figlia-digitale/",
      "title": "Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/21/open-ai-interrompe-sviluppo-modello/",
-     "title": "OpenAI ha sospeso l’attività di un modello sperimentale dopo che alcuni agenti avevano perseguito obiettivi propri"
     },
     {
      "name": "Rivista Studio",
@@ -317,29 +298,6 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
-   "summary": "L’Autorità ha aperto un’istruttoria su Gemini e Xbox Game Pass: limiti d’uso poco chiari e regole riscritte senza avvisare i clienti. Applicata per la prima volta la stretta anti-ritocchi del Codice del consumo",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-   "pub_ts": 1797880695,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-     "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/economia/abbonamenti-illimitati-antitrust-indagine-google-microsoft-y07pnilh",
-     "title": "Il trucco degli abbonamenti illimitati: l’Antitrust indaga su Google e Microsoft"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
    "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati",
    "summary": "Da 8 gennaio 2027 i datori di lavoro potranno scegliere conservazione di 7, 21 o 90 giorni",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
@@ -351,6 +309,24 @@
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
      "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "IA, streaming e social, come cambiano i consumi digitali degli italiani",
+   "summary": "Gli over 45 trainano i nuovi contenuti e raddoppiano il tempo speso con i chatbot",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/ia-streaming-e-social-come-cambiano-i-consumi-digitali-degli-italiani_b2da9fe8-1560-4b86-bfeb-134dd97ecf2c.html",
+   "pub_ts": 1797967186,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/ia-streaming-e-social-come-cambiano-i-consumi-digitali-degli-italiani_b2da9fe8-1560-4b86-bfeb-134dd97ecf2c.html",
+     "title": "IA, streaming e social, come cambiano i consumi digitali degli italiani"
     }
    ]
   },
@@ -412,29 +388,6 @@
   },
   {
    "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
-   "summary": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-   "pub_ts": 1797974696,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-     "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/21/news/angelo_duro_vietato_ai_minorati_film_trailer_politicamente_scorretto-425816072/?rss",
-     "title": "\"Vietato ai minorati\", torna il mondo al contrario di Angelo Duro. E cerca la polemica"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
    "contesto": [
     {
      "tema": "Germania e AfD",
@@ -488,6 +441,29 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
+   "title": "Gaia “Niente bilanci, mi sento nel pieno dell’adolescenza”",
+   "summary": "L’artista italo-brasiliana sarà sul palco di Sanremo con “Bonita”: “Vorrei godermi il Festival, tocco tutto per scaramanzia”. E sottolinea: “So che il lavoro che faccio mi espone. Uso il corpo per raccontare, non ho bisogno che venga commentato, né in negativo né in positivo”",
+   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/22/news/gaia_sanremo_2027_intervista-425819650/",
+   "pub_ts": 1797998460,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/22/news/gaia_sanremo_2027_intervista-425819650/",
+     "title": "Gaia “Niente bilanci, mi sento nel pieno dell’adolescenza”"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/22/news/gaia_sanremo_2027_intervista-425819650/?rss",
+     "title": "Gaia “Niente bilanci, mi sento nel pieno dell’adolescenza”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
    "title": "Dopo 10 anni Vasco torna a Modena Park, il 30 maggio la Data Zero del Giubileo Rock",
    "summary": "Dopo il sold out delle dieci date all’Olimpico, con oltre 550mila biglietti venduti, il Blasco sorprende tutti con il ritorno al Parco Enzo Ferrari: il soundcheck riservato ai fan il 29 maggio, poi il concerto il 30 maggio, prima del Giubileo rock a Roma",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/dopo-10-anni-vasco-torna-a-modena-park-il-30-maggio-la-data-zero-del_8481fdbb-13c9-4b1b-a9ee-f8fa723f4384.html",
@@ -504,29 +480,6 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/musica/2026/12/22/news/vasco_rossi_data_zero_giubileo_modena_park_tour_fan_club_blasco-425818098/?rss",
      "title": "Vasco Rossi annuncia la data zero del suo “Giubileo” e torna a Modena Park: “La storia continua!”"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
-   "summary": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
-   "pub_ts": 1797963015,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
-     "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/21/giovanni-truppi-la-verita-su-babbo-natale-e-il-nuovo-singolo-a-sorpresa-per-le-feste_25f79005-bbe5-410d-9425-f96d17219674.html",
-     "title": "Giovanni Truppi, La verità su Babbo Natale è il nuovo singolo a sorpresa per le feste"
     }
    ]
   },
@@ -552,6 +505,24 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
+   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
+   "summary": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+   "pub_ts": 1797963015,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+     "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
    "title": "Il Servizio sanitario nazionale compie 48 anni. Sindacati, 'vecchio ma non terminale, riforme subito'",
    "summary": "'Intervenire in Milleproroghe o pronti a proteste estreme'. Riconosciuto come pilastro della coesione sociale",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/ansail-ssn-compie-48-anni.-sindacati-vecchio-ma-non-terminale-riforme-subito_5b398e49-dfb8-45b7-8edb-46dadab74830.html",
@@ -565,60 +536,32 @@
      "title": "Il Servizio sanitario nazionale compie 48 anni. Sindacati, 'vecchio ma non terminale, riforme subito'"
     }
    ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [],
-   "area": null,
-   "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-   "summary": "Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-   "pub_ts": 1797964152,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-     "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/recuperato-il-20esimo-corpo-nelle-acque-di-lampedusa-e-un-bimbo-di-3-anni-si-cercano-gli-scafisti-1ef1630e-2ac6-43f0-be4e-c3334ce04b3e.html",
-     "title": "Recuperato il 20esimo corpo nelle acque di Lampedusa, è un bimbo di 3 anni. Si cercano gli scafisti"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/22/recuperato-corpo-bambino-lampedusa/",
-     "title": "È stato recuperato il corpo di un bambino morto nell’ultimo naufragio a Lampedusa"
-    }
-   ]
   }
  ],
  "articles": [
   {
-   "title": "Trump: 'Credo che con Eisenkot andremo molto d'accordo'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_7cfa161c-6f5b-4cf6-8cf0-232a2f541d03.html",
-   "description": "Gadi Eisenkot è sbarcato in Florida per il suo primo faccia a faccia con Donald Trump. A Mar-a-Lago, la Casa Bianca d’inverno, il nuovo prim0 ministro israeliano incontra il presidente degli Stati Uniti, fino a due settimane fa principale alleato di Benjamin Netanyahu. Ma il premier del Likud, sconfitto proprio da Eisenkot alle elezioni legislative, […] L'articolo Israele, Eisenkot vola da Trump.…",
-   "pub_ts": 1797980126,
+   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
+   "description": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
+   "pub_ts": 1798002866,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Kiev incrina l'intesa nel campo largo, +Europa minaccia di sfilarsi",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/kiev-incrina-lintesa-nel-campo-largo-europa-minaccia-di-sfilarsi_9c8d3a70-3295-47a0-ac40-a5d7a9e63129.html",
-   "description": "Si tratta fino a tarda serata. Sostegno all’Ucraina ispirato a Carta dell’Onu e Costituzione. Intesa anche sulla patrimoniale. Centristi delusi: «Così cambia la natura delle primarie» . Il comunicato comune, sofferto, soprattutto dai centristi che non digeriscono il blando accordo sul sostegno a Kiev, arriva ben oltre la mezzanotte",
-   "pub_ts": 1797970529,
-   "source": "ANSA",
+   "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
+   "description": "Gadi Eisenkot è sbarcato in Florida per il suo primo faccia a faccia con Donald Trump. A Mar-a-Lago, la Casa Bianca d’inverno, il nuovo prim0 ministro israeliano incontra il presidente degli Stati Uniti, fino a due settimane fa principale alleato di Benjamin Netanyahu. Ma il premier del Likud, sconfitto proprio da Eisenkot alle elezioni legislative, […] L'articolo Israele, Eisenkot vola da Trump.…",
+   "pub_ts": 1798006260,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
    "title": "Trump, 'nessun piano immediato per l'Iran'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
-   "description": "Oggi il tycoon riceverà Eisenkot in Florida: è la prima volta nei suoi due mandati che il suo interlocutore israeliano non è Netanyahu. Considerando che per Donald il Medio Oriente è più importante dell’Ucraina, ci saranno molti nodi da sciogliere: l’ipotesi di una nuova offensiva contro gli ayatollah ma anche il futuro del Board of Peace. Soluzioni semplici, come le vorrebbe il presidente Usa,…",
-   "pub_ts": 1797983701,
+   "description": "Il presidente americano incontra il nuovo premier israeliano e gela Netanyahu su Teheran. In un’intervista con i media d’Israele indica che Bibi «cerca di sabotare il nuovo governo».",
+   "pub_ts": 1798005210,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
@@ -633,11 +576,11 @@
    "section": "politica"
   },
   {
-   "title": "Renzi, 'l'accordo nel campo largo è un passo avanti, ora pronti per il voto'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/renzi-laccordo-nel-campo-largo-e-un-passo-avanti-ora-pronti-per_92f2ffc8-bbd9-4bd7-8640-e70a28063f45.html",
-   "description": "L’accordo nel Campo largo è “ovviamente pieno di compromessi, come sempre in questi casi in un’alleanza tra diversi, ciascuno può rivendicare di aver messo delle cose e ha dovuto cedere su altre”, “penso comunque che sia un grande passo in avanti e che a questo punto siamo pronti per la partita elettorale“. Lo ha detto […] L'articolo Intesa nel Campo largo, Renzi festeggia: “Pronti per la partita…",
-   "pub_ts": 1797959723,
-   "source": "ANSA Politica",
+   "title": "Onu, il Consiglio di Sicurezza indica Catherine Pollard come segretaria generale ad interim per due mesi",
+   "link": "https://www.repubblica.it/esteri/2026/12/21/news/onu_catherine_pollard_segretaria_generale_reggente-425816705/?rss",
+   "description": "Dopo le spaccature degli ultimi mesi e la bocciatura dei principali candidati, la diplomatica della Guyana ottiene un mandato che durerà fino al 28 febbraio. Ora manca solo la ratifica dell’Assemblea generale",
+   "pub_ts": 1797922179,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -660,19 +603,19 @@
    "section": "tech"
   },
   {
-   "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_a92ef2d7-c866-4a28-910c-9c99bdc9b64e.html",
-   "description": "L’Autorità ha aperto un’istruttoria su Gemini e Xbox Game Pass: limiti d’uso poco chiari e regole riscritte senza avvisare i clienti. Applicata per la prima volta la stretta anti-ritocchi del Codice del consumo",
-   "pub_ts": 1797880695,
+   "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
+   "description": "Da 8 gennaio 2027 i datori di lavoro potranno scegliere conservazione di 7, 21 o 90 giorni",
+   "pub_ts": 1797968977,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Garante privacy, positiva decisione Microsoft su email aziendali e metadati",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/22/garante-privacy-positiva-decisione-microsoft-su-email-aziendali-e-metadati_2505c7e9-2a6d-44da-b570-a161d7f002a0.html",
-   "description": "Da 8 gennaio 2027 i datori di lavoro potranno scegliere conservazione di 7, 21 o 90 giorni",
-   "pub_ts": 1797968977,
+   "title": "IA, streaming e social, come cambiano i consumi digitali degli italiani",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/ia-streaming-e-social-come-cambiano-i-consumi-digitali-degli-italiani_b2da9fe8-1560-4b86-bfeb-134dd97ecf2c.html",
+   "description": "Gli over 45 trainano i nuovi contenuti e raddoppiano il tempo speso con i chatbot",
+   "pub_ts": 1797967186,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -696,15 +639,6 @@
    "section": "cultura"
   },
   {
-   "title": "Torna dal 6 gennaio nelle sale Angelo Duro con la commedia Vietato ai minorati",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/21/torna-dal-6-gennaio-nelle-sale-angelo-duro-con-la-commedia-vietato_f2125f27-c221-4125-81bb-d12e1472fad7.html",
-   "description": "“Sono cambiato, ma in peggio”: ecco le prime immagini del film in sala il 6 gennaio, con tutti i luoghi comuni del comico politicamente scorretto. Dalle frasi tranchant contro alcune categorie all’elogio delle “fidanzate minorenni” per gli adulti. Ma il figlio del protagonista...",
-   "pub_ts": 1797974696,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
    "title": "Da 200 euro a un milione, ritrovati dipinti senesi razziati dai nazisti",
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/22/da-200-euro-a-un-milione-ritrovati-dipinti-senesi-razziati-dai-nazisti_79bece03-d992-43a4-9f56-1bb5bbc3c6bf.html",
    "description": "(Adnkronos) - Ritrovate per caso in un catalogo online, le due tavole sono state attribuite ad Andrea Vanni e appartenevano alla collezione dell'imprenditore ebreo Harry Fuld. Saranno vendute da Christie's a New York il 3 febbraio 2027, con una stima di 400-600mila dollari ciascuna",
@@ -723,6 +657,15 @@
    "section": "cultura"
   },
   {
+   "title": "Gaia “Niente bilanci, mi sento nel pieno dell’adolescenza”",
+   "link": "https://www.repubblica.it/spettacoli/dossier/festival-di-sanremo/2026/12/22/news/gaia_sanremo_2027_intervista-425819650/",
+   "description": "L’artista italo-brasiliana sarà sul palco di Sanremo con “Bonita”: “Vorrei godermi il Festival, tocco tutto per scaramanzia”. E sottolinea: “So che il lavoro che faccio mi espone. Uso il corpo per raccontare, non ho bisogno che venga commentato, né in negativo né in positivo”",
+   "pub_ts": 1797998460,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
    "title": "Dopo 10 anni Vasco torna a Modena Park, il 30 maggio la Data Zero del Giubileo Rock",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/22/dopo-10-anni-vasco-torna-a-modena-park-il-30-maggio-la-data-zero-del_8481fdbb-13c9-4b1b-a9ee-f8fa723f4384.html",
    "description": "Dopo il sold out delle dieci date all’Olimpico, con oltre 550mila biglietti venduti, il Blasco sorprende tutti con il ritorno al Parco Enzo Ferrari: il soundcheck riservato ai fan il 29 maggio, poi il concerto il 30 maggio, prima del Giubileo rock a Roma",
@@ -732,19 +675,19 @@
    "section": "cultura"
   },
   {
-   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
-   "description": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
-   "pub_ts": 1797963015,
+   "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/emofilia-b-in-abruzzo-la-prima-terapia-genica-con-farmaco-da-2-milioni_c0871251-f993-48f2-ae7e-a40735956249.html",
+   "description": "A Pescara su paziente 29enne affetto dalla forma grave della malattia",
+   "pub_ts": 1797964521,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Emofilia B, in Abruzzo la prima terapia genica con farmaco da 2 milioni",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/emofilia-b-in-abruzzo-la-prima-terapia-genica-con-farmaco-da-2-milioni_c0871251-f993-48f2-ae7e-a40735956249.html",
-   "description": "A Pescara su paziente 29enne affetto dalla forma grave della malattia",
-   "pub_ts": 1797964521,
+   "title": "Babbo Natale in autoscala e Spiderman dal tetto, sorpresa in ospedale",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/22/babbo-natale-in-autoscala-e-spiderman-dal-tetto-sorpresa-in-ospedale_1e64bce6-85d5-4536-af36-b56f18d0fbf3.html",
+   "description": "A Pescara l'iniziativa del comando provinciale dei vigili del fuoco in Pediatria",
+   "pub_ts": 1797963015,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
@@ -757,15 +700,6 @@
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
-  },
-  {
-   "title": "Recuperato il corpo di un altro bambino a Lampedusa, 20 le vittime",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html",
-   "description": "Resta da chiarire anche perché il gommone naufragato non sia stato soccorso e se era tra le 9 imbarcazioni segnalate da Frontex alle autorità italiane",
-   "pub_ts": 1797964152,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "cronaca"
   }
  ]
 }
