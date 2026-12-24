@@ -1,6 +1,6 @@
 {
- "generated_at": 1798128992,
- "updated_at": 1798128992,
+ "generated_at": 1798149237,
+ "updated_at": 1798149237,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -24,7 +24,7 @@
    "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
    "summary": "“La pace non è una frase scritta sulla carta del cioccolatino. La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e ha un costo, sempre”. Nel giorno della vigilia, la premier Giorgia Meloni vola a Sarajevo, in Bosnia-Erzegovina, per fare visita al contingente […] L'articolo “La pace si difende anche con la forza”: Meloni…",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-   "pub_ts": 1798128757,
+   "pub_ts": 1798144193,
    "n_sources": 8,
    "documented": true,
    "sources": [
@@ -72,44 +72,44 @@
   },
   {
    "category": "politica",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
    "area": "mondo",
-   "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "summary": "Sarebbe stata proprio Fatima Lmouden a indicare al marito Mohamed El Haouzi dove abitava la figlia Fatiha, in Abruzzo. Un’informazione che avrebbe permesso all’uomo di raggiungere la 22enne dopo avere ucciso la moglie. È quanto lo stesso El Haouzi ha raccontato agli investigatori abruzzesi subito dopo il fermo, ripercorrendo quanto accaduto da lunedì fino a […] L'articolo “Fatima mi disse dove…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
-   "pub_ts": 1798128569,
-   "n_sources": 6,
+   "title": "Trump: 'Valuteremo se agire su Cuba nelle prossime settimane'",
+   "summary": "Il presidente americano non esclude un'azione militare. Il Wall Street Journal rivela i piani della Casa Bianca, dalla cattura dei vertici del regime ai raid sull'arsenale. L'Avana promette \"l'inferno sulla terra\" agli invasori",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html",
+   "pub_ts": 1798145640,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
-     "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html",
-     "title": "Duplice femminicidio, madre ha rivelato dove viveva figlia"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html",
+     "title": "Trump: 'Valuteremo se agire su Cuba nelle prossime settimane'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/omicidio-fatiha-e-fatima-el-aouzi-interrogato-confermata-la-confessione-b2cfc7c4-c61c-4d6d-8623-5f841ffec950.html",
-     "title": "Duplice femminicidio, Mohamed El Haouzi interrogato: confermata la confessione"
+     "link": "https://www.rainews.it/articoli/2026/12/dopo-il-venezuela-tocca-a-cuba-trump-nelle-prossime-settimane-decideremo-se-intervenire-f906ae54-6eff-401a-afbf-b5eaa875d595.html",
+     "title": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\""
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/femminicidio-la-spezia-pescara-madre-figlia/",
-     "title": "Cosa sappiamo del duplice femminicidio fra La Spezia e Pescara"
+     "link": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/",
+     "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/24/duplice-femminicidio-el-haouzi-fatima-fatiha-notizie/8612747/",
-     "title": "“Fatima mi disse dove viveva Fatiha”, il racconto di Mohamed El Haouzi dopo aver ucciso moglie e figlia"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/usa-cuba-ipotesi-militare-trump-rubio_5f9gGvsnHDQ9ChimHY96OV",
+     "title": "Trump: \"Entro due settimane una decisione su Cuba\""
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/era-reclusa-in-casa-lei-sognava-la-liberta-cosi-mohamed-ha-ucciso-moglie-e-figlia/",
-     "title": "“Era reclusa in casa”, lei sognava la libertà. Così Mohamed ha ucciso moglie e figlia"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/cuba-trump-non-c-e-petrolio-e-rubio-e-contrario-intervento-militare-AJlmFEwC",
+     "title": "Trump: valuteremo se agire su Cuba nelle prossime settimane"
     }
    ]
   },
@@ -158,48 +158,34 @@
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
-   "summary": "È la prima tregua di 48 ore tra Mosca e Kiev per le festività. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. I leader E5: “Sia estesa fino all’8”. Intanto la presidenza ucraina denuncia la violazione da parte dei russi: “Morti lungo la linea di contatto”",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-   "pub_ts": 1798125515,
-   "n_sources": 5,
+   "contesto": [],
+   "area": "italia",
+   "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”",
+   "summary": "(Adnkronos) - Secondo media locali, una circolare richiamerebbe la Costituzione e un'altra norma con divieti all'esposizione pubblica di simboli di religioni diverse dall'Islam. Citati anche albero e Babbo Natale",
+   "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+   "pub_ts": 1798134000,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-     "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+     "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/cremlino-a-zelensky-non-e-stata-discussa-unestensione-della-tregua_58d441fc-7316-4cb4-858b-bfb380153250.html",
-     "title": "Cremlino a Zelensky, 'non è stata discussa un'estensione della tregua'"
-    },
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio-2_26061acb-9911-4e13-9d7d-7146f998be5a.html",
-     "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio' (2)"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-vigore-tregua-natalizia-russia-zelensky-propone-estensione-notizie-oggi-24-dicembre-cax3e66f",
-     "title": "Ucraina, Zelensky propone una tregua ininterrotta fino al 7 gennaio. Mosca: «Non ne abbiamo discusso»"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/maldive-natale-vietato-anche-nei-resort-stop-agli-alberi-e-a-babbo-natale-1ed9749e-7869-436a-a750-4a5d96ee19a3.html",
+     "title": "Maldive, Natale vietato anche nei resort. Stop agli alberi e a Babbo Natale"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
-     "title": "Guerra Ucraina - Russia, le news. Zelensky: “Tregua sia estesa per due settimane”. Il Cremlino: “Non ne abbiamo discusso”"
+     "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/",
+     "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/maldive-natale-stop-ministero-affari-islamici-feste-resort_6NTeByZz28k30069cajnk9",
+     "title": "Maldive senza Natale, arriva l'ordine del ministero degli Affari islamici: stop ai festeggiamenti anche nei resort"
     }
    ]
   },
@@ -207,36 +193,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "italia",
-   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
-   "summary": "Chi comanda davvero nel campo largo? Per Porro il vincitore è Giuseppe Conte: Schlein tiene insieme la coalizione ma si infila nel trappolone. E poi patrimoniale, Bebe Vio e l’addio a Clint Eastwood. 0:00 Il campo si allarga: “siamo fritti” 0:16 Campo largo, campo stretto e il fattore Vannacci 1:05 Le interviste di Schlein, Conte […] L'articolo Conte o Schlein, chi ha vinto? Ve lo dico io…",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
-   "pub_ts": 1798070400,
+   "area": "mondo",
+   "title": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+   "summary": "“Ho visto dove vivono” gli abitanti di Gaza, “non hanno casa, nè acqua, nè cibo, nè scuola, nè cure mediche ma mantengono forte la loro dignità, nessun’arma può estinguere il desiderio di vita in loro ed è nostra responsabilità in Betlemme, in Palestina e in tutti i nostri territori essere la loro voce e rivendicare […] L'articolo “A Gaza né case né cibo né cure ma nessuna arma può spegnere la…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html",
+   "pub_ts": 1798145907,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
-     "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html",
+     "title": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/24/news/centristi_primarie_schlein-425823090/",
-     "title": "La mossa dei centristi: “In campo alle primarie”. Schlein: pronti a vincere"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/cardinale-pizzaballa-betlemme-gaza-violenze-coloni-palestina-natale-j031oweh",
+     "title": "Il cardinale Pizzaballa a Betlemme: «Nessun’arma può estinguere il desiderio di vita a Gaza»"
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-23-dicembre-2026/",
-     "title": "Conte o Schlein, chi ha vinto? Ve lo dico io"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/24/a-gaza-ne-case-ne-cibo-ne-cure-ma-nessuna-arma-puo-spegnere-la-voglia-di-vivere-il-cardinale-pizzaballa-a-betlemme/8612764/",
+     "title": "“A Gaza né case né cibo né cure ma nessuna arma può spegnere la voglia di vivere”: il cardinale Pizzaballa a Betlemme"
     }
    ]
   },
@@ -306,18 +292,13 @@
    "summary": "La società di Elon Musk sostiene che Kiev abbia utilizzato le connessioni satellitari per operazioni militari escluse dal contratto. L’Ucraina contesta questa versione e resta aperta la questione delle responsabilità politiche",
    "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/spacex_starlink_ucraina-425824391/?rss",
    "pub_ts": 1798125258,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
      "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/spacex_starlink_ucraina-425824391/?rss",
      "title": "SpaceX ammette di avere limitato Starlink in Ucraina"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/spacex-conferma-restrizioni-starlink-ucraina/",
-     "title": "SpaceX conferma le restrizioni di Starlink in Ucraina"
     },
     {
      "name": "Il Post",
@@ -328,6 +309,34 @@
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/spacex-ammette-aver-frenato-droni-kiev-servizi-non-previsti-contratto-il-pentagono-AJtFzqvC",
      "title": "SpaceX ammette: Starlink ha frenato i droni di Kiev. «Servizi non previsti in contratto con Pentagono»"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+   "summary": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni.",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+   "pub_ts": 1798131883,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+     "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
+     "title": "Sam Altman propone un’agenzia federale per la sicurezza AI"
     }
    ]
   },
@@ -351,29 +360,6 @@
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/meta-ai-strozzando-siti-web/",
      "title": "Come Google, anche Meta sa che l’AI sta strozzando i siti web"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
-   "summary": "EssilorLuxottica acquisisce la canadese New Look Vision che gestisce circa 500 negozi in Nord America, puntando a espandere i progetti AI.",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
-   "pub_ts": 1798106121,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
-     "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/essilorluxottica-acquisisce-new-look-vision-ai/",
-     "title": "EssilorLuxottica acquisisce New Look Vision e punta sull’AI"
     }
    ]
   },
@@ -402,6 +388,29 @@
      "name": "Adnkronos Cultura",
      "link": "https://www.adnkronos.com/cultura/apre-per-la-prima-volta-al-pubblico-il-mondo-sotterraneo-dei-grottoni-del-campidoglio_6Sox176uVOUv8N58OuQdds",
      "title": "Apre per la prima volta al pubblico il mondo sotterraneo dei Grottoni del Campidoglio"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Morto all'età di 97 anni il pittore colombiano David Manzur",
+   "summary": "Celebri le sue suggestive tele popolate spesso da santi e cavalieri in sella",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_f88ed5eb-636d-4283-851d-ebbaa1207498.html",
+   "pub_ts": 1798130720,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_f88ed5eb-636d-4283-851d-ebbaa1207498.html",
+     "title": "Morto all'età di 97 anni il pittore colombiano David Manzur"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_0ed68a7c-9feb-4f69-871e-4df0fd25da6f.html",
+     "title": "Morto all'età di 97 anni il pittore colombiano David Manzur"
     }
    ]
   },
@@ -503,52 +512,6 @@
    ]
   },
   {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema",
-   "summary": "Festival premia il presidente della Camera Nazionale e il miglior debutto alla regia",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
-   "pub_ts": 1798028158,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
-     "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_af58e067-ecd7-4138-829a-652428955d07.html",
-     "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
-   "summary": "Cresce l'incidenza delle infezioni respiratorie, pubblicate le prime stime dell'efficacia vaccinale",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-   "pub_ts": 1798118658,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-     "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/influenza-e-covid-in-forte-crescita-835mila-nuovi-casi-in-una-settimana-picco-tra-i-bambini-2b797619-9a00-47e1-ad51-ab4c29f7ba02.html",
-     "title": "Influenza e Covid in forte crescita: 835mila nuovi casi in una settimana, picco tra i bambini"
-    }
-   ]
-  },
-  {
    "category": "scienza",
    "contesto": [],
    "area": null,
@@ -595,6 +558,24 @@
    ]
   },
   {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
+   "summary": "'Questa settimana deciso aumento di infezioni respiratorie, con 835mila persone colpite'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+   "pub_ts": 1798144410,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+     "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'"
+    }
+   ]
+  },
+  {
    "category": "cronaca",
    "contesto": [
     {
@@ -607,37 +588,42 @@
     }
    ],
    "area": null,
-   "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
-   "summary": "Zelensky, che aveva chiesto di prolungarla senza sosta fino al 7 gennaio, segnala: \"Maggior parte del fronte calmo, alcune violazioni russe\". Prima dello stop ai raid, a Kiev 10 morti e migliaia senza elettricità, colpita la sede della Croce Rossa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
-   "pub_ts": 1798124340,
-   "n_sources": 5,
+   "title": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
+   "summary": "Anche i leader europei del gruppo E5 chiedono, in una nota, «l’istituzione di un cessate il fuoco totale e continuativo dal 24 dicembre all’8 gennaio». Per Trump «un importante passo avanti verso la pace», ma la vigilia dello stop ai bombardamenti è stata un bagno di sangue",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "pub_ts": 1798145536,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+     "title": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
-     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-il-cessate-il-fuoco_be9f1b53-cc6a-40b6-89cb-76b0f853dd4d.html",
+     "title": "Putin, 'nessuno ci ha chiesto di prolungare il cessate il fuoco'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html",
-     "title": "Al via la tregua di Natale di 48 ore fra Russia e Ucraina, il Cremlino: \"Nessuna estensione\""
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/russia-ucraina-violazione-tregua-di-natale/",
-     "title": "Russia e Ucraina si sono accusate reciprocamente di aver violato la tregua di Natale"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/24/ucraina-russia-tregua-zelensky-ue/",
-     "title": "Zelensky e l’Ue spingono per estendere la tregua tra Russia e Ucraina fino a gennaio. Mosca frena: «Non se ne è discusso»"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-vigore-tregua-natalizia-russia-zelensky-propone-estensione-notizie-oggi-24-dicembre-cax3e66f",
+     "title": "Ucraina, Kiev denuncia oltre cento violazioni della tregua. Putin: «Zelensky non è legittimato a firmare la pace»"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-tregua-natale-news-oggi-24-dicembre_4ZhP4Mg6FQNKp36fQx8qTI",
-     "title": "Tregua di Natale tra Ucraina e Russia, Kiev denuncia oltre 100 violazioni: \"Ci sono morti e feriti\""
+     "title": "Tregua di Natale, Ucraina denuncia oltre 100 violazioni: \"Ci sono morti e feriti\". Putin: \"Nostro obiettivo è pace eterna con Kiev\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
+     "title": "Guerra Ucraina - Russia, le news. Kiev: “Morti durante la tregua”. Putin: “Zelensky illegittimo”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/23/tregua-natale-ucraina-russia/",
+     "title": "È iniziata la tregua di Natale fra Ucraina e Russia"
     }
    ]
   },
@@ -648,7 +634,7 @@
    "title": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
    "summary": "La stampa tenuta lontana dalle forze dell’ordine dalla commemorazione a Porto Empedocle all’arrivo delle dodici bare delle persone morte vicino alle coste italiane. Il procuratore di Agrigento: «Da rivedere l’atteggiamento del paese sui migranti»",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
-   "pub_ts": 1798116540,
+   "pub_ts": 1798147920,
    "n_sources": 3,
    "documented": true,
    "sources": [
@@ -659,8 +645,8 @@
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/lomaggio-a-12-salme-delle-21-vittime-del-naufragio-di-lampedusa-la-stampa-tenuta-lontana-4dc3fca9-4908-4cde-94f7-e47d2c241a20.html",
-     "title": "L'omaggio a 12 salme delle 21 vittime del naufragio di Lampedusa, la stampa tenuta lontana"
+     "link": "https://www.rainews.it/articoli/2026/12/il-naufragio-di-lampedusa-ai-giornalisti-vietato-documentare-omaggio-alle-vittime-2a35addb-f74b-461a-91ef-9e5438496d2b.html",
+     "title": "Il naufragio di Lampedusa, ai giornalisti vietato documentare l'omaggio alle vittime"
     },
     {
      "name": "Domani",
@@ -675,16 +661,16 @@
    "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
    "description": "“La pace non è una frase scritta sulla carta del cioccolatino. La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e ha un costo, sempre”. Nel giorno della vigilia, la premier Giorgia Meloni vola a Sarajevo, in Bosnia-Erzegovina, per fare visita al contingente […] L'articolo “La pace si difende anche con la forza”: Meloni…",
-   "pub_ts": 1798128757,
+   "pub_ts": 1798144193,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
-   "description": "Sarebbe stata proprio Fatima Lmouden a indicare al marito Mohamed El Haouzi dove abitava la figlia Fatiha, in Abruzzo. Un’informazione che avrebbe permesso all’uomo di raggiungere la 22enne dopo avere ucciso la moglie. È quanto lo stesso El Haouzi ha raccontato agli investigatori abruzzesi subito dopo il fermo, ripercorrendo quanto accaduto da lunedì fino a […] L'articolo “Fatima mi disse dove…",
-   "pub_ts": 1798128569,
+   "title": "Trump: 'Valuteremo se agire su Cuba nelle prossime settimane'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/trump-valuteremo-se-agire-su-cuba-nelle-prossime-settimane_9b455e6f-26c6-4cb6-9b84-aa3520ee0d60.html",
+   "description": "Il presidente americano non esclude un'azione militare. Il Wall Street Journal rivela i piani della Casa Bianca, dalla cattura dei vertici del regime ai raid sull'arsenale. L'Avana promette \"l'inferno sulla terra\" agli invasori",
+   "pub_ts": 1798145640,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -699,20 +685,20 @@
    "section": "politica"
   },
   {
-   "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-   "description": "È la prima tregua di 48 ore tra Mosca e Kiev per le festività. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. I leader E5: “Sia estesa fino all’8”. Intanto la presidenza ucraina denuncia la violazione da parte dei russi: “Morti lungo la linea di contatto”",
-   "pub_ts": 1798125515,
-   "source": "ANSA",
+   "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”",
+   "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+   "description": "(Adnkronos) - Secondo media locali, una circolare richiamerebbe la Costituzione e un'altra norma con divieti all'esposizione pubblica di simboli di religioni diverse dall'Islam. Citati anche albero e Babbo Natale",
+   "pub_ts": 1798134000,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
-   "description": "Chi comanda davvero nel campo largo? Per Porro il vincitore è Giuseppe Conte: Schlein tiene insieme la coalizione ma si infila nel trappolone. E poi patrimoniale, Bebe Vio e l’addio a Clint Eastwood. 0:00 Il campo si allarga: “siamo fritti” 0:16 Campo largo, campo stretto e il fattore Vannacci 1:05 Le interviste di Schlein, Conte […] L'articolo Conte o Schlein, chi ha vinto? Ve lo dico io…",
-   "pub_ts": 1798070400,
-   "source": "ANSA Politica",
+   "title": "Pizzaballa: 'Nessun'arma può estinguere il desiderio di vita a Gaza'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/pizzaballa-nessunarma-puo-estinguere-il-desiderio-di-vita-a-gaza_7b6f490d-7a99-418a-a489-603b5e4edd22.html",
+   "description": "“Ho visto dove vivono” gli abitanti di Gaza, “non hanno casa, nè acqua, nè cibo, nè scuola, nè cure mediche ma mantengono forte la loro dignità, nessun’arma può estinguere il desiderio di vita in loro ed è nostra responsabilità in Betlemme, in Palestina e in tutti i nostri territori essere la loro voce e rivendicare […] L'articolo “A Gaza né case né cibo né cure ma nessuna arma può spegnere la…",
+   "pub_ts": 1798145907,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -735,6 +721,15 @@
    "section": "tech"
   },
   {
+   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+   "description": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni.",
+   "pub_ts": 1798131883,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "Google rimuove un post in cui ammetteva il calo di traffico ai siti web dovuto all'IA",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/23/google-rimuove-un-post-in-cui-ammetteva-il-calo-di-traffico-ai-siti-web-dovuto_bc674883-eedb-4772-9855-1e472cd2a82a.html",
    "description": "Nei documenti desecretati della causa con Entrepreneur, Meta riconosce che i suoi strumenti AI sottraggono traffico ai siti degli editori.",
@@ -744,20 +739,20 @@
    "section": "tech"
   },
   {
-   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
-   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
-   "description": "EssilorLuxottica acquisisce la canadese New Look Vision che gestisce circa 500 negozi in Nord America, puntando a espandere i progetti AI.",
-   "pub_ts": 1798106121,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
    "title": "Aprono i Grottoni del Campidoglio, per la prima volta accessibili i sotterranei",
    "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/aprono-i-grottoni-del-campidoglio-per-la-prima-volta-accessibili-i-sotterranei_5778911f-9f30-4cc8-84a5-6cac52bae473.html",
    "description": "(Adnkronos) - Dal 26 dicembre visite guidate tra cunicoli, gallerie e reperti archeologici che raccontano oltre duemila anni di storia della Capitale. Il sito, mai accessibile prima, è stato recuperato grazie ai fondi Pnrr Caput Mundi",
    "pub_ts": 1798038461,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Morto all'età di 97 anni il pittore colombiano David Manzur",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_f88ed5eb-636d-4283-851d-ebbaa1207498.html",
+   "description": "Celebri le sue suggestive tele popolate spesso da santi e cavalieri in sella",
+   "pub_ts": 1798130720,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -798,24 +793,6 @@
    "section": "cultura"
   },
   {
-   "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
-   "description": "Festival premia il presidente della Camera Nazionale e il miglior debutto alla regia",
-   "pub_ts": 1798028158,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-   "description": "Cresce l'incidenza delle infezioni respiratorie, pubblicate le prime stime dell'efficacia vaccinale",
-   "pub_ts": 1798118658,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
    "title": "Natale con la Superluna più spettacolare dal 2018",
    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
    "description": "Nella notte tra il 23 e il 24 dicembre il nostro satellite ci regala la Luna piena più grande e luminosa del 2026. Ecco che cosa la rende speciale e come osservarla L'articolo Arriva la superluna fredda di Natale, sarà la più vicina dal 2018 sembra essere il primo su Galileo .",
@@ -834,11 +811,20 @@
    "section": "scienza"
   },
   {
-   "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
-   "description": "Zelensky, che aveva chiesto di prolungarla senza sosta fino al 7 gennaio, segnala: \"Maggior parte del fronte calmo, alcune violazioni russe\". Prima dello stop ai raid, a Kiev 10 morti e migliaia senza elettricità, colpita la sede della Croce Rossa",
-   "pub_ts": 1798124340,
-   "source": "ANSA Mondo",
+   "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+   "description": "'Questa settimana deciso aumento di infezioni respiratorie, con 835mila persone colpite'",
+   "pub_ts": 1798144410,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Putin: 'Nessuno ci ha chiesto di prolungare la tregua'. E mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-la-tregua.-e-mette-in-dubbio-la-legittimita-di-zelensky-per_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "description": "Anche i leader europei del gruppo E5 chiedono, in una nota, «l’istituzione di un cessate il fuoco totale e continuativo dal 24 dicembre all’8 gennaio». Per Trump «un importante passo avanti verso la pace», ma la vigilia dello stop ai bombardamenti è stata un bagno di sangue",
+   "pub_ts": 1798145536,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
@@ -846,7 +832,7 @@
    "title": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
    "description": "La stampa tenuta lontana dalle forze dell’ordine dalla commemorazione a Porto Empedocle all’arrivo delle dodici bare delle persone morte vicino alle coste italiane. Il procuratore di Agrigento: «Da rivedere l’atteggiamento del paese sui migranti»",
-   "pub_ts": 1798116540,
+   "pub_ts": 1798147920,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
