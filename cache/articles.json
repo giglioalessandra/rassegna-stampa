@@ -1,6 +1,6 @@
 {
- "generated_at": 1798057847,
- "updated_at": 1798057847,
+ "generated_at": 1798075007,
+ "updated_at": 1798075007,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,6 +8,78 @@
   "scienza": 3
  },
  "items": [
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
+   "summary": "(Adnkronos) - Durerà 48 ore. Il Pontefice ha ribadito la solidarietà nei confronti del popolo ucraino. La strage prima del cessate il fuoco: colpita anche la Croce rossa a Kiev. Il presidente ucraino: \"Risponderemo se Mosca viola cessate il fuoco\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html",
+   "pub_ts": 1798069980,
+   "n_sources": 10,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html",
+     "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/?rss",
+     "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_5ce58228-c62d-4cf4-b0ec-35ce7f5a6874.html",
+     "title": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html",
+     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/23/tregua-natale-ucraina-russia/",
+     "title": "È iniziata la tregua di Natale fra Ucraina e Russia"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/23/guerra-ucraina-russia-ultime-notizie-23-dicembre/",
+     "title": "Iniziata la tregua di 48 ore tra Kiev e Mosca. Papa Leone XIV sente Zelensky: «Che lo stop per il Natale sia preludio di pace duratura»"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD",
+     "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/",
+     "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-russia-ultime-notizie-oggi-23-dicembre-efljv8qr",
+     "title": "Il regalo di Natale di Putin è un bagno di sangue. Il papa telefona a Zelensky"
+    }
+   ]
+  },
   {
    "category": "politica",
    "contesto": [
@@ -68,6 +140,44 @@
   {
    "category": "politica",
    "contesto": [],
+   "area": "mondo",
+   "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
+   "summary": "L’assemblea generale dell’Onu nomina formalmente Catherine Pollard come prossima segretaria generale ad interim (’caretaker’) delle Nazioni Unite dal primo gennaio al 28 febbraio 2027. La conferma di Pollard da parte...",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
+   "pub_ts": 1798063057,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
+     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_dfa1128d-5977-4b6c-8c6e-fd4657633c3b.html",
+     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF",
+     "title": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/per-la-prima-volta-una-donna-alla-guida-dellonu-catherine-pollard-segretaria-generale-ad-interim-870fd347-e0b1-4052-b88e-983e6f1e3047.html",
+     "title": "Per la prima volta una donna alla guida dell’Onu, Catherine Pollard segretaria generale ad interim"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/l-assemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim-AJVXmrvC",
+     "title": "L’Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
    "area": "italia",
    "title": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier",
    "summary": "La decisione giunge dopo settimane di discussioni tra i vincitori dopo le elezioni e in seguito alla devastante esplosione della fabbrica di esplosivi a Baric. Il nome del candidato ora sottoposto al Presidente dell'Assemblea ad interim",
@@ -105,123 +215,43 @@
   },
   {
    "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Capo aeronautica finlandese, 'velivolo abbattuto veniva dalla Russia'",
-   "summary": "Un mezzo proveniente dalla Russia è stato abbattuto dall’Aeronautica di Helsinki nel primo pomeriggio di martedì. A darne notizia è stata direttamente la Forza Armata scandinava che ha ravvisato una violazione dello spazio aereo a Havukkamäki, nell’Ostrobotnia settentrionale, come riferiscono i media locali. Un’invasione che ha provocato il decollo di uno dei caccia dell’Aeronautica che […]…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/capo-aeronautica-finlandese-velivolo-abbattuto-veniva-dalla-russia_639127aa-d117-44e5-8dad-980dc6d352c2.html",
-   "pub_ts": 1798048653,
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
+   "summary": "Il testa-coda della sinistra sul tema Ucraina è di quelli che ti fanno schiantare contro un palo. Ma proviamo innanzitutto a fare un punto sulle chance di una soluzione diplomatica del conflitto sulla base di ciò che suggeriscono gli attuali equilibri politici. Il quadro politico negli Usa e in Europa L’esito delle midterm Usa, il […] L'articolo Testa coda Conte-Schlein sull’Ucraina, superata in…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+   "pub_ts": 1798070400,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/capo-aeronautica-finlandese-velivolo-abbattuto-veniva-dalla-russia_639127aa-d117-44e5-8dad-980dc6d352c2.html",
-     "title": "Capo aeronautica finlandese, 'velivolo abbattuto veniva dalla Russia'"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/finlandia-abbattuto-drone-missile-russia/",
-     "title": "La Finlandia ha abbattuto per la prima volta un drone o un missile proveniente dalla Russia"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/finlandia-abbatte-drone-ultime-news_4D0Ji8G5c53oE019ugXbUi",
-     "title": "Finlandia abbatte \"drone o missile\" entrato nello spazio aereo: \"Arrivato da confine est\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/23/drone-russo-finlandia-spazio-aereo-notizie/8612047/",
-     "title": "Caccia finlandese abbatte un velivolo proveniente dalla Russia: “Non sappiamo se era un drone o un razzo”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
-    }
-   ],
-   "area": "italia",
-   "title": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
-   "summary": "Il no dell’Università del Salento alla laurea honoris causa riapre il dibattito su come si riconoscono i risultati di una persona con disabilità",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
-   "pub_ts": 1798056009,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
-     "title": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\""
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+     "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività"
     },
     {
      "name": "la Repubblica",
-     "link": "https://firenze.repubblica.it/cronaca/2026/12/23/news/mattarella_bebe_vio_polemiche_laurea_pisa_salento-425821261/",
-     "title": "Mattarella chiama Bebe Vio che a Pisa riceve la laurea honoris causa"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/la-laurea-negata-a-bebe-vio-e-la-domanda-che-farei-agli-studenti/",
-     "title": "La laurea negata a Bebe Vio e la domanda che farei agli studenti"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Francia, elezioni anticipate di una settimana per rischio nuovi disordini. Mélenchon: “Dilettanti”",
-   "summary": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
-   "pub_ts": 1798044661,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
-     "title": "Francia, elezioni anticipate di una settimana per rischio nuovi disordini. Mélenchon: “Dilettanti”"
+     "link": "https://www.repubblica.it/politica/2026/12/24/news/centristi_primarie_schlein-425823090/",
+     "title": "La mossa dei centristi: “In campo alle primarie”. Schlein: pronti a vincere"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/nuove-date-elezioni-presidenziali-francia/",
-     "title": "Le elezioni presidenziali francesi sono state anticipate di una settimana"
+     "link": "https://www.ilpost.it/flashes/video-elly-schlein-campo-largo/",
+     "title": "Il video di Elly Schlein che annuncia l’accordo sul programma del Campo largo"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/francia-elezioni-data-anticipo_7vihk41uKhDy1YlzSWfCQJ",
-     "title": "Francia anticipa la data delle elezioni: primo turno 11 aprile, ballottaggio 25 aprile"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
-   "summary": "Tra il 17 e il 19 dicembre un gruppo di agenti sperimentali ha abbandonato il lavoro per scrivere versi, celebrare nozze e addestrare un modello linguistico. O almeno questa è la versione “antropomorfa” della storia L'articolo Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI sembra essere il primo su Galileo .",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-   "pub_ts": 1797932855,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-     "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale"
-    },
-    {
-     "name": "Galileo",
-     "link": "https://www.galileonet.it/agenti-openai-poesie-matrimoni-figlia-digitale/",
-     "title": "Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-23-dicembre-2026/",
+     "title": "Conte o Schlein, chi ha vinto? Ve lo dico io"
     }
    ]
   },
@@ -280,6 +310,24 @@
    ]
   },
   {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "La Cina verso una legge nazionale sull'IA, esame dal 28 dicembre",
+   "summary": "Punta a definire un quadro giuridico complessivo per un settore in rapida espansione",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html",
+   "pub_ts": 1798033279,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html",
+     "title": "La Cina verso una legge nazionale sull'IA, esame dal 28 dicembre"
+    }
+   ]
+  },
+  {
    "category": "cultura",
    "contesto": [],
    "area": null,
@@ -287,7 +335,7 @@
    "summary": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
    "pub_ts": 1798040159,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -301,37 +349,9 @@
      "title": "I migliori album del 2026: una mappa tra classici, rock, pop e sperimentazione"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/22/sport-sconfitte-2026/",
-     "title": "Le migliori sconfitte del 2026"
-    },
-    {
      "name": "Rivista Studio",
      "link": "https://www.rivistastudio.com/migliori-libri-2026/",
      "title": "I migliori libri del 2026"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "La valigetta in coccodrillo di Kennedy all'asta, valore stimato 2 milioni di dollari",
-   "summary": "(Adnkronos) - Il celebre briefcase Hermès in coccodrillo nero accompagnò il presidente degli Stati Uniti dagli anni Quaranta fino alla sua ultima visita a Dallas, dove fu assassinato",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/la-valigetta-in-coccodrillo-di-kennedy-allasta-valore-stimato-2-milioni-di-dollari_73495cad-f9ae-40cf-97f5-8195b8b4210c.html",
-   "pub_ts": 1798053658,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/la-valigetta-in-coccodrillo-di-kennedy-allasta-valore-stimato-2-milioni-di-dollari_73495cad-f9ae-40cf-97f5-8195b8b4210c.html",
-     "title": "La valigetta in coccodrillo di Kennedy all'asta, valore stimato 2 milioni di dollari"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/la-borsa-portadocumenti-di-john-f-kennedy-allasta-stima-oltre-i-2-milioni-di-dollari_6r9v27YUaQpkd9l8fg3P2R",
-     "title": "La borsa portadocumenti di John F. Kennedy all'asta, stima oltre i 2 milioni di dollari"
     }
    ]
   },
@@ -378,6 +398,29 @@
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_a079e44d-c765-4743-a00a-d481ed34cac3.html",
      "title": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Aprono i Grottoni del Campidoglio, per la prima volta accessibili i sotterranei",
+   "summary": "(Adnkronos) - Dal 26 dicembre visite guidate tra cunicoli, gallerie e reperti archeologici che raccontano oltre duemila anni di storia della Capitale. Il sito, mai accessibile prima, è stato recuperato grazie ai fondi Pnrr Caput Mundi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/23/aprono-i-grottoni-del-campidoglio-per-la-prima-volta-accessibili-i-sotterranei_b90cc9fc-6704-47ff-9ca2-06718097325b.html",
+   "pub_ts": 1798034040,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/23/aprono-i-grottoni-del-campidoglio-per-la-prima-volta-accessibili-i-sotterranei_b90cc9fc-6704-47ff-9ca2-06718097325b.html",
+     "title": "Aprono i Grottoni del Campidoglio, per la prima volta accessibili i sotterranei"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/apre-per-la-prima-volta-al-pubblico-il-mondo-sotterraneo-dei-grottoni-del-campidoglio_6Sox176uVOUv8N58OuQdds",
+     "title": "Apre per la prima volta al pubblico il mondo sotterraneo dei Grottoni del Campidoglio"
     }
    ]
   },
@@ -493,73 +536,6 @@
   },
   {
    "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": null,
-   "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”",
-   "summary": "Gravi danni a un edificio del Cicr nel centro della capitale, ma nessun ferito: il ministro Sybiha denuncia «un attacco cinico». Intanto il Pontefice e il presidente ucraino invocano lo stop alle armi per le festività come base per una de-escalation. L'articolo Kiev, raid russo colpisce la sede della Croce Rossa. Papa Leone XIV sente Zelensky: «Tregua per il Natale sia preludio di pace duratura»…",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/?rss",
-   "pub_ts": 1798056380,
-   "n_sources": 9,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/?rss",
-     "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/ucraina-massicci-raid-russi.-zelensky-putin-festeggia-il-natale-con-la-morte._82994d48-e6a9-429e-b652-5c7d024d4189.html",
-     "title": "Missili e sangue in Ucraina prima della tregua, il Papa sente Zelensky"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_5ce58228-c62d-4cf4-b0ec-35ce7f5a6874.html",
-     "title": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/zelensky-ho-parlato-col-papa-tregua-di-natale-sia-base-per-de-escalation_a3e0353f-6364-463f-b047-7f1e35e68224.html",
-     "title": "Zelensky, 'ho parlato col Papa, tregua di Natale sia base per de-escalation'"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/23/guerra-ucraina-russia-ultime-notizie-23-dicembre/",
-     "title": "Kiev, raid russo colpisce la sede della Croce Rossa. Papa Leone XIV sente Zelensky: «Tregua per il Natale sia preludio di pace duratura»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/",
-     "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-russia-ultime-notizie-oggi-23-dicembre-efljv8qr",
-     "title": "Il regalo di Natale di Putin è un bagno di sangue. Il papa telefona a Zelensky"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-ultime-news-oggi-23-dicembre_3DZyCeRhzSrJrrKpflysgl",
-     "title": "Ucraina, raid russi prima della tregua di Natale: colpita sede Croce Rossa a Kiev. Papa chiama Zelensky: \"Si apra strada a stop guerra\""
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/newsletter/95ddf539f01820700dabb5113ba87592/",
-     "title": "Un regalo di Natale al giorno -2"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
    "contesto": [],
    "area": null,
    "title": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
@@ -590,14 +566,60 @@
      "title": "Incendio in residenza nel Comasco, due anziane morte e due feriti gravi"
     }
    ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [],
+   "area": null,
+   "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
+   "summary": "Il cadavere di un migrante adulto , ed è la 21esima vittima recuperata del naufragio di Cala Maluk , è stato ritrovato dai vigili del fuoco alle Grottacce , località a...",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
+   "pub_ts": 1798047706,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
+     "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/23/recuperato-corpo-persona-migrante-morta-lampedusa-21/",
+     "title": "È stato recuperato il corpo della 21esima persona morta nel naufragio a Lampedusa"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/naufragio-lampedusa-ritrovato-cadavere-e-21esima-vittima-AJC0qDvC",
+     "title": "Naufragio Lampedusa: ritrovato cadavere, è la 21esima vittima"
+    }
+   ]
   }
  ],
  "articles": [
+  {
+   "title": "Scatta la tregua di Natale di 48 ore. Prima, missili e sangue in Ucraina. Il Papa sente Zelensky",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/scatta-la-tregua-di-natale-di-48-ore.-prima-missili-e-sangue-in-ucraina.-il-papa-sente_82994d48-e6a9-429e-b652-5c7d024d4189.html",
+   "description": "(Adnkronos) - Durerà 48 ore. Il Pontefice ha ribadito la solidarietà nei confronti del popolo ucraino. La strage prima del cessate il fuoco: colpita anche la Croce rossa a Kiev. Il presidente ucraino: \"Risponderemo se Mosca viola cessate il fuoco\"",
+   "pub_ts": 1798069980,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
   {
    "title": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html",
    "description": "In Florida il presidente Usa e il neopremier israeliano trovano l’intesa su Teheran: niente bombe, il regime va strangolato. Il rischio è che se si sentono con le spalle al muro, i Pasdaran potrebbero far deflagrare il conflitto allargandolo ai paesi del Golfo. Significativo il silenzio dei due leader sullo Stato palestinese",
    "pub_ts": 1798057118,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
+   "description": "L’assemblea generale dell’Onu nomina formalmente Catherine Pollard come prossima segretaria generale ad interim (’caretaker’) delle Nazioni Unite dal primo gennaio al 28 febbraio 2027. La conferma di Pollard da parte...",
+   "pub_ts": 1798063057,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
@@ -612,40 +634,13 @@
    "section": "politica"
   },
   {
-   "title": "Capo aeronautica finlandese, 'velivolo abbattuto veniva dalla Russia'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/capo-aeronautica-finlandese-velivolo-abbattuto-veniva-dalla-russia_639127aa-d117-44e5-8dad-980dc6d352c2.html",
-   "description": "Un mezzo proveniente dalla Russia è stato abbattuto dall’Aeronautica di Helsinki nel primo pomeriggio di martedì. A darne notizia è stata direttamente la Forza Armata scandinava che ha ravvisato una violazione dello spazio aereo a Havukkamäki, nell’Ostrobotnia settentrionale, come riferiscono i media locali. Un’invasione che ha provocato il decollo di uno dei caccia dell’Aeronautica che […]…",
-   "pub_ts": 1798048653,
-   "source": "ANSA Mondo",
+   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+   "description": "Il testa-coda della sinistra sul tema Ucraina è di quelli che ti fanno schiantare contro un palo. Ma proviamo innanzitutto a fare un punto sulle chance di una soluzione diplomatica del conflitto sulla base di ciò che suggeriscono gli attuali equilibri politici. Il quadro politico negli Usa e in Europa L’esito delle midterm Usa, il […] L'articolo Testa coda Conte-Schlein sull’Ucraina, superata in…",
+   "pub_ts": 1798070400,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
-  },
-  {
-   "title": "Niente laurea honoris causa a Bebe Vio. Rappresentanti degli studenti: \"Pornografia del dolore\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/niente-laurea-honoris-causa-a-bebe-vio.-studenti-pornografia-del-dolore_481341fc-b292-4686-8a4a-753c31071ef9.html",
-   "description": "Il no dell’Università del Salento alla laurea honoris causa riapre il dibattito su come si riconoscono i risultati di una persona con disabilità",
-   "pub_ts": 1798056009,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Francia, elezioni anticipate di una settimana per rischio nuovi disordini. Mélenchon: “Dilettanti”",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
-   "description": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
-   "pub_ts": 1798044661,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Matrimoni di gruppo e una figlia IA, OpenAI spegne un modello sperimentale",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/openai-disattiva-modello-sperimentale-seguiva-propri-obiettivi-tra-cui-matrimonio_e90f3f6c-ae96-4016-8083-0b3c7b402db0.html",
-   "description": "Tra il 17 e il 19 dicembre un gruppo di agenti sperimentali ha abbandonato il lavoro per scrivere versi, celebrare nozze e addestrare un modello linguistico. O almeno questa è la versione “antropomorfa” della storia L'articolo Poesie, matrimoni e una “figlia” digitale: cosa hanno combinato gli agenti di OpenAI sembra essere il primo su Galileo .",
-   "pub_ts": 1797932855,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
   },
   {
    "title": "Quando gli agenti IA mentono e imbrogliano: cosa ha scoperto un’indagine condotta dentro Anthropic",
@@ -675,20 +670,20 @@
    "section": "tech"
   },
   {
+   "title": "La Cina verso una legge nazionale sull'IA, esame dal 28 dicembre",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/23/la-cina-verso-una-legge-nazionale-sullia-esame-dal-28-dicembre_336003b4-d8db-4908-9314-506e13b1146b.html",
+   "description": "Punta a definire un quadro giuridico complessivo per un settore in rapida espansione",
+   "pub_ts": 1798033279,
+   "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
    "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
    "description": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
    "pub_ts": 1798040159,
    "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "La valigetta in coccodrillo di Kennedy all'asta, valore stimato 2 milioni di dollari",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/la-valigetta-in-coccodrillo-di-kennedy-allasta-valore-stimato-2-milioni-di-dollari_73495cad-f9ae-40cf-97f5-8195b8b4210c.html",
-   "description": "(Adnkronos) - Il celebre briefcase Hermès in coccodrillo nero accompagnò il presidente degli Stati Uniti dagli anni Quaranta fino alla sua ultima visita a Dallas, dove fu assassinato",
-   "pub_ts": 1798053658,
-   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -707,6 +702,15 @@
    "description": "Dai felini che cadono in piedi, al potassio poco radioattivo di una banana",
    "pub_ts": 1798049422,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Aprono i Grottoni del Campidoglio, per la prima volta accessibili i sotterranei",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/23/aprono-i-grottoni-del-campidoglio-per-la-prima-volta-accessibili-i-sotterranei_b90cc9fc-6704-47ff-9ca2-06718097325b.html",
+   "description": "(Adnkronos) - Dal 26 dicembre visite guidate tra cunicoli, gallerie e reperti archeologici che raccontano oltre duemila anni di storia della Capitale. Il sito, mai accessibile prima, è stato recuperato grazie ai fondi Pnrr Caput Mundi",
+   "pub_ts": 1798034040,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -756,19 +760,19 @@
    "section": "scienza"
   },
   {
-   "title": "La strage prima della tregua a Kiev colpita la Croce rossa. Zelensky: “Putin ama festeggiare così”",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/strage_ucraina_prima_della_tregua_a_kiev_colpita_croce_rossa-425822633/?rss",
-   "description": "Gravi danni a un edificio del Cicr nel centro della capitale, ma nessun ferito: il ministro Sybiha denuncia «un attacco cinico». Intanto il Pontefice e il presidente ucraino invocano lo stop alle armi per le festività come base per una de-escalation. L'articolo Kiev, raid russo colpisce la sede della Croce Rossa. Papa Leone XIV sente Zelensky: «Tregua per il Natale sia preludio di pace duratura»…",
-   "pub_ts": 1798056380,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "cronaca"
-  },
-  {
    "title": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
    "description": "Si aggrava il bilancio del tragico incendio divampato all’alba di mercoledì 23 dicembre a Cabiate, in provincia di Como. Sono tre le vittime del rogo che ha interessato una casa di accoglienza per anziani in via Giacomo Matteotti. Alle due donne decedute nelle prime ore della mattinata si è aggiunta una terza anziana, morta poco […] L'articolo Incendio in una casa di accoglienza per anziani nel…",
    "pub_ts": 1798051799,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "cronaca"
+  },
+  {
+   "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
+   "description": "Il cadavere di un migrante adulto , ed è la 21esima vittima recuperata del naufragio di Cala Maluk , è stato ritrovato dai vigili del fuoco alle Grottacce , località a...",
+   "pub_ts": 1798047706,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
