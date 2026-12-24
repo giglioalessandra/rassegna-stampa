@@ -1,6 +1,6 @@
 {
- "generated_at": 1798101334,
- "updated_at": 1798101334,
+ "generated_at": 1798128992,
+ "updated_at": 1798128992,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,51 +12,61 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
-   "area": "mondo",
-   "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'",
-   "summary": "È la prima tregua di 48 ore fra la Russia e l'Ucraina. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. Leader E5: “Sia estesa fino all’8”",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html",
-   "pub_ts": 1798101117,
-   "n_sources": 6,
+   "area": "italia",
+   "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
+   "summary": "“La pace non è una frase scritta sulla carta del cioccolatino. La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e ha un costo, sempre”. Nel giorno della vigilia, la premier Giorgia Meloni vola a Sarajevo, in Bosnia-Erzegovina, per fare visita al contingente […] L'articolo “La pace si difende anche con la forza”: Meloni…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+   "pub_ts": 1798128757,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html",
-     "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+     "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'"
     },
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio-2_26061acb-9911-4e13-9d7d-7146f998be5a.html",
-     "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio' (2)"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_492fa40d-55e4-457a-8c72-88469a0b5ade.html",
+     "title": "Meloni, la pace si difende anche con la forza e ha sempre un costo"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
-     "title": "Guerra Ucraina - Russia, le news. Zelensky: “Tregua sia estesa ininterrottamente per due settimane”"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/meloni-in-bosnia-in-visita-al-contingente-italiano-per-gli-auguri-di-natale-2f12be3e-a622-438d-8a1d-857192db9f01.html",
+     "title": "Meloni visita militari italiani in Bosnia per Natale: \"La pace si difende anche con la forza\""
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/tregua-natale-ucraina-russia/",
-     "title": "È iniziata la tregua di Natale fra Ucraina e Russia"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-bosnia-visita-contingente-italiano-pace-forza-vittime-elicottero-t92ttksx",
+     "title": "Meloni in Bosnia dal contingente italiano: «La pace si difende anche con la forza e ha un costo»"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/23/guerra-ucraina-russia-ultime-notizie-23-dicembre/",
-     "title": "Iniziata la tregua di 48 ore tra Kiev e Mosca. Papa Leone XIV sente Zelensky: «Che lo stop per il Natale sia preludio di pace duratura»"
+     "link": "https://www.open.online/2026/12/24/giorgia-meloni-sarajevo-vigilia-natale-militari-italiani-bosnia/",
+     "title": "Meloni in Bosnia-Erzegovina, Natale con i militari italiani: «La pace si difende anche con la forza e ha sempre un costo»"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-natale_8ZmIx8TTQVYxERvvaW3fD",
-     "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\""
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/meloni-bosnia-visita-contingente-italiano-AJ7uxMwC",
+     "title": "Meloni in Bosnia: «La pace si difende anche con la forza, e ha sempre un costo»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/24/news/meloni_a_sarajevo_visita_lampo_ai_militari_impegnati_in_bosnia-425824150/",
+     "title": "Meloni in Bosnia: “La pace si difende anche con la forza”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/24/la-pace-si-difende-anche-con-la-forza-meloni-in-bosnia-per-gli-auguri-ai-militari-e-rilancia-gli-investimenti-nella-difesa/8612674/",
+     "title": "“La pace si difende anche con la forza”: Meloni in Bosnia per gli auguri ai militari. E rilancia gli investimenti nella Difesa"
     }
    ]
   },
@@ -64,37 +74,42 @@
    "category": "politica",
    "contesto": [],
    "area": "mondo",
-   "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
-   "summary": "L’assemblea generale dell’Onu nomina formalmente Catherine Pollard come prossima segretaria generale ad interim (’caretaker’) delle Nazioni Unite dal primo gennaio al 28 febbraio 2027. La conferma di Pollard da parte...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
-   "pub_ts": 1798063057,
-   "n_sources": 5,
+   "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+   "summary": "Sarebbe stata proprio Fatima Lmouden a indicare al marito Mohamed El Haouzi dove abitava la figlia Fatiha, in Abruzzo. Un’informazione che avrebbe permesso all’uomo di raggiungere la 22enne dopo avere ucciso la moglie. È quanto lo stesso El Haouzi ha raccontato agli investigatori abruzzesi subito dopo il fermo, ripercorrendo quanto accaduto da lunedì fino a […] L'articolo “Fatima mi disse dove…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+   "pub_ts": 1798128569,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
-     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+     "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_dfa1128d-5977-4b6c-8c6e-fd4657633c3b.html",
-     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/onu-segretaria-generale-pollard_mx83tZCzN0vhZD2eqOsOF",
-     "title": "Onu, Assemblea generale nomina Catherine Pollard segretaria generale ad interim"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html",
+     "title": "Duplice femminicidio, madre ha rivelato dove viveva figlia"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/per-la-prima-volta-una-donna-alla-guida-dellonu-catherine-pollard-segretaria-generale-ad-interim-870fd347-e0b1-4052-b88e-983e6f1e3047.html",
-     "title": "Per la prima volta una donna alla guida dell’Onu, Catherine Pollard segretaria generale ad interim"
+     "link": "https://www.rainews.it/video/2026/12/omicidio-fatiha-e-fatima-el-aouzi-interrogato-confermata-la-confessione-b2cfc7c4-c61c-4d6d-8623-5f841ffec950.html",
+     "title": "Duplice femminicidio, Mohamed El Haouzi interrogato: confermata la confessione"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/l-assemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim-AJVXmrvC",
-     "title": "L’Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/24/femminicidio-la-spezia-pescara-madre-figlia/",
+     "title": "Cosa sappiamo del duplice femminicidio fra La Spezia e Pescara"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/24/duplice-femminicidio-el-haouzi-fatima-fatiha-notizie/8612747/",
+     "title": "“Fatima mi disse dove viveva Fatiha”, il racconto di Mohamed El Haouzi dopo aver ucciso moglie e figlia"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/era-reclusa-in-casa-lei-sognava-la-liberta-cosi-mohamed-ha-ucciso-moglie-e-figlia/",
+     "title": "“Era reclusa in casa”, lei sognava la libertà. Così Mohamed ha ucciso moglie e figlia"
     }
    ]
   },
@@ -102,60 +117,23 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
-   "area": "italia",
-   "title": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'",
-   "summary": "In Florida il presidente Usa e il neopremier israeliano trovano l’intesa su Teheran: niente bombe, il regime va strangolato. Il rischio è che se si sentono con le spalle al muro, i Pasdaran potrebbero far deflagrare il conflitto allargandolo ai paesi del Golfo. Significativo il silenzio dei due leader sullo Stato palestinese",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html",
-   "pub_ts": 1798057118,
+   "area": "mondo",
+   "title": "Macron sente Pezeshkian, 'basta atti ostili contro la Francia e riaprire Hormuz",
+   "summary": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_a579b52b-2156-4d44-ad9a-a45a380b7fad.html",
+   "pub_ts": 1798125558,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html",
-     "title": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_a579b52b-2156-4d44-ad9a-a45a380b7fad.html",
+     "title": "Macron sente Pezeshkian, 'basta atti ostili contro la Francia e riaprire Hormuz"
     },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/22/news/eisenkot_incontro_trump_usa_iran_gaza-425818364/?rss",
-     "title": "Trump con Eisenkot in Florida: “Netanyahu sta cercando di sabotare il nuovo governo. Nessun piano immediato per l’Iran”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/trump-eisenkot-patto-mar-a-lago-sospesa-guerra-iran-si-punta-logoramento-ry75voe0",
-     "title": "Trump-Eisenkot, il patto di Mar-a-Lago: sospesa la guerra all’Iran, si punta al logoramento"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-usa-eisenkot-trump-incontro-ultime-news_7DYYbAwgHKgtsFx5pfvEQR",
-     "title": "Eisenkot: \"Trump nostro miglior amico. Iran pagherà prezzo molto alto se userà armi chimiche\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/trump-e-eisenkot-nessun-piano-immediato-nuovi-attacchi-all-iran-AJGXWquC",
-     "title": "Trump e Eisenkot: nessun piano immediato per nuovi attacchi all’Iran"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Francia, elezioni anticipate di una settimana per rischio nuovi disordini. Mélenchon: “Dilettanti”",
-   "summary": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
-   "pub_ts": 1798099785,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
@@ -180,34 +158,138 @@
   },
   {
    "category": "politica",
-   "contesto": [],
-   "area": "italia",
-   "title": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier",
-   "summary": "Liberale e europeista promette il governo “nel giro di qualche giorno, massimo settimane”. Il 27 si vota per le presidenziali, mentre si fanno sempre più concrete le ipotesi di un attacco russo dietro l’esplosione di Baric",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_87a0335e-86fb-4ac8-aa3f-644befb9cc50.html",
-   "pub_ts": 1798052153,
-   "n_sources": 4,
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
+   "summary": "È la prima tregua di 48 ore tra Mosca e Kiev per le festività. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. I leader E5: “Sia estesa fino all’8”. Intanto la presidenza ucraina denuncia la violazione da parte dei russi: “Morti lungo la linea di contatto”",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "pub_ts": 1798125515,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_87a0335e-86fb-4ac8-aa3f-644befb9cc50.html",
-     "title": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/23/news/baric_raid_russo_droni_serbia_nuovo_premier-425820892/?rss",
-     "title": "Serbia, la svolta degli Studenti: il nuovo premier è l’ex governatore della Banca centrale"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+     "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_a26657a0-a11d-43de-a97c-34fda1c81d4f.html",
-     "title": "Gli Studenti serbi scelgono come premier l'ex governatore della Banca Nazionale"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/cremlino-a-zelensky-non-e-stata-discussa-unestensione-della-tregua_58d441fc-7316-4cb4-858b-bfb380153250.html",
+     "title": "Cremlino a Zelensky, 'non è stata discussa un'estensione della tregua'"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/gli-studenti-serbi-scelgono-come-premier-l-ex-governatore-banca-nazionale-AJiutAvC",
-     "title": "Gli Studenti serbi scelgono come premier l’ex governatore della Banca Nazionale"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio-2_26061acb-9911-4e13-9d7d-7146f998be5a.html",
+     "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio' (2)"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-vigore-tregua-natalizia-russia-zelensky-propone-estensione-notizie-oggi-24-dicembre-cax3e66f",
+     "title": "Ucraina, Zelensky propone una tregua ininterrotta fino al 7 gennaio. Mosca: «Non ne abbiamo discusso»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/24/diretta/guerra_ucraina_russia_news_oggi-425823206/",
+     "title": "Guerra Ucraina - Russia, le news. Zelensky: “Tregua sia estesa per due settimane”. Il Cremlino: “Non ne abbiamo discusso”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    },
+    {
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+    }
+   ],
+   "area": "italia",
+   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
+   "summary": "Chi comanda davvero nel campo largo? Per Porro il vincitore è Giuseppe Conte: Schlein tiene insieme la coalizione ma si infila nel trappolone. E poi patrimoniale, Bebe Vio e l’addio a Clint Eastwood. 0:00 Il campo si allarga: “siamo fritti” 0:16 Campo largo, campo stretto e il fattore Vannacci 1:05 Le interviste di Schlein, Conte […] L'articolo Conte o Schlein, chi ha vinto? Ve lo dico io…",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+   "pub_ts": 1798070400,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+     "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/24/news/centristi_primarie_schlein-425823090/",
+     "title": "La mossa dei centristi: “In campo alle primarie”. Schlein: pronti a vincere"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-23-dicembre-2026/",
+     "title": "Conte o Schlein, chi ha vinto? Ve lo dico io"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
+   "summary": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+   "pub_ts": 1798126418,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+     "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy"
+    },
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html",
+     "title": "Tribunale ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0f902f4f-9dfe-4aec-ac49-8967c8772f86.html",
+     "title": "Corte ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/",
+     "title": "Meta non può più vendere i suoi occhiali intelligenti nei Paesi Bassi"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/ia-e-privacy-altman-chiede-unagenzia-federale-nei-paesi-bassi-stop-agli-occhiali-di-meta-f3637cfe-7aab-47ec-9991-8aae0ec17988.html",
+     "title": "IA e privacy, Altman chiede un’agenzia federale. Nei Paesi Bassi stop agli occhiali di Meta"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/stop-vendita-occhiali-meta-paesi-bassi/",
+     "title": "Stop alla vendita degli occhiali Meta nei Paesi Bassi"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/24/meta-smart-glasses-stop-vendita-paesi-bassi-intelligenza-artificiale/",
+     "title": "I Paesi Bassi vietano la vendita degli smart glasses di Meta: «Una minaccia per la privacy». Multe da 100mila euro al giorno"
     }
    ]
   },
@@ -220,13 +302,18 @@
     }
    ],
    "area": null,
-   "title": "SpaceX conferma le restrizioni di Starlink in Ucraina",
-   "summary": "SpaceX ha introdotto un limite di velocità per i terminali Starlink in Ucraina, in quanto utilizzati per guidare i droni in violazione del contratto.",
-   "link": "https://www.punto-informatico.it/spacex-conferma-restrizioni-starlink-ucraina/",
-   "pub_ts": 1798099788,
-   "n_sources": 2,
+   "title": "SpaceX ammette di avere limitato Starlink in Ucraina",
+   "summary": "La società di Elon Musk sostiene che Kiev abbia utilizzato le connessioni satellitari per operazioni militari escluse dal contratto. L’Ucraina contesta questa versione e resta aperta la questione delle responsabilità politiche",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/spacex_starlink_ucraina-425824391/?rss",
+   "pub_ts": 1798125258,
+   "n_sources": 4,
    "documented": true,
    "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/spacex_starlink_ucraina-425824391/?rss",
+     "title": "SpaceX ammette di avere limitato Starlink in Ucraina"
+    },
     {
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/spacex-conferma-restrizioni-starlink-ucraina/",
@@ -236,42 +323,11 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/23/space-x-starlink-ucraina/",
      "title": "SpaceX ha spiegato perché ha rallentato Starlink per l’Ucraina"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Il video del primo Tesla Cybercab consegnato a un privato",
-   "summary": "Tesla consegna il primo Cybercab a un privato: il robotaxi senza volante né pedali costa 29.990 dollari, più un abbonamento mensile.",
-   "link": "https://www.punto-informatico.it/video-primo-tesla-cybercab-consegnato-privato/",
-   "pub_ts": 1798099132,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+    },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/video-primo-tesla-cybercab-consegnato-privato/",
-     "title": "Il video del primo Tesla Cybercab consegnato a un privato"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Quando gli agenti IA mentono e imbrogliano: cosa ha scoperto un’indagine condotta dentro Anthropic",
-   "summary": "I ricercatori di METR hanno analizzato oltre 100 milioni di conversazioni tra agenti IA utilizzati internamente dall’azienda di San Francisco",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/23/news/anthropic-agenti-ia-bugie-imbrogli-indagine-metr-425822048/?rss",
-   "pub_ts": 1798042708,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/23/news/anthropic-agenti-ia-bugie-imbrogli-indagine-metr-425822048/?rss",
-     "title": "Quando gli agenti IA mentono e imbrogliano: cosa ha scoperto un’indagine condotta dentro Anthropic"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/spacex-ammette-aver-frenato-droni-kiev-servizi-non-previsti-contratto-il-pentagono-AJtFzqvC",
+     "title": "SpaceX ammette: Starlink ha frenato i droni di Kiev. «Servizi non previsti in contratto con Pentagono»"
     }
    ]
   },
@@ -280,44 +336,44 @@
    "contesto": [],
    "area": null,
    "title": "Google rimuove un post in cui ammetteva il calo di traffico ai siti web dovuto all'IA",
-   "summary": "Media Usa scovano l'articolo di Google Cloud, 'meno persone cliccano per vedere la fonte'",
+   "summary": "Nei documenti desecretati della causa con Entrepreneur, Meta riconosce che i suoi strumenti AI sottraggono traffico ai siti degli editori.",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/23/google-rimuove-un-post-in-cui-ammetteva-il-calo-di-traffico-ai-siti-web-dovuto_bc674883-eedb-4772-9855-1e472cd2a82a.html",
-   "pub_ts": 1798039864,
-   "n_sources": 1,
-   "documented": false,
+   "pub_ts": 1798120673,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/23/google-rimuove-un-post-in-cui-ammetteva-il-calo-di-traffico-ai-siti-web-dovuto_bc674883-eedb-4772-9855-1e472cd2a82a.html",
      "title": "Google rimuove un post in cui ammetteva il calo di traffico ai siti web dovuto all'IA"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/meta-ai-strozzando-siti-web/",
+     "title": "Come Google, anche Meta sa che l’AI sta strozzando i siti web"
     }
    ]
   },
   {
-   "category": "cultura",
+   "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
-   "summary": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
-   "pub_ts": 1798040159,
-   "n_sources": 3,
+   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+   "summary": "EssilorLuxottica acquisisce la canadese New Look Vision che gestisce circa 500 negozi in Nord America, puntando a espandere i progetti AI.",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
+   "pub_ts": 1798106121,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
-     "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
+     "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision"
     },
     {
-     "name": "Repubblica Cultura",
-     "link": "https://www.repubblica.it/robinson/2026/12/23/news/migliori-album-2026-mappa-classici-rock-pop-sperimentazione-425819612/?rss",
-     "title": "I migliori album del 2026: una mappa tra classici, rock, pop e sperimentazione"
-    },
-    {
-     "name": "Rivista Studio",
-     "link": "https://www.rivistastudio.com/migliori-libri-2026/",
-     "title": "I migliori libri del 2026"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/essilorluxottica-acquisisce-new-look-vision-ai/",
+     "title": "EssilorLuxottica acquisisce New Look Vision e punta sull’AI"
     }
    ]
   },
@@ -351,24 +407,29 @@
   },
   {
    "category": "cultura",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
    "area": null,
-   "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
-   "summary": "Dalle cene sul set alle poche parole con cui dirigeva gli attori. DiCaprio, Hilary Swank, Morgan Freeman, Schwarzenegger e i ricordi di chi ha conosciuto l'uomo dietro la leggenda",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
-   "pub_ts": 1798066664,
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 24 dicembre",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/24/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_24_dicembre-425820350/?rss",
+   "pub_ts": 1798120800,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
-     "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/24/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_24_dicembre-425820350/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi giovedì 24 dicembre"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/basta-cosi-spielberg-ricorda-clint-eastwood-lamico-di-una-vita-hollywood-gli-dice-addio-ffbb5c0f-ec57-4e05-8e8c-6c43208ac0e7.html",
-     "title": "\"Basta così\": Spielberg ricorda Clint Eastwood, l'amico di una vita. Hollywood gli dice addio"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/24/giovedi-24-dicembre-3/",
+     "title": "Giovedì 24 dicembre"
     }
    ]
   },
@@ -399,22 +460,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "George Michael e la maledizione di “Last Christmas”: il ricordo a dieci anni esatti dalla morte",
-   "summary": "Il suo vero nome era Georgios Kyriacos Panayotou, morì il 25 dicembre del 2016 solo e tormentato. La canzone natalizia dei Wham! per cui tutti lo ricordano uscì nel 1984 e si fermò a un passo dalla vetta della classifica britannica",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/24/news/george_michael_10_anni_morte_natale_last_christmas_n1_billboard-425821738/?rss",
-   "pub_ts": 1798097415,
+   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
+   "summary": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+   "pub_ts": 1798040159,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/24/news/george_michael_10_anni_morte_natale_last_christmas_n1_billboard-425821738/?rss",
-     "title": "George Michael e la maledizione di “Last Christmas”: il ricordo a dieci anni esatti dalla morte"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+     "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/24/news/george_michael_10_anni_morte_natale_last_christmas_n1_billboard-425821738/",
-     "title": "George Michael e la maledizione di “Last Christmas”: il ricordo a dieci anni esatti dalla morte"
+     "name": "Rivista Studio",
+     "link": "https://www.rivistastudio.com/migliori-libri-2026/",
+     "title": "I migliori libri del 2026"
     }
    ]
   },
@@ -442,6 +503,75 @@
    ]
   },
   {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema",
+   "summary": "Festival premia il presidente della Camera Nazionale e il miglior debutto alla regia",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
+   "pub_ts": 1798028158,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
+     "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_af58e067-ecd7-4138-829a-652428955d07.html",
+     "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
+   "summary": "Cresce l'incidenza delle infezioni respiratorie, pubblicate le prime stime dell'efficacia vaccinale",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+   "pub_ts": 1798118658,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+     "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/influenza-e-covid-in-forte-crescita-835mila-nuovi-casi-in-una-settimana-picco-tra-i-bambini-2b797619-9a00-47e1-ad51-ab4c29f7ba02.html",
+     "title": "Influenza e Covid in forte crescita: 835mila nuovi casi in una settimana, picco tra i bambini"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Natale con la Superluna più spettacolare dal 2018",
+   "summary": "Nella notte tra il 23 e il 24 dicembre il nostro satellite ci regala la Luna piena più grande e luminosa del 2026. Ecco che cosa la rende speciale e come osservarla L'articolo Arriva la superluna fredda di Natale, sarà la più vicina dal 2018 sembra essere il primo su Galileo .",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+   "pub_ts": 1798102931,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+     "title": "Natale con la Superluna più spettacolare dal 2018"
+    },
+    {
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/superluna-fredda-natale-piu-vicina-2018/",
+     "title": "Arriva la superluna fredda di Natale, sarà la più vicina dal 2018"
+    }
+   ]
+  },
+  {
    "category": "scienza",
    "contesto": [],
    "area": null,
@@ -465,43 +595,49 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
+   "category": "cronaca",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
    "area": null,
-   "title": "Quelli che per Natale hanno bisogno di auguri doppi",
-   "summary": "La pausa permette di stare in famiglia ma non tutti sono in compagnia. C’è chi si è lasciato con la compagna, chi non ha parenti. E poi ci sono gli anziani. È tempo di ritrovare luoghi di incontro fra generazioni",
-   "link": "https://www.ilpost.it/2026/12/23/feste-natale-solitudine/",
-   "pub_ts": 1798033866,
-   "n_sources": 2,
+   "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+   "summary": "Zelensky, che aveva chiesto di prolungarla senza sosta fino al 7 gennaio, segnala: \"Maggior parte del fronte calmo, alcune violazioni russe\". Prima dello stop ai raid, a Kiev 10 morti e migliaia senza elettricità, colpita la sede della Croce Rossa",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+   "pub_ts": 1798124340,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/feste-natale-solitudine/",
-     "title": "Quelli che per Natale hanno bisogno di auguri doppi"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina"
     },
     {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/2026/12/23/news/solitudine_natale_anziani_incontro_fra_generazioni-425815444/?rss",
-     "title": "La solitudine a Natale e il bisogno di appartenenza"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Sanità: tre trapianti di rene in 24 ore al Policlinico San Matteo di Pavia",
-   "summary": "Gli interventi possibili con l'introduzione del programma di doppio trapianto renale",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/23/sanita-tre-trapianti-di-rene-in-24-ore-al-policlinico-san-matteo-di-pavia_4fe175c7-1e53-43b9-94d6-77361e89f47f.html",
-   "pub_ts": 1798046268,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/scatta-la-tregua-natale-di-48-ore-d7cbe168-b577-4d43-b4c4-65e0f9f489d9.html",
+     "title": "Al via la tregua di Natale di 48 ore fra Russia e Ucraina, il Cremlino: \"Nessuna estensione\""
+    },
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/23/sanita-tre-trapianti-di-rene-in-24-ore-al-policlinico-san-matteo-di-pavia_4fe175c7-1e53-43b9-94d6-77361e89f47f.html",
-     "title": "Sanità: tre trapianti di rene in 24 ore al Policlinico San Matteo di Pavia"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/24/russia-ucraina-violazione-tregua-di-natale/",
+     "title": "Russia e Ucraina si sono accusate reciprocamente di aver violato la tregua di Natale"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/24/ucraina-russia-tregua-zelensky-ue/",
+     "title": "Zelensky e l’Ue spingono per estendere la tregua tra Russia e Ucraina fino a gennaio. Mosca frena: «Non se ne è discusso»"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-guerra-tregua-natale-news-oggi-24-dicembre_4ZhP4Mg6FQNKp36fQx8qTI",
+     "title": "Tregua di Natale tra Ucraina e Russia, Kiev denuncia oltre 100 violazioni: \"Ci sono morti e feriti\""
     }
    ]
   },
@@ -509,133 +645,91 @@
    "category": "cronaca",
    "contesto": [],
    "area": null,
-   "title": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
-   "summary": "Si aggrava il bilancio del tragico incendio divampato all’alba di mercoledì 23 dicembre a Cabiate, in provincia di Como. Sono tre le vittime del rogo che ha interessato una casa di accoglienza per anziani in via Giacomo Matteotti. Alle due donne decedute nelle prime ore della mattinata si è aggiunta una terza anziana, morta poco […] L'articolo Incendio in una casa di accoglienza per anziani nel…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
-   "pub_ts": 1798051799,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
-     "title": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/incendio-como-casa-anziani-morti/",
-     "title": "Almeno tre persone sono morte a causa di un incendio in una casa di accoglienza per anziani nel comasco"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/milanoquotidiano/incendio-in-una-casa-di-accoglienza-per-anziani-nel-comasco-tre-vittime/",
-     "title": "Incendio in una casa di accoglienza per anziani nel Comasco: tre vittime"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/incendio-una-casa-comasco-due-morti-e-tre-feriti-AJqAI2uC",
-     "title": "Incendio in residenza nel Comasco, due anziane morte e due feriti gravi"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [],
-   "area": null,
-   "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
-   "summary": "Il cadavere di un migrante adulto , ed è la 21esima vittima recuperata del naufragio di Cala Maluk , è stato ritrovato dai vigili del fuoco alle Grottacce , località a...",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
-   "pub_ts": 1798047706,
+   "title": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
+   "summary": "La stampa tenuta lontana dalle forze dell’ordine dalla commemorazione a Porto Empedocle all’arrivo delle dodici bare delle persone morte vicino alle coste italiane. Il procuratore di Agrigento: «Da rivedere l’atteggiamento del paese sui migranti»",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
+   "pub_ts": 1798116540,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
-     "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
+     "title": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/23/recuperato-corpo-persona-migrante-morta-lampedusa-21/",
-     "title": "È stato recuperato il corpo della 21esima persona morta nel naufragio a Lampedusa"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/lomaggio-a-12-salme-delle-21-vittime-del-naufragio-di-lampedusa-la-stampa-tenuta-lontana-4dc3fca9-4908-4cde-94f7-e47d2c241a20.html",
+     "title": "L'omaggio a 12 salme delle 21 vittime del naufragio di Lampedusa, la stampa tenuta lontana"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/naufragio-lampedusa-ritrovato-cadavere-e-21esima-vittima-AJC0qDvC",
-     "title": "Naufragio Lampedusa: ritrovato cadavere, è la 21esima vittima"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/naufragio-lampedusa-giornalisti-impedito-documentare-omaggio-vittime-migranti-hr7elu7d",
+     "title": "Naufragio di Lampedusa, ai giornalisti impedito di documentare. Odg Sicilia: «Piantedosi chiarisca»"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Leader E5 ed Ue, 'bene la tregua in Ucraina, sia estesa fino all'8 gennaio'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/leader-e5-ed-ue-bene-la-tregua-in-ucraina-sia-estesa-fino-all8-gennaio_f21b6106-458b-4beb-a8c0-7481b16d0a89.html",
-   "description": "È la prima tregua di 48 ore fra la Russia e l'Ucraina. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. Leader E5: “Sia estesa fino all’8”",
-   "pub_ts": 1798101117,
+   "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
+   "description": "“La pace non è una frase scritta sulla carta del cioccolatino. La pace è sacrificio, competenza e umanità. Non si difende semplicemente con le buone intenzioni, si difende anche con la forza e ha un costo, sempre”. Nel giorno della vigilia, la premier Giorgia Meloni vola a Sarajevo, in Bosnia-Erzegovina, per fare visita al contingente […] L'articolo “La pace si difende anche con la forza”: Meloni…",
+   "pub_ts": 1798128757,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
+   "description": "Sarebbe stata proprio Fatima Lmouden a indicare al marito Mohamed El Haouzi dove abitava la figlia Fatiha, in Abruzzo. Un’informazione che avrebbe permesso all’uomo di raggiungere la 22enne dopo avere ucciso la moglie. È quanto lo stesso El Haouzi ha raccontato agli investigatori abruzzesi subito dopo il fermo, ripercorrendo quanto accaduto da lunedì fino a […] L'articolo “Fatima mi disse dove…",
+   "pub_ts": 1798128569,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Macron sente Pezeshkian, 'basta atti ostili contro la Francia e riaprire Hormuz",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_a579b52b-2156-4d44-ad9a-a45a380b7fad.html",
+   "description": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
+   "pub_ts": 1798125558,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_3d8df21b-df2b-41a2-95df-faf5be36c008.html",
-   "description": "L’assemblea generale dell’Onu nomina formalmente Catherine Pollard come prossima segretaria generale ad interim (’caretaker’) delle Nazioni Unite dal primo gennaio al 28 febbraio 2027. La conferma di Pollard da parte...",
-   "pub_ts": 1798063057,
+   "title": "Zelensky chiede una tregua ininterrotta per due settimane. Mosca: 'Non è stata discussa'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/zelensky-la-tregua-sia-estesa-ininterrottamente-per-due-settimane_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "description": "È la prima tregua di 48 ore tra Mosca e Kiev per le festività. Ne seguiranno altre due della stessa durata: quella a Capodanno, tra il 31 dicembre e il 1 gennaio, e poi ancora tra il 6 e 7 gennaio per il Natale ortodosso. I leader E5: “Sia estesa fino all’8”. Intanto la presidenza ucraina denuncia la violazione da parte dei russi: “Morti lungo la linea di contatto”",
+   "pub_ts": 1798125515,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html",
-   "description": "In Florida il presidente Usa e il neopremier israeliano trovano l’intesa su Teheran: niente bombe, il regime va strangolato. Il rischio è che se si sentono con le spalle al muro, i Pasdaran potrebbero far deflagrare il conflitto allargandolo ai paesi del Golfo. Significativo il silenzio dei due leader sullo Stato palestinese",
-   "pub_ts": 1798057118,
-   "source": "ANSA",
+   "title": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
+   "description": "Chi comanda davvero nel campo largo? Per Porro il vincitore è Giuseppe Conte: Schlein tiene insieme la coalizione ma si infila nel trappolone. E poi patrimoniale, Bebe Vio e l’addio a Clint Eastwood. 0:00 Il campo si allarga: “siamo fritti” 0:16 Campo largo, campo stretto e il fattore Vannacci 1:05 Le interviste di Schlein, Conte […] L'articolo Conte o Schlein, chi ha vinto? Ve lo dico io…",
+   "pub_ts": 1798070400,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Francia, elezioni anticipate di una settimana per rischio nuovi disordini. Mélenchon: “Dilettanti”",
-   "link": "https://www.repubblica.it/esteri/2026/12/23/news/francia_elezioni_anticipate_di_una_settimana_per_rischio_nuovi_disordini_melenchon_dilettanti-425822118/?rss",
-   "description": "Primo turno l’11 aprile, ballottaggio il 25. La scelta di Macron è stata dettata dalla volontà di evitare che tra i due turni si svolgano i tradizionali cortei del Primo Maggio. Una decisione sollecitata da tutti i candidati all’Eliseo, da Le Pen a Glucksmann, unica eccezione il...",
-   "pub_ts": 1798099785,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Si sblocca lo stallo in Serbia, gli studenti indicano il nome del premier",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/gli-studenti-serbi-scelgono-come-premier-lex-governatore-della-banca_87a0335e-86fb-4ac8-aa3f-644befb9cc50.html",
-   "description": "Liberale e europeista promette il governo “nel giro di qualche giorno, massimo settimane”. Il 27 si vota per le presidenziali, mentre si fanno sempre più concrete le ipotesi di un attacco russo dietro l’esplosione di Baric",
-   "pub_ts": 1798052153,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "SpaceX conferma le restrizioni di Starlink in Ucraina",
-   "link": "https://www.punto-informatico.it/spacex-conferma-restrizioni-starlink-ucraina/",
-   "description": "SpaceX ha introdotto un limite di velocità per i terminali Starlink in Ucraina, in quanto utilizzati per guidare i droni in violazione del contratto.",
-   "pub_ts": 1798099788,
-   "source": "Punto Informatico",
+   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+   "description": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
+   "pub_ts": 1798126418,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Il video del primo Tesla Cybercab consegnato a un privato",
-   "link": "https://www.punto-informatico.it/video-primo-tesla-cybercab-consegnato-privato/",
-   "description": "Tesla consegna il primo Cybercab a un privato: il robotaxi senza volante né pedali costa 29.990 dollari, più un abbonamento mensile.",
-   "pub_ts": 1798099132,
-   "source": "Punto Informatico",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Quando gli agenti IA mentono e imbrogliano: cosa ha scoperto un’indagine condotta dentro Anthropic",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/23/news/anthropic-agenti-ia-bugie-imbrogli-indagine-metr-425822048/?rss",
-   "description": "I ricercatori di METR hanno analizzato oltre 100 milioni di conversazioni tra agenti IA utilizzati internamente dall’azienda di San Francisco",
-   "pub_ts": 1798042708,
+   "title": "SpaceX ammette di avere limitato Starlink in Ucraina",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/spacex_starlink_ucraina-425824391/?rss",
+   "description": "La società di Elon Musk sostiene che Kiev abbia utilizzato le connessioni satellitari per operazioni militari escluse dal contratto. L’Ucraina contesta questa versione e resta aperta la questione delle responsabilità politiche",
+   "pub_ts": 1798125258,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -643,20 +737,20 @@
   {
    "title": "Google rimuove un post in cui ammetteva il calo di traffico ai siti web dovuto all'IA",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/23/google-rimuove-un-post-in-cui-ammetteva-il-calo-di-traffico-ai-siti-web-dovuto_bc674883-eedb-4772-9855-1e472cd2a82a.html",
-   "description": "Media Usa scovano l'articolo di Google Cloud, 'meno persone cliccano per vedere la fonte'",
-   "pub_ts": 1798039864,
+   "description": "Nei documenti desecretati della causa con Entrepreneur, Meta riconosce che i suoi strumenti AI sottraggono traffico ai siti degli editori.",
+   "pub_ts": 1798120673,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
-   "description": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
-   "pub_ts": 1798040159,
-   "source": "ANSA Cinema",
+   "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
+   "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/essilorluxottica-acquisisce-il-gruppo-canadese-new-look-vision_be6a10ad-ec7e-496f-b6e2-5cd66e97b15f.html",
+   "description": "EssilorLuxottica acquisisce la canadese New Look Vision che gestisce circa 500 negozi in Nord America, puntando a espandere i progetti AI.",
+   "pub_ts": 1798106121,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "tech"
   },
   {
    "title": "Aprono i Grottoni del Campidoglio, per la prima volta accessibili i sotterranei",
@@ -668,11 +762,11 @@
    "section": "cultura"
   },
   {
-   "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
-   "description": "Dalle cene sul set alle poche parole con cui dirigeva gli attori. DiCaprio, Hilary Swank, Morgan Freeman, Schwarzenegger e i ricordi di chi ha conosciuto l'uomo dietro la leggenda",
-   "pub_ts": 1798066664,
-   "source": "ANSA Cultura",
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 24 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/24/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_24_dicembre-425820350/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1798120800,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -686,11 +780,11 @@
    "section": "cultura"
   },
   {
-   "title": "George Michael e la maledizione di “Last Christmas”: il ricordo a dieci anni esatti dalla morte",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/24/news/george_michael_10_anni_morte_natale_last_christmas_n1_billboard-425821738/?rss",
-   "description": "Il suo vero nome era Georgios Kyriacos Panayotou, morì il 25 dicembre del 2016 solo e tormentato. La canzone natalizia dei Wham! per cui tutti lo ricordano uscì nel 1984 e si fermò a un passo dalla vetta della classifica britannica",
-   "pub_ts": 1798097415,
-   "source": "Repubblica Spettacoli",
+   "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_4f48db5f-36c9-458e-abed-28d6d807605f.html",
+   "description": "Quando, ogni anno, ci troviamo a selezionare una shortlist dei libri che ci sono piaciuti di più, sfogliando gli articoli, le recensioni, e gli appuntamenti mensili con I libri del mese su queste pagine, è inevitabile cercare di capire se qualcosa lega i titoli, li tiene insieme in qualche modo. Nel 2026 il minimo comune […]",
+   "pub_ts": 1798040159,
+   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -704,6 +798,33 @@
    "section": "cultura"
   },
   {
+   "title": "Carlo Capasa e Stefania Rocca, a Capri coppia da Award tra moda e cinema",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/carlo-capasa-e-stefania-rocca-a-capri-coppia-da-award-tra-moda-e-cinema_ab1ebd51-916b-4e90-9304-677f91bab4fa.html",
+   "description": "Festival premia il presidente della Camera Nazionale e il miglior debutto alla regia",
+   "pub_ts": 1798028158,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Iss, 'influenza cresce ma Covid continua a circolare, 740mila casi da novembre'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
+   "description": "Cresce l'incidenza delle infezioni respiratorie, pubblicate le prime stime dell'efficacia vaccinale",
+   "pub_ts": 1798118658,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Natale con la Superluna più spettacolare dal 2018",
+   "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+   "description": "Nella notte tra il 23 e il 24 dicembre il nostro satellite ci regala la Luna piena più grande e luminosa del 2026. Ecco che cosa la rende speciale e come osservarla L'articolo Arriva la superluna fredda di Natale, sarà la più vicina dal 2018 sembra essere il primo su Galileo .",
+   "pub_ts": 1798102931,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
    "title": "Intervento nel Veneziano, rimossa massa ovarica da 18 chili",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/intervento-nel-veneziano-rimossa-massa-ovarica-da-18-chili_85d363f3-a32a-4ac6-9a0e-5cbc35b91941.html",
    "description": "La paziente, 50 anni, sta bene e gli esami hanno escluso un tumore maligno",
@@ -713,37 +834,19 @@
    "section": "scienza"
   },
   {
-   "title": "Quelli che per Natale hanno bisogno di auguri doppi",
-   "link": "https://www.ilpost.it/2026/12/23/feste-natale-solitudine/",
-   "description": "La pausa permette di stare in famiglia ma non tutti sono in compagnia. C’è chi si è lasciato con la compagna, chi non ha parenti. E poi ci sono gli anziani. È tempo di ritrovare luoghi di incontro fra generazioni",
-   "pub_ts": 1798033866,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Sanità: tre trapianti di rene in 24 ore al Policlinico San Matteo di Pavia",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/23/sanita-tre-trapianti-di-rene-in-24-ore-al-policlinico-san-matteo-di-pavia_4fe175c7-1e53-43b9-94d6-77361e89f47f.html",
-   "description": "Gli interventi possibili con l'introduzione del programma di doppio trapianto renale",
-   "pub_ts": 1798046268,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Incendio nella casa di riposo per anziani, 3 donne morte nel Comasco",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/incendio-in-una-casa-di-riposo-nel-comasco-tre-morti-_a9b4fe67-0df5-4848-811d-acf3de40ec4d.html",
-   "description": "Si aggrava il bilancio del tragico incendio divampato all’alba di mercoledì 23 dicembre a Cabiate, in provincia di Como. Sono tre le vittime del rogo che ha interessato una casa di accoglienza per anziani in via Giacomo Matteotti. Alle due donne decedute nelle prime ore della mattinata si è aggiunta una terza anziana, morta poco […] L'articolo Incendio in una casa di accoglienza per anziani nel…",
-   "pub_ts": 1798051799,
-   "source": "ANSA Cronaca",
+   "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+   "description": "Zelensky, che aveva chiesto di prolungarla senza sosta fino al 7 gennaio, segnala: \"Maggior parte del fronte calmo, alcune violazioni russe\". Prima dello stop ai raid, a Kiev 10 morti e migliaia senza elettricità, colpita la sede della Croce Rossa",
+   "pub_ts": 1798124340,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Il naufragio di Lampedusa, recuperato il corpo della 21esima vittima",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/naufragio-lampedusa-ritrovato-cadavere-e-la-21esima-vittima_0734dbae-2fa5-4a23-8720-5f94b7d596ed.html",
-   "description": "Il cadavere di un migrante adulto , ed è la 21esima vittima recuperata del naufragio di Cala Maluk , è stato ritrovato dai vigili del fuoco alle Grottacce , località a...",
-   "pub_ts": 1798047706,
+   "title": "Naufragio Lampedusa, impedito ai giornalisti di documentare l'omaggio alle vittime",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/naufragio-lampedusa-impedito-ai-giornalisti-di-documentare-lomaggio-alle-vittime_d3ee3f0e-f3e3-415e-8fe2-e6b580b8001a.html",
+   "description": "La stampa tenuta lontana dalle forze dell’ordine dalla commemorazione a Porto Empedocle all’arrivo delle dodici bare delle persone morte vicino alle coste italiane. Il procuratore di Agrigento: «Da rivedere l’atteggiamento del paese sui migranti»",
+   "pub_ts": 1798116540,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "cronaca"
