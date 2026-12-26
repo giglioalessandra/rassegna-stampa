@@ -1,6 +1,6 @@
 {
- "generated_at": 1798253438,
- "updated_at": 1798253438,
+ "generated_at": 1798277922,
+ "updated_at": 1798277922,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -21,22 +21,22 @@
     }
    ],
    "area": "mondo",
-   "title": "Cuba, nave da guerra Usa avvistata al largo delle coste",
-   "summary": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\". L'Avana promette \"l'inferno sulla terra\" agli invasori. Pechino agli Usa: cessi le minacce di ricorso alla forza contro Cuba",
-   "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
-   "pub_ts": 1798252800,
-   "n_sources": 4,
+   "title": "'Nave da guerra degli Usa al largo delle coste di Cuba'",
+   "summary": "Gli Stati Uniti continuano a stringere la corda intorno al collo di Cuba. Che si tratti di pressione psicologica o dei preparativi per un vero attacco militare non è ancora possibile stabilirlo, ma il 24 dicembre alcuni passeggeri di una nave da crociera hanno avvistato la nave da guerra Usa Hershel Woody Williams al largo […] L'articolo Nave da guerra americana avvistata al largo di Cuba.…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html",
+   "pub_ts": 1798276922,
+   "n_sources": 10,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html",
+     "title": "'Nave da guerra degli Usa al largo delle coste di Cuba'"
+    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
      "title": "Cuba, nave da guerra Usa avvistata al largo delle coste"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
-     "title": "Nave da guerra Usa avvistata a 12 km da Cuba"
     },
     {
      "name": "ANSA Mondo",
@@ -44,9 +44,39 @@
      "title": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'"
     },
     {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/26/nave-guerra-stati-uniti-cuba/",
+     "title": "Una nave da guerra statunitense è stata avvistata al largo di Cuba"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/nave-guerra-usa-largo-coste-cuba-AJl17JxC",
+     "title": "Nave da guerra Usa al largo delle coste di Cuba. Il monito di Bannon"
+    },
+    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/una-nave-da-guerra-statunitense-al-largo-di-cuba-mentre-cresce-il-timore-di-un-attacco-militare-0af4ad11-b7c5-4713-a6da-bece9bcf1a97.html",
-     "title": "Una nave da guerra statunitense al largo di Cuba"
+     "link": "https://www.rainews.it/articoli/2026/12/una-nave-da-guerra-usa-al-largo-delle-coste-di-cuba-5837a213-9d1c-4523-a949-6888d183065c.html",
+     "title": "Avvistata nave da guerra Usa al largo di Cuba. Pentagono: \"Esercitazioni in zona\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-attacco-trump-guantanamo_4y2FYOKDkG6A96kOIyDNGJ",
+     "title": "Cuba, avvistata nave da guerra Usa al largo delle coste dell'isola. Pentagono: \"Sono esercitazioni\""
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/26/cuba-nave-usa-woody-williams-video/",
+     "title": "«Una nave da guerra Usa sta arrivando a Cuba». Lo stop di Bannon – Il video"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/",
+     "title": "Cuba, nave da guerra Usa avvistata al largo delle coste"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/26/nave-guerra-usa-cuba-notizie/8613008/",
+     "title": "Nave da guerra americana avvistata al largo di Cuba. Washington aumenta la pressione su L’Avana"
     }
    ]
   },
@@ -66,7 +96,7 @@
    "title": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
    "summary": "L'ambasciatore israeliano all'ONU: \"La fine della missione UNIFIL in Libano apre una nuova era\". L'incontro Eisenkot-Netanyahu durato 90 minuti. Libano, Idf: distrutti cinque tunnel di Hezbollah nel sud",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "pub_ts": 1798249140,
+   "pub_ts": 1798273825,
    "n_sources": 4,
    "documented": true,
    "sources": [
@@ -94,98 +124,85 @@
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    },
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
+   "contesto": [],
    "area": "mondo",
-   "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
-   "summary": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-   "pub_ts": 1798243924,
-   "n_sources": 3,
+   "title": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
+   "summary": "Gli ultimi aggiornamenti del Centro Europeo (ECMWF) iniziano a delineare una possibile linea di tendenza per gli ultimi giorni del 2026 e l'avvio di gennaio 2027",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html",
+   "pub_ts": 1798271100,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-     "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\""
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html",
+     "title": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/maltempo-vento-forte-al-centro-sud-pioggia-e-neve-tra-san-silvestro-e-capodanno-58ced6a2-a6f5-4932-af44-ebdfa2ffa458.html",
+     "title": "Maltempo, vento forte al Centro-Sud. Pioggia e neve tra San Silvestro e Capodanno"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/",
-     "title": "L’oggetto abbattuto in Finlandia era probabilmente un missile da crociera russo"
+     "link": "https://www.ilpost.it/2026/12/25/australia-natale-nevicate-estate-mareggiate-alluvioni-incendi/",
+     "title": "In Australia c’è la neve a Natale, e lì è estate"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
-     "title": "“In Finlandia abbattuto un missile da crociera russo”. Helsinki: “Grave, ma non è minaccia militare”. Nato e Ue parlano di “provocazione sconsiderata”"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/australia-natale-sidney-freddo-maltempo_6cVtRhBhNhcfRrfBWAXuU6",
+     "title": "Maltempo in Australia, a Sydney il Natale più freddo dal 2012: 17 gradi in piena estate"
     }
    ]
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
+   "contesto": [],
    "area": "italia",
-   "title": "Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia Mattarella",
-   "summary": "Feste in famiglia per quasi tutti i protagonisti della politica. La premier con la figlia Ginevra dopo la visita ai militari in Bosnia, Mattarella con figli e nipoti. Ma il 29 dicembre il governo torna al lavoro per il decreto sugli aiuti all'Ucraina L'articolo Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia…",
-   "link": "https://www.open.online/2026/12/25/natale-come-lo-passano-politici-italiani/",
-   "pub_ts": 1798225033,
-   "n_sources": 2,
+   "title": "Chi era Santo Stefano",
+   "summary": "Dopo le tavole imbandite della Vigilia e di Natale, il 26 dicembre gli avanzi diventano protagonisti di una nuova convivialità: dal pranzo informale tra amici alle ricette della tradizione, come in Catalogna e nel Regno Unito. La storia della stracciatella romana, regina della cucina di recupero",
+   "link": "https://www.ilpost.it/2026/12/26/santo-stefano-26-dicembre-chi-era/",
+   "pub_ts": 1798268743,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/25/natale-come-lo-passano-politici-italiani/",
-     "title": "Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia Mattarella"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/26/santo-stefano-26-dicembre-chi-era/",
+     "title": "Chi era Santo Stefano"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/25/news/meloni_schlein_salvini_renzi_natale_politici-425825163/",
-     "title": "Meloni davanti all’albero, Schlein si augura “un cambiamento”: il Natale dei politici"
+     "link": "https://www.repubblica.it/cultura/2026/12/26/news/santo_stefano_chi_era_e_la_vera_storia_del_martire-425825927/",
+     "title": "Santo Stefano, il primo martire e la festa in cui il Natale diventa “camera di decompressione”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/spreco-alimentare-avanzi-santo-stefano-gen-z-cibo-qiayekzr",
+     "title": "Contro lo spreco. Santo Stefano incontra la Gen Z"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/supermercati-ecco-le-aperture-di-natale-e-santo-stefano/",
+     "title": "Supermercati, ecco le aperture di Natale e Santo Stefano"
     }
    ]
   },
   {
    "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
+   "contesto": [],
    "area": "italia",
-   "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»",
-   "summary": "Il presidente statunitense ha detto che «capirà il da farsi». Gli Stati Uniti esercitano una pressione economica crescente sull’isola, tra sanzioni, assedio energetico e la minaccia di un attacco. «Una guerra psicologica», per L’Avana, «con la complicità dei grandi gruppi editoriali Usa»",
-   "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
-   "pub_ts": 1798143711,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”",
+   "summary": "La direttiva del ministero degli Affari islamici rivolta alla polizia: “Interrompete i festeggiamenti anche negli hotel per stranieri”",
+   "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+   "pub_ts": 1798274773,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
-     "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/",
-     "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+     "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”"
     }
    ]
   },
@@ -209,108 +226,6 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/episodes/una-grande-storia-di-natalita/",
      "title": "Una grande storia di natalità"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
-   "summary": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-   "pub_ts": 1798126418,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-     "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/",
-     "title": "Meta non può più vendere i suoi occhiali intelligenti nei Paesi Bassi"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Sinner fa gli auguri ai tifosi e promette: \"Ci vediamo presto nel 2027\"",
-   "summary": "Il videomessaggio di Jannik per Natale è dedicato a chi gli è rimasto vicino negli ultimi mesi, i più difficili della sua carriera",
-   "link": "https://www.rainews.it/video/2026/12/tennis-jannik-sinner-fa-auguri-natale-ai-tifosi-e-promette-ci-vediamo-presto-nel-2027-tg1-pascal-alia-dcbd005f-5459-4a32-8719-ea89d55a5ddc.html",
-   "pub_ts": 1798205580,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/tennis-jannik-sinner-fa-auguri-natale-ai-tifosi-e-promette-ci-vediamo-presto-nel-2027-tg1-pascal-alia-dcbd005f-5459-4a32-8719-ea89d55a5ddc.html",
-     "title": "Sinner fa gli auguri ai tifosi e promette: \"Ci vediamo presto nel 2027\""
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "summary": "L'ad di OpenAI chiede l'intervento del governo per vigilare sui modelli più avanzati",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-   "pub_ts": 1798131883,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-     "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "La città di Carmel ricorda Clint Eastwood, 'silenzioso e umile'",
-   "summary": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei vulnerabili e di chi non ha voce”",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/la-citta-di-carmel-ricorda-clint-eastwood-silenzioso-e-umile_1d9111fb-48ea-42c4-83aa-136a61809062.html",
-   "pub_ts": 1798212727,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/la-citta-di-carmel-ricorda-clint-eastwood-silenzioso-e-umile_1d9111fb-48ea-42c4-83aa-136a61809062.html",
-     "title": "La città di Carmel ricorda Clint Eastwood, 'silenzioso e umile'"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/scott_e_alison_eastwood_ricordano_papa_clint_sui_social_e_ringraziano_sentiamo_il_vostro_affetto-425825689/?rss",
-     "title": "Scott e Alison Eastwood ricordano papà Clint sui social e ringraziano: “Sentiamo il vostro affetto”"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/bentornati-al-sud-e-leredita-di-clint-eastwood/",
-     "title": "“Bentornati al Sud” e l’eredità di Clint Eastwood"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/il-96enne-clint-eastwood-praticava-meditazione-trascendentale-e-si-nutriva-la-regola-9010-AJ2kURwC",
-     "title": "Il 96enne Clint Eastwood praticava la meditazione trascendentale e si nutriva con la regola del 90/10"
     }
    ]
   },
@@ -351,6 +266,29 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
+   "title": "Harry Potter, abbiamo visto la serie: 25 anni dopo la magia resiste",
+   "summary": "C’è chi la attende con impazienza, chi invoca il boicottaggio, chi alza gli occhi al cielo chiedendosi se ne avevamo bisogno. Ma, di sicuro, non può essere davvero una sorpresa che arrivi sul piccolo schermo un nuovo adattamento di Harry Potter, stavolta sotto forma di serie tv firmata Hbo Max. Ultimo grande fenomeno culturale dell’era […] L'articolo Tornare a Hogwarts a 35 anni: le reazioni dei…",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/25/news/harry_potter_abbiamo_visto_la_serie_25_anni_dopo_la_magia_resiste-425825272/?rss",
+   "pub_ts": 1798276276,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/25/news/harry_potter_abbiamo_visto_la_serie_25_anni_dopo_la_magia_resiste-425825272/?rss",
+     "title": "Harry Potter, abbiamo visto la serie: 25 anni dopo la magia resiste"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/26/tornare-a-hogwarts-a-35-anni-le-reazioni-dei-millennial-alla-serie-tv-harry-potter-tra-boicottaggio-nostalgia-e-polemiche/8613021/",
+     "title": "Tornare a Hogwarts a 35 anni: le reazioni dei millennial alla serie tv Harry Potter tra boicottaggio, nostalgia e polemiche"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
    "title": "Vasco Rossi: 'Buon divertimento a tutti e buon 2027, l'anno del Giubileo Rock'",
    "summary": "Tutto pronto per la grande festa per i 50 anni di carriera a Roma con la più grande residency della storia della musica italiana: 10 concerti allo Stadio Olimpico",
    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/25/vasco-rossi-buon-divertimento-a-tutti-e-buon-2027-lanno-del-giubileo_015be01e-1a62-4084-96bc-5587c656d18b.html",
@@ -374,40 +312,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill",
-   "summary": "È morto a 91 anni Riccardo Pizzuti, il “cattivo” per antonomasia del cinema di Bud Spencer e Terence Hill, l’acrobata capace di trasformare uno schiaffo in una giravolta e ogni caduta in una gag rimasta nell’immaginario popolare. Scomparso lo scorso 21 dicembre in Francia — la notizia è stata diffusa dalla famiglia con un necrologio […] L'articolo È morto Riccardo Pizzuti, lo storico “cattivo” di…",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-   "pub_ts": 1798216358,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-     "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/25/e-morto-riccardo-pizzuti-lo-storico-cattivo-di-bud-spencer-e-terence-hill-invento-il-pugno-a-martello/8612936/",
-     "title": "È morto Riccardo Pizzuti, lo storico “cattivo” di Bud Spencer e Terence Hill: inventò il pugno a martello"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
-   "summary": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury. E così, nel decennale della sua scomparsa, George Michael viene consegnato alla storia della musica britannica dalla sua canzone “maledetta”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
-   "pub_ts": 1798216835,
+   "title": "Harry Potter, dopo il debutto della serie J.K. Rowling al veleno: “Stavolta fatte le cose per bene”",
+   "summary": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”. E ritornano i contrasti con gli attori dei film tratti dai romanzi",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/26/news/harry_potter_serie_jk_rowling_polemica_stavolta_abbiamo_fatto_le_cose_per_bene-425826300/?rss",
+   "pub_ts": 1798277719,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
-     "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/26/news/harry_potter_serie_jk_rowling_polemica_stavolta_abbiamo_fatto_le_cose_per_bene-425826300/?rss",
+     "title": "Harry Potter, dopo il debutto della serie J.K. Rowling al veleno: “Stavolta fatte le cose per bene”"
     }
    ]
   },
@@ -415,35 +330,35 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico",
-   "summary": "",
-   "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
-   "pub_ts": 1798214519,
+   "title": "Le persone migranti bloccate a Ceuta stanno cercando di raggiungere l’Europa",
+   "summary": "Pagano migliaia di euro ai trafficanti e viaggiano su gommoni sovraffollati: la Spagna ha aumentato i controlli per fermarle",
+   "link": "https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/",
+   "pub_ts": 1798276436,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
-     "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico"
+     "link": "https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/",
+     "title": "Le persone migranti bloccate a Ceuta stanno cercando di raggiungere l’Europa"
     }
    ]
   },
   {
-   "category": "scienza",
+   "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
-   "summary": "'Questa settimana deciso aumento di infezioni respiratorie, con 835mila persone colpite'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-   "pub_ts": 1798144410,
+   "title": "Scott e Alison Eastwood ricordano papà Clint sui social e ringraziano: “Sentiamo il vostro affetto”",
+   "summary": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei vulnerabili e di chi non ha voce”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/scott_e_alison_eastwood_ricordano_papa_clint_sui_social_e_ringraziano_sentiamo_il_vostro_affetto-425825689/?rss",
+   "pub_ts": 1798271433,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-     "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/scott_e_alison_eastwood_ricordano_papa_clint_sui_social_e_ringraziano_sentiamo_il_vostro_affetto-425825689/?rss",
+     "title": "Scott e Alison Eastwood ricordano papà Clint sui social e ringraziano: “Sentiamo il vostro affetto”"
     }
    ]
   },
@@ -466,24 +381,6 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»",
-   "summary": "“ Buonasera a tutti e buena noche! Welcome everyone!”. Così il Papa ha salutato la folla in piazza San Pietro in un’uscita a sorpresa prima di celebrare la messa della notte...",
-   "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
-   "pub_ts": 1798145926,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
-     "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»"
-    }
-   ]
-  },
-  {
    "category": "cronaca",
    "contesto": [
     {
@@ -496,81 +393,130 @@
     }
    ],
    "area": null,
-   "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
-   "summary": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni: Kiev subito sotto attacco. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-   "pub_ts": 1798247038,
-   "n_sources": 6,
+   "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
+   "summary": "Non una nuova arma dall’Italia all’Ucraina fino alla fine della legislatura. A questo picchetto piantato dal leader della Lega Matteo Salvini qualche giorno fa sembra legata la linea che terrà il governo nei prossimi mesi. Certo, “fine legislatura” è senz’altro una formula ambigua per non dire furba, se è vero che la possibile data dello […] L'articolo L’ultimo cdm dell’anno del governo Meloni è…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
+   "pub_ts": 1798273974,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-     "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
+     "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html",
-     "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/conclusa-la-tregua-di-natale-tra-la-russia-e-lucraina-bombardata-kiev_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
+     "title": "Conclusa la tregua di Natale tra la Russia e l'Ucraina, bombardata Kiev"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/dopo-la-tregua-di-natale-raid-russi-su-kiev-almeno-undici-feriti-m4wp8s1d",
+     "title": "Dopo la tregua di Natale raid russi su Kiev, almeno undici feriti"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-newsoggi-26-dicembre_1wcRxKR2DbLYHBA7lQlDUx",
+     "title": "Ucraina-Russia, notte di attacchi dopo tregua di Natale: almeno un morto e 13 feriti a Kiev, mezza città senza acqua"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/26/ucraina-russia-guerra-26-dicembre-2026/",
+     "title": "Ucraina, attacco della Russia alla fine della tregua: un morto e 13 feriti"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html",
+     "title": "Seconda ondata di attacchi missilistici su Kiev dopo la tregua di Natale"
     },
     {
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/",
-     "title": "Guerra Ucraina - Russia, le news di oggi. Kiev, allarme missilistico e esplosioni dopo la fine della tregua"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK",
-     "title": "Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/russia-e-ucraina-accusano-violazioni-reciproche-ma-la-tregua-regge-trump-nuovi-patriot-per-kiev-yx11bnex",
-     "title": "Due morti in Ucraina per attacchi di Mosca, ma la tregua di Natale regge. Stubb: «Abbattuto missile russo»"
+     "title": "Guerra Ucraina - Russia, le news di oggi. Kiev, un morto e tredici feriti negli attacchi dopo la fine della tregua"
     },
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge/",
      "title": "La tregua di Natale tra Ucraina e Russia tutto sommato ha retto"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/12/26/guerra-ucraina-raid-kiev-notizie/8613004/",
+     "title": "Ucraina, raid su Kiev allo scadere della tregua: almeno una vittima e 13 feriti. “Mezza città rimasta senza acqua”"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
    "area": null,
-   "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-   "summary": "Fiumi usciti dagli argini, versanti collinari travolti e case abbattute in due ondate successive. È il quadro lasciato dai nubifragi che negli ultimi giorni hanno investito Kinshasa, capitale della Repubblica Democratica del Congo (Rdc), provocando almeno 115 morti e 12 dispersi. A diffondere il bilancio nella notte è stato il portavoce del governo congolese, Patrick […] L'articolo Kinshasa…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-   "pub_ts": 1798191591,
-   "n_sources": 3,
+   "title": "In Brasile almeno 14 morti nell'incendio di una casa di riposo",
+   "summary": "Feste in famiglia per quasi tutti i protagonisti della politica. La premier con la figlia Ginevra dopo la visita ai militari in Bosnia, Mattarella con figli e nipoti. Ma il 29 dicembre il governo torna al lavoro per il decreto sugli aiuti all'Ucraina L'articolo Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
+   "pub_ts": 1798277362,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-     "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
+     "title": "In Brasile almeno 14 morti nell'incendio di una casa di riposo"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_25e9b2ba-a548-4e04-831e-3592f6674bfd.html",
+     "title": "++ Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano ++"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/alluvioni-congo-kinshasa/",
-     "title": "Questa settimana le alluvioni nella capitale della Repubblica Democratica del Congo hanno causato almeno 115 morti"
+     "link": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/",
+     "title": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/12/26/news/cagliari_incendio_casa_morti_padre_madre_figlio-425826250/",
+     "title": "Cagliari, incendio in un’abitazione: muoiono intossicati padre, madre e figlio di 8 anni"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/prima-lincendio-poi-le-esalazioni-tre-le-vittime-marito-moglie-e-figlio-di-8-anni-285d1886-6e55-4b64-a61f-701cc8d71a06.html",
+     "title": "Prima l'incendio, poi le esalazioni: padre, madre e figlio di 8 anni morti intossicati"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/25/natale-come-lo-passano-politici-italiani/",
+     "title": "Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia Mattarella"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/25/kinshasa-travolta-dalle-piogge-torrenziali-almeno-115-morti-e-12-dispersi-in-repubblica-democratica-del-congo-per-frane-e-allagamenti/8612896/",
-     "title": "Kinshasa travolta dalle piogge torrenziali: almeno 115 morti e 12 dispersi in Repubblica Democratica del Congo per frane e allagamenti"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/26/incendio-in-casa-nella-notte-a-cagliari-marito-moglie-e-il-figlio-di-8-anni-morti-intossicati-dal-monossido-di-carbonio-salvo-il-fratello-quindicenne/8613009/",
+     "title": "Incendio in casa nella notte a Cagliari: marito, moglie e il figlio di 8 anni morti intossicati dal monossido di carbonio, salvo il fratello quindicenne"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/padre-madre-e-figlio-8-anni-morti-intossicati-cagliaritano-AJ6mANxC",
+     "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Cuba, nave da guerra Usa avvistata al largo delle coste",
-   "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
-   "description": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\". L'Avana promette \"l'inferno sulla terra\" agli invasori. Pechino agli Usa: cessi le minacce di ricorso alla forza contro Cuba",
-   "pub_ts": 1798252800,
-   "source": "Repubblica Esteri",
+   "title": "'Nave da guerra degli Usa al largo delle coste di Cuba'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_3b3bd11b-d9d8-4731-85eb-3b2ccbcb1ec6.html",
+   "description": "Gli Stati Uniti continuano a stringere la corda intorno al collo di Cuba. Che si tratti di pressione psicologica o dei preparativi per un vero attacco militare non è ancora possibile stabilirlo, ma il 24 dicembre alcuni passeggeri di una nave da crociera hanno avvistato la nave da guerra Usa Hershel Woody Williams al largo […] L'articolo Nave da guerra americana avvistata al largo di Cuba.…",
+   "pub_ts": 1798276922,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
@@ -578,35 +524,35 @@
    "title": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
    "description": "L'ambasciatore israeliano all'ONU: \"La fine della missione UNIFIL in Libano apre una nuova era\". L'incontro Eisenkot-Netanyahu durato 90 minuti. Libano, Idf: distrutti cinque tunnel di Hezbollah nel sud",
-   "pub_ts": 1798249140,
+   "pub_ts": 1798273825,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-   "description": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
-   "pub_ts": 1798243924,
+   "title": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html",
+   "description": "Gli ultimi aggiornamenti del Centro Europeo (ECMWF) iniziano a delineare una possibile linea di tendenza per gli ultimi giorni del 2026 e l'avvio di gennaio 2027",
+   "pub_ts": 1798271100,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia Mattarella",
-   "link": "https://www.open.online/2026/12/25/natale-come-lo-passano-politici-italiani/",
-   "description": "Feste in famiglia per quasi tutti i protagonisti della politica. La premier con la figlia Ginevra dopo la visita ai militari in Bosnia, Mattarella con figli e nipoti. Ma il 29 dicembre il governo torna al lavoro per il decreto sugli aiuti all'Ucraina L'articolo Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia…",
-   "pub_ts": 1798225033,
-   "source": "Open",
+   "title": "Chi era Santo Stefano",
+   "link": "https://www.ilpost.it/2026/12/26/santo-stefano-26-dicembre-chi-era/",
+   "description": "Dopo le tavole imbandite della Vigilia e di Natale, il 26 dicembre gli avanzi diventano protagonisti di una nuova convivialità: dal pranzo informale tra amici alle ricette della tradizione, come in Catalogna e nel Regno Unito. La storia della stracciatella romana, regina della cucina di recupero",
+   "pub_ts": 1798268743,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»",
-   "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
-   "description": "Il presidente statunitense ha detto che «capirà il da farsi». Gli Stati Uniti esercitano una pressione economica crescente sull’isola, tra sanzioni, assedio energetico e la minaccia di un attacco. «Una guerra psicologica», per L’Avana, «con la complicità dei grandi gruppi editoriali Usa»",
-   "pub_ts": 1798143711,
-   "source": "Domani",
+   "title": "Alle Maldive vietati alberi, decorazioni e canzoni di Natale anche nei resort. La stretta del governo: “Contrari ai valori islamici”",
+   "link": "https://www.repubblica.it/esteri/2026/12/24/news/maldive_vietati_alberi_decorazioni_canzoni_natale_anche_nei_resort_contrari_ai_valori_islamici-425824088/?rss",
+   "description": "La direttiva del ministero degli Affari islamici rivolta alla polizia: “Interrompete i festeggiamenti anche negli hotel per stranieri”",
+   "pub_ts": 1798274773,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -620,46 +566,19 @@
    "section": "tech"
   },
   {
-   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-   "description": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
-   "pub_ts": 1798126418,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Sinner fa gli auguri ai tifosi e promette: \"Ci vediamo presto nel 2027\"",
-   "link": "https://www.rainews.it/video/2026/12/tennis-jannik-sinner-fa-auguri-natale-ai-tifosi-e-promette-ci-vediamo-presto-nel-2027-tg1-pascal-alia-dcbd005f-5459-4a32-8719-ea89d55a5ddc.html",
-   "description": "Il videomessaggio di Jannik per Natale è dedicato a chi gli è rimasto vicino negli ultimi mesi, i più difficili della sua carriera",
-   "pub_ts": 1798205580,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-   "description": "L'ad di OpenAI chiede l'intervento del governo per vigilare sui modelli più avanzati",
-   "pub_ts": 1798131883,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "La città di Carmel ricorda Clint Eastwood, 'silenzioso e umile'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/la-citta-di-carmel-ricorda-clint-eastwood-silenzioso-e-umile_1d9111fb-48ea-42c4-83aa-136a61809062.html",
-   "description": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei vulnerabili e di chi non ha voce”",
-   "pub_ts": 1798212727,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
    "title": "Stasera in TV: film, programmi e serie di oggi venerdì 25 dicembre",
    "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/25/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_25_dicembre-425823475/?rss",
    "description": "Non abbiamo qui alcuna pretesa di esaustività n rappresentatività, nessuno che nel 2026 si mette a fare la lista delle migliori uscite dell’anno dovrebbe avercela, qualsiasi lista faccia, dalle arti alla cancelleria. Il rapporto con gli schermi si è fatto difficilissimo in questi anni, e ovviamente a risentirne è chi colpe non ne ha: il […]",
    "pub_ts": 1798207200,
+   "source": "Repubblica Spettacoli",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Harry Potter, abbiamo visto la serie: 25 anni dopo la magia resiste",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/25/news/harry_potter_abbiamo_visto_la_serie_25_anni_dopo_la_magia_resiste-425825272/?rss",
+   "description": "C’è chi la attende con impazienza, chi invoca il boicottaggio, chi alza gli occhi al cielo chiedendosi se ne avevamo bisogno. Ma, di sicuro, non può essere davvero una sorpresa che arrivi sul piccolo schermo un nuovo adattamento di Harry Potter, stavolta sotto forma di serie tv firmata Hbo Max. Ultimo grande fenomeno culturale dell’era […] L'articolo Tornare a Hogwarts a 35 anni: le reazioni dei…",
+   "pub_ts": 1798276276,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
@@ -674,40 +593,31 @@
    "section": "cultura"
   },
   {
-   "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-   "description": "È morto a 91 anni Riccardo Pizzuti, il “cattivo” per antonomasia del cinema di Bud Spencer e Terence Hill, l’acrobata capace di trasformare uno schiaffo in una giravolta e ogni caduta in una gag rimasta nell’immaginario popolare. Scomparso lo scorso 21 dicembre in Francia — la notizia è stata diffusa dalla famiglia con un necrologio […] L'articolo È morto Riccardo Pizzuti, lo storico “cattivo” di…",
-   "pub_ts": 1798216358,
+   "title": "Harry Potter, dopo il debutto della serie J.K. Rowling al veleno: “Stavolta fatte le cose per bene”",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/26/news/harry_potter_serie_jk_rowling_polemica_stavolta_abbiamo_fatto_le_cose_per_bene-425826300/?rss",
+   "description": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”. E ritornano i contrasti con gli attori dei film tratti dai romanzi",
+   "pub_ts": 1798277719,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
-   "description": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury. E così, nel decennale della sua scomparsa, George Michael viene consegnato alla storia della musica britannica dalla sua canzone “maledetta”",
-   "pub_ts": 1798216835,
-   "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico",
-   "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
-   "description": "",
-   "pub_ts": 1798214519,
+   "title": "Le persone migranti bloccate a Ceuta stanno cercando di raggiungere l’Europa",
+   "link": "https://www.ilpost.it/2026/12/26/migranti-ceuta-spagna-trafficanti/",
+   "description": "Pagano migliaia di euro ai trafficanti e viaggiano su gommoni sovraffollati: la Spagna ha aumentato i controlli per fermarle",
+   "pub_ts": 1798276436,
    "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "L'Iss: 'L'influenza cresce ma il Covid continua a circolare, 740mila casi da novembre'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/24/iss-influenza-cresce-ma-covid-continua-a-circolare-740mila-casi-da-novembre_6bba7c06-005e-406e-b34c-dd3096e45742.html",
-   "description": "'Questa settimana deciso aumento di infezioni respiratorie, con 835mila persone colpite'",
-   "pub_ts": 1798144410,
-   "source": "ANSA Salute",
+   "title": "Scott e Alison Eastwood ricordano papà Clint sui social e ringraziano: “Sentiamo il vostro affetto”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/scott_e_alison_eastwood_ricordano_papa_clint_sui_social_e_ringraziano_sentiamo_il_vostro_affetto-425825689/?rss",
+   "description": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei vulnerabili e di chi non ha voce”",
+   "pub_ts": 1798271433,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "cultura"
   },
   {
    "title": "Papa Francesco invita a un risveglio delle coscienze contro guerre e ingiustizie nel messaggio Urbi et Orbi di Natale",
@@ -719,29 +629,20 @@
    "section": "scienza"
   },
   {
-   "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»",
-   "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
-   "description": "“ Buonasera a tutti e buena noche! Welcome everyone!”. Così il Papa ha salutato la folla in piazza San Pietro in un’uscita a sorpresa prima di celebrare la messa della notte...",
-   "pub_ts": 1798145926,
-   "source": "Il Sole 24 Ore Società",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
-   "description": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni: Kiev subito sotto attacco. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
-   "pub_ts": 1798247038,
-   "source": "ANSA",
+   "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
+   "description": "Non una nuova arma dall’Italia all’Ucraina fino alla fine della legislatura. A questo picchetto piantato dal leader della Lega Matteo Salvini qualche giorno fa sembra legata la linea che terrà il governo nei prossimi mesi. Certo, “fine legislatura” è senz’altro una formula ambigua per non dire furba, se è vero che la possibile data dello […] L'articolo L’ultimo cdm dell’anno del governo Meloni è…",
+   "pub_ts": 1798273974,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-   "description": "Fiumi usciti dagli argini, versanti collinari travolti e case abbattute in due ondate successive. È il quadro lasciato dai nubifragi che negli ultimi giorni hanno investito Kinshasa, capitale della Repubblica Democratica del Congo (Rdc), provocando almeno 115 morti e 12 dispersi. A diffondere il bilancio nella notte è stato il portavoce del governo congolese, Patrick […] L'articolo Kinshasa…",
-   "pub_ts": 1798191591,
-   "source": "ANSA Mondo",
+   "title": "In Brasile almeno 14 morti nell'incendio di una casa di riposo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
+   "description": "Feste in famiglia per quasi tutti i protagonisti della politica. La premier con la figlia Ginevra dopo la visita ai militari in Bosnia, Mattarella con figli e nipoti. Ma il 29 dicembre il governo torna al lavoro per il decreto sugli aiuti all'Ucraina L'articolo Da Meloni a Schlein, come hanno passato il Natale i leader politici: Conte dalla madre, Bonelli dal padre di 103 anni. Come festeggia…",
+   "pub_ts": 1798277362,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   }
