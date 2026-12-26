@@ -1,6 +1,6 @@
 {
- "generated_at": 1798238412,
- "updated_at": 1798238412,
+ "generated_at": 1798253438,
+ "updated_at": 1798253438,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,44 +8,6 @@
   "scienza": 3
  },
  "items": [
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
-   "area": "mondo",
-   "title": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
-   "summary": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-   "pub_ts": 1798226727,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-     "title": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/finlandia-abbattuto-un-missile-russo-si-pensava-fosse-un-drone-6d708ad2-f482-4432-bb59-dde83db1a438.html",
-     "title": "Finlandia: abbattuto un missile russo, si pensava fosse un drone"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/",
-     "title": "L’oggetto abbattuto in Finlandia era probabilmente un missile da crociera russo"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
-     "title": "“In Finlandia abbattuto un missile da crociera russo”. Helsinki: “Grave, ma non è minaccia militare”. Nato e Ue parlano di “provocazione sconsiderata”"
-    }
-   ]
-  },
   {
    "category": "politica",
    "contesto": [
@@ -59,70 +21,32 @@
     }
    ],
    "area": "mondo",
-   "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
-   "summary": "Le parole di Donald Trump alla Vigilia di Natale hanno alzato la tensione anche con il governo di Pechino che «continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell'opposizione a qualsiasi interferenza esterna»",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
-   "pub_ts": 1798225458,
+   "title": "Cuba, nave da guerra Usa avvistata al largo delle coste",
+   "summary": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\". L'Avana promette \"l'inferno sulla terra\" agli invasori. Pechino agli Usa: cessi le minacce di ricorso alla forza contro Cuba",
+   "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
+   "pub_ts": 1798252800,
    "n_sources": 4,
    "documented": true,
    "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
+     "title": "Cuba, nave da guerra Usa avvistata al largo delle coste"
+    },
     {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
-     "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'"
+     "title": "Nave da guerra Usa avvistata a 12 km da Cuba"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_03ef217f-6038-4574-86df-34372b9b6588.html",
-     "title": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_d594d40d-c673-4b55-b151-24b87a562054.html",
+     "title": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/la-cina-avvisa-gli-usa-basta-minacce-di-ricorrere-alla-forza-contro-cuba-eg08urli",
-     "title": "La Cina avvisa gli Usa: «Basta minacce di ricorrere alla forza contro Cuba»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cina-cuba-usa-minacce_3sIXnqAQeLt85rvVPw2QZv",
-     "title": "Cuba, Cina agli Usa: \"Cessino minacce di ricorrere alla forza\""
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "summary": "La presidente del Consiglio a Sarajevo visita i militari e si collega con i contingenti italiani impegnati all’estero per gli auguri di Natale. Deposta una corona per le vittime dell’incidente in elicottero impegnato nella missione europea Eufor Althea lo scorso ottobre",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-   "pub_ts": 1798144193,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-     "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'"
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_492fa40d-55e4-457a-8c72-88469a0b5ade.html",
-     "title": "Meloni, la pace si difende anche con la forza e ha sempre un costo"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-bosnia-visita-contingente-italiano-pace-forza-vittime-elicottero-t92ttksx",
-     "title": "Meloni in Bosnia dal contingente italiano: «La pace si difende anche con la forza e ha un costo»"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/meloni-bosnia-visita-contingente-italiano-AJ7uxMwC",
-     "title": "Meloni in Bosnia: «La pace si difende anche con la forza, e ha sempre un costo»"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/una-nave-da-guerra-statunitense-al-largo-di-cuba-mentre-cresce-il-timore-di-un-attacco-militare-0af4ad11-b7c5-4713-a6da-bece9bcf1a97.html",
+     "title": "Una nave da guerra statunitense al largo di Cuba"
     }
    ]
   },
@@ -140,10 +64,10 @@
    ],
    "area": "mondo",
    "title": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
-   "summary": "Eisenkot vede Netanyahu dopo l'incontro con Trump, 'con gli Usa creeremo un forum strategico incentrato su obiettivi di guerra'",
+   "summary": "L'ambasciatore israeliano all'ONU: \"La fine della missione UNIFIL in Libano apre una nuova era\". L'incontro Eisenkot-Netanyahu durato 90 minuti. Libano, Idf: distrutti cinque tunnel di Hezbollah nel sud",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "pub_ts": 1798230348,
-   "n_sources": 3,
+   "pub_ts": 1798249140,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -157,9 +81,51 @@
      "title": "Israele: disarmo di Hamas entro il 15 aprile"
     },
     {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/israele-fissa-al-15-aprile-la-scadenza-per-il-disarmo-di-hamas-1197d53d-7f5f-4558-ae45-e318caa33a49.html",
+     "title": "Channel 13: Israele fissa al 15 aprile la scadenza per il disarmo di Hamas"
+    },
+    {
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/",
      "title": "Israele: disarmo di Hamas entro il 15 aprile"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
+   "summary": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+   "pub_ts": 1798243924,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+     "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\""
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/25/finlandia-oggetto-abbattuto-missile-crociera-russo/",
+     "title": "L’oggetto abbattuto in Finlandia era probabilmente un missile da crociera russo"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/25/in-finlandia-abbattuto-un-missile-da-crociera-russo-helsinki-grave-ma-non-e-minaccia-militare-nato-e-ue-parlano-di-provocazione-sconsiderata/8612931/",
+     "title": "“In Finlandia abbattuto un missile da crociera russo”. Helsinki: “Grave, ma non è minaccia militare”. Nato e Ue parlano di “provocazione sconsiderata”"
     }
    ]
   },
@@ -196,45 +162,30 @@
    ]
   },
   {
-   "category": "tech",
+   "category": "politica",
    "contesto": [
     {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     }
    ],
-   "area": null,
-   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
-   "summary": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-   "pub_ts": 1798126418,
-   "n_sources": 5,
+   "area": "italia",
+   "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»",
+   "summary": "Il presidente statunitense ha detto che «capirà il da farsi». Gli Stati Uniti esercitano una pressione economica crescente sull’isola, tra sanzioni, assedio energetico e la minaccia di un attacco. «Una guerra psicologica», per L’Avana, «con la complicità dei grandi gruppi editoriali Usa»",
+   "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
+   "pub_ts": 1798143711,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-     "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy"
-    },
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html",
-     "title": "Tribunale ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0f902f4f-9dfe-4aec-ac49-8967c8772f86.html",
-     "title": "Corte ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
+     "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/",
-     "title": "Meta non può più vendere i suoi occhiali intelligenti nei Paesi Bassi"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/stop-vendita-occhiali-meta-paesi-bassi/",
-     "title": "Stop alla vendita degli occhiali Meta nei Paesi Bassi"
+     "link": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/",
+     "title": "Trump dice che deciderà nelle prossime settimane se attaccare Cuba"
     }
    ]
   },
@@ -270,22 +221,22 @@
     }
    ],
    "area": null,
-   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "summary": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni.",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-   "pub_ts": 1798131883,
+   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
+   "summary": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+   "pub_ts": 1798126418,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-     "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza"
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+     "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
-     "title": "Sam Altman propone un’agenzia federale per la sicurezza AI"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/",
+     "title": "Meta non può più vendere i suoi occhiali intelligenti nei Paesi Bassi"
     }
    ]
   },
@@ -304,6 +255,29 @@
      "name": "Rai News",
      "link": "https://www.rainews.it/video/2026/12/tennis-jannik-sinner-fa-auguri-natale-ai-tifosi-e-promette-ci-vediamo-presto-nel-2027-tg1-pascal-alia-dcbd005f-5459-4a32-8719-ea89d55a5ddc.html",
      "title": "Sinner fa gli auguri ai tifosi e promette: \"Ci vediamo presto nel 2027\""
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+   "summary": "L'ad di OpenAI chiede l'intervento del governo per vigilare sui modelli più avanzati",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+   "pub_ts": 1798131883,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+     "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza"
     }
    ]
   },
@@ -423,22 +397,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”",
-   "summary": "Il cantautore milanese torna con “Immensamente”: “Ho fatto il padre, non si può essere una rockstar e un papà presente allo stesso tempo”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580/",
-   "pub_ts": 1798207200,
-   "n_sources": 2,
-   "documented": true,
+   "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
+   "summary": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury. E così, nel decennale della sua scomparsa, George Michael viene consegnato alla storia della musica britannica dalla sua canzone “maledetta”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
+   "pub_ts": 1798216835,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580/",
-     "title": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”"
-    },
-    {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580/?rss",
-     "title": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”"
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
+     "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito"
     }
    ]
   },
@@ -446,22 +415,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Tricarico, “Immensamente”, una poesia di Natale da cantare a squarciagola",
-   "summary": "Il nuovo brano è una declamazione di tutto lo scibile umano del presente. Da recitare in piedi sulla sedia per tornare per qualche minuto alla libertà di quando ci sembrava di potere dire tutto quello che ci passava per la testa",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_immensamente_una_poesia_di_natale_da_cantare_a_squarciagola-425825584/",
-   "pub_ts": 1798207200,
-   "n_sources": 2,
-   "documented": true,
+   "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico",
+   "summary": "",
+   "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
+   "pub_ts": 1798214519,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_immensamente_una_poesia_di_natale_da_cantare_a_squarciagola-425825584/",
-     "title": "Tricarico, “Immensamente”, una poesia di Natale da cantare a squarciagola"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_immensamente_una_poesia_di_natale_da_cantare_a_squarciagola-425825584/?rss",
-     "title": "Tricarico, “Immensamente”, una poesia di Natale da cantare a squarciagola"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
+     "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico"
     }
    ]
   },
@@ -505,17 +469,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Benguella, terra incognita per Hera",
-   "summary": "L'Agenzia spaziale europea ha approvato l'estensione della missione di difesa planetaria Hera. Conclusa l'esplorazione del sistema binario Didymos-Dimorphos, la sonda farà rotta verso Benguella, un asteroide di 12 chilometri di diametro di cui non si sa praticamente nulla. Alla fine del 2028 tornerà poi sui suoi passi, per vedere se i due asteroidi nel frattempo sono cambiati",
-   "link": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/",
-   "pub_ts": 1798114934,
+   "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»",
+   "summary": "“ Buonasera a tutti e buena noche! Welcome everyone!”. Così il Papa ha salutato la folla in piazza San Pietro in un’uscita a sorpresa prima di celebrare la messa della notte...",
+   "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
+   "pub_ts": 1798145926,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Media INAF",
-     "link": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/",
-     "title": "Benguella, terra incognita per Hera"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
+     "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»"
     }
    ]
   },
@@ -532,22 +496,32 @@
     }
    ],
    "area": null,
-   "title": "Conclusa la tregua natalizia tra Russia e Ucraina",
-   "summary": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html",
-   "pub_ts": 1798233016,
-   "n_sources": 5,
+   "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
+   "summary": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni: Kiev subito sotto attacco. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "pub_ts": 1798247038,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+     "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html",
-     "title": "Conclusa la tregua natalizia tra Russia e Ucraina"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_2ba0399e-39e9-4191-be40-14b6d9917f0e.html",
+     "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/26/diretta/guerra_ucraina_russia_news_oggi-425826150/",
+     "title": "Guerra Ucraina - Russia, le news di oggi. Kiev, allarme missilistico e esplosioni dopo la fine della tregua"
     },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-natale-guerra-news_6wjnbGB3FTwxj4KJ8pmSoK",
-     "title": "Ucraina-Russia, tregua di Natale è scaduta. Mosca: \"Nessuna richiesta di prolungare cessate il fuoco\""
+     "title": "Ucraina, tregua di Natale scade e Russia colpisce Kiev: subito attacco con missili"
     },
     {
      "name": "Domani",
@@ -558,11 +532,6 @@
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/25/tregua-natale-russia-ucraina-regge/",
      "title": "La tregua di Natale tra Ucraina e Russia tutto sommato ha retto"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/25/diretta/guerra_ucraina_russia_news_oggi-425824945/",
-     "title": "Guerra Ucraina-Russia, Helsinki: “Abbattuto missile russo. E un aereo ha violato lo spazio aereo”"
     }
    ]
   },
@@ -572,16 +541,11 @@
    "area": null,
    "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
    "summary": "Fiumi usciti dagli argini, versanti collinari travolti e case abbattute in due ondate successive. È il quadro lasciato dai nubifragi che negli ultimi giorni hanno investito Kinshasa, capitale della Repubblica Democratica del Congo (Rdc), provocando almeno 115 morti e 12 dispersi. A diffondere il bilancio nella notte è stato il portavoce del governo congolese, Patrick […] L'articolo Kinshasa…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
    "pub_ts": 1798191591,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html",
-     "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa"
-    },
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
@@ -602,37 +566,28 @@
  ],
  "articles": [
   {
-   "title": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-   "description": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
-   "pub_ts": 1798226727,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
-   "description": "Le parole di Donald Trump alla Vigilia di Natale hanno alzato la tensione anche con il governo di Pechino che «continuerà a sostenere fermamente Cuba nella salvaguardia della propria sovranità nazionale e nell'opposizione a qualsiasi interferenza esterna»",
-   "pub_ts": 1798225458,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-   "description": "La presidente del Consiglio a Sarajevo visita i militari e si collega con i contingenti italiani impegnati all’estero per gli auguri di Natale. Deposta una corona per le vittime dell’incidente in elicottero impegnato nella missione europea Eufor Althea lo scorso ottobre",
-   "pub_ts": 1798144193,
-   "source": "ANSA",
+   "title": "Cuba, nave da guerra Usa avvistata al largo delle coste",
+   "link": "https://www.repubblica.it/esteri/2026/12/26/news/cuba_nave_guerra_usa-425826176/?rss",
+   "description": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\". L'Avana promette \"l'inferno sulla terra\" agli invasori. Pechino agli Usa: cessi le minacce di ricorso alla forza contro Cuba",
+   "pub_ts": 1798252800,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
    "title": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "description": "Eisenkot vede Netanyahu dopo l'incontro con Trump, 'con gli Usa creeremo un forum strategico incentrato su obiettivi di guerra'",
-   "pub_ts": 1798230348,
+   "description": "L'ambasciatore israeliano all'ONU: \"La fine della missione UNIFIL in Libano apre una nuova era\". L'incontro Eisenkot-Netanyahu durato 90 minuti. Libano, Idf: distrutti cinque tunnel di Hezbollah nel sud",
+   "pub_ts": 1798249140,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+   "description": "L’oggetto abbattuto dalla Difesa aerea della Finlandia la notte del 23 dicembre era un missile da crociera russo di tipo Kh-101 ed era carico di esplosivo. A dichiararlo è il presidente della Repubblica finlandese Alexander Stubb. “Per il momento non abbiamo motivo di ritenere che si sia trattato di un attacco deliberato contro la Finlandia […] L'articolo “In Finlandia abbattuto un missile da…",
+   "pub_ts": 1798243924,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
@@ -647,13 +602,13 @@
    "section": "politica"
   },
   {
-   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
-   "description": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
-   "pub_ts": 1798126418,
-   "source": "Repubblica Tecnologia",
+   "title": "Cuba, Trump alla Nbc: «Decisione su un intervento militare entro poche settimane»",
+   "link": "https://www.editorialedomani.it/politica/mondo/cuba-trump-poche-settimane-decisione-intervento-militare-guerra-psicologica-vyxr4xkg",
+   "description": "Il presidente statunitense ha detto che «capirà il da farsi». Gli Stati Uniti esercitano una pressione economica crescente sull’isola, tra sanzioni, assedio energetico e la minaccia di un attacco. «Una guerra psicologica», per L’Avana, «con la complicità dei grandi gruppi editoriali Usa»",
+   "pub_ts": 1798143711,
+   "source": "Domani",
    "source_priority": 1,
-   "section": "tech"
+   "section": "politica"
   },
   {
    "title": "In Spagna \"la più grande ondata di cyberattacchi della storia\": colpite anche Ikea e Iberia",
@@ -665,11 +620,11 @@
    "section": "tech"
   },
   {
-   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
-   "description": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni.",
-   "pub_ts": 1798131883,
-   "source": "ANSA Tecnologia",
+   "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015/?rss",
+   "description": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa",
+   "pub_ts": 1798126418,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -679,6 +634,15 @@
    "description": "Il videomessaggio di Jannik per Natale è dedicato a chi gli è rimasto vicino negli ultimi mesi, i più difficili della sua carriera",
    "pub_ts": 1798205580,
    "source": "Rai News",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Intelligenza artificiale, Altman propone una nuova agenzia Usa per la sicurezza",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/intelligenza-artificiale-altman-propone-una-nuova-agenzia-usa-per-la-sicurezza_abd7b4f2-78c4-4fee-bddf-183ec91dad3c.html",
+   "description": "L'ad di OpenAI chiede l'intervento del governo per vigilare sui modelli più avanzati",
+   "pub_ts": 1798131883,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -719,20 +683,20 @@
    "section": "cultura"
   },
   {
-   "title": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580/",
-   "description": "Il cantautore milanese torna con “Immensamente”: “Ho fatto il padre, non si può essere una rockstar e un papà presente allo stesso tempo”",
-   "pub_ts": 1798207200,
-   "source": "la Repubblica",
+   "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767/?rss",
+   "description": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury. E così, nel decennale della sua scomparsa, George Michael viene consegnato alla storia della musica britannica dalla sua canzone “maledetta”",
+   "pub_ts": 1798216835,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Tricarico, “Immensamente”, una poesia di Natale da cantare a squarciagola",
-   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_immensamente_una_poesia_di_natale_da_cantare_a_squarciagola-425825584/",
-   "description": "Il nuovo brano è una declamazione di tutto lo scibile umano del presente. Da recitare in piedi sulla sedia per tornare per qualche minuto alla libertà di quando ci sembrava di potere dire tutto quello che ci passava per la testa",
-   "pub_ts": 1798207200,
-   "source": "la Repubblica",
+   "title": "La società di pagamenti digitali Nexi ha detto di aver subìto un attacco informatico",
+   "link": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
+   "description": "",
+   "pub_ts": 1798214519,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -755,29 +719,29 @@
    "section": "scienza"
   },
   {
-   "title": "Benguella, terra incognita per Hera",
-   "link": "https://www.media.inaf.it/2026/12/24/benguella-terra-incognita-per-hera/",
-   "description": "L'Agenzia spaziale europea ha approvato l'estensione della missione di difesa planetaria Hera. Conclusa l'esplorazione del sistema binario Didymos-Dimorphos, la sonda farà rotta verso Benguella, un asteroide di 12 chilometri di diametro di cui non si sa praticamente nulla. Alla fine del 2028 tornerà poi sui suoi passi, per vedere se i due asteroidi nel frattempo sono cambiati",
-   "pub_ts": 1798114934,
-   "source": "Media INAF",
+   "title": "Il Papa a sorpresa sul sagrato di San Pietro: «Benvenuti!»",
+   "link": "https://www.ilsole24ore.com/art/il-papa-sorpresa-sagrato-san-pietro-benvenuti-AJ864ZwC",
+   "description": "“ Buonasera a tutti e buena noche! Welcome everyone!”. Così il Papa ha salutato la folla in piazza San Pietro in un’uscita a sorpresa prima di celebrare la messa della notte...",
+   "pub_ts": 1798145926,
+   "source": "Il Sole 24 Ore Società",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Conclusa la tregua natalizia tra Russia e Ucraina",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_2d5c3a25-7e04-4b2c-b748-12a22dffd443.html",
-   "description": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
-   "pub_ts": 1798233016,
-   "source": "ANSA Mondo",
+   "title": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/kiev-raid-russo-in-zaporizhzhia-nonostante-le-tregua-una-donna-uccisa_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+   "description": "L’oggetto colpito mercoledì scorso era un cruise di Mosca. Nato e Ue: “Mosca irresponsabile”. Oggi il caso del velivolo. Scaduta alle 22 la tregua di due giorni: Kiev subito sotto attacco. Putin firma il decreto per la coscrizione del 2027: le nuove reclute risalgono a quota 286 mila",
+   "pub_ts": 1798247038,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
    "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
    "description": "Fiumi usciti dagli argini, versanti collinari travolti e case abbattute in due ondate successive. È il quadro lasciato dai nubifragi che negli ultimi giorni hanno investito Kinshasa, capitale della Repubblica Democratica del Congo (Rdc), provocando almeno 115 morti e 12 dispersi. A diffondere il bilancio nella notte è stato il portavoce del governo congolese, Patrick […] L'articolo Kinshasa…",
    "pub_ts": 1798191591,
-   "source": "ANSA",
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   }
