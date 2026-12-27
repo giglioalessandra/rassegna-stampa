@@ -1,6 +1,6 @@
 {
- "generated_at": 1798354676,
- "updated_at": 1798354676,
+ "generated_at": 1798381495,
+ "updated_at": 1798381495,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -10,22 +10,79 @@
  "items": [
   {
    "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti",
+   "summary": "(Adnkronos) - Tre i candidati in lizza: Bogoljub Karic, del movimento Forza della Serbia-Bk; Ivica Dacic, leader del Partito Socialista di Serbia; e Radomir Saicic, professore di Chimica e deputato della Lista degli studenti, che ha conquistato la maggioranza assoluta alle parlamentari",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "pub_ts": 1798377361,
+   "n_sources": 8,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+     "title": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss",
+     "title": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
+     "title": "Urne aperte per le elezioni presidenziali in Serbia"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/serbia-elezioni-urne-voto-affluenza-candidati-lista-studenti-eh57m688",
+     "title": "Serbia al voto per scegliere il suo presidente. Favorito il candidato degli studenti"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
+     "title": "Serbia al voto, alle 12 affluenza al 12,32%. I candidati"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/27/presidenziali-serbia-2026/",
+     "title": "Alle presidenziali in Serbia gli studenti possono vincere di nuovo"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/serbia-al-voto-per-il-presidente-code-ai-seggi-fin-dal-mattino-f5c523c9-4e82-44cd-b8ef-0510e7f1aa7c.html",
+     "title": "Serbia al voto per il presidente, code ai seggi fin dal mattino"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-elezioni-2026-news-oggi_F4cZrFnlZqQutsOuOZaZv",
+     "title": "Elezioni in Serbia, urne aperte per scegliere il nuovo presidente"
+    }
+   ]
+  },
+  {
+   "category": "politica",
    "contesto": [
     {
-     "tema": "Cina e Taiwan",
-     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
    "area": "mondo",
    "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
    "summary": "L’Avana intensifica le esercitazioni militari mentre una nave da guerra è stata avvistata a 12 chilometri dall’isola. Il Pentagono parla di normali attività di addestramento ridimensionando l’episodio. Pechino avverte Washington: «Basta minacce al ricorso alla forza»",
    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-   "pub_ts": 1798353771,
+   "pub_ts": 1798366213,
    "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
+     "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
      "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola"
     },
@@ -60,73 +117,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
-   "summary": "La polizia ha annunciato il dispiegamento di oltre 2.000 agenti. L'ex primo ministro ha pubblicato un video messaggio rivolto ai manifestanti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
-   "pub_ts": 1798354605,
+   "title": "Attesa per il decreto sugli aiuti Ucraina, altolà della Lega sulle armi",
+   "summary": "Cosa ci dovrebbe essere nel nuovo decreto sugli aiuti italiani all'Ucraina e la tregua fragile nella maggioranza. Le richieste della Lega a Giorgia Meloni e perché resta ancora la spaccatura con Forza Italia",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
+   "pub_ts": 1798363673,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
-     "title": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/israele-proteste-anti-eisenkot/",
-     "title": "In Israele continuano le proteste violente contro il nuovo governo"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/israele-migliaia-in-piazza-contro-il-governo-eisenkot-su-appello-di-netanyahu-tensioni-a-tel-aviv-28f6061a-3349-4f1a-b9da-c61b64ce59c6.html",
-     "title": "Israele, migliaia in piazza contro il governo Eisenkot su appello di Netanyahu. Tensioni a Tel Aviv"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
-   "summary": "Putin riprende gli attacchi: il sindaco di Kiev denuncia danni a edifici e al sistema idroelettrico. La prossima pausa delle ostilità a Capodanno",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-   "pub_ts": 1798348718,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-     "title": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/la-guerra-russo-ucraina-tregua-finita-kiev-torna-sotto-attacco-mosca-guerra-va-avanti-zelensky-putin-prepara-massici-raid-prima-di-capodanno-in-migliaia-senza-acqua-e-luce-45b6ebbc-19ce-4055-9fb6-b337c0710cd9.html",
-     "title": "Tregua finita, Kiev torna sotto attacco. Mosca: \"Guerra va avanti\""
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
+     "title": "Attesa per il decreto sugli aiuti Ucraina, altolà della Lega sulle armi"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/26/ucraina-russia-guerra-26-dicembre-2026/",
-     "title": "Ucraina, raid della Russia alla fine della tregua. Zelensky: «Mosca sta preparando un nuovo massiccio attacco»"
+     "link": "https://www.open.online/2026/12/27/decreto-ucraina-cosa-prevede-ipotesi-liti-cdx/",
+     "title": "Aiuti all’Ucraina, perché il centrodestra rischia di litigare ancora: le condizioni di Salvini a Meloni e Tajani contro «le armi prima del voto»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/",
+     "title": "Scontro sul dl Kiev: lite tra Salvini e FI sugli aiuti dopo il voto"
     }
    ]
   },
@@ -134,36 +154,36 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
-     "tema": "Hezbollah e Libano",
-     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": "mondo",
-   "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
-   "summary": "I servizi di emergenza scavano tra le macerie: oltre al capo Hezbollah sarebbero morti anche una donna, un bambino e due giovani ragazzi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
-   "pub_ts": 1798347900,
+   "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+   "summary": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "pub_ts": 1798360963,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
-     "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+     "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/raid-idf-in-libano-media-morto-anche-un-bambino-nellattacco-a-bilal-abu-issa-78754151-99bb-4a8b-beb6-9858b5f55cf8.html",
-     "title": "Raid IDF in Libano, media: morto anche un bambino nell'attacco a Bilal Abu Issa"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/?rss",
+     "title": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/dopo-la-tregua-di-natale-raid-russi-su-kiev-almeno-undici-feriti-m4wp8s1d",
-     "title": "Dopo la tregua di Natale raid russi su Kiev, almeno undici feriti"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/",
+     "title": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
     }
    ]
   },
@@ -177,10 +197,10 @@
    ],
    "area": "italia",
    "title": "Muore investito da uno spazzaneve in manovra a Campo Felice",
-   "summary": "Stava per imboccare un sentiero in direzione del Monte Cefalone, una delle cime panoramiche del gruppo Velino-Sirente, quando è stato travolto da uno spazzaneve. È morto così, a 62 anni, un escursionista originario di Gubbio, in provincia di Perugia, vittima di un tragico incidente avvenuto nella mattinata di oggi, 26 dicembre, sulla piana di Campo […] L'articolo Travolto e ucciso da uno…",
+   "summary": "Un uomo è morto questa mattina, sabato 26 dicembre, poco dopo le 9.30, travolto da uno spazzaneve sulla piana di Campo Felice, in provincia dell’Aquila. L’incidente è avvenuto lungo la...",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html",
    "pub_ts": 1798305319,
-   "n_sources": 3,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -192,11 +212,24 @@
      "name": "Il Sole 24 Ore Società",
      "link": "https://www.ilsole24ore.com/art/campo-felice-uomo-muore-investito-uno-spazzaneve-manovra-AJs6iexC",
      "title": "Campo Felice, un uomo muore investito da uno spazzaneve in manovra"
-    },
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
+   "summary": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
+   "pub_ts": 1798366861,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/26/undefined-106/8613230/",
-     "title": "Travolto e ucciso da uno spazzaneve: escursionista di 62 anni investito in retromarcia a Campo Felice (L’Aquila)"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
+     "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi"
     }
    ]
   },
@@ -207,7 +240,7 @@
    "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
    "summary": "Funzione manda notifiche per comunicazioni non recapitate",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-   "pub_ts": 1798312164,
+   "pub_ts": 1798355641,
    "n_sources": 1,
    "documented": false,
    "sources": [
@@ -222,17 +255,17 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Apple Music: 3 mesi gratuiti per i nuovi iscritti entro il 6 gennaio",
-   "summary": "Apple Music è in offerta per un periodo di tempo limitato. La promozione, in scadenza il prossimo 6 gennaio, [affiliate_link link_id=”3420″]consente ai nuovi iscritti di beneficiare di 3 mesi gratuiti[/affiliate_link], poi il piano si rinnova a 11,99 euro al mese (piano Individuale) o 19,99 euro al mese (piano Family). Durante il periodo gratuito si ottengono […] The post Apple Music: 3 mesi…",
-   "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratuiti-nuovi-iscritti-entro-6-gennaio/",
-   "pub_ts": 1798351226,
+   "title": "Addio ai New York Cosmos: scompare la squadra di Pelé, Beckenbauer e Chinaglia",
+   "summary": "Il club cessa l'attività e non parteciperà alla Serie C americana 2027. Giocatori senza stipendio da settimane, vano il tentativo di salvataggio",
+   "link": "https://www.rainews.it/articoli/2026/12/calcio-usa-addio-ai-new-york-cosmos-scompare-la-squadra-di-pele-franz-beckenbauer-e-giorgio-chinaglia-ad349905-0c3e-4ce8-a0d1-b49c476bfc7b.html",
+   "pub_ts": 1798371660,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratuiti-nuovi-iscritti-entro-6-gennaio/",
-     "title": "Apple Music: 3 mesi gratuiti per i nuovi iscritti entro il 6 gennaio"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/calcio-usa-addio-ai-new-york-cosmos-scompare-la-squadra-di-pele-franz-beckenbauer-e-giorgio-chinaglia-ad349905-0c3e-4ce8-a0d1-b49c476bfc7b.html",
+     "title": "Addio ai New York Cosmos: scompare la squadra di Pelé, Beckenbauer e Chinaglia"
     }
    ]
   },
@@ -240,35 +273,45 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "L'AI e l'organizzazioni delle immagini di San Pietro",
-   "summary": "I visitatori pongono una domanda sulla Basilica di San Pietro e la risposta arriva solo da fonti certe, con una citazione che mostra esattamente da dove deriva.",
-   "link": "https://www.rainews.it/video/2026/12/lai-e-lorganizzazioni-delle-immagini-di-san-pietro-cca91e2e-b6bd-4947-848f-58b5862e567f.html",
-   "pub_ts": 1798315320,
+   "title": "L’azienda del mondo delle AI poco nota ma che dovreste conoscere",
+   "summary": "CoreWeave è diventata enorme con un modello di business rischioso, per lei e per tutto il settore",
+   "link": "https://www.ilpost.it/2026/12/27/coreweave-modello-rischio/",
+   "pub_ts": 1798369539,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/lai-e-lorganizzazioni-delle-immagini-di-san-pietro-cca91e2e-b6bd-4947-848f-58b5862e567f.html",
-     "title": "L'AI e l'organizzazioni delle immagini di San Pietro"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/27/coreweave-modello-rischio/",
+     "title": "L’azienda del mondo delle AI poco nota ma che dovreste conoscere"
     }
    ]
   },
   {
-   "category": "tech",
+   "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "La Basilica di San Pietro ha un gemello digitale grazie all'AI",
-   "summary": "Dall'idea della condivisione, parola che tanto amava Papa Francesco, nasce questa idea, proprio sotto il suo pontificato, e che vede coinvolta la Fabbrica di San Pietro, Microsoft e Iconem. Un ruolo centrale l'ha svolto l'AI",
-   "link": "https://www.rainews.it/articoli/2026/12/la-basilica-di-san-pietro-ha-un-gemello-digitale-grazie-allai-5c48e7d1-d774-49e6-835b-1e6c5f6fa27d.html",
-   "pub_ts": 1798311660,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
+   "summary": "Una notte romana dell’inverno 1980, una Fiat 500 parcheggiata vicino all’Isola Tiberina e Rudolf Nureyev che raccoglie un foglio di giornale dall’asfalto per improvvisare un palcoscenico sotto il cielo scuro. Seduta dritta in poltrona senza mai appoggiare la schiena, a 91 anni Milena Vukotic apre così la lunga conversazione con Repubblica, restituendo intatto un ricordo […] L'articolo “Io la vita…",
+   "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/",
+   "pub_ts": 1798374989,
+   "n_sources": 3,
+   "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/la-basilica-di-san-pietro-ha-un-gemello-digitale-grazie-allai-5c48e7d1-d774-49e6-835b-1e6c5f6fa27d.html",
-     "title": "La Basilica di San Pietro ha un gemello digitale grazie all'AI"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/",
+     "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/?rss",
+     "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/io-la-vita-me-la-sono-goduta-mi-misero-lamianto-sulla-schiena-una-cosa-pericolosissima-sarebbe-bastata-una-scintilla-per-finire-male-per-strada-mi-chiamano-tutti-pina-come-la-moglie-di-fantoz/8613620/",
+     "title": "“Io la vita me la sono goduta. Mi misero l’amianto sulla schiena, una cosa pericolosissima, sarebbe bastata una scintilla per finire male. Per strada mi chiamano tutti Pina, come la moglie di Fantozzi”: Milena Vukotic si racconta"
     }
    ]
   },
@@ -309,22 +352,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill",
-   "summary": "Attore, grandissimo stuntman, si è spento in Francia a 91 anni. In quasi 90 film ha dato volto ai pistoleri e agli scagnozzi delle celebri commedie d’azione. Sempre temibili “villain”",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-   "pub_ts": 1798293057,
+   "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv",
+   "summary": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”, evocando i contrasti con gli attori dei film tratti dai romanzi. Ecco anche le reazioni dei media inglesi e dei fan alle prime due puntate della serie Hbo Max",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
+   "pub_ts": 1798373502,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-     "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill"
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
+     "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/addio-riccardo-pizzuti-cattivo-film-bud-spencer-e-terence-hill-AJs11QxC",
-     "title": "Addio a Riccardo Pizzuti, il cattivo dei film con Bud Spencer e Terence Hill"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/",
+     "title": "Che cosa si dice sui primi episodi della nuova serie di Harry Potter"
     }
    ]
   },
@@ -332,17 +375,40 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Bespaloff, l'umanesimo una risposta contro la barbarie",
-   "summary": "Saggio di Guarnieri, impegnata nella ricostruzione di vita e opere della filosofa",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/bespaloff-lumanesimo-una-risposta-contro-la-barbarie_04262ec1-075b-44a7-b710-10678ecf4eee.html",
-   "pub_ts": 1798312042,
+   "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”",
+   "summary": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/",
+   "pub_ts": 1798307831,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/",
+     "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/?rss",
+     "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Arte, eventi per 250 anni di Lorenzo Bartolini interprete del 'bello naturale'",
+   "summary": "E' stato uno dei maggiori scultori dell'800, Firenze lo celebra nel mese di gennaio 2027",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/arte-eventi-per-250-anni-di-lorenzo-bartolini-interprete-del-bello_1584f29a-5393-49eb-8cfb-a10699961403.html",
+   "pub_ts": 1798375862,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/bespaloff-lumanesimo-una-risposta-contro-la-barbarie_04262ec1-075b-44a7-b710-10678ecf4eee.html",
-     "title": "Bespaloff, l'umanesimo una risposta contro la barbarie"
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/arte-eventi-per-250-anni-di-lorenzo-bartolini-interprete-del-bello_1584f29a-5393-49eb-8cfb-a10699961403.html",
+     "title": "Arte, eventi per 250 anni di Lorenzo Bartolini interprete del 'bello naturale'"
     }
    ]
   },
@@ -350,53 +416,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg",
-   "summary": "Una conferenza che lo storico, morto a giugno 2026, doveva tenere l'1 aprile 2026 a Parigi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
-   "pub_ts": 1798312030,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
-     "title": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Greg, \"il mio Poirot umano, oggi troppa ipocrisia e cancel culture\"",
-   "summary": "In scena fino al 10 gennaio al Teatro Brancaccio di Roma",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/26/greg-il-mio-poirot-umano-oggi-troppa-ipocrisia-e-cancel-culture_41a0c74a-118b-4169-abf0-0e95a7fd3ecd.html",
-   "pub_ts": 1798311854,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/26/greg-il-mio-poirot-umano-oggi-troppa-ipocrisia-e-cancel-culture_41a0c74a-118b-4169-abf0-0e95a7fd3ecd.html",
-     "title": "Greg, \"il mio Poirot umano, oggi troppa ipocrisia e cancel culture\""
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Anthony Ippolito, 'Stallone mi ha raccontato gli anni più bui della sua vita'",
-   "summary": "Candidato a Critics Choice e Golden Globe, dal 31 dicembre in sala con 'Rocky sono io'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/anthony-ippolito-stallone-mi-ha-raccontato-gli-anni-piu-bui-della-sua_5da17e87-9d39-4627-b29d-6ef29516aa22.html",
-   "pub_ts": 1798311831,
+   "title": "\"Bentornati al Sud\" supera i 5 milioni di euro di incasso in due giorni",
+   "summary": "La commedia conferma gli ottimi incassi anche a Santo Stefano",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/bentornati-al-sud-supera-i-5-milioni-di-euro-di-incasso-in-due-giorni_da4645c8-0c74-4bdf-838d-ff71d3abe8f8.html",
+   "pub_ts": 1798375785,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/anthony-ippolito-stallone-mi-ha-raccontato-gli-anni-piu-bui-della-sua_5da17e87-9d39-4627-b29d-6ef29516aa22.html",
-     "title": "Anthony Ippolito, 'Stallone mi ha raccontato gli anni più bui della sua vita'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/bentornati-al-sud-supera-i-5-milioni-di-euro-di-incasso-in-due-giorni_da4645c8-0c74-4bdf-838d-ff71d3abe8f8.html",
+     "title": "\"Bentornati al Sud\" supera i 5 milioni di euro di incasso in due giorni"
     }
    ]
   },
@@ -405,10 +435,10 @@
    "contesto": [],
    "area": null,
    "title": "Aumentano i ricoveri ospedalieri per Covid, passati dal 4% di novembre al 10%",
-   "summary": "Il Covid torna a pesare sugli ospedali italiani. Nelle ultime settimane è aumentata la quota di pazienti ricoverati per l’infezione da SARS-CoV-2 e il fenomeno si riflette soprattutto sui reparti di medicina interna, dove vengono assistite persone spesso fragili e con quadri clinici complessi. A fotografare la situazione è un’indagine condotta dai medici internisti ospedalieri […] L'articolo…",
+   "summary": "Allerta internisti. Iss, 740mila casi da inizio stagione contro 625mila di influenza",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/covid-ricoveri-ospedalieri-in-aumento-toccano-il-10_45d6ad54-8504-433b-84b7-16e8a4ab39d6.html",
    "pub_ts": 1798313496,
-   "n_sources": 3,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -417,37 +447,9 @@
      "title": "Aumentano i ricoveri ospedalieri per Covid, passati dal 4% di novembre al 10%"
     },
     {
-     "name": "ANSA",
+     "name": "ANSA Cronaca",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ricoveri-ospedalieri-per-il-covid-in-aumento-toccano-il-10_92d4b01a-47f3-4f23-ab03-25be0cc437ab.html",
      "title": "Aumentano i casi di Covid, i ricoveri ospedalieri in crescita del 10%"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/26/covid-ricoveri-aumento-picco-notizie/8613237/",
-     "title": "Covid, aumentano i ricoveri in ospedale: in due settimane passati dal 4 al 10%. Pregliasco: “Atteso il picco tra fine dicembre e gennaio”"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
-   "summary": "Segnati 36,6 gradi, record degli ultimi 83 anni. Allerta afa anche a Rio",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html",
-   "pub_ts": 1798282519,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html",
-     "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre"
-    },
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_54ad8173-4aef-4fde-9e06-2e648d6f5fb0.html",
-     "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre"
     }
    ]
   },
@@ -457,11 +459,16 @@
    "area": null,
    "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
    "summary": "Il programma Erasmus+ Sport dell'Ue riunisce giovani tra 11 e 17 anni da 5 Paesi",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/salute_bambini/news/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_6377f178-e37d-495e-ab94-19d68ab59020.html",
-   "pub_ts": 1798311805,
-   "n_sources": 1,
-   "documented": false,
+   "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
+   "pub_ts": 1798312974,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
+     "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria"
+    },
     {
      "name": "ANSA Salute",
      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/salute_bambini/news/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_6377f178-e37d-495e-ab94-19d68ab59020.html",
@@ -470,115 +477,151 @@
    ]
   },
   {
-   "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Medio Oriente",
-     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
-    }
-   ],
+   "category": "scienza",
+   "contesto": [],
    "area": null,
-   "title": "L'esercito yemenita: '7 morti e 60 feriti in un raid Houthi su una scuola con sfollati a Taiz'",
-   "summary": "Due donne sono morte e altre 24 persone sono rimaste ferite a Riad, capitale dell’Arabia Saudita, per la caduta dei frammenti di un missile intercettato dalla difesa aerea saudita e attribuito ai ribelli Houthi dello Yemen. Secondo la Protezione civile saudita, le due vittime sono una cittadina egiziana e una siriana, mentre tra i feriti, […] L'articolo Guerra in Yemen, sette morti e 60 feriti in…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/lesercito-yemenita-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_e67d5adf-c1f2-4af8-ab33-65c0a72872af.html",
-   "pub_ts": 1798307088,
-   "n_sources": 5,
-   "documented": true,
+   "title": "Accensione e decollo del nuovo razzo russo Sojuz-2 verso lo spazio",
+   "summary": "La Russia ha reso noto di aver lanciato nello spazio un razzo Sojuz-2.1b dal cosmodromo di Pleseck, trasportando un satellite che sarà utilizzato dal Ministero della Difesa del Paese",
+   "link": "https://www.rainews.it/video/2026/12/accensione-e-decollo-del-nuovo-razzo-russo-sojuz-2-verso-lo-spazio-pleseck-5cabc715-df61-4e0a-a53a-43e057fd9859.html",
+   "pub_ts": 1798358340,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/lesercito-yemenita-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_e67d5adf-c1f2-4af8-ab33-65c0a72872af.html",
-     "title": "L'esercito yemenita: '7 morti e 60 feriti in un raid Houthi su una scuola con sfollati a Taiz'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html",
-     "title": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/gli-houthi-lanciano-un-missile-su-riad-due-morti-e-24-feriti-tensioni-in-iraq-con-milizie-filoiraniane-hl7dc8m6",
-     "title": "Gli Houthi lanciano un missile su Riad: due morti e 24 feriti. Tensioni in Iraq con milizie filoiraniane"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/arabia-saudita-missile-houthi-riad-morti-feriti_5wmXFYAXFU3NMeqFmmzXlX",
-     "title": "Missile degli Houthi su Riad: 2 donne morte e 24 feriti dopo l'intercettazione"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/26/guerra-yemen-houthi-taiz-notizie/8613206/",
-     "title": "Guerra in Yemen, sette morti e 60 feriti in una scuola a Taiz. Due vittime a Riad dopo l’intercettazione di un missile degli Houthi"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/accensione-e-decollo-del-nuovo-razzo-russo-sojuz-2-verso-lo-spazio-pleseck-5cabc715-df61-4e0a-a53a-43e057fd9859.html",
+     "title": "Accensione e decollo del nuovo razzo russo Sojuz-2 verso lo spazio"
     }
    ]
   },
   {
    "category": "cronaca",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
    "area": null,
-   "title": "Incendio in casa, morti intossicati genitori e bambino di 8 anni",
-   "summary": "Il rogo è divampato la notte di Natale; altre sette persone sono state tratte in salvo e trasportate in ospedale",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
-   "pub_ts": 1798309291,
-   "n_sources": 4,
+   "title": "Ucraina, Putin: 'Prima arriva la pace meglio è, mi fido di Trump'",
+   "summary": "Dopo la tregua di 48 ore, Russia e Ucraina si accusano di aver violato l’accordo. Nelle città ucraine si contano i nuovi morti e i nuovi feriti per i raid. Intanto, in Finlandia, non viene escluso alcuno scenario riguardo la violazione dello spazio aereo del paese da parte del missile russo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/zelensky-in-7-giorni-oltre-2.800-droni-bombe-e-missili-sullucraina-nonostante-tregua_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+   "pub_ts": 1798380508,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
-     "title": "Incendio in casa, morti intossicati genitori e bambino di 8 anni"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/zelensky-in-7-giorni-oltre-2.800-droni-bombe-e-missili-sullucraina-nonostante-tregua_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+     "title": "Ucraina, Putin: 'Prima arriva la pace meglio è, mi fido di Trump'"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_25e9b2ba-a548-4e04-831e-3592f6674bfd.html",
-     "title": "++ Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano ++"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/kiev-blackout-nella-capitale-e-in-altre-6-regioni-a-causa-degli-attacchi-russi_a83b3c0a-0b01-4ceb-bfe0-b795cee13c9f.html",
+     "title": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/26/incendio-casa-riposo-brasile-morti/",
-     "title": "In Brasile almeno 14 persone sono morte nell’incendio di una casa di riposo"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-ultime-notizie-27-dicembre-2026_7LCB9KNeCYlj1KQztKS9vf",
+     "title": "Ucraina, nuovi attacchi russi: ancora morti e blackout. Putin: \"Spero che la pace arrivi presto, mi fido di Trump\""
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/padre-madre-e-figlio-8-anni-morti-intossicati-cagliaritano-AJ6mANxC",
-     "title": "Padre, madre e figlio di 8 anni morti intossicati nel Cagliaritano"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/diretta/guerra_ucraina_russia_news_oggi-425827760/",
+     "title": "Guerra Ucraina - Russia. Putin: “Prima arriva la pace, meglio è. Mi fido di Trump, c’è chimica”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/le-bombe-di-putin-sul-natale-kiev-al-buio-dopo-i-raid-russi-jan7x0ru",
+     "title": "Le bombe di Putin sul Natale: Kiev al buio dopo i raid russi"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/12/27/attacchi-russi-in-ucraina-quattro-morti-a-kharkiv-kiev-blackout-nella-capitale-e-in-altre-sei-regioni/8613594/",
+     "title": "Attacchi russi in Ucraina, 4 morti e blackout a Kiev. Putin: “Pace? Spero il prima possibile. Mi fido di Trump, c’è alchimia”. La Polonia chiede più difesa Nato sul confine orientale"
+    }
+   ]
+  },
+  {
+   "category": "cronaca",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    },
+    {
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+    }
+   ],
+   "area": null,
+   "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah",
+   "summary": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
+   "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
+   "pub_ts": 1798378962,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
+     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/lieberman-continueremo-a-colpire-i-nostri-nemici-senza-pieta_62cd5dcd-1171-4ff8-8377-51a6d5b54c05.html",
+     "title": "Lieberman, 'continueremo a colpire i nostri nemici senza pietà'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/attacchi-libano-israele-idf-ultime-notizie-oggi-27-dicembre-add1vp5z",
+     "title": "Escalation di attacchi israeliani in Libano, ucciso vertice di Hezbollah. Lieberman: «Colpiremo i nemici senza pietà»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/",
+     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-   "description": "L’Avana intensifica le esercitazioni militari mentre una nave da guerra è stata avvistata a 12 chilometri dall’isola. Il Pentagono parla di normali attività di addestramento ridimensionando l’episodio. Pechino avverte Washington: «Basta minacce al ricorso alla forza»",
-   "pub_ts": 1798353771,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
-   "description": "La polizia ha annunciato il dispiegamento di oltre 2.000 agenti. L'ex primo ministro ha pubblicato un video messaggio rivolto ai manifestanti",
-   "pub_ts": 1798354605,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Tregua finita, Kiev torna sotto attacco. Mosca: 'La guerra va avanti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-   "description": "Putin riprende gli attacchi: il sindaco di Kiev denuncia danni a edifici e al sistema idroelettrico. La prossima pausa delle ostilità a Capodanno",
-   "pub_ts": 1798348718,
+   "title": "Urne aperte in Serbia per eleggere il nuovo presidente, verso una nuova vittoria degli studenti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "description": "(Adnkronos) - Tre i candidati in lizza: Bogoljub Karic, del movimento Forza della Serbia-Bk; Ivica Dacic, leader del Partito Socialista di Serbia; e Radomir Saicic, professore di Chimica e deputato della Lista degli studenti, che ha conquistato la maggioranza assoluta alle parlamentari",
+   "pub_ts": 1798377361,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_e49f0bf7-3835-4f9f-8329-0c70b49e7ee8.html",
-   "description": "I servizi di emergenza scavano tra le macerie: oltre al capo Hezbollah sarebbero morti anche una donna, un bambino e due giovani ragazzi",
-   "pub_ts": 1798347900,
+   "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+   "description": "L’Avana intensifica le esercitazioni militari mentre una nave da guerra è stata avvistata a 12 chilometri dall’isola. Il Pentagono parla di normali attività di addestramento ridimensionando l’episodio. Pechino avverte Washington: «Basta minacce al ricorso alla forza»",
+   "pub_ts": 1798366213,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Attesa per il decreto sugli aiuti Ucraina, altolà della Lega sulle armi",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
+   "description": "Cosa ci dovrebbe essere nel nuovo decreto sugli aiuti italiani all'Ucraina e la tregua fragile nella maggioranza. Le richieste della Lega a Giorgia Meloni e perché resta ancora la spaccatura con Forza Italia",
+   "pub_ts": 1798363673,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+   "description": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
+   "pub_ts": 1798360963,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
@@ -586,47 +629,56 @@
   {
    "title": "Muore investito da uno spazzaneve in manovra a Campo Felice",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html",
-   "description": "Stava per imboccare un sentiero in direzione del Monte Cefalone, una delle cime panoramiche del gruppo Velino-Sirente, quando è stato travolto da uno spazzaneve. È morto così, a 62 anni, un escursionista originario di Gubbio, in provincia di Perugia, vittima di un tragico incidente avvenuto nella mattinata di oggi, 26 dicembre, sulla piana di Campo […] L'articolo Travolto e ucciso da uno…",
+   "description": "Un uomo è morto questa mattina, sabato 26 dicembre, poco dopo le 9.30, travolto da uno spazzaneve sulla piana di Campo Felice, in provincia dell’Aquila. L’incidente è avvenuto lungo la...",
    "pub_ts": 1798305319,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-   "description": "Funzione manda notifiche per comunicazioni non recapitate",
-   "pub_ts": 1798312164,
+   "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
+   "description": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
+   "pub_ts": 1798366861,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Apple Music: 3 mesi gratuiti per i nuovi iscritti entro il 6 gennaio",
-   "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratuiti-nuovi-iscritti-entro-6-gennaio/",
-   "description": "Apple Music è in offerta per un periodo di tempo limitato. La promozione, in scadenza il prossimo 6 gennaio, [affiliate_link link_id=”3420″]consente ai nuovi iscritti di beneficiare di 3 mesi gratuiti[/affiliate_link], poi il piano si rinnova a 11,99 euro al mese (piano Individuale) o 19,99 euro al mese (piano Family). Durante il periodo gratuito si ottengono […] The post Apple Music: 3 mesi…",
-   "pub_ts": 1798351226,
-   "source": "Punto Informatico",
+   "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
+   "description": "Funzione manda notifiche per comunicazioni non recapitate",
+   "pub_ts": 1798355641,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "L'AI e l'organizzazioni delle immagini di San Pietro",
-   "link": "https://www.rainews.it/video/2026/12/lai-e-lorganizzazioni-delle-immagini-di-san-pietro-cca91e2e-b6bd-4947-848f-58b5862e567f.html",
-   "description": "I visitatori pongono una domanda sulla Basilica di San Pietro e la risposta arriva solo da fonti certe, con una citazione che mostra esattamente da dove deriva.",
-   "pub_ts": 1798315320,
+   "title": "Addio ai New York Cosmos: scompare la squadra di Pelé, Beckenbauer e Chinaglia",
+   "link": "https://www.rainews.it/articoli/2026/12/calcio-usa-addio-ai-new-york-cosmos-scompare-la-squadra-di-pele-franz-beckenbauer-e-giorgio-chinaglia-ad349905-0c3e-4ce8-a0d1-b49c476bfc7b.html",
+   "description": "Il club cessa l'attività e non parteciperà alla Serie C americana 2027. Giocatori senza stipendio da settimane, vano il tentativo di salvataggio",
+   "pub_ts": 1798371660,
    "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "La Basilica di San Pietro ha un gemello digitale grazie all'AI",
-   "link": "https://www.rainews.it/articoli/2026/12/la-basilica-di-san-pietro-ha-un-gemello-digitale-grazie-allai-5c48e7d1-d774-49e6-835b-1e6c5f6fa27d.html",
-   "description": "Dall'idea della condivisione, parola che tanto amava Papa Francesco, nasce questa idea, proprio sotto il suo pontificato, e che vede coinvolta la Fabbrica di San Pietro, Microsoft e Iconem. Un ruolo centrale l'ha svolto l'AI",
-   "pub_ts": 1798311660,
-   "source": "Rai News",
+   "title": "L’azienda del mondo delle AI poco nota ma che dovreste conoscere",
+   "link": "https://www.ilpost.it/2026/12/27/coreweave-modello-rischio/",
+   "description": "CoreWeave è diventata enorme con un modello di business rischioso, per lei e per tutto il settore",
+   "pub_ts": 1798369539,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "tech"
+  },
+  {
+   "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
+   "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/",
+   "description": "Una notte romana dell’inverno 1980, una Fiat 500 parcheggiata vicino all’Isola Tiberina e Rudolf Nureyev che raccoglie un foglio di giornale dall’asfalto per improvvisare un palcoscenico sotto il cielo scuro. Seduta dritta in poltrona senza mai appoggiare la schiena, a 91 anni Milena Vukotic apre così la lunga conversazione con Repubblica, restituendo intatto un ricordo […] L'articolo “Io la vita…",
+   "pub_ts": 1798374989,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "cultura"
   },
   {
    "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre",
@@ -638,46 +690,37 @@
    "section": "cultura"
   },
   {
-   "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill",
-   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425/?rss",
-   "description": "Attore, grandissimo stuntman, si è spento in Francia a 91 anni. In quasi 90 film ha dato volto ai pistoleri e agli scagnozzi delle celebri commedie d’azione. Sempre temibili “villain”",
-   "pub_ts": 1798293057,
+   "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
+   "description": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”, evocando i contrasti con gli attori dei film tratti dai romanzi. Ecco anche le reazioni dei media inglesi e dei fan alle prime due puntate della serie Hbo Max",
+   "pub_ts": 1798373502,
    "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Bespaloff, l'umanesimo una risposta contro la barbarie",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/bespaloff-lumanesimo-una-risposta-contro-la-barbarie_04262ec1-075b-44a7-b710-10678ecf4eee.html",
-   "description": "Saggio di Guarnieri, impegnata nella ricostruzione di vita e opere della filosofa",
-   "pub_ts": 1798312042,
+   "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”",
+   "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/",
+   "description": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
+   "pub_ts": 1798307831,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Arte, eventi per 250 anni di Lorenzo Bartolini interprete del 'bello naturale'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/arte-eventi-per-250-anni-di-lorenzo-bartolini-interprete-del-bello_1584f29a-5393-49eb-8cfb-a10699961403.html",
+   "description": "E' stato uno dei maggiori scultori dell'800, Firenze lo celebra nel mese di gennaio 2027",
+   "pub_ts": 1798375862,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
-   "description": "Una conferenza che lo storico, morto a giugno 2026, doveva tenere l'1 aprile 2026 a Parigi",
-   "pub_ts": 1798312030,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Greg, \"il mio Poirot umano, oggi troppa ipocrisia e cancel culture\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/26/greg-il-mio-poirot-umano-oggi-troppa-ipocrisia-e-cancel-culture_41a0c74a-118b-4169-abf0-0e95a7fd3ecd.html",
-   "description": "In scena fino al 10 gennaio al Teatro Brancaccio di Roma",
-   "pub_ts": 1798311854,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Anthony Ippolito, 'Stallone mi ha raccontato gli anni più bui della sua vita'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/anthony-ippolito-stallone-mi-ha-raccontato-gli-anni-piu-bui-della-sua_5da17e87-9d39-4627-b29d-6ef29516aa22.html",
-   "description": "Candidato a Critics Choice e Golden Globe, dal 31 dicembre in sala con 'Rocky sono io'",
-   "pub_ts": 1798311831,
+   "title": "\"Bentornati al Sud\" supera i 5 milioni di euro di incasso in due giorni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/bentornati-al-sud-supera-i-5-milioni-di-euro-di-incasso-in-due-giorni_da4645c8-0c74-4bdf-838d-ff71d3abe8f8.html",
+   "description": "La commedia conferma gli ottimi incassi anche a Santo Stefano",
+   "pub_ts": 1798375785,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
@@ -685,45 +728,45 @@
   {
    "title": "Aumentano i ricoveri ospedalieri per Covid, passati dal 4% di novembre al 10%",
    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/26/covid-ricoveri-ospedalieri-in-aumento-toccano-il-10_45d6ad54-8504-433b-84b7-16e8a4ab39d6.html",
-   "description": "Il Covid torna a pesare sugli ospedali italiani. Nelle ultime settimane è aumentata la quota di pazienti ricoverati per l’infezione da SARS-CoV-2 e il fenomeno si riflette soprattutto sui reparti di medicina interna, dove vengono assistite persone spesso fragili e con quadri clinici complessi. A fotografare la situazione è un’indagine condotta dai medici internisti ospedalieri […] L'articolo…",
+   "description": "Allerta internisti. Iss, 740mila casi da inizio stagione contro 625mila di influenza",
    "pub_ts": 1798313496,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_f1e59b6c-0758-4134-a728-f29314c886b5.html",
-   "description": "Segnati 36,6 gradi, record degli ultimi 83 anni. Allerta afa anche a Rio",
-   "pub_ts": 1798282519,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
    "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/salute_bambini/news/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_6377f178-e37d-495e-ab94-19d68ab59020.html",
+   "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
    "description": "Il programma Erasmus+ Sport dell'Ue riunisce giovani tra 11 e 17 anni da 5 Paesi",
-   "pub_ts": 1798311805,
-   "source": "ANSA Salute",
+   "pub_ts": 1798312974,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "L'esercito yemenita: '7 morti e 60 feriti in un raid Houthi su una scuola con sfollati a Taiz'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/lesercito-yemenita-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_e67d5adf-c1f2-4af8-ab33-65c0a72872af.html",
-   "description": "Due donne sono morte e altre 24 persone sono rimaste ferite a Riad, capitale dell’Arabia Saudita, per la caduta dei frammenti di un missile intercettato dalla difesa aerea saudita e attribuito ai ribelli Houthi dello Yemen. Secondo la Protezione civile saudita, le due vittime sono una cittadina egiziana e una siriana, mentre tra i feriti, […] L'articolo Guerra in Yemen, sette morti e 60 feriti in…",
-   "pub_ts": 1798307088,
+   "title": "Accensione e decollo del nuovo razzo russo Sojuz-2 verso lo spazio",
+   "link": "https://www.rainews.it/video/2026/12/accensione-e-decollo-del-nuovo-razzo-russo-sojuz-2-verso-lo-spazio-pleseck-5cabc715-df61-4e0a-a53a-43e057fd9859.html",
+   "description": "La Russia ha reso noto di aver lanciato nello spazio un razzo Sojuz-2.1b dal cosmodromo di Pleseck, trasportando un satellite che sarà utilizzato dal Ministero della Difesa del Paese",
+   "pub_ts": 1798358340,
+   "source": "Rai News",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Ucraina, Putin: 'Prima arriva la pace meglio è, mi fido di Trump'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/zelensky-in-7-giorni-oltre-2.800-droni-bombe-e-missili-sullucraina-nonostante-tregua_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+   "description": "Dopo la tregua di 48 ore, Russia e Ucraina si accusano di aver violato l’accordo. Nelle città ucraine si contano i nuovi morti e i nuovi feriti per i raid. Intanto, in Finlandia, non viene escluso alcuno scenario riguardo la violazione dello spazio aereo del paese da parte del missile russo",
+   "pub_ts": 1798380508,
    "source": "ANSA",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Incendio in casa, morti intossicati genitori e bambino di 8 anni",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/padre-madre-e-figlio-di-8-anni-morti-intossicati-nel-cagliaritano_8839a765-3e80-47c6-a22e-9856f0753d61.html",
-   "description": "Il rogo è divampato la notte di Natale; altre sette persone sono state tratte in salvo e trasportate in ospedale",
-   "pub_ts": 1798309291,
-   "source": "ANSA",
+   "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah",
+   "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
+   "description": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
+   "pub_ts": 1798378962,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "cronaca"
   }
