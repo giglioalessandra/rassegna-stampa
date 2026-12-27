@@ -1,6 +1,6 @@
 {
- "generated_at": 1798399938,
- "updated_at": 1798399938,
+ "generated_at": 1798414665,
+ "updated_at": 1798414665,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -10,39 +10,64 @@
  "items": [
   {
    "category": "politica",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
    "area": "mondo",
-   "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
-   "summary": "Alle 12 ha votato il 12,32% degli elettori registrati per le elezioni presidenziali anticipate in Serbia. Il dato, sottolinea il portale serbo Politika, è di oltre il 22% inferiore rispetto...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
-   "pub_ts": 1798399013,
-   "n_sources": 5,
+   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+   "summary": "Radomir Saičić è stato eletto sesto presidente della Serbia con più dell’80% dei voti, secondo le prime proiezioni diffuse dalla Crta, l’organizzazione indipendente serba che monitora le elezioni. Si completa così la vittoria elettorale del Movimento degli studenti e della Lista Studentesca che lo hanno scelto per portare avanti la loro “rivoluzione dal basso” nel […] L'articolo Serbia, il…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "pub_ts": 1798409100,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
-     "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/la-serbia-elegge-il-nuovo-presidente-verso-una-nuova-vittoria-degli-studenti_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-     "title": "In Serbia alle 12 crolla l'affluenza alle presidenziali rispetto alle politiche"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+     "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia"
     },
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_voto_presidenziali_studenti_affluenza_sfida_vucic_boicotta_urne-425828333/?rss",
-     "title": "Serbia al voto per le presidenziali. Favoriti gli Studenti, ma la vera sfida sarà l’affluenza"
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/?rss",
+     "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/serbia-trionfa-il-candidato-degli-studenti-saicic-nuovo-presidente-f34df2e0-179a-40e7-b0b5-aebb98952116.html",
+     "title": "Serbia, trionfa il candidato degli studenti: Saicic nuovo presidente"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/27/saicic-vince-elezioni-serbia/",
+     "title": "In Serbia gli studenti hanno vinto anche le presidenziali"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
+     "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-serbia-vittoria-presidenziali-risultati-affluenza-cco3k9go",
+     "title": "Serbia, Saičić eletto nuovo presidente con l’83,7 per cento dei voti"
     },
     {
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
-     "title": "Serbia al voto, alle 12 affluenza al 12,32%. I candidati"
+     "title": "Saicic eletto presidente della Serbia con l’83,7% dei voti"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/presidenziali-serbia-2026/",
-     "title": "Alle presidenziali in Serbia gli studenti possono vincere di nuovo"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-elezioni-2026-news-oggi_F4cZrFnlZqQutsOuOZaZv",
+     "title": "Elezioni in Serbia, Saicic vince le presidenziali: \"Chi ha votato oggi desidera un Paese migliore\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
+     "title": "Serbia, il candidato degli studenti Radomir Saicic eletto presidente con più dell’80% dei voti. Ma crolla l’affluenza dopo il boicottaggio di Vucic"
     }
    ]
   },
@@ -50,36 +75,51 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
-   "area": "mondo",
-   "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
-   "summary": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "pub_ts": 1798360963,
-   "n_sources": 3,
+   "area": "italia",
+   "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+   "summary": "“Meloni e Tajani rompano il silenzio: l’Italia invii subito a Cuba un piano straordinario di aiuti alimentari e sanitari, con cibo, farmaci e attrezzature per gli ospedali. Chi tace oggi è complice”. È il deputato di Alleanza Verdi e Sinistra Angelo Bonelli a farsi portavoce della protesta delle opposizioni di fronte alle minacce di un […] L'articolo “Trump si sta comportando da criminale di…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+   "pub_ts": 1798416000,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-     "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/?rss",
-     "title": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+     "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/",
-     "title": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/",
+     "title": "Trump, la minaccia a Cuba: “Produce droni e missili”. Ma i repubblicani lo frenano"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-ultime-news-oggi-27-dicembre_XHAnmGCJ0jrcGkOqNXRUq",
+     "title": "Cuba, Trump: \"Stanno costruendo missili e droni, c'è opportunità per liberarla\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/il-congresso-avverte-trump-non-ci-sono-minacce-imminenti-su-cuba-iw71ay3x",
+     "title": "Il Congresso avverte Trump: «Non ci sono minacce imminenti su Cuba»"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
+     "title": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/cuba-minacce-usa-meloni-silenzio-notizie/8613646/",
+     "title": "“Trump si sta comportando da criminale di guerra, andrebbe processato”: Avs e M5s contro il silenzio di Meloni sulle minacce a Cuba"
     }
    ]
   },
@@ -96,27 +136,79 @@
     }
    ],
    "area": "mondo",
-   "title": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”",
-   "summary": "L’Avana intensifica le esercitazioni militari mentre una nave da guerra è stata avvistata a 12 chilometri dall’isola. Il Pentagono parla di normali attività di addestramento ridimensionando l’episodio. Pechino avverte Washington: «Basta minacce al ricorso alla forza»",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/?rss",
-   "pub_ts": 1798329600,
+   "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
+   "summary": "Con la stretta all’esportazione di chip, un attacco della Cina a Taiwan è “inevitabile”. Questo il messaggio lanciato da Donald Trump ai repubblicani durante le feste, sollecitando un incontro di emergenza con i membri della Camera e del Senato visto che il provvedimento approvato dal Congresso ha accresciuto la tensione della Cina nei confronti degli […] L'articolo Taiwan, Trump avverte i…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
+   "pub_ts": 1798409703,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
+     "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+     "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/trump-non-firma-la-stretta-sui-chip-avanzati-danneggia-i-rapporti-con-la-cina-eaf0e32e-31a8-453c-8522-5c19a38475a0.html",
+     "title": "Trump non firma la stretta sui chip avanzati: 'Danneggia i rapporti con la Cina'"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC",
+     "title": "Casa Bianca: con stretta a export chip inevitabile un attacco della Cina a Taiwan"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-ultimi-sviluppi-e-news-oggi-27-dicembre_5SGhKW9YnfPpKQGqY2j0H4",
+     "title": "Cina, Trump: \"Non firmerò legge su restrizioni export di chip\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/trump-taiwan-chip-cina-notizie/8613844/",
+     "title": "Taiwan, Trump avverte i repubblicani: con lo stop ai chip verso Pechino un attacco cinese diventa inevitabile"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
+   "summary": "“Gli Stati Uniti non comunicheranno più tramite mediatori”. È quanto si legge in una lettera inviata all’Iran dal vicepresidente americano J.D. Vance e dal segretario al Tesoro Scott Bessent, che su mandato di Donald Trump hanno proposto a Teheran l’avvio di colloqui diretti “entro pochi giorni” per “evitare un’escalation”. A rivelarlo è Axios, che ha […] L'articolo Iran, “gli Usa chiedono…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
+   "pub_ts": 1798400781,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/?rss",
-     "title": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
+     "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/cuba-stati-uniti-ultime-notizie-cina-at955dfk",
-     "title": "Cuba, il caso della nave militare Usa avvistata a largo. Díaz-Canel: «Chi sbaglia con noi troverà l’inferno»"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/iran-usa-negoziati-il-punto-ultime-news-oggi-27-dicembre_5XrGFzlYbnxp2uFHaNU1Ui",
+     "title": "Iran, Axios: \"Messaggio di Vance e Bessent a Teheran con proposta di colloqui diretti\""
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/26/nave-guerra-stati-uniti-cuba/",
-     "title": "Una nave da guerra statunitense è stata avvistata al largo di Cuba"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/iran-nucleare-vance-bessent-colloqui-diretti-notizie/8613840/",
+     "title": "Iran, “gli Usa chiedono colloqui diretti per evitare un’escalation”: il messaggio di Vance e Bessent. Teheran: ci hanno dato un contatto Whatsapp"
     }
    ]
   },
@@ -149,34 +241,6 @@
    ]
   },
   {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    }
-   ],
-   "area": "italia",
-   "title": "Muore investito da uno spazzaneve in manovra a Campo Felice",
-   "summary": "Un uomo è morto questa mattina, sabato 26 dicembre, poco dopo le 9.30, travolto da uno spazzaneve sulla piana di Campo Felice, in provincia dell’Aquila. L’incidente è avvenuto lungo la...",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html",
-   "pub_ts": 1798305319,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html",
-     "title": "Muore investito da uno spazzaneve in manovra a Campo Felice"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/campo-felice-uomo-muore-investito-uno-spazzaneve-manovra-AJs6iexC",
-     "title": "Campo Felice, un uomo muore investito da uno spazzaneve in manovra"
-    }
-   ]
-  },
-  {
    "category": "tech",
    "contesto": [],
    "area": null,
@@ -191,6 +255,24 @@
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
      "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale",
+   "summary": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
+   "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
+   "pub_ts": 1798407180,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
+     "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale"
     }
    ]
   },
@@ -214,42 +296,19 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Nvidia e chip",
-     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
-    }
-   ],
-   "area": null,
-   "title": "Come si contrabbanda un microchip",
-   "summary": "Servono scatole anonime, etichette false e soprattutto un intermediario, il ruolo di cui è sospettata Megaspeed, la società al centro del caso Nvidia",
-   "link": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/",
-   "pub_ts": 1798387954,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/",
-     "title": "Come si contrabbanda un microchip"
-    }
-   ]
-  },
-  {
-   "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Calciomercato, la sessione invernale comincia in anticipo: è caccia ai rinforzi",
-   "summary": "Quest'anno si parte il 28 dicembre per esigenze sportive e di bilancio, chiusura il 1° febbraio. Da Varela a Endrick, tutti i nomi più caldi",
-   "link": "https://www.rainews.it/articoli/2026/12/calciomercato-la-sessione-invernale-comincia-in-anticipo-caccia-ai-rinforzi-f47e76f4-38b0-44f3-b1f4-75752b4ce1fd.html",
-   "pub_ts": 1798386180,
+   "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi",
+   "summary": "Cartelli sul portone di San Jacopo in Acquaviva. La decisione della parrocchia suscita reazioni contrastanti. Il diritto canonico non prevede un divieto generale: ogni comunità può stabilire le proprie regole",
+   "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
+   "pub_ts": 1798400160,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/calciomercato-la-sessione-invernale-comincia-in-anticipo-caccia-ai-rinforzi-f47e76f4-38b0-44f3-b1f4-75752b4ce1fd.html",
-     "title": "Calciomercato, la sessione invernale comincia in anticipo: è caccia ai rinforzi"
+     "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
+     "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi"
     }
    ]
   },
@@ -336,22 +395,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv",
-   "summary": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”, evocando i contrasti con gli attori dei film tratti dai romanzi. Ecco anche le reazioni dei media inglesi e dei fan alle prime due puntate della serie Hbo Max",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
-   "pub_ts": 1798373502,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
+   "summary": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
+   "pub_ts": 1798402781,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
-     "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/",
-     "title": "Che cosa si dice sui primi episodi della nuova serie di Harry Potter"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
+     "title": "Muore ex tenore Dario Meneghetti, era malato di Sla"
     }
    ]
   },
@@ -471,8 +525,8 @@
    "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
    "summary": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "pub_ts": 1798398347,
-   "n_sources": 7,
+   "pub_ts": 1798400499,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -491,21 +545,6 @@
      "title": "Netanyahu agita la piazza, Eisenkot bombarda Gaza e aumenta i raid Libano"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/escalation-in-libano-ucciso-abu-issa-comandante-di-hezbollah-aoun-israele-ha-violato-accordo-f92a9e49-f431-416b-af3d-40dec45c4921.html",
-     "title": "Escalation in Libano, ucciso Abu Issa comandante di Hezbollah. Aoun: Israele ha violato accordo"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/",
-     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/israele-news-governo-eisenkot-scontri-proteste_3LwyhxVIcxGrm696J3YoRg",
-     "title": "Israele, nuovi bombardamenti in Libano. Aoun: \"Pericolosa escalation\""
-    },
-    {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/27/israele-ucciso-capo-militare-hezbollah/",
      "title": "Israele ha ucciso un comandante militare di Hezbollah in un bombardamento vicino a Beirut"
@@ -514,73 +553,72 @@
   },
   {
    "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Morto l’ostacolista ucraino Viktor Solianov: è stato ucciso dai russi in prima linea al fronte. Aveva 29 anni",
-   "summary": "La guerra in Ucraina miete una vittima nell’atletica leggera. Si tratta dell’ostacolista Viktor Solianov, rimasto ucciso al fronte. A dare la notizia, ripresa dai media nazionali, la federazione ucraina di atletica leggera. Solianov aveva vinto tre volte il campionato ucraino: nel 2020 nei 110 metri ostacoli e nel 2020 e nel 2021 nei 60 metri […] L'articolo Ucciso al fronte l’ostacolista ucraino…",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/?rss",
-   "pub_ts": 1798388940,
-   "n_sources": 5,
+   "title": "Forte scossa di terremoto in Grecia: magnitudo 5.1 al largo di Creta",
+   "summary": "Almeno tre persone sono morte nel naufragio di un’imbarcazione al largo dell’isola greca di Creta. Altre 45 sono state tratte in salvo da un’unità navale di Frontex, l’Agenzia europea per il controllo delle frontiere. A dare l’allarme era stato un mercantile con bandiera panamense, che aveva avvistato l’imbarcazione di migranti a 25 miglia nautiche (46 […] L'articolo Migranti, tre morti in un…",
+   "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
+   "pub_ts": 1798414260,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/?rss",
-     "title": "Morto l’ostacolista ucraino Viktor Solianov: è stato ucciso dai russi in prima linea al fronte. Aveva 29 anni"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html",
-     "title": "Atletica: muore al fronte campione ostacoli ucraino Viktor Solianov"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/atletica-viktor-solianov-muore-fronte-ucraino-guerra-sport-ucraina-russia--ecbf76c7-d958-476d-8ca0-152b965c7092.html",
-     "title": "Atletica, Viktor Solianov muore al fronte ucraino"
+     "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
+     "title": "Forte scossa di terremoto in Grecia: magnitudo 5.1 al largo di Creta"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/",
-     "title": "Morto l’ostacolista ucraino Viktor Solianov: è stato ucciso dai russi in prima linea al fronte. Aveva 29 anni"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/forte-terremoto-grecia-creta-ultime-notizie_75iy9m7k8p1liX7BTAXie2",
+     "title": "Forte terremoto in Grecia, scossa di magnitudo 5.1 al largo di Creta"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/naufragio-creta-27-dicembr-migranti-morti-mare-mediterraneo-guardia-costiera-greca-ekckqe5j",
+     "title": "Migranti, altro naufragio a largo di Creta: almeno tre morti"
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/guerra-ucraina-solianov-ostacolista-notizie/8613640/",
-     "title": "Ucciso al fronte l’ostacolista ucraino Solianov: oltre 800 atleti e allenatori morti dall’inizio del conflitto"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/27/naufragio-migranti-creta-sbarchi-notizie/8613811/",
+     "title": "Migranti, tre morti in un naufragio al largo di Creta. Crescono gli sbarchi sulla rotta che collega la Libia alla Grecia"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
-   "description": "Alle 12 ha votato il 12,32% degli elettori registrati per le elezioni presidenziali anticipate in Serbia. Il dato, sottolinea il portale serbo Politika, è di oltre il 22% inferiore rispetto...",
-   "pub_ts": 1798399013,
+   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "description": "Radomir Saičić è stato eletto sesto presidente della Serbia con più dell’80% dei voti, secondo le prime proiezioni diffuse dalla Crta, l’organizzazione indipendente serba che monitora le elezioni. Si completa così la vittoria elettorale del Movimento degli studenti e della Lista Studentesca che lo hanno scelto per portare avanti la loro “rivoluzione dal basso” nel […] L'articolo Serbia, il…",
+   "pub_ts": 1798409100,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-   "description": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
-   "pub_ts": 1798360963,
+   "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+   "description": "“Meloni e Tajani rompano il silenzio: l’Italia invii subito a Cuba un piano straordinario di aiuti alimentari e sanitari, con cibo, farmaci e attrezzature per gli ospedali. Chi tace oggi è complice”. È il deputato di Alleanza Verdi e Sinistra Angelo Bonelli a farsi portavoce della protesta delle opposizioni di fronte alle minacce di un […] L'articolo “Trump si sta comportando da criminale di…",
+   "pub_ts": 1798416000,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Navi da guerra e esercitazioni, tra Usa e Cuba è alta tensione: “Se attaccano sarà l’inferno”",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/navi_da_guerra_esercitazioni_usa_cuba_alta_tensione-425827576/?rss",
-   "description": "L’Avana intensifica le esercitazioni militari mentre una nave da guerra è stata avvistata a 12 chilometri dall’isola. Il Pentagono parla di normali attività di addestramento ridimensionando l’episodio. Pechino avverte Washington: «Basta minacce al ricorso alla forza»",
-   "pub_ts": 1798329600,
-   "source": "Repubblica Esteri",
+   "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
+   "description": "Con la stretta all’esportazione di chip, un attacco della Cina a Taiwan è “inevitabile”. Questo il messaggio lanciato da Donald Trump ai repubblicani durante le feste, sollecitando un incontro di emergenza con i membri della Camera e del Senato visto che il provvedimento approvato dal Congresso ha accresciuto la tensione della Cina nei confronti degli […] L'articolo Taiwan, Trump avverte i…",
+   "pub_ts": 1798409703,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
+   "description": "“Gli Stati Uniti non comunicheranno più tramite mediatori”. È quanto si legge in una lettera inviata all’Iran dal vicepresidente americano J.D. Vance e dal segretario al Tesoro Scott Bessent, che su mandato di Donald Trump hanno proposto a Teheran l’avvio di colloqui diretti “entro pochi giorni” per “evitare un’escalation”. A rivelarlo è Axios, che ha […] L'articolo Iran, “gli Usa chiedono…",
+   "pub_ts": 1798400781,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
@@ -594,20 +632,20 @@
    "section": "politica"
   },
   {
-   "title": "Muore investito da uno spazzaneve in manovra a Campo Felice",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_8113ac1c-fb6d-4bfd-811f-74f49bbe75d5.html",
-   "description": "Un uomo è morto questa mattina, sabato 26 dicembre, poco dopo le 9.30, travolto da uno spazzaneve sulla piana di Campo Felice, in provincia dell’Aquila. L’incidente è avvenuto lungo la...",
-   "pub_ts": 1798305319,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
    "description": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
    "pub_ts": 1798393990,
    "source": "ANSA Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale",
+   "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
+   "description": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
+   "pub_ts": 1798407180,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
   },
@@ -621,19 +659,10 @@
    "section": "tech"
   },
   {
-   "title": "Come si contrabbanda un microchip",
-   "link": "https://www.ilpost.it/2026/12/27/contrabbando-nvidia-chip-stati-uniti-metodi/",
-   "description": "Servono scatole anonime, etichette false e soprattutto un intermediario, il ruolo di cui è sospettata Megaspeed, la società al centro del caso Nvidia",
-   "pub_ts": 1798387954,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Calciomercato, la sessione invernale comincia in anticipo: è caccia ai rinforzi",
-   "link": "https://www.rainews.it/articoli/2026/12/calciomercato-la-sessione-invernale-comincia-in-anticipo-caccia-ai-rinforzi-f47e76f4-38b0-44f3-b1f4-75752b4ce1fd.html",
-   "description": "Quest'anno si parte il 28 dicembre per esigenze sportive e di bilancio, chiusura il 1° febbraio. Da Varela a Endrick, tutti i nomi più caldi",
-   "pub_ts": 1798386180,
+   "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi",
+   "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
+   "description": "Cartelli sul portone di San Jacopo in Acquaviva. La decisione della parrocchia suscita reazioni contrastanti. Il diritto canonico non prevede un divieto generale: ogni comunità può stabilire le proprie regole",
+   "pub_ts": 1798400160,
    "source": "Rai News",
    "source_priority": 1,
    "section": "tech"
@@ -666,11 +695,11 @@
    "section": "cultura"
   },
   {
-   "title": "“Harry Potter”, visualizzazioni record in Inghilterra per la nuova serie tv",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/harry_potter_record_nuova_serie_tv_ascolti_visualizzazioni_hbo-425828397/?rss",
-   "description": "Così la scrittrice su X rispondendo a un fan che scrive di “capolavoro”, evocando i contrasti con gli attori dei film tratti dai romanzi. Ecco anche le reazioni dei media inglesi e dei fan alle prime due puntate della serie Hbo Max",
-   "pub_ts": 1798373502,
-   "source": "Repubblica Spettacoli",
+   "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
+   "description": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
+   "pub_ts": 1798402781,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -723,17 +752,17 @@
    "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
    "description": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
-   "pub_ts": 1798398347,
+   "pub_ts": 1798400499,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "cronaca"
   },
   {
-   "title": "Morto l’ostacolista ucraino Viktor Solianov: è stato ucciso dai russi in prima linea al fronte. Aveva 29 anni",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/morto_viktor_solianov_atleta_ostacolista_ucraino_29_anni_ucciso_al_fronte-425828655/?rss",
-   "description": "La guerra in Ucraina miete una vittima nell’atletica leggera. Si tratta dell’ostacolista Viktor Solianov, rimasto ucciso al fronte. A dare la notizia, ripresa dai media nazionali, la federazione ucraina di atletica leggera. Solianov aveva vinto tre volte il campionato ucraino: nel 2020 nei 110 metri ostacoli e nel 2020 e nel 2021 nei 60 metri […] L'articolo Ucciso al fronte l’ostacolista ucraino…",
-   "pub_ts": 1798388940,
-   "source": "Repubblica Esteri",
+   "title": "Forte scossa di terremoto in Grecia: magnitudo 5.1 al largo di Creta",
+   "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
+   "description": "Almeno tre persone sono morte nel naufragio di un’imbarcazione al largo dell’isola greca di Creta. Altre 45 sono state tratte in salvo da un’unità navale di Frontex, l’Agenzia europea per il controllo delle frontiere. A dare l’allarme era stato un mercantile con bandiera panamense, che aveva avvistato l’imbarcazione di migranti a 25 miglia nautiche (46 […] L'articolo Migranti, tre morti in un…",
+   "pub_ts": 1798414260,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "cronaca"
   }
