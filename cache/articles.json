@@ -1,6 +1,6 @@
 {
- "generated_at": 1798488925,
- "updated_at": 1798488925,
+ "generated_at": 1798490074,
+ "updated_at": 1798490074,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -8,6 +8,73 @@
   "scienza": 3
  },
  "items": [
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "italia",
+   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+   "summary": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+   "pub_ts": 1798489647,
+   "n_sources": 9,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+     "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/kallas-evitare-ogni-escalation-a-cuba-si-torni-alla-diplomazia_01477771-0c3a-43bb-b226-ac326b5cd3c4.html",
+     "title": "Kallas: \"Evitare ogni escalation a Cuba, si torni alla diplomazia\""
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
+     "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/macron-azione-militare-usa-contro-cuba-viola-il-diritto-internazionale_03c3c827-2a67-4814-ac72-9007f6d69011.html",
+     "title": "Macron, 'azione militare Usa contro Cuba viola il diritto internazionale'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
+     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\" - Diretta"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/cuba-usa-reazioni-politica-tajani-escalation-schlein-avs-m5s-trump-criminale-guerra-b0vc3dwl",
+     "title": "Attacco a Cuba, Tajani: «No a escalation». Schlein: «Il governo si attivi per fermare Trump»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/28/news/cuba_attacco_trump_reazioni_governo_meloni_tajani_schlein_conte-425830183/",
+     "title": "Cuba, Palazzo Chigi: “Capiamo gli Usa ma rispettino il diritto”. Schlein: “Meloni non condanna”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/perche-trump-ha-attaccato-cuba/",
+     "title": "Perché Trump ha attaccato Cuba"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
+     "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»"
+    }
+   ]
+  },
   {
    "category": "politica",
    "contesto": [
@@ -22,10 +89,10 @@
    ],
    "area": "italia",
    "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
-   "summary": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
+   "summary": "In Italia, non ci sono soltanto manifestazioni di solidarietà a Cuba, ma anche divisioni e momenti di tensione tra gli stessi cubani residenti nello Stivale: alcuni vedono nell'attacco statunitense una prospettiva di libertà",
    "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
    "pub_ts": 1798485540,
-   "n_sources": 6,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
@@ -52,105 +119,6 @@
      "name": "la Repubblica",
      "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/",
      "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/cuba-usa-reazioni-politica-tajani-escalation-schlein-avs-m5s-trump-criminale-guerra-b0vc3dwl",
-     "title": "Attacco a Cuba, Tajani: «No a escalation». Schlein: «Il governo si attivi per fermare Trump»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "mondo",
-   "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
-   "summary": "Rottura delle relazioni diplomatiche con gli Stati Uniti: dopo il raid di precisione contro l’isola. Trump: “Tutti gli armamenti offensivi – missili e droni – sono stati distrutti, un successo totale”. Díaz-Canel: “Falso che abbiamo armi per colpirli”. La condanna internazionale da Pechino alla Ue: “Ora evitare l'escalation”",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
-   "pub_ts": 1798488351,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
-     "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
-     "title": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/da-miami-allavana-il-ruolo-di-marco-rubio-cubano-trumpiano-rivendica-il-raid-a-cuba-7f1842b0-5a52-4a1d-a039-138bd6a98dc1.html",
-     "title": "Attacco a Cuba. Da Miami all’Avana: il ruolo di Marco Rubio \"il cubano trumpiano\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
-     "title": "Che cosa si intende per «attacco di precisione»"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/diretta/cuba_attacco_usa_news_diretta_oggi-425829695/",
-     "title": "Cuba attaccata dagli Usa, news. Trump: “Rubio ha parlato con i leader cubani”. Ma L’Avana smentisce"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
-   "summary": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-   "pub_ts": 1798488167,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-     "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'"
-    },
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/kallas-evitare-ogni-escalation-a-cuba-si-torni-alla-diplomazia_01477771-0c3a-43bb-b226-ac326b5cd3c4.html",
-     "title": "Kallas: \"Evitare ogni escalation a Cuba, si torni alla diplomazia\""
-    },
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
-     "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
-     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\" - Diretta"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
-     "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»"
     }
    ]
   },
@@ -166,7 +134,7 @@
      "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
-   "area": "italia",
+   "area": "mondo",
    "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba",
    "summary": "Con questi Stati Uniti, con questo presidente è evidente che di “occidente” ce ne sono almeno due. E l’Europa avrebbe l’occasione davvero storica di alzare il braccio e di dire no, non ci sto, non ci riconosciamo in questa politica, anzi la osteggiamo apertamente",
    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_010bcfb8-499b-4d08-afe2-76d595dfa882.html",
@@ -231,6 +199,48 @@
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/attacco-a-cuba-perche-litalia-rischia-di-pagare-il-conto/",
      "title": "Attacco a Cuba, perché l’Italia rischia di pagare il conto"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Medio Oriente",
+     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
+    }
+   ],
+   "area": "mondo",
+   "title": "Trump, 'scopriremo chi ha fornito a Cuba armi sofisticate'",
+   "summary": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html",
+   "pub_ts": 1798481958,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html",
+     "title": "Trump, 'scopriremo chi ha fornito a Cuba armi sofisticate'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-dai-droni-iraniani-e-russi-ai-missili-sovietici-cosa-si-sa-sulle-armi-nel-mirino-di-trump_7g9CBLNEvFqhhbGD3LNEx2",
+     "title": "Cuba, dai droni iraniani e russi ai missili sovietici: cosa si sa sulle armi nel mirino di Trump"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/",
+     "title": "Cosa vuole Donald Trump da Cuba"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/",
+     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
     }
    ]
   },
@@ -565,29 +575,20 @@
  ],
  "articles": [
   {
-   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
-   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
-   "description": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
-   "pub_ts": 1798485540,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
-   "description": "Rottura delle relazioni diplomatiche con gli Stati Uniti: dopo il raid di precisione contro l’isola. Trump: “Tutti gli armamenti offensivi – missili e droni – sono stati distrutti, un successo totale”. Díaz-Canel: “Falso che abbiamo armi per colpirli”. La condanna internazionale da Pechino alla Ue: “Ora evitare l'escalation”",
-   "pub_ts": 1798488351,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
    "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-   "description": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
-   "pub_ts": 1798488167,
+   "description": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
+   "pub_ts": 1798489647,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
+   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
+   "description": "In Italia, non ci sono soltanto manifestazioni di solidarietà a Cuba, ma anche divisioni e momenti di tensione tra gli stessi cubani residenti nello Stivale: alcuni vedono nell'attacco statunitense una prospettiva di libertà",
+   "pub_ts": 1798485540,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -606,6 +607,15 @@
    "description": "«L’attacco di precisione» sferrato dagli Stati Uniti contro Cuba ha scatenato aspre critiche da parte della comunità internazionale e numerosi Paesi, dalla Russia alla Cina, passando per Messico...",
    "pub_ts": 1798487437,
    "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Trump, 'scopriremo chi ha fornito a Cuba armi sofisticate'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/trump-scopriremo-chi-ha-fornito-a-cuba-armi-sofisticate_e8b61ced-20dd-4d7d-a9c2-1a0b4e766a0c.html",
+   "description": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
+   "pub_ts": 1798481958,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
