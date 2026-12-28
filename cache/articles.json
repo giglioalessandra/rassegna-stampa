@@ -1,6 +1,6 @@
 {
- "generated_at": 1798436824,
- "updated_at": 1798436824,
+ "generated_at": 1798473930,
+ "updated_at": 1798473930,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,42 +12,218 @@
    "category": "politica",
    "contesto": [
     {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
      "tema": "Russia di Putin",
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "mondo",
-   "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
-   "summary": "Radomir Saičić è stato eletto sesto presidente della Serbia con più dell’80% dei voti, secondo le prime proiezioni diffuse dalla Crta, l’organizzazione indipendente serba che monitora le elezioni. Si completa così la vittoria elettorale del Movimento degli studenti e della Lista Studentesca che lo hanno scelto per portare avanti la loro “rivoluzione dal basso” nel […] L'articolo Serbia, il…",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/?rss",
-   "pub_ts": 1798430354,
-   "n_sources": 9,
+   "area": "italia",
+   "title": "Cuba, l’isola che (manca poco) non c’è",
+   "summary": "Hanno iniziato a radunarsi fuori dal Café Versailles, il fulcro della comunità di esuli cubani in Florida, poco dopo che nel cuore della notte locale è stata diffusa la notizia degli attacchi militari Usa. Centinaia di persone si sono raccolte a Little Havana a Miami, per celebrare l’attacco militare statunitense contro Cuba. Alle 4:30 del […] L'articolo Bandiere di Trump e “libertà per Cuba”: a…",
+   "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
+   "pub_ts": 1798473711,
+   "n_sources": 14,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/?rss",
-     "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
+     "title": "Cuba, l’isola che (manca poco) non c’è"
     },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_annuncio_attacco_di_precisione_contro_cuba_per_eliminare_programma_droni_e_missili-425829876/?rss",
+     "title": "Trump: “Attacco di precisione contro Cuba per eliminare il programma di droni e missili”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/il-messico-manifesta-ferma-opposizione-allattacco-usa-contro-cuba_af2a83e0-9b3b-4b8f-85ec-eec7c08c25cb.html",
+     "title": "Il Messico manifesta 'ferma opposizione' all'attacco Usa contro Cuba"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/picierno-lattacco-di-trump-a-cuba-e-inaccettabile-e-come-putin_10b62b20-3b59-4118-be2f-1ff33410d1df.html",
+     "title": "Picierno, 'l'attacco di Trump a Cuba è inaccettabile, è come Putin'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/schlein-il-governo-condanni-lattacco-usa-a-cuba-si-attivi-per-fermare-trump_fb9f5734-1829-40e0-b9d1-16f956ba09f1.html",
+     "title": "Schlein, il governo condanni l'attacco Usa a Cuba, si attivi per fermare Trump"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
+     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\""
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/cuba-usa-reazioni-politica-tajani-escalation-schlein-avs-m5s-trump-criminale-guerra-b0vc3dwl",
+     "title": "Attacco a Cuba, Tajani: «No a escalation». Schlein: «Il governo si attivi per fermare Trump»"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/28/di-battista-cuba-reazione-attacco-trump/",
+     "title": "Di Battista vuole far arrestare Trump, la furia dopo l’attacco: «Cuba come Iran e Iraq: ora mandiamo armi»"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/",
+     "title": "Cosa vuole Donald Trump da Cuba"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/da-miami-allavana-il-ruolo-di-marco-rubio-cubano-trumpiano-rivendica-il-raid-a-cuba-7f1842b0-5a52-4a1d-a039-138bd6a98dc1.html",
+     "title": "Attacco a Cuba. Da Miami all’Avana: il ruolo di Marco Rubio \"il cubano trumpiano\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/",
+     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
+     "title": "Che cosa si intende per «attacco di precisione»"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/perche-trump-ha-attaccato-cuba/",
+     "title": "Perché Trump ha attaccato Cuba"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/28/miami-esuli-cuba-festeggiano-trump-attacco-video/8614486/",
+     "title": "Bandiere di Trump e “libertà per Cuba”: a Miami gli esuli festeggiano l’attacco Usa a L’Avana"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
+   "area": "italia",
+   "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\"",
+   "summary": "Tajani: “Trump cessi l’attacco”. La condanna di Schlein e Conte . Il pentastellato Patuanelli evoca gli aiuti a Kiev: “Ora armi ai cubani?”. Mentre Di Battista rilancia: “Dategli le armi”. Avs: “Il tycoon criminale di guerra”. Calenda: “Non possiamo dipendere da un pazzo”. Manifestazioni e presidi in tutta Italia",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
+   "pub_ts": 1798473186,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
+     "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\""
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html",
+     "title": "Guterres, attacco Usa a Cuba viola il diritto internazionale"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html",
+     "title": "Palazzo Chigi: 'Per Cuba si rispetti il diritto internazionale, evitare l'escalation'"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
+     "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/28/news/cuba_attacco_trump_reazioni_governo_meloni_tajani_schlein_conte-425830183/",
+     "title": "Cuba, Palazzo Chigi: “Capiamo gli Usa ma rispettino il diritto”. M5S provoca: “Ora armi all’Avana?”"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
+     "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "italia",
+   "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba",
+   "summary": "Il presidente degli Stati Uniti, Donald Trump, ha assicurato di aver avvisato il Congresso “poco prima dell’attacco” contro Cuba. Una versione già messa in discussione dalla Cnn, secondo cui nessuno della cosiddetta Gang of Eight, il gruppo di otto parlamentari responsabili delle questioni di intelligence, sarebbe stato informato preventivamente dei dettagli dell’operazione. Almeno un contatto,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+   "pub_ts": 1798471878,
+   "n_sources": 6,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+     "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
+     "title": "Trump ha minacciato nuovi attacchi contro Cuba"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/le-manifestazioni-per-cuba-in-italia-da-milano-a-palermo-in-piazza-contro-la-guerra-di-trump-49ba502f-d238-4868-844b-5eda5118eb06.html",
+     "title": "Le manifestazioni per Cuba in Italia: da Milano a Palermo in piazza contro la guerra di Trump"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/12/28/news/citta_italiane_sostegno_cuba_attacco_usa-425830405/",
+     "title": "Da Milano a Palermo, le città in piazza per Cuba: “Aggressione illegale, solidarietà all’Havana”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/28/attacco-cuba-meloni-silenzio-notizie/8614585/",
+     "title": "“Attacco di Trump a Cuba? Meloni ancora in silenzio, ci copre di ridicolo”: Pd, M5s e Avs contro il governo in Senato"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-28-dicembre-2026/",
+     "title": "L’invasione di Cuba non è ancora un’invasione"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+   "summary": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "pub_ts": 1798448583,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
      "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/serbia-trionfa-il-candidato-degli-studenti-saicic-nuovo-presidente-f34df2e0-179a-40e7-b0b5-aebb98952116.html",
-     "title": "Serbia, trionfa il candidato degli studenti: Saicic nuovo presidente"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/saicic-vince-elezioni-serbia/",
-     "title": "In Serbia gli studenti hanno vinto anche le presidenziali"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/",
-     "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-radomir-saicic-presidente-elezioni_4cGnuhbaiHR72XgCqZxSoi",
+     "title": "Serbia, Radomir Saicic nuovo presidente: eletto con l'84,75% dei voti"
     },
     {
      "name": "Domani",
@@ -58,16 +234,6 @@
      "name": "Sole 24 Ore Mondo",
      "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
      "title": "Saicic eletto presidente della Serbia con l’83,7% dei voti"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-elezioni-2026-news-oggi_F4cZrFnlZqQutsOuOZaZv",
-     "title": "Elezioni in Serbia, Saicic vince le presidenziali: \"Chi ha votato oggi desidera un Paese migliore\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
-     "title": "Serbia, il candidato degli studenti Radomir Saicic eletto presidente con più dell’80% dei voti. Ma crolla l’affluenza dopo il boicottaggio di Vucic"
     }
    ]
   },
@@ -75,250 +241,175 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
     },
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
-   "area": "italia",
-   "title": "Trump, la minaccia a Cuba: “Produce droni e missili, è l’occasione per liberarla”",
-   "summary": "“Meloni e Tajani rompano il silenzio: l’Italia invii subito a Cuba un piano straordinario di aiuti alimentari e sanitari, con cibo, farmaci e attrezzature per gli ospedali. Chi tace oggi è complice”. È il deputato di Alleanza Verdi e Sinistra Angelo Bonelli a farsi portavoce della protesta delle opposizioni di fronte alle minacce di un […] L'articolo “Trump si sta comportando da criminale di…",
-   "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/?rss",
-   "pub_ts": 1798416000,
-   "n_sources": 7,
+   "area": "mondo",
+   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+   "summary": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+   "pub_ts": 1798439032,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/?rss",
-     "title": "Trump, la minaccia a Cuba: “Produce droni e missili, è l’occasione per liberarla”"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+     "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
-     "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
+     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/libano-israele-guerra-ucciso-capo-hezbollah-ultimi-attacchi-27-dicembre-ygaqvzp9",
+     "title": "Netanyahu agita la piazza, Eisenkot bombarda Gaza e aumenta i raid Libano"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/27/israele-ucciso-capo-militare-hezbollah/",
+     "title": "Israele ha ucciso un comandante militare di Hezbollah in un bombardamento vicino a Beirut"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    },
+    {
+     "tema": "Nvidia e chip",
+     "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
+    }
+   ],
+   "area": null,
+   "title": "Megaspeed: trasferimento illegale di server con chip NVIDIA",
+   "summary": "Megaspeed International è sospettata di aver aiutato imprese cinesi a eludere le restrizioni all’esportazione imposte dagli Stati Uniti su chip avanzati di Nvidia, destinati all’intelligenza artificiale",
+   "link": "https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/",
+   "pub_ts": 1798470766,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/",
+     "title": "Megaspeed: trasferimento illegale di server con chip NVIDIA"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/singapore-indagine-megaspeed-avrebbe-aiutato-societa-cinesi-chip-nvidia-AJ3HvlyC",
+     "title": "Singapore, indagine su Megaspeed: avrebbe aiutato società cinesi su chip Nvidia"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/singapore-megaspeed-singapore-chip-ndivia/",
+     "title": "Singapore ha incriminato Megaspeed, la società accusata di aver contrabbandato chip di Nvidia in Cina: è il primo paese a farlo"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
+   "summary": "In trent'anni la percentuale dei defunti cremati è passata dal 3 al 39 per cento. Dal 1° gennaio sale a quasi 760 euro il tetto massimo della tariffa nazionale",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
+   "pub_ts": 1798471948,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
+     "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/28/cremazione-quanti-italiani-scelgono-tariffe/",
+     "title": "Quasi quattro italiani su dieci scelgono la cremazione: ma nel 2027 diventerà più cara. Le tariffe città per città"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti",
+   "summary": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+   "pub_ts": 1798473654,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+     "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Data center",
+     "testo": "I data center sono i grandi edifici pieni di computer su cui girano i servizi online e l'intelligenza artificiale. Consumano molta energia e acqua, per questo in diversi luoghi sono contestati."
+    }
+   ],
+   "area": null,
+   "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia",
+   "summary": "È firmato dalla Aikido Technologies il primo modello galleggiante ancorato al fondale con turbina eolica",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
+   "pub_ts": 1798469016,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
+     "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
+   "summary": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
+   "pub_ts": 1798469776,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
+     "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/",
-     "title": "Trump, la minaccia a Cuba: “Produce droni e missili”. Ma i repubblicani lo frenano"
+     "link": "https://www.repubblica.it/cultura/2026/12/28/news/murdoku_libro_piu_venduto_2026_libro_gioco_manuel_garand-425830789/",
+     "title": "“Murdoku” è il libro più venduto dell’anno nel Paese dei lettori che vogliono tornare bambini"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-ultime-news-oggi-27-dicembre_XHAnmGCJ0jrcGkOqNXRUq",
-     "title": "Cuba, Trump: \"Stanno costruendo missili e droni, c'è opportunità per liberarla\""
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/il-congresso-avverte-trump-non-ci-sono-minacce-imminenti-su-cuba-iw71ay3x",
-     "title": "Il Congresso avverte Trump: «Non ci sono minacce imminenti su Cuba»"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/il-congresso-mette-guardia-trump-cuba-non-e-minaccia-imminente-AJGnN3xC",
-     "title": "Il Congresso mette in guardia Trump su Cuba: «Non è una minaccia imminente»"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/cuba-minacce-usa-meloni-silenzio-notizie/8613646/",
-     "title": "“Trump si sta comportando da criminale di guerra, andrebbe processato”: Avs e M5s contro il silenzio di Meloni sulle minacce a Cuba"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "mondo",
-   "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
-   "summary": "Con la stretta all’esportazione di chip, un attacco della Cina a Taiwan è “inevitabile”. Questo il messaggio lanciato da Donald Trump ai repubblicani durante le feste, sollecitando un incontro di emergenza con i membri della Camera e del Senato visto che il provvedimento approvato dal Congresso ha accresciuto la tensione della Cina nei confronti degli […] L'articolo Taiwan, Trump avverte i…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
-   "pub_ts": 1798409703,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
-     "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
-     "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/trump-non-firma-la-stretta-sui-chip-avanzati-danneggia-i-rapporti-con-la-cina-eaf0e32e-31a8-453c-8522-5c19a38475a0.html",
-     "title": "Trump non firma la stretta sui chip avanzati: 'Danneggia i rapporti con la Cina'"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/casa-bianca-stretta-export-chip-inevitabile-attacco-cina-taiwan-AJwroOyC",
-     "title": "Casa Bianca: con stretta a export chip inevitabile un attacco della Cina a Taiwan"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/usa-legge-export-chip-ultimi-sviluppi-e-news-oggi-27-dicembre_5SGhKW9YnfPpKQGqY2j0H4",
-     "title": "Cina, Trump: \"Non firmerò legge su restrizioni export di chip\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/trump-taiwan-chip-cina-notizie/8613844/",
-     "title": "Taiwan, Trump avverte i repubblicani: con lo stop ai chip verso Pechino un attacco cinese diventa inevitabile"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
-   "summary": "“Gli Stati Uniti non comunicheranno più tramite mediatori”. È quanto si legge in una lettera inviata all’Iran dal vicepresidente americano J.D. Vance e dal segretario al Tesoro Scott Bessent, che su mandato di Donald Trump hanno proposto a Teheran l’avvio di colloqui diretti “entro pochi giorni” per “evitare un’escalation”. A rivelarlo è Axios, che ha […] L'articolo Iran, “gli Usa chiedono…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
-   "pub_ts": 1798400781,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
-     "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/iran-usa-negoziati-il-punto-ultime-news-oggi-27-dicembre_5XrGFzlYbnxp2uFHaNU1Ui",
-     "title": "Iran, Axios: \"Messaggio di Vance e Bessent a Teheran con proposta di colloqui diretti\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/iran-nucleare-vance-bessent-colloqui-diretti-notizie/8613840/",
-     "title": "Iran, “gli Usa chiedono colloqui diretti per evitare un’escalation”: il messaggio di Vance e Bessent. Teheran: ci hanno dato un contatto Whatsapp"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    }
-   ],
-   "area": "italia",
-   "title": "Election day off limits per i fuorisede, correzione in arrivo",
-   "summary": "A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
-   "pub_ts": 1798400160,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
-     "title": "Election day off limits per i fuorisede, correzione in arrivo"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/voto-fuorisede-il-governo-pensa-a-una-finestra-per-iscriversi-in-caso-di-election-day-tcv5mocg",
-     "title": "Voto fuorisede, il governo pensa a una «finestra» per iscriversi in caso di election day"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/election-day-off-limits-i-fuorisede-correzione-arrivo-AJtVLNyC",
-     "title": "Election day off-limits per i fuorisede, correzione in arrivo"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
-   "summary": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
-   "pub_ts": 1798393990,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
-     "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale",
-   "summary": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
-   "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
-   "pub_ts": 1798407180,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
-     "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
-   "summary": "Funzione manda notifiche per comunicazioni non recapitate",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-   "pub_ts": 1798355641,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-     "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi",
-   "summary": "Cartelli sul portone di San Jacopo in Acquaviva. La decisione della parrocchia suscita reazioni contrastanti. Il diritto canonico non prevede un divieto generale: ogni comunità può stabilire le proprie regole",
-   "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
-   "pub_ts": 1798400160,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
-     "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi"
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-oltre-250000-copie_2X1UTlIYm4hVU3WiGsfyE2",
+     "title": "'Murdoku' è il libro più venduto in Italia nel 2026 con oltre 250.000 copie"
     }
    ]
   },
@@ -352,34 +443,24 @@
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/bentornati-al-sud-e-il-film-piu-visto-del-25-dicembre_61df391a-1510-44fd-8dca-60d162af3d73.html",
-   "pub_ts": 1798380000,
-   "n_sources": 3,
+   "title": "Per Emma Watson di Harry Potter il futuro è nelle parole",
+   "summary": "Master a Oxford e Substack di poesia per l'ex piccola maga Hermione",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_3d0bf006-7a28-402b-a7b1-da8d390d6628.html",
+   "pub_ts": 1798462233,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_3d0bf006-7a28-402b-a7b1-da8d390d6628.html",
+     "title": "Per Emma Watson di Harry Potter il futuro è nelle parole"
+    },
+    {
      "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/bentornati-al-sud-e-il-film-piu-visto-del-25-dicembre_61df391a-1510-44fd-8dca-60d162af3d73.html",
-     "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/27/news/stasera_in_tv_film_programmi_serie_di_oggi_domenica_27_dicembre-425826458/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi domenica 27 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/domenica-27-dicembre-3/",
-     "title": "Domenica 27 dicembre"
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_12e7c407-c9c4-4fbf-ab8c-41fd7b84549f.html",
+     "title": "Per Emma Watson di Harry Potter il futuro è nelle parole"
     }
    ]
   },
@@ -387,22 +468,45 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
-   "summary": "Una notte romana dell’inverno 1980, una Fiat 500 parcheggiata vicino all’Isola Tiberina e Rudolf Nureyev che raccoglie un foglio di giornale dall’asfalto per improvvisare un palcoscenico sotto il cielo scuro. Seduta dritta in poltrona senza mai appoggiare la schiena, a 91 anni Milena Vukotic apre così la lunga conversazione con Repubblica, restituendo intatto un ricordo […] L'articolo “Io la vita…",
-   "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/?rss",
-   "pub_ts": 1798374989,
+   "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale",
+   "summary": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
+   "pub_ts": 1798457286,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/?rss",
-     "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
+     "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/io-la-vita-me-la-sono-goduta-mi-misero-lamianto-sulla-schiena-una-cosa-pericolosissima-sarebbe-bastata-una-scintilla-per-finire-male-per-strada-mi-chiamano-tutti-pina-come-la-moglie-di-fantoz/8613620/",
-     "title": "“Io la vita me la sono goduta. Mi misero l’amianto sulla schiena, una cosa pericolosissima, sarebbe bastata una scintilla per finire male. Per strada mi chiamano tutti Pina, come la moglie di Fantozzi”: Milena Vukotic si racconta"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/?rss",
+     "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Ultimo, record sul palco e boom di giovani davanti alla tv",
+   "summary": "Il live registra il 17% nella fascia tra gli 8 e i 34 anni. Il direttore dell’Intrattenimento Prime Time Williams Di Liberatore: \"Ci siamo regalati delle generazioni\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
+   "pub_ts": 1798455900,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
+     "title": "Ultimo, record sul palco e boom di giovani davanti alla tv"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv-686694a3-487f-49ef-a76e-eaf98e23762d.html",
+     "title": "Ultimo, record sul palco e boom di giovani davanti alla tv"
     }
    ]
   },
@@ -411,52 +515,21 @@
    "contesto": [],
    "area": null,
    "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
-   "summary": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
+   "summary": "Cantava nel coro della Fenice. Era malato da 14 anni. Scrisse un romanzo e libri di poesia usando il movimento degli occhi, con il puntatore ottico",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-   "pub_ts": 1798402781,
-   "n_sources": 1,
-   "documented": false,
+   "pub_ts": 1798441800,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
      "title": "Muore ex tenore Dario Meneghetti, era malato di Sla"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea",
-   "summary": "Ensemble Cast Award all'epopea di Nolan e al film-rivelazione di Strippoli",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
-   "pub_ts": 1798398239,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
+    },
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
-     "title": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Da Dante a Kafka, da Goethe a Foster Wallace, quante curiosità biografiche",
-   "summary": "111 autori colti in un momento di umanità fuori dei ritratti ufficiali",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/27/da-dante-a-kafka-da-goethe-a-foster-wallace-quante-curiosita-biografiche_6a5330b9-dd9b-49fe-a3be-ff47e187a239.html",
-   "pub_ts": 1798393576,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/27/da-dante-a-kafka-da-goethe-a-foster-wallace-quante-curiosita-biografiche_6a5330b9-dd9b-49fe-a3be-ff47e187a239.html",
-     "title": "Da Dante a Kafka, da Goethe a Foster Wallace, quante curiosità biografiche"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/e-morto-a-56-anni-lex-tenore-dario-meneghetti-era-malato-di-sla-la-fenice-12be54ef-25c3-4ad2-98d8-1887b64c3ff2.html",
+     "title": "È morto a 56 anni l'ex tenore Dario Meneghetti, era malato di Sla"
     }
    ]
   },
@@ -464,223 +537,157 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
-   "summary": "Il programma Erasmus+ Sport dell'Ue riunisce giovani tra 11 e 17 anni da 5 Paesi",
-   "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
-   "pub_ts": 1798312974,
+   "title": "Cosa aspettarsi da questo calciomercato",
+   "summary": "Robot umanoidi, batterie al sodio, terapie genetiche su misura: cinque tecnologie che hanno segnato l’anno. E cinque su cui scommettiamo per il prossimo, dai taxi senza tassista alla pillola contro l’obesità L'articolo La migliore scienza del 2026, e cosa aspettarsi dal 2027 sembra essere il primo su Galileo .",
+   "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
+   "pub_ts": 1798456917,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
-     "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria"
-    },
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/salute_bambini/news/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_6377f178-e37d-495e-ab94-19d68ab59020.html",
-     "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'",
-   "summary": "'12 ragioni per guardare con ottimismo alla salute mondiale nel 2026'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/27/ansa-oms-da-epatite-a-malaria-molti-paesi-hanno-eliminato-malattie_0d92c841-cbea-4e47-b470-d1bdb3eeb607.html",
-   "pub_ts": 1798383699,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/27/ansa-oms-da-epatite-a-malaria-molti-paesi-hanno-eliminato-malattie_0d92c841-cbea-4e47-b470-d1bdb3eeb607.html",
-     "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Addio a Denosh Bennett, ballerina delle star pop: lottava contro un cancro",
-   "summary": "La ballerina e cantante canadese si è spenta a Natale. Aveva lavorato con Rihanna, Robbie Williams, Mariah Carey e Justin Timberlake",
-   "link": "https://www.rainews.it/articoli/2026/12/addio-a-denosh-bennett-ballerina-di-mariah-carey-rihanna-e-justin-timberlake--581a03fe-7065-4905-b032-de9af10af3a2.html",
-   "pub_ts": 1798423560,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/addio-a-denosh-bennett-ballerina-di-mariah-carey-rihanna-e-justin-timberlake--581a03fe-7065-4905-b032-de9af10af3a2.html",
-     "title": "Addio a Denosh Bennett, ballerina delle star pop: lottava contro un cancro"
-    }
-   ]
-  },
-  {
-   "category": "cronaca",
-   "contesto": [
-    {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": null,
-   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "summary": "Esplosioni stanotte a Beirut, Hezbollah: \"Incidente in una fabbrica\". Il NYT: \"Le forze aeree USA impreparate alla guerra con l'Iran\". Gaza, Israele uccide 4 persone inclusa una bambina di 11 anni",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "pub_ts": 1798424640,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-     "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
-     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-bombarda-libano-ucciso-coman-dante-hezbollah-raid-gaza-morti-inclusi-bambini-cdb86797-e0b9-484c-9d9a-5894dd01573f.html",
-     "title": "Israele bombarda il Libano, tra i morti anche un comandante Hezbollah. Yemen, 18 morti a Taiz"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/libano-israele-guerra-ucciso-capo-hezbollah-ultimi-attacchi-27-dicembre-ygaqvzp9",
-     "title": "Netanyahu agita la piazza, Eisenkot bombarda Gaza e aumenta i raid Libano"
-    },
-    {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/israele-ucciso-capo-militare-hezbollah/",
-     "title": "Israele ha ucciso un comandante militare di Hezbollah in un bombardamento vicino a Beirut"
+     "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
+     "title": "Cosa aspettarsi da questo calciomercato"
+    },
+    {
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/la-migliore-scienza-del-2026-e-cosa-aspettarsi-dal-2027/",
+     "title": "La migliore scienza del 2026, e cosa aspettarsi dal 2027"
     }
    ]
   },
   {
-   "category": "cronaca",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Grecia, terremoto di magnitudo 5,1 al largo di Creta",
-   "summary": "Almeno tre persone sono morte nel naufragio di un’imbarcazione al largo dell’isola greca di Creta. Altre 45 sono state tratte in salvo da un’unità navale di Frontex, l’Agenzia europea per il controllo delle frontiere. A dare l’allarme era stato un mercantile con bandiera panamense, che aveva avvistato l’imbarcazione di migranti a 25 miglia nautiche (46 […] L'articolo Migranti, tre morti in un…",
-   "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
-   "pub_ts": 1798414260,
-   "n_sources": 4,
+   "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti",
+   "summary": "Due storie di ricerca al Bambino Gesù di Roma raccontano come lo studio di patologie che colpiscono pochissimi pazienti possa aiutare a comprendere i meccanismi biologici di malattie più diffuse e aprire nuove prospettive terapeutiche, dall’osteoporosi alle patologie infiammatorie croniche",
+   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
+   "pub_ts": 1798416000,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
-     "title": "Grecia, terremoto di magnitudo 5,1 al largo di Creta"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
+     "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/forte-terremoto-grecia-creta-ultime-notizie_75iy9m7k8p1liX7BTAXie2",
-     "title": "Forte terremoto in Grecia, scossa di magnitudo 5.1 al largo di Creta"
-    },
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/?rss",
+     "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
+   "summary": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+   "pub_ts": 1798471953,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/naufragio-creta-27-dicembr-migranti-morti-mare-mediterraneo-guardia-costiera-greca-ekckqe5j",
-     "title": "Migranti, altro naufragio a largo di Creta: almeno tre morti"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/27/naufragio-migranti-creta-sbarchi-notizie/8613811/",
-     "title": "Migranti, tre morti in un naufragio al largo di Creta. Crescono gli sbarchi sulla rotta che collega la Libia alla Grecia"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+     "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza",
-   "link": "https://www.repubblica.it/esteri/2026/12/27/news/serbia_nuovo_presidente_radomir_saicic_vincono_gli_studenti_crolla_affluenza-425829309/?rss",
-   "description": "Radomir Saičić è stato eletto sesto presidente della Serbia con più dell’80% dei voti, secondo le prime proiezioni diffuse dalla Crta, l’organizzazione indipendente serba che monitora le elezioni. Si completa così la vittoria elettorale del Movimento degli studenti e della Lista Studentesca che lo hanno scelto per portare avanti la loro “rivoluzione dal basso” nel […] L'articolo Serbia, il…",
-   "pub_ts": 1798430354,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Trump, la minaccia a Cuba: “Produce droni e missili, è l’occasione per liberarla”",
-   "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/?rss",
-   "description": "“Meloni e Tajani rompano il silenzio: l’Italia invii subito a Cuba un piano straordinario di aiuti alimentari e sanitari, con cibo, farmaci e attrezzature per gli ospedali. Chi tace oggi è complice”. È il deputato di Alleanza Verdi e Sinistra Angelo Bonelli a farsi portavoce della protesta delle opposizioni di fronte alle minacce di un […] L'articolo “Trump si sta comportando da criminale di…",
-   "pub_ts": 1798416000,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
-   "description": "Con la stretta all’esportazione di chip, un attacco della Cina a Taiwan è “inevitabile”. Questo il messaggio lanciato da Donald Trump ai repubblicani durante le feste, sollecitando un incontro di emergenza con i membri della Camera e del Senato visto che il provvedimento approvato dal Congresso ha accresciuto la tensione della Cina nei confronti degli […] L'articolo Taiwan, Trump avverte i…",
-   "pub_ts": 1798409703,
+   "title": "Cuba, l’isola che (manca poco) non c’è",
+   "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
+   "description": "Hanno iniziato a radunarsi fuori dal Café Versailles, il fulcro della comunità di esuli cubani in Florida, poco dopo che nel cuore della notte locale è stata diffusa la notizia degli attacchi militari Usa. Centinaia di persone si sono raccolte a Little Havana a Miami, per celebrare l’attacco militare statunitense contro Cuba. Alle 4:30 del […] L'articolo Bandiere di Trump e “libertà per Cuba”: a…",
+   "pub_ts": 1798473711,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_81680c27-2639-447e-829d-f580bab12472.html",
-   "description": "“Gli Stati Uniti non comunicheranno più tramite mediatori”. È quanto si legge in una lettera inviata all’Iran dal vicepresidente americano J.D. Vance e dal segretario al Tesoro Scott Bessent, che su mandato di Donald Trump hanno proposto a Teheran l’avvio di colloqui diretti “entro pochi giorni” per “evitare un’escalation”. A rivelarlo è Axios, che ha […] L'articolo Iran, “gli Usa chiedono…",
-   "pub_ts": 1798400781,
+   "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\"",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
+   "description": "Tajani: “Trump cessi l’attacco”. La condanna di Schlein e Conte . Il pentastellato Patuanelli evoca gli aiuti a Kiev: “Ora armi ai cubani?”. Mentre Di Battista rilancia: “Dategli le armi”. Avs: “Il tycoon criminale di guerra”. Calenda: “Non possiamo dipendere da un pazzo”. Manifestazioni e presidi in tutta Italia",
+   "pub_ts": 1798473186,
+   "source": "ANSA Europa",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+   "description": "Il presidente degli Stati Uniti, Donald Trump, ha assicurato di aver avvisato il Congresso “poco prima dell’attacco” contro Cuba. Una versione già messa in discussione dalla Cnn, secondo cui nessuno della cosiddetta Gang of Eight, il gruppo di otto parlamentari responsabili delle questioni di intelligence, sarebbe stato informato preventivamente dei dettagli dell’operazione. Almeno un contatto,…",
+   "pub_ts": 1798471878,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Election day off limits per i fuorisede, correzione in arrivo",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
-   "description": "A pochi giorni dalla scadenza per iscriversi alle apposite liste, un ordine del giorno di Fdi collegato alla manovra impegna il governo a introdurre nel primo provvedimento utile una finestra per la “revoca”",
-   "pub_ts": 1798400160,
-   "source": "ANSA Politica",
+   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+   "description": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
+   "pub_ts": 1798448583,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
-   "description": "Wsj, chatbot si offrono come lavoratori per compensi. Per esperti non è prova di coscienza",
-   "pub_ts": 1798393990,
+   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+   "description": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
+   "pub_ts": 1798439032,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Megaspeed: trasferimento illegale di server con chip NVIDIA",
+   "link": "https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/",
+   "description": "Megaspeed International è sospettata di aver aiutato imprese cinesi a eludere le restrizioni all’esportazione imposte dagli Stati Uniti su chip avanzati di Nvidia, destinati all’intelligenza artificiale",
+   "pub_ts": 1798470766,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
+   "description": "In trent'anni la percentuale dei defunti cremati è passata dal 3 al 39 per cento. Dal 1° gennaio sale a quasi 760 euro il tetto massimo della tariffa nazionale",
+   "pub_ts": 1798471948,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "La \"stella cometa\" del Vercellese: è caccia al meteorite di Natale",
-   "link": "https://www.rainews.it/video/2026/12/cacciatori-di-meteoriti-nei-campi-di-villata-un-sasso-venuto-dallo-spazio-1f30edcc-bc14-48bd-b87b-b646051b1115.html",
-   "description": "La rete di sorveglianza Prisma chiede di fotografare e raccogliere i frammenti caduti la notte tra il 21 e il 22 dicembre: “Di importanza fondamentale per gli studi sul sistema solare”",
-   "pub_ts": 1798407180,
-   "source": "Rai News",
+   "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+   "description": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
+   "pub_ts": 1798473654,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-   "description": "Funzione manda notifiche per comunicazioni non recapitate",
-   "pub_ts": 1798355641,
-   "source": "ANSA Tecnologia",
+   "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
+   "description": "È firmato dalla Aikido Technologies il primo modello galleggiante ancorato al fondale con turbina eolica",
+   "pub_ts": 1798469016,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Livorno, vietato l'ingresso ai cani in chiesa: fedeli divisi",
-   "link": "https://www.rainews.it/video/2026/12/livorno-vietato-lingresso-ai-cani-in-chiesa-fedeli-divisi-d89d1144-49df-4b52-a825-a887e944e3f8.html",
-   "description": "Cartelli sul portone di San Jacopo in Acquaviva. La decisione della parrocchia suscita reazioni contrastanti. Il diritto canonico non prevede un divieto generale: ogni comunità può stabilire le proprie regole",
-   "pub_ts": 1798400160,
-   "source": "Rai News",
+   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
+   "description": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
+   "pub_ts": 1798469776,
+   "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "tech"
+   "section": "cultura"
   },
   {
    "title": "Le canzoni migliori del 2026",
@@ -692,94 +699,67 @@
    "section": "cultura"
   },
   {
-   "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/bentornati-al-sud-e-il-film-piu-visto-del-25-dicembre_61df391a-1510-44fd-8dca-60d162af3d73.html",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1798380000,
+   "title": "Per Emma Watson di Harry Potter il futuro è nelle parole",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_3d0bf006-7a28-402b-a7b1-da8d390d6628.html",
+   "description": "Master a Oxford e Substack di poesia per l'ex piccola maga Hermione",
+   "pub_ts": 1798462233,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
+   "description": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
+   "pub_ts": 1798457286,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
-   "link": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221/?rss",
-   "description": "Una notte romana dell’inverno 1980, una Fiat 500 parcheggiata vicino all’Isola Tiberina e Rudolf Nureyev che raccoglie un foglio di giornale dall’asfalto per improvvisare un palcoscenico sotto il cielo scuro. Seduta dritta in poltrona senza mai appoggiare la schiena, a 91 anni Milena Vukotic apre così la lunga conversazione con Repubblica, restituendo intatto un ricordo […] L'articolo “Io la vita…",
-   "pub_ts": 1798374989,
-   "source": "Repubblica Spettacoli",
+   "title": "Ultimo, record sul palco e boom di giovani davanti alla tv",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
+   "description": "Il live registra il 17% nella fascia tra gli 8 e i 34 anni. Il direttore dell’Intrattenimento Prime Time Williams Di Liberatore: \"Ci siamo regalati delle generazioni\"",
+   "pub_ts": 1798455900,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
    "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
    "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-   "description": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
-   "pub_ts": 1798402781,
+   "description": "Cantava nel coro della Fenice. Era malato da 14 anni. Scrisse un romanzo e libri di poesia usando il movimento degli occhi, con il puntatore ottico",
+   "pub_ts": 1798441800,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
-   "description": "Ensemble Cast Award all'epopea di Nolan e al film-rivelazione di Strippoli",
-   "pub_ts": 1798398239,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Da Dante a Kafka, da Goethe a Foster Wallace, quante curiosità biografiche",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/27/da-dante-a-kafka-da-goethe-a-foster-wallace-quante-curiosita-biografiche_6a5330b9-dd9b-49fe-a3be-ff47e187a239.html",
-   "description": "111 autori colti in un momento di umanità fuori dei ritratti ufficiali",
-   "pub_ts": 1798393576,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
-   "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
-   "description": "Il programma Erasmus+ Sport dell'Ue riunisce giovani tra 11 e 17 anni da 5 Paesi",
-   "pub_ts": 1798312974,
-   "source": "ANSA",
+   "title": "Cosa aspettarsi da questo calciomercato",
+   "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
+   "description": "Robot umanoidi, batterie al sodio, terapie genetiche su misura: cinque tecnologie che hanno segnato l’anno. E cinque su cui scommettiamo per il prossimo, dai taxi senza tassista alla pillola contro l’obesità L'articolo La migliore scienza del 2026, e cosa aspettarsi dal 2027 sembra essere il primo su Galileo .",
+   "pub_ts": 1798456917,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/27/ansa-oms-da-epatite-a-malaria-molti-paesi-hanno-eliminato-malattie_0d92c841-cbea-4e47-b470-d1bdb3eeb607.html",
-   "description": "'12 ragioni per guardare con ottimismo alla salute mondiale nel 2026'",
-   "pub_ts": 1798383699,
+   "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti",
+   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
+   "description": "Due storie di ricerca al Bambino Gesù di Roma raccontano come lo studio di patologie che colpiscono pochissimi pazienti possa aiutare a comprendere i meccanismi biologici di malattie più diffuse e aprire nuove prospettive terapeutiche, dall’osteoporosi alle patologie infiammatorie croniche",
+   "pub_ts": 1798416000,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+   "description": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
+   "pub_ts": 1798471953,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
-  },
-  {
-   "title": "Addio a Denosh Bennett, ballerina delle star pop: lottava contro un cancro",
-   "link": "https://www.rainews.it/articoli/2026/12/addio-a-denosh-bennett-ballerina-di-mariah-carey-rihanna-e-justin-timberlake--581a03fe-7065-4905-b032-de9af10af3a2.html",
-   "description": "La ballerina e cantante canadese si è spenta a Natale. Aveva lavorato con Rihanna, Robbie Williams, Mariah Carey e Justin Timberlake",
-   "pub_ts": 1798423560,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "description": "Esplosioni stanotte a Beirut, Hezbollah: \"Incidente in una fabbrica\". Il NYT: \"Le forze aeree USA impreparate alla guerra con l'Iran\". Gaza, Israele uccide 4 persone inclusa una bambina di 11 anni",
-   "pub_ts": 1798424640,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "cronaca"
-  },
-  {
-   "title": "Grecia, terremoto di magnitudo 5,1 al largo di Creta",
-   "link": "https://www.rainews.it/articoli/2026/12/forte-scossa-di-terremoto-in-grecia-magnitudo-51-al-largo-di-creta-441e94ca-00b4-44bb-baf1-766493e8d60e.html",
-   "description": "Almeno tre persone sono morte nel naufragio di un’imbarcazione al largo dell’isola greca di Creta. Altre 45 sono state tratte in salvo da un’unità navale di Frontex, l’Agenzia europea per il controllo delle frontiere. A dare l’allarme era stato un mercantile con bandiera panamense, che aveva avvistato l’imbarcazione di migranti a 25 miglia nautiche (46 […] L'articolo Migranti, tre morti in un…",
-   "pub_ts": 1798414260,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "cronaca"
   }
  ]
 }
