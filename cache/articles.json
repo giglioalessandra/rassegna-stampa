@@ -1,6 +1,6 @@
 {
- "generated_at": 1798473930,
- "updated_at": 1798473930,
+ "generated_at": 1798488925,
+ "updated_at": 1798488925,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,41 +12,31 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
     }
    ],
    "area": "italia",
-   "title": "Cuba, l’isola che (manca poco) non c’è",
-   "summary": "Hanno iniziato a radunarsi fuori dal Café Versailles, il fulcro della comunità di esuli cubani in Florida, poco dopo che nel cuore della notte locale è stata diffusa la notizia degli attacchi militari Usa. Centinaia di persone si sono raccolte a Little Havana a Miami, per celebrare l’attacco militare statunitense contro Cuba. Alle 4:30 del […] L'articolo Bandiere di Trump e “libertà per Cuba”: a…",
-   "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
-   "pub_ts": 1798473711,
-   "n_sources": 14,
+   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
+   "summary": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
+   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
+   "pub_ts": 1798485540,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
-     "title": "Cuba, l’isola che (manca poco) non c’è"
-    },
-    {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_annuncio_attacco_di_precisione_contro_cuba_per_eliminare_programma_droni_e_missili-425829876/?rss",
-     "title": "Trump: “Attacco di precisione contro Cuba per eliminare il programma di droni e missili”"
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
+     "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/il-messico-manifesta-ferma-opposizione-allattacco-usa-contro-cuba_af2a83e0-9b3b-4b8f-85ec-eec7c08c25cb.html",
-     "title": "Il Messico manifesta 'ferma opposizione' all'attacco Usa contro Cuba"
-    },
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/picierno-lattacco-di-trump-a-cuba-e-inaccettabile-e-come-putin_10b62b20-3b59-4118-be2f-1ff33410d1df.html",
-     "title": "Picierno, 'l'attacco di Trump a Cuba è inaccettabile, è come Putin'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/governo-gb-preoccupato-per-lattacco-a-cuba-ma-non-condanna-gli-usa_f13f210c-5e4c-4649-aa36-aec4b34b8d57.html",
+     "title": "Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa"
     },
     {
      "name": "ANSA Politica",
@@ -54,49 +44,19 @@
      "title": "Schlein, il governo condanni l'attacco Usa a Cuba, si attivi per fermare Trump"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
-     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\""
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/cuba-divisioni-sullattacco-usa-a-torino-tensioni-tra-manifestanti-ce-chi-spera-e-chi-condanna-908b7f89-f799-4140-b9a5-c75d69551eb2.html",
+     "title": "Cuba, divisioni sull'attacco Usa: a Torino tensioni tra manifestanti. C'è chi spera e chi condanna"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/",
+     "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza"
     },
     {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/italia/cuba-usa-reazioni-politica-tajani-escalation-schlein-avs-m5s-trump-criminale-guerra-b0vc3dwl",
      "title": "Attacco a Cuba, Tajani: «No a escalation». Schlein: «Il governo si attivi per fermare Trump»"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/28/di-battista-cuba-reazione-attacco-trump/",
-     "title": "Di Battista vuole far arrestare Trump, la furia dopo l’attacco: «Cuba come Iran e Iraq: ora mandiamo armi»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/obiettivi-trump-attacco-cuba/",
-     "title": "Cosa vuole Donald Trump da Cuba"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/da-miami-allavana-il-ruolo-di-marco-rubio-cubano-trumpiano-rivendica-il-raid-a-cuba-7f1842b0-5a52-4a1d-a039-138bd6a98dc1.html",
-     "title": "Attacco a Cuba. Da Miami all’Avana: il ruolo di Marco Rubio \"il cubano trumpiano\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/",
-     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
-     "title": "Che cosa si intende per «attacco di precisione»"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/perche-trump-ha-attaccato-cuba/",
-     "title": "Perché Trump ha attaccato Cuba"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/28/miami-esuli-cuba-festeggiano-trump-attacco-video/8614486/",
-     "title": "Bandiere di Trump e “libertà per Cuba”: a Miami gli esuli festeggiano l’attacco Usa a L’Avana"
     }
    ]
   },
@@ -104,36 +64,78 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     }
    ],
-   "area": "italia",
-   "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\"",
-   "summary": "Tajani: “Trump cessi l’attacco”. La condanna di Schlein e Conte . Il pentastellato Patuanelli evoca gli aiuti a Kiev: “Ora armi ai cubani?”. Mentre Di Battista rilancia: “Dategli le armi”. Avs: “Il tycoon criminale di guerra”. Calenda: “Non possiamo dipendere da un pazzo”. Manifestazioni e presidi in tutta Italia",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
-   "pub_ts": 1798473186,
-   "n_sources": 6,
+   "area": "mondo",
+   "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
+   "summary": "Rottura delle relazioni diplomatiche con gli Stati Uniti: dopo il raid di precisione contro l’isola. Trump: “Tutti gli armamenti offensivi – missili e droni – sono stati distrutti, un successo totale”. Díaz-Canel: “Falso che abbiamo armi per colpirli”. La condanna internazionale da Pechino alla Ue: “Ora evitare l'escalation”",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
+   "pub_ts": 1798488351,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
-     "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\""
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
+     "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'"
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html",
-     "title": "Guterres, attacco Usa a Cuba viola il diritto internazionale"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
+     "title": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'"
     },
     {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/da-miami-allavana-il-ruolo-di-marco-rubio-cubano-trumpiano-rivendica-il-raid-a-cuba-7f1842b0-5a52-4a1d-a039-138bd6a98dc1.html",
+     "title": "Attacco a Cuba. Da Miami all’Avana: il ruolo di Marco Rubio \"il cubano trumpiano\""
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
+     "title": "Che cosa si intende per «attacco di precisione»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/diretta/cuba_attacco_usa_news_diretta_oggi-425829695/",
+     "title": "Cuba attaccata dagli Usa, news. Trump: “Rubio ha parlato con i leader cubani”. Ma L’Avana smentisce"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
+   "area": "italia",
+   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+   "summary": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+   "pub_ts": 1798488167,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html",
-     "title": "Palazzo Chigi: 'Per Cuba si rispetti il diritto internazionale, evitare l'escalation'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+     "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/kallas-evitare-ogni-escalation-a-cuba-si-torni-alla-diplomazia_01477771-0c3a-43bb-b226-ac326b5cd3c4.html",
+     "title": "Kallas: \"Evitare ogni escalation a Cuba, si torni alla diplomazia\""
     },
     {
      "name": "ANSA Politica",
@@ -141,9 +143,9 @@
      "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/28/news/cuba_attacco_trump_reazioni_governo_meloni_tajani_schlein_conte-425830183/",
-     "title": "Cuba, Palazzo Chigi: “Capiamo gli Usa ma rispettino il diritto”. M5S provoca: “Ora armi all’Avana?”"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
+     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\" - Diretta"
     },
     {
      "name": "Il Sole 24 Ore Società",
@@ -160,80 +162,37 @@
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     },
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
    "area": "italia",
-   "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba",
-   "summary": "Il presidente degli Stati Uniti, Donald Trump, ha assicurato di aver avvisato il Congresso “poco prima dell’attacco” contro Cuba. Una versione già messa in discussione dalla Cnn, secondo cui nessuno della cosiddetta Gang of Eight, il gruppo di otto parlamentari responsabili delle questioni di intelligence, sarebbe stato informato preventivamente dei dettagli dell’operazione. Almeno un contatto,…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
-   "pub_ts": 1798471878,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
-     "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
-     "title": "Trump ha minacciato nuovi attacchi contro Cuba"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/le-manifestazioni-per-cuba-in-italia-da-milano-a-palermo-in-piazza-contro-la-guerra-di-trump-49ba502f-d238-4868-844b-5eda5118eb06.html",
-     "title": "Le manifestazioni per Cuba in Italia: da Milano a Palermo in piazza contro la guerra di Trump"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/12/28/news/citta_italiane_sostegno_cuba_attacco_usa-425830405/",
-     "title": "Da Milano a Palermo, le città in piazza per Cuba: “Aggressione illegale, solidarietà all’Havana”"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/28/attacco-cuba-meloni-silenzio-notizie/8614585/",
-     "title": "“Attacco di Trump a Cuba? Meloni ancora in silenzio, ci copre di ridicolo”: Pd, M5s e Avs contro il governo in Senato"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-28-dicembre-2026/",
-     "title": "L’invasione di Cuba non è ancora un’invasione"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
-   "summary": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-   "pub_ts": 1798448583,
+   "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba",
+   "summary": "Con questi Stati Uniti, con questo presidente è evidente che di “occidente” ce ne sono almeno due. E l’Europa avrebbe l’occasione davvero storica di alzare il braccio e di dire no, non ci sto, non ci riconosciamo in questa politica, anzi la osteggiamo apertamente",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_010bcfb8-499b-4d08-afe2-76d595dfa882.html",
+   "pub_ts": 1798488482,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-     "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_010bcfb8-499b-4d08-afe2-76d595dfa882.html",
+     "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/serbia-radomir-saicic-presidente-elezioni_4cGnuhbaiHR72XgCqZxSoi",
-     "title": "Serbia, Radomir Saicic nuovo presidente: eletto con l'84,75% dei voti"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
+     "title": "Costa su Cuba: \"Il diritto internazionale si applica a tutti, ovunque\""
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/elezioni-serbia-vittoria-presidenziali-risultati-affluenza-cco3k9go",
-     "title": "Serbia, Saičić eletto nuovo presidente con l’83,7 per cento dei voti"
+     "link": "https://www.editorialedomani.it/politica/mondo/trump-attacco-cuba-reazioni-eruopa-debole-cina-russia-consiglio-onu-tc2gcdiu",
+     "title": "Attacco a Cuba, l’Ue balbetta ancora. Russia e Cina invocano il diritto internazionale"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/serbia-oggi-voto-le-elezioni-presidenziali-candidati-AJxhV4xC",
-     "title": "Saicic eletto presidente della Serbia con l’83,7% dei voti"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/attacco-a-cuba-il-diritto-di-dissentire-che-la-sinistra-fatica-a-difendere/",
+     "title": "Attacco a Cuba, il diritto di dissentire che la sinistra fatica a difendere"
     }
    ]
   },
@@ -241,41 +200,37 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
     }
    ],
    "area": "mondo",
-   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "summary": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "pub_ts": 1798439032,
+   "title": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'",
+   "summary": "«L’attacco di precisione» sferrato dagli Stati Uniti contro Cuba ha scatenato aspre critiche da parte della comunità internazionale e numerosi Paesi, dalla Russia alla Cina, passando per Messico...",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+   "pub_ts": 1798487437,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-     "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+     "title": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/27/news/israele_uccide_capo_stato_maggiore_hezbollah_bilal_abu_issa_libano-425828218/?rss",
-     "title": "Raid israeliano sul Libano: ucciso il capo di stato maggiore di Hezbollah"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/28/video-filadelfia-attacco-usa-cuba-fact-check/",
+     "title": "Questo video non mostra le conseguenze dell’attacco Usa a Cuba"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/libano-israele-guerra-ucciso-capo-hezbollah-ultimi-attacchi-27-dicembre-ygaqvzp9",
-     "title": "Netanyahu agita la piazza, Eisenkot bombarda Gaza e aumenta i raid Libano"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/attacco-cuba-mobilitazioni-tutta-italia-difesa-dell-isola-AJ7icEzC",
+     "title": "Attacco a Cuba, mobilitazioni in tutta Italia a difesa dell’isola"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/27/israele-ucciso-capo-militare-hezbollah/",
-     "title": "Israele ha ucciso un comandante militare di Hezbollah in un bombardamento vicino a Beirut"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/attacco-a-cuba-perche-litalia-rischia-di-pagare-il-conto/",
+     "title": "Attacco a Cuba, perché l’Italia rischia di pagare il conto"
     }
    ]
   },
@@ -323,7 +278,7 @@
    "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
    "summary": "In trent'anni la percentuale dei defunti cremati è passata dal 3 al 39 per cento. Dal 1° gennaio sale a quasi 760 euro il tetto massimo della tariffa nazionale",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
-   "pub_ts": 1798471948,
+   "pub_ts": 1798486321,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -341,47 +296,42 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti",
-   "summary": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
-   "pub_ts": 1798473654,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968",
+   "summary": "Il bagliore immortalato dagli astronauti di ritorno dalla Luna potrebbe essere quello di una bomba all’idrogeno da tre megatoni fatta esplodere dalla Cina",
+   "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
+   "pub_ts": 1798478816,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
-     "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
+     "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/apollo-8-il-lampo-di-un-test-nucleare-nelle-foto-del-1968-lindizio-scoperto-dallia-37a7a768-d4c9-4ade-9d02-793ff23b51dc.html",
+     "title": "Apollo 8, il lampo di un test nucleare nelle foto del 1968? L’indizio scoperto dall’IA"
     }
    ]
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Data center",
-     "testo": "I data center sono i grandi edifici pieni di computer su cui girano i servizi online e l'intelligenza artificiale. Consumano molta energia e acqua, per questo in diversi luoghi sono contestati."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia",
-   "summary": "È firmato dalla Aikido Technologies il primo modello galleggiante ancorato al fondale con turbina eolica",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
-   "pub_ts": 1798469016,
+   "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
+   "summary": "L'azienda blocca l'uso della sua IA per forzare i sistemi di protezione dei dati",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
+   "pub_ts": 1798486318,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
-     "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
+     "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet"
     }
    ]
   },
@@ -391,14 +341,14 @@
    "area": null,
    "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
    "summary": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
-   "pub_ts": 1798469776,
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
+   "pub_ts": 1798485443,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
      "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe"
     },
     {
@@ -415,24 +365,29 @@
   },
   {
    "category": "cultura",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Guerra a Gaza",
+     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+    }
+   ],
    "area": null,
-   "title": "Le canzoni migliori del 2026",
+   "title": "I migliori film che abbiamo visto nel 2026",
    "summary": "Ci siamo molto impegnati affinché questa classifica fosse la più varia e sorprendente possibile. D’altronde, la musica è ormai un immenso arcipelago di isolette minuscole, ognuno ha la propria, un piccolissimo regno in cui valgono usi e costumi sempre diversi. Quindi è facile stilare una lista dei migliori album dell’anno, direte voi. Una lista in […]",
-   "link": "https://www.ilpost.it/episodes/le-canzoni-migliori-del-2026/",
-   "pub_ts": 1798434042,
+   "link": "https://www.editorialedomani.it/idee/cultura/migliori-film-2026-consigli-redazione-ub2rk7zj",
+   "pub_ts": 1798481859,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/migliori-film-2026-consigli-redazione-ub2rk7zj",
+     "title": "I migliori film che abbiamo visto nel 2026"
+    },
+    {
      "name": "Il Post",
      "link": "https://www.ilpost.it/episodes/le-canzoni-migliori-del-2026/",
      "title": "Le canzoni migliori del 2026"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/cultura/migliori-album-usciti-2026-consigli-redazione-domani-hhnwpn4d",
-     "title": "I migliori album che abbiamo ascoltato nel 2026"
     },
     {
      "name": "Rivista Studio",
@@ -445,10 +400,33 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
+   "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo",
+   "summary": "(Adnkronos) - Dalle litografie ai libri d'artista, dalle riviste alle copertine dei dischi: al Real Albergo dei Poveri un viaggio nell'universo creativo del grande surrealista. Il curatore Achille Bonito Oliva: \"Uno degli artisti più attuali che ci siano\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
+   "pub_ts": 1798486466,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
+     "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/joan-miro-larte-che-diventa-poesia-a-palermo-113-opere-raccontano-il-genio-senza-tempo-del-maestro-catalano_20z7cvJmkTBIhwkM3bAqe",
+     "title": "Joan Miró, l'arte che diventa poesia: a Palermo 113 opere raccontano il genio senza tempo del maestro catalano"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
    "title": "Per Emma Watson di Harry Potter il futuro è nelle parole",
    "summary": "Master a Oxford e Substack di poesia per l'ex piccola maga Hermione",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_3d0bf006-7a28-402b-a7b1-da8d390d6628.html",
-   "pub_ts": 1798462233,
+   "pub_ts": 1798485171,
    "n_sources": 2,
    "documented": true,
    "sources": [
@@ -461,6 +439,34 @@
      "name": "ANSA Cinema",
      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_12e7c407-c9c4-4fbf-ab8c-41fd7b84549f.html",
      "title": "Per Emma Watson di Harry Potter il futuro è nelle parole"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
+   "summary": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+   "pub_ts": 1798480967,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
+    },
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_67130c2e-b5c5-4ccc-8b25-2b826ff234f5.html",
+     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
     }
    ]
   },
@@ -488,48 +494,25 @@
    ]
   },
   {
-   "category": "cultura",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Ultimo, record sul palco e boom di giovani davanti alla tv",
-   "summary": "Il live registra il 17% nella fascia tra gli 8 e i 34 anni. Il direttore dell’Intrattenimento Prime Time Williams Di Liberatore: \"Ci siamo regalati delle generazioni\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
-   "pub_ts": 1798455900,
+   "title": "Nel Vercellese cercano una meteorite",
+   "summary": "Un bolide luminoso quasi quanto la Luna piena ha solcato i cieli del Piemonte nelle prime ore del 22 dicembre. Stando ai calcoli degli esperti della rete Prisma dell’Inaf, uno o più frammenti potrebbero essere arrivati al suolo nei territori di Villata, Borgo Vercelli e Vercelli. Al via oggi, lunedì 28 dicembre, le ricerche sul campo, aperte alla partecipazione dei cittadini",
+   "link": "https://www.ilpost.it/2026/12/28/meteorite-vercelli-dicembre-2026/",
+   "pub_ts": 1798472039,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
-     "title": "Ultimo, record sul palco e boom di giovani davanti alla tv"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/meteorite-vercelli-dicembre-2026/",
+     "title": "Nel Vercellese cercano una meteorite"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv-686694a3-487f-49ef-a76e-eaf98e23762d.html",
-     "title": "Ultimo, record sul palco e boom di giovani davanti alla tv"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
-   "summary": "Cantava nel coro della Fenice. Era malato da 14 anni. Scrisse un romanzo e libri di poesia usando il movimento degli occhi, con il puntatore ottico",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-   "pub_ts": 1798441800,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-     "title": "Muore ex tenore Dario Meneghetti, era malato di Sla"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/e-morto-a-56-anni-lex-tenore-dario-meneghetti-era-malato-di-sla-la-fenice-12be54ef-25c3-4ad2-98d8-1887b64c3ff2.html",
-     "title": "È morto a 56 anni l'ex tenore Dario Meneghetti, era malato di Sla"
+     "name": "Media INAF",
+     "link": "https://www.media.inaf.it/2026/12/28/meteorite-vercellese-prisma/",
+     "title": "Caccia alla meteorite nel Vercellese"
     }
    ]
   },
@@ -578,69 +561,51 @@
      "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti"
     }
    ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
-   "summary": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
-   "pub_ts": 1798471953,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
-     "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'"
-    }
-   ]
   }
  ],
  "articles": [
   {
-   "title": "Cuba, l’isola che (manca poco) non c’è",
-   "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/11/24/cuba-lisola-che-manca-poco-non-ce_04688075-5dd6-4e69-84f0-674adfd20ad7.html",
-   "description": "Hanno iniziato a radunarsi fuori dal Café Versailles, il fulcro della comunità di esuli cubani in Florida, poco dopo che nel cuore della notte locale è stata diffusa la notizia degli attacchi militari Usa. Centinaia di persone si sono raccolte a Little Havana a Miami, per celebrare l’attacco militare statunitense contro Cuba. Alle 4:30 del […] L'articolo Bandiere di Trump e “libertà per Cuba”: a…",
-   "pub_ts": 1798473711,
+   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
+   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
+   "description": "Palazzo Chigi: «Si rispetti il diritto internazionale». Avs: «Il presidente degli Stai Uniti è un criminale di guerra». Conte: «L’Europa sia a fianco dei cubani allo stremo con l’invio di aiuti umanitari, farmaci e cibo». I capigruppo M5s: «Chissà se i guerrafondai del doppio standard invocheranno l’invio di armi a L’Avana»",
+   "pub_ts": 1798485540,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "politica"
+  },
+  {
+   "title": "Attacco Usa a Cuba, L'Avana piomba nel silenzio: 'Non sappiamo cosa ci accadrà'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/attacco-usa-a-cuba-lavana-piomba-nel-silenzio-non-sappiamo-cosa_5909262f-4c3c-4a9b-a1fe-307ef6ecf005.html",
+   "description": "Rottura delle relazioni diplomatiche con gli Stati Uniti: dopo il raid di precisione contro l’isola. Trump: “Tutti gli armamenti offensivi – missili e droni – sono stati distrutti, un successo totale”. Díaz-Canel: “Falso che abbiamo armi per colpirli”. La condanna internazionale da Pechino alla Ue: “Ora evitare l'escalation”",
+   "pub_ts": 1798488351,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Costa su Cuba:: \"Il diritto internazionale si applica a tutti, ovunque\"",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
-   "description": "Tajani: “Trump cessi l’attacco”. La condanna di Schlein e Conte . Il pentastellato Patuanelli evoca gli aiuti a Kiev: “Ora armi ai cubani?”. Mentre Di Battista rilancia: “Dategli le armi”. Avs: “Il tycoon criminale di guerra”. Calenda: “Non possiamo dipendere da un pazzo”. Manifestazioni e presidi in tutta Italia",
-   "pub_ts": 1798473186,
-   "source": "ANSA Europa",
+   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
+   "description": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
+   "pub_ts": 1798488167,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
-   "description": "Il presidente degli Stati Uniti, Donald Trump, ha assicurato di aver avvisato il Congresso “poco prima dell’attacco” contro Cuba. Una versione già messa in discussione dalla Cnn, secondo cui nessuno della cosiddetta Gang of Eight, il gruppo di otto parlamentari responsabili delle questioni di intelligence, sarebbe stato informato preventivamente dei dettagli dell’operazione. Almeno un contatto,…",
-   "pub_ts": 1798471878,
+   "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_010bcfb8-499b-4d08-afe2-76d595dfa882.html",
+   "description": "Con questi Stati Uniti, con questo presidente è evidente che di “occidente” ce ne sono almeno due. E l’Europa avrebbe l’occasione davvero storica di alzare il braccio e di dire no, non ci sto, non ci riconosciamo in questa politica, anzi la osteggiamo apertamente",
+   "pub_ts": 1798488482,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
-   "description": "Il candidato della Lista Studentesca, Radomir Saičić, è stato eletto presidente della Serbia con l’83,7% dei voti: si tratta delle prime proiezioni lette in Tv dal direttore della Crta, la...",
-   "pub_ts": 1798448583,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-   "description": "E’ il terzo a essere colpito dagli israeliani dal 2023. I miliziani riaprono la strada dell'aeroporto per permettere ai seguaci di partecipare ai funerali. Il presidente libanese condanna il raid",
-   "pub_ts": 1798439032,
-   "source": "ANSA Mondo",
+   "title": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
+   "description": "«L’attacco di precisione» sferrato dagli Stati Uniti contro Cuba ha scatenato aspre critiche da parte della comunità internazionale e numerosi Paesi, dalla Russia alla Cina, passando per Messico...",
+   "pub_ts": 1798487437,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "politica"
   },
@@ -657,44 +622,53 @@
    "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
    "description": "In trent'anni la percentuale dei defunti cremati è passata dal 3 al 39 per cento. Dal 1° gennaio sale a quasi 760 euro il tetto massimo della tariffa nazionale",
-   "pub_ts": 1798471948,
+   "pub_ts": 1798486321,
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Claude Desktop, scoperti controlli nascosti sui computer degli utenti",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
-   "description": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
-   "pub_ts": 1798473654,
-   "source": "Repubblica Tecnologia",
+   "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968",
+   "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
+   "description": "Il bagliore immortalato dagli astronauti di ritorno dalla Luna potrebbe essere quello di una bomba all’idrogeno da tre megatoni fatta esplodere dalla Cina",
+   "pub_ts": 1798478816,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751/?rss",
-   "description": "È firmato dalla Aikido Technologies il primo modello galleggiante ancorato al fondale con turbina eolica",
-   "pub_ts": 1798469016,
-   "source": "Repubblica Tecnologia",
+   "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
+   "description": "L'azienda blocca l'uso della sua IA per forzare i sistemi di protezione dei dati",
+   "pub_ts": 1798486318,
+   "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
    "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_1dcad181-4e12-49cf-aac4-9d3273328fc4.html",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
    "description": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "pub_ts": 1798469776,
+   "pub_ts": 1798485443,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Le canzoni migliori del 2026",
-   "link": "https://www.ilpost.it/episodes/le-canzoni-migliori-del-2026/",
+   "title": "I migliori film che abbiamo visto nel 2026",
+   "link": "https://www.editorialedomani.it/idee/cultura/migliori-film-2026-consigli-redazione-ub2rk7zj",
    "description": "Ci siamo molto impegnati affinché questa classifica fosse la più varia e sorprendente possibile. D’altronde, la musica è ormai un immenso arcipelago di isolette minuscole, ognuno ha la propria, un piccolissimo regno in cui valgono usi e costumi sempre diversi. Quindi è facile stilare una lista dei migliori album dell’anno, direte voi. Una lista in […]",
-   "pub_ts": 1798434042,
-   "source": "Il Post",
+   "pub_ts": 1798481859,
+   "source": "Domani",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo",
+   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
+   "description": "(Adnkronos) - Dalle litografie ai libri d'artista, dalle riviste alle copertine dei dischi: al Real Albergo dei Poveri un viaggio nell'universo creativo del grande surrealista. Il curatore Achille Bonito Oliva: \"Uno degli artisti più attuali che ci siano\"",
+   "pub_ts": 1798486466,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -702,7 +676,16 @@
    "title": "Per Emma Watson di Harry Potter il futuro è nelle parole",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/poesia/2026/12/28/per-emma-watson-di-harry-potter-il-futuro-e-nelle-parole_3d0bf006-7a28-402b-a7b1-da8d390d6628.html",
    "description": "Master a Oxford e Substack di poesia per l'ex piccola maga Hermione",
-   "pub_ts": 1798462233,
+   "pub_ts": 1798485171,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+   "description": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
+   "pub_ts": 1798480967,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -717,22 +700,13 @@
    "section": "cultura"
   },
   {
-   "title": "Ultimo, record sul palco e boom di giovani davanti alla tv",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/ultimo-record-sul-palco-e-boom-di-giovani-davanti-alla-tv_c5d4ad8f-cd02-4df9-9474-12c96421e698.html",
-   "description": "Il live registra il 17% nella fascia tra gli 8 e i 34 anni. Il direttore dell’Intrattenimento Prime Time Williams Di Liberatore: \"Ci siamo regalati delle generazioni\"",
-   "pub_ts": 1798455900,
-   "source": "ANSA Cultura",
+   "title": "Nel Vercellese cercano una meteorite",
+   "link": "https://www.ilpost.it/2026/12/28/meteorite-vercelli-dicembre-2026/",
+   "description": "Un bolide luminoso quasi quanto la Luna piena ha solcato i cieli del Piemonte nelle prime ore del 22 dicembre. Stando ai calcoli degli esperti della rete Prisma dell’Inaf, uno o più frammenti potrebbero essere arrivati al suolo nei territori di Villata, Borgo Vercelli e Vercelli. Al via oggi, lunedì 28 dicembre, le ricerche sul campo, aperte alla partecipazione dei cittadini",
+   "pub_ts": 1798472039,
+   "source": "Il Post",
    "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-   "description": "Cantava nel coro della Fenice. Era malato da 14 anni. Scrisse un romanzo e libri di poesia usando il movimento degli occhi, con il puntatore ottico",
-   "pub_ts": 1798441800,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
   },
   {
    "title": "Cosa aspettarsi da questo calciomercato",
@@ -749,15 +723,6 @@
    "description": "Due storie di ricerca al Bambino Gesù di Roma raccontano come lo studio di patologie che colpiscono pochissimi pazienti possa aiutare a comprendere i meccanismi biologici di malattie più diffuse e aprire nuove prospettive terapeutiche, dall’osteoporosi alle patologie infiammatorie croniche",
    "pub_ts": 1798416000,
    "source": "la Repubblica",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
-   "description": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
-   "pub_ts": 1798471953,
-   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   }
