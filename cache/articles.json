@@ -1,28 +1,28 @@
 {
- "generated_at": 1798531177,
- "updated_at": 1798531177,
+ "generated_at": 1798532000,
+ "updated_at": 1798532000,
  "quotas": {
-  "politica": 5,
+  "primopiano": 12,
   "tech": 4,
   "cultura": 6,
   "scienza": 3
  },
  "items": [
   {
-   "category": "politica",
+   "category": "primopiano",
    "contesto": [
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
     }
    ],
    "area": "italia",
    "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”",
-   "summary": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero […] L'articolo Cuba, gli esperti smontano…",
+   "summary": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero…",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
    "pub_ts": 1798529078,
    "n_sources": 10,
@@ -78,14 +78,15 @@
      "link": "https://www.nicolaporro.it/perche-trump-ha-attaccato-cuba/",
      "title": "Perché Trump ha attaccato Cuba"
     }
-   ]
+   ],
+   "tema": "Politica estera"
   },
   {
-   "category": "politica",
+   "category": "primopiano",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
     },
     {
      "tema": "Russia di Putin",
@@ -140,137 +141,24 @@
      "link": "https://www.nicolaporro.it/attacco-a-cuba-il-diritto-di-dissentire-che-la-sinistra-fatica-a-difendere/",
      "title": "Attacco a Cuba, il diritto di dissentire che la sinistra fatica a difendere"
     }
-   ]
+   ],
+   "tema": "Politica estera"
   },
   {
-   "category": "politica",
+   "category": "primopiano",
    "contesto": [
     {
      "tema": "Russia di Putin",
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     },
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "italia",
-   "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG",
-   "summary": "La dichiarazione dell’Alta rappresentante Kaja Kallas, la quale ha invitato «tutte le parti a esercitare la massima moderazione, a evitare ulteriori azioni militari e a ridurre le tensioni». Lettera di Lula alle Nazioni unite, Pechino torna a condannare l’attacco di Trump",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
-   "pub_ts": 1798530966,
-   "n_sources": 7,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
-     "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG"
-    },
-    {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/29/appello-kallas-su-moderazione-a-cuba-con-sostegno-ue-a-26-manca-la-slovacchia_27844421-40f7-4155-a261-db408613e5e7.html",
-     "title": "Appello Kallas su moderazione a Cuba con sostegno Ue a 26, manca la Slovacchia"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
-     "title": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
-     "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/cuba-stati-uniti-intervento-militare-guerra-ultime-notizie-oggi-29-dicembre-y40e5z7x",
-     "title": "Cuba, la Slovacchia non firma l’appello Ue. Oggi la riunione del Consiglio di sicurezza Onu"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/diretta/cuba_usa_attacco_news_oggi-425831905/",
-     "title": "Cuba-Usa, le news di oggi. Pechino: “Noi contro uso arbitrario della forza”. La Slovacchia non firma l’appello Ue"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/12/29/cuba-attacco-trump-diretta-news-29-dicembre/8615025/",
-     "title": "Cuba, 26 Paesi Ue sostengono l’appello di Kallas alla “moderazione”. Pechino contraria “all’uso arbitrario della forza”"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    }
-   ],
-   "area": "mondo",
-   "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo",
-   "summary": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
-   "pub_ts": 1798526850,
-   "n_sources": 7,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
-     "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/?rss",
-     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
-     "title": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/le-prime-pagine-di-oggi-4776/",
-     "title": "Le prime pagine di oggi"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/trump-cuba-era-una-minaccia-per-gli-stati-uniti-dovevamo-intervenire-296b16e5-064c-41cf-982d-1441185a0e98.html",
-     "title": "Trump: \"Cuba era una minaccia per gli Stati Uniti, dovevamo intervenire\""
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-una-minaccia-per-gli-stati-uniti-i-droni-in-uneconomia-distrutta-dal-bloqueo_3jR4WIr0qJFOB9EcnZK4bK",
-     "title": "Cuba una minaccia per gli Stati Uniti? I droni in un'economia distrutta dal 'bloqueo'"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
-     "title": "Che cosa si intende per «attacco di precisione»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Finlandia e Russia",
+     "testo": "La Finlandia confina con la Russia per circa 1.300 chilometri ed è entrata nella Nato nel 2023, dopo l'invasione russa dell'Ucraina. Alexander Stubb ne è il presidente dal 2024. Un missile russo caduto in territorio finlandese sarebbe un incidente molto grave tra la Nato e Mosca."
     }
    ],
    "area": "mondo",
    "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
-   "summary": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato […] L'articolo Missile russo in…",
+   "summary": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato…",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
    "pub_ts": 1798523880,
    "n_sources": 7,
@@ -311,18 +199,283 @@
      "link": "https://www.ilfattoquotidiano.it/2026/12/28/missile-russo-finlandia-putin-telefona-stubb-guasto-tecnico/8614682/",
      "title": "Missile russo in Finlandia, Putin telefona a Stubb: “Entrato nello spazio aereo per un guasto tecnico”. Poi smentisce drone al confine polacco"
     }
-   ]
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Mozambico",
+     "testo": "Nel nord del Mozambico, nella provincia di Cabo Delgado, dal 2017 operano gruppi jihadisti legati allo Stato islamico. Gli attacchi hanno ucciso migliaia di persone e costretto un milione di persone a lasciare le proprie case."
+    }
+   ],
+   "area": "mondo",
+   "title": "Ancora violenze in Mozambico, decapitati 34 cristiani",
+   "summary": "(Adnkronos) - Secondo la fondazione pontificia Aiuto alla Chiesa che Soffre (Acs), i cristiani decapitati erano tra i circa 50 rapiti durante l’attacco del 20 dicembre. Tajani: \"Violenza inaccettabile\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
+   "pub_ts": 1798482168,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
+     "title": "Ancora violenze in Mozambico, decapitati 34 cristiani"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/orrore-in-mozambico-34-cristiani-decapitati-dai-jihadisti-e-il-terzo-attacco-in-un-mese-ap5nbadi",
+     "title": "Orrore in Mozambico, 34 cristiani decapitati dai jihadisti. È il terzo attacco in un mese"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/violenze-mozambico-decapitati-34-cristiani-AJBNwnyC",
+     "title": "Violenze in Mozambico, decapitati 34 cristiani"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/strage-cristiani-mozambico-decapitati_s9DTz9a2st1kEMaD8AOwW",
+     "title": "Strage di cristiani in Mozambico: \"34 decapitati in attacco jihadista\""
+    }
+   ],
+   "tema": "Attualità"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "MERS",
+     "testo": "La MERS (sindrome respiratoria del Medio Oriente) è una malattia causata da un coronavirus, diverso da quello del Covid-19. Fu identificata nel 2012 in Arabia Saudita; si trasmette dai dromedari all'uomo e solo raramente da persona a persona. È grave: uccide circa un terzo dei malati. Per questo i casi fuori dalla penisola arabica, soprattutto senza un'esposizione nota, vengono seguiti con attenzione dall'Oms."
+    },
+    {
+     "tema": "Oms",
+     "testo": "L'Oms (Organizzazione mondiale della sanità) è l'agenzia dell'Onu che coordina la salute globale. Dichiara le emergenze sanitarie internazionali, come è accaduto per il Covid-19 nel 2020, e dà indicazioni ai governi."
+    }
+   ],
+   "area": "italia",
+   "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare",
+   "summary": "I casi sono stati segnalati a Urumqi, nella regione dello Xinjiang. Nessuno dei pazienti aveva viaggiato fuori città nelle due settimane precedenti ai sintomi né riferiva contatti con cammelli. L'Oms monitora 367 contatti: finora nessuna trasmissione secondaria rilevata L'articolo MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare sembra essere il…",
+   "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
+   "pub_ts": 1798528393,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
+     "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare"
+    }
+   ],
+   "tema": "Salute"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Pnrr",
+     "testo": "Il Pnrr è il piano con cui l'Italia usa circa 190 miliardi di euro del fondo europeo Next Generation EU, nato dopo il Covid. I soldi arrivano a rate, solo se l'Italia raggiunge obiettivi concordati con Bruxelles (riforme e opere). I fondi vanno spesi entro il 2026."
+    },
+    {
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+    }
+   ],
+   "area": "mondo",
+   "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+   "summary": "La Commissione europea ha erogato all’Italia 28,4 miliardi di euro, corrispondenti alla decima e ultima richiesta di pagamento nell’ambito del Piano nazionale di ripresa e resilienza. Con il versamento dell’ultima rata l’Italia ha ricevuto il 100% delle risorse complessivamente assegnate al Paese",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/29/arriva-la-decima-rata-del-pnrr-ecco-gli-ultimi-28-miliardi_f5f6bc39-dece-4423-b8fc-f28f61bddd71.html",
+   "pub_ts": 1798530417,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/29/arriva-la-decima-rata-del-pnrr-ecco-gli-ultimi-28-miliardi_f5f6bc39-dece-4423-b8fc-f28f61bddd71.html",
+     "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
+     "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/all-italia-l-ultima-rata-pnrr-fitto-un-percorso-importante-il-paese-foti-risultato-storico-AJKjbmyC",
+     "title": "All’Italia l’ultima rata del Pnrr. Fitto: «Un percorso importante per il Paese». Foti: «Risultato storico»"
+    }
+   ],
+   "tema": "Economia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    }
+   ],
+   "area": "mondo",
+   "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
+   "summary": "Previsto tra mercoledì e giovedì, accordo sulla lista",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
+   "pub_ts": 1798525433,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
+     "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html",
+     "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Tempesta sulla costa orientale degli Usa, almeno cinque morti",
+   "summary": "Cancellati oltre 900 voli e più di 3.300 hanno subito ritardi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/tempesta-sulla-costa-orientale-degli-usa-almeno-cinque-morti_25ae6cf6-0d01-4fc8-9236-332c288d993e.html",
+   "pub_ts": 1798525254,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/tempesta-sulla-costa-orientale-degli-usa-almeno-cinque-morti_25ae6cf6-0d01-4fc8-9236-332c288d993e.html",
+     "title": "Tempesta sulla costa orientale degli Usa, almeno cinque morti"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/tempesta-stati-uniti-morti/",
+     "title": "Una tempesta sulla costa orientale degli Stati Uniti ha causato tre morti e bloccato centinaia di automobilisti nella neve"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”",
+   "summary": "La figlia che si è opposta a Fidel: “Il Paese è in rovina e la gente affamata. Tornerò, ma non so se andrò sulla sua tomba”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/?rss",
+   "pub_ts": 1798502400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/?rss",
+     "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/",
+     "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”",
+   "summary": "Il segretario di Stato di origini cubane e il manifesto sulla conquista virile: a L’Avana si gioca la presidenza. Gli anticastristi lo sostengono, ma temono il fallimento",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/?rss",
+   "pub_ts": 1798502400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/?rss",
+     "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/",
+     "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
+   "area": "italia",
+   "title": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+   "summary": "Voto finale in Senato. Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+   "pub_ts": 1798491107,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+     "title": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_22e404c6-861f-4a1d-8b16-9a5409e5d103.html",
+     "title": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "italia",
+   "title": "Spagna: il re apre le consultazioni per la Moncloa, incognita sui tempi",
+   "summary": "Felipe VI riceve i rappresentanti di 9 partiti,ma manca ancora intesa tra popolari e Vox",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html",
+   "pub_ts": 1798481901,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html",
+     "title": "Spagna: il re apre le consultazioni per la Moncloa, incognita sui tempi"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_63c9de63-85e2-448a-a4d7-9611234c5996.html",
+     "title": "Spagna, via alle consultazioni del re per formazione governo, Feijoo verso la Moncloa"
+    }
+   ],
+   "tema": "Politica Italia"
   },
   {
    "category": "tech",
    "contesto": [
     {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    },
-    {
      "tema": "Nvidia e chip",
      "testo": "Nvidia produce i chip più usati per addestrare l'intelligenza artificiale ed è tra le società più valutate al mondo. Gli Stati Uniti limitano l'export dei chip più avanzati verso la Cina."
+    },
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
     }
    ],
    "area": null,
@@ -592,29 +745,6 @@
   },
   {
    "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Cosa aspettarsi da questo calciomercato",
-   "summary": "Robot umanoidi, batterie al sodio, terapie genetiche su misura: cinque tecnologie che hanno segnato l’anno. E cinque su cui scommettiamo per il prossimo, dai taxi senza tassista alla pillola contro l’obesità L'articolo La migliore scienza del 2026, e cosa aspettarsi dal 2027 sembra essere il primo su Galileo .",
-   "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
-   "pub_ts": 1798456917,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
-     "title": "Cosa aspettarsi da questo calciomercato"
-    },
-    {
-     "name": "Galileo",
-     "link": "https://www.galileonet.it/la-migliore-scienza-del-2026-e-cosa-aspettarsi-dal-2027/",
-     "title": "La migliore scienza del 2026, e cosa aspettarsi dal 2027"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
    "contesto": [
     {
      "tema": "Giappone",
@@ -635,17 +765,35 @@
      "title": "Una mappa per comprendere la diplomazia spaziale"
     }
    ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
+   "summary": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+   "pub_ts": 1798471953,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+     "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'"
+    }
+   ]
   }
  ],
  "articles": [
   {
    "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
-   "description": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero […] L'articolo Cuba, gli esperti smontano…",
+   "description": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero…",
    "pub_ts": 1798529078,
    "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "politica"
+   "section": "primopiano"
   },
   {
    "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”",
@@ -654,34 +802,97 @@
    "pub_ts": 1798527613,
    "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG",
-   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
-   "description": "La dichiarazione dell’Alta rappresentante Kaja Kallas, la quale ha invitato «tutte le parti a esercitare la massima moderazione, a evitare ulteriori azioni militari e a ridurre le tensioni». Lettera di Lula alle Nazioni unite, Pechino torna a condannare l’attacco di Trump",
-   "pub_ts": 1798530966,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "politica"
-  },
-  {
-   "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo",
-   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
-   "description": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
-   "pub_ts": 1798526850,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "politica"
+   "section": "primopiano"
   },
   {
    "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
-   "description": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato […] L'articolo Missile russo in…",
+   "description": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato…",
    "pub_ts": 1798523880,
    "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "politica"
+   "section": "primopiano"
+  },
+  {
+   "title": "Ancora violenze in Mozambico, decapitati 34 cristiani",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
+   "description": "(Adnkronos) - Secondo la fondazione pontificia Aiuto alla Chiesa che Soffre (Acs), i cristiani decapitati erano tra i circa 50 rapiti durante l’attacco del 20 dicembre. Tajani: \"Violenza inaccettabile\"",
+   "pub_ts": 1798482168,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare",
+   "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
+   "description": "I casi sono stati segnalati a Urumqi, nella regione dello Xinjiang. Nessuno dei pazienti aveva viaggiato fuori città nelle due settimane precedenti ai sintomi né riferiva contatti con cammelli. L'Oms monitora 367 contatti: finora nessuna trasmissione secondaria rilevata L'articolo MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare sembra essere il…",
+   "pub_ts": 1798528393,
+   "source": "Galileo",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Arriva la decima rata del Pnrr, ecco gli ultimi 28 miliardi",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/29/arriva-la-decima-rata-del-pnrr-ecco-gli-ultimi-28-miliardi_f5f6bc39-dece-4423-b8fc-f28f61bddd71.html",
+   "description": "La Commissione europea ha erogato all’Italia 28,4 miliardi di euro, corrispondenti alla decima e ultima richiesta di pagamento nell’ambito del Piano nazionale di ripresa e resilienza. Con il versamento dell’ultima rata l’Italia ha ricevuto il 100% delle risorse complessivamente assegnate al Paese",
+   "pub_ts": 1798530417,
+   "source": "ANSA Europa",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
+   "description": "Previsto tra mercoledì e giovedì, accordo sulla lista",
+   "pub_ts": 1798525433,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Tempesta sulla costa orientale degli Usa, almeno cinque morti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/tempesta-sulla-costa-orientale-degli-usa-almeno-cinque-morti_25ae6cf6-0d01-4fc8-9236-332c288d993e.html",
+   "description": "Cancellati oltre 900 voli e più di 3.300 hanno subito ritardi",
+   "pub_ts": 1798525254,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Alina Castro: “L’isola si liberi della leggenda di mio padre, il popolo chiede un cambio”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/alina_castro_intervista_figlia_fidel_cuba-425831657/?rss",
+   "description": "La figlia che si è opposta a Fidel: “Il Paese è in rovina e la gente affamata. Tornerò, ma non so se andrò sulla sua tomba”",
+   "pub_ts": 1798502400,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Rubio, il nuovo ideologo dell’imperialismo Usa: “A Miami siamo con lui”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/attacco_cuba_rubio_nuovo_ideologo_imperialismo_usa_miami_siamo_con_lui-425831630/?rss",
+   "description": "Il segretario di Stato di origini cubane e il manifesto sulla conquista virile: a L’Avana si gioca la presidenza. Gli anticastristi lo sostengono, ma temono il fallimento",
+   "pub_ts": 1798502400,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
+   "description": "Voto finale in Senato. Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
+   "pub_ts": 1798491107,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Spagna: il re apre le consultazioni per la Moncloa, incognita sui tempi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_dcf08aa9-9b81-4784-946b-5a3ebb0b073f.html",
+   "description": "Felipe VI riceve i rappresentanti di 9 partiti,ma manca ancora intesa tra popolari e Vox",
+   "pub_ts": 1798481901,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
   },
   {
    "title": "Megaspeed: trasferimento illegale di server con chip NVIDIA",
@@ -783,20 +994,20 @@
    "section": "scienza"
   },
   {
-   "title": "Cosa aspettarsi da questo calciomercato",
-   "link": "https://www.ilpost.it/2026/12/28/calciomercato-invernalecosa-aspettarsi-come-funziona/",
-   "description": "Robot umanoidi, batterie al sodio, terapie genetiche su misura: cinque tecnologie che hanno segnato l’anno. E cinque su cui scommettiamo per il prossimo, dai taxi senza tassista alla pillola contro l’obesità L'articolo La migliore scienza del 2026, e cosa aspettarsi dal 2027 sembra essere il primo su Galileo .",
-   "pub_ts": 1798456917,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
    "title": "Una mappa per comprendere la diplomazia spaziale",
    "link": "https://www.media.inaf.it/2026/12/29/mappa-diplomazia-spaziale/",
    "description": "La diplomazia dello spazio non passa più solo dalle Nazioni Unite, ma da una rete di accordi, forum e alleanze. Su Science, Saadia Pekkanen dell’Università di Washington propone una mappa per orientarsi, basata su quanto sono vincolanti le regole e quanto è formale l’organizzazione. Stati Uniti, Cina e Giappone guidano i forum più in vista, ma la stabilità, sostiene, dipenderà dal dialogo",
    "pub_ts": 1798527503,
    "source": "Media INAF",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Ordini dei medici, 'impegno quotidiano per costruire una società di pace'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/28/ordini-dei-medici-impegno-quotidiano-per-costruire-una-societa-di-pace_b37b6670-92ff-4a45-955e-567476c15e6a.html",
+   "description": "Fnomceo, 'per il 2027 meno disuguaglianze in accesso a cure e valorizzazione del Ssn'",
+   "pub_ts": 1798471953,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   }
