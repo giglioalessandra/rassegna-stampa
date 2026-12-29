@@ -217,11 +217,11 @@ function scarica(url, ok, ko) {
 }
 
 function carica() {
-  var urls = URL_LOCALI.concat([URL_NOTIZIE]), k = 0, ultimo = null;
+  var urls = URL_LOCALI.concat([URL_NOTIZIE]), k = 0, ultimo = null, log = [];
   function prossimo() {
     if (k >= urls.length) { mostraErrore(ultimo || new Error('nessuna fonte disponibile')); return; }
     scarica(urls[k++], function (dati) { salvaLocale(dati); disegna(dati, null); },
-            function (err) { ultimo = err; prossimo(); });
+            function (err) { log.push((urls[k - 1].indexOf('http') ? urls[k - 1] : 'GitHub') + ' → ' + err.message); ultimo = new Error(log.join(' — ')); prossimo(); });
   }
   prossimo();
 }
