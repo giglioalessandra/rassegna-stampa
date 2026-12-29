@@ -24,7 +24,7 @@ h3.sotto{margin:22px 0 2px;font-size:.78rem;letter-spacing:.1em;text-transform:u
 .card.grande{padding:20px 22px 16px}
 .card.grande h3{font-size:1.45rem}
 .meta{font-size:.8rem;color:#656d78;margin-bottom:5px}
-.etichetta{font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#555;margin-right:10px}
+.etichetta{font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#b3402a;margin-right:10px}
 .card h3{margin:0 0 7px;font:700 1.2rem/1.32 Georgia,"Times New Roman",serif}
 .card h3 a{color:inherit;text-decoration:none}
 .card h3 a:hover,.card h3 a:focus{text-decoration:underline}
@@ -43,8 +43,8 @@ h3.sotto{margin:22px 0 2px;font-size:.78rem;letter-spacing:.1em;text-transform:u
 .stato{color:#656d78;text-align:center;padding:36px 12px}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid #e4dfd4;color:#656d78;font-size:.85rem}
 a:focus-visible{outline:3px solid #1f5fb3;outline-offset:2px}
-section.politica h2 span{background:#b3402a}section.politica .card{border-top-color:#b3402a}section.politica .etichetta{color:#b3402a}
-nav.indice a.politica i{background:#b3402a}
+section.primopiano h2 span{background:#b3402a}section.primopiano .card{border-top-color:#b3402a}section.primopiano .etichetta{color:#b3402a}
+nav.indice a.primopiano i{background:#b3402a}
 section.tech h2 span{background:#1f5fb3}section.tech .card{border-top-color:#1f5fb3}section.tech .etichetta{color:#1f5fb3}
 nav.indice a.tech i{background:#1f5fb3}
 section.cultura h2 span{background:#8a3fa8}section.cultura .card{border-top-color:#8a3fa8}section.cultura .etichetta{color:#8a3fa8}
@@ -59,7 +59,7 @@ body{background:#15171a;color:#ebe9e4}.testata .sopra,.testata .data,.meta,.sott
   .badge.ok{background:#173323;color:#7ed4a1}
   .badge.uno{background:#35290f;color:#f0c46a}
   .pill{background:#1c2432;border-color:#2c3c58;color:#8db4ff}
-section.politica h2 span{background:#ef8a74}section.politica .card{border-top-color:#ef8a74}section.politica .etichetta{color:#ef8a74}nav.indice a.politica i{background:#ef8a74}
+section.primopiano h2 span{background:#ef8a74}section.primopiano .card{border-top-color:#ef8a74}section.primopiano .etichetta{color:#ef8a74}nav.indice a.primopiano i{background:#ef8a74}
 section.tech h2 span{background:#7eb0ff}section.tech .card{border-top-color:#7eb0ff}section.tech .etichetta{color:#7eb0ff}nav.indice a.tech i{background:#7eb0ff}
 section.cultura h2 span{background:#cf9cf0}section.cultura .card{border-top-color:#cf9cf0}section.cultura .etichetta{color:#cf9cf0}nav.indice a.cultura i{background:#cf9cf0}
 section.scienza h2 span{background:#6fcf97}section.scienza .card{border-top-color:#6fcf97}section.scienza .etichetta{color:#6fcf97}nav.indice a.scienza i{background:#6fcf97}
@@ -89,7 +89,7 @@ var URL_NOTIZIE = 'https://raw.githubusercontent.com/' + GITHUB_UTENTE + '/' +
                   GITHUB_REPO + '/' + GITHUB_RAMO + '/cache/articles.json';
 
 var BLOCCHI = [
-  ['politica', 'Politica', 'Le cinque notizie più significative, in Italia e nel mondo'],
+  ['primopiano', 'In primo piano', 'Le notizie più importanti del giorno: politica, salute, economia, grandi eventi'],
   ['tech',     'AI e tecnologia', ''],
   ['cultura',  'Cultura e società', 'Cinema, libri, arte e costume: Italia ed Europa'],
   ['scienza',  'Scienza e ambiente', ''],
@@ -121,6 +121,7 @@ function quando(ts, adesso) {
 function scheda(i, adesso, grande) {
   var n = i.n_sources || 1, riass = riassunto(i.summary);
   var h = '<article class="card' + (grande ? ' grande' : '') + '"><div class="meta">';
+  if (i.tema) h += '<span class="etichetta">' + esc(i.tema) + '</span>';
   h += '<span class="quando">' + esc(quando(i.pub_ts, adesso)) + '</span></div>';
   h += '<h3><a href="' + esc(urlSicuro(i.link)) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h3>';
   if (riass) h += '<p class="riass">' + esc(riass) + '</p>';
@@ -156,10 +157,8 @@ function disegna(dati, avviso) {
     nav += '<a href="#' + b[0] + '" class="' + b[0] + '"><i></i>' + esc(b[1]) + '</a>';
     html += '<section class="' + b[0] + '" id="' + b[0] + '"><h2><span></span>' + esc(b[1]) + '</h2>' +
             (b[2] ? '<p class="sottotitolo">' + esc(b[2]) + '</p>' : '');
-    if (b[0] === 'politica') {
-      sel.forEach(function (i, k) {
-        html += '<h3 class="sotto">' + (i.area === 'mondo' ? 'Mondo' : 'Italia') + '</h3>' + scheda(i, adesso, k === 0);
-      });
+    if (b[0] === 'primopiano') {
+      sel.forEach(function (i, k) { html += scheda(i, adesso, k === 0); });
     } else {
       sel.forEach(function (i) { html += scheda(i, adesso, false); });
     }
@@ -218,11 +217,11 @@ function scarica(url, ok, ko) {
 }
 
 function carica() {
-  var urls = URL_LOCALI.concat([URL_NOTIZIE]), k = 0, ultimo = null;
+  var urls = URL_LOCALI.concat([URL_NOTIZIE]), k = 0, ultimo = null, log = [];
   function prossimo() {
     if (k >= urls.length) { mostraErrore(ultimo || new Error('nessuna fonte disponibile')); return; }
     scarica(urls[k++], function (dati) { salvaLocale(dati); disegna(dati, null); },
-            function (err) { ultimo = err; prossimo(); });
+            function (err) { log.push((urls[k - 1].indexOf('http') ? urls[k - 1] : 'GitHub') + ' → ' + err.message); ultimo = new Error(log.join(' — ')); prossimo(); });
   }
   prossimo();
 }

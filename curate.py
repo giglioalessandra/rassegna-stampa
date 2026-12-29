@@ -3,7 +3,7 @@
 Rassegna Stampa — selezione dei contenuti.
 
 Legge cache/raw.json e produce cache/articles.json (la rassegna selezionata) con:
-  - 5 notizie di politica Italia/mondo (le più significative)
+  - 12 notizie in primo piano (politica Italia/estera, salute, economia, grandi eventi)
   - 4 su AI e tecnologia
   - 6 di cultura e società (cinema, libri, arte, costume; Italia ed Europa)
   - 3 di scienza e ambiente
@@ -17,8 +17,9 @@ Solo libreria standard.   Uso: python3 curate.py [cartella_cache]
 import json, os, re, sys, unicodedata
 from datetime import datetime, timezone
 
-QUOTE = {'politica': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
-MIN_POLITICA_PER_AREA = 2          # almeno 2 Italia e 2 mondo (sui 5)
+QUOTE = {'primopiano': 12, 'tech': 4, 'cultura': 6, 'scienza': 3}
+MIN_POLITICA_PER_AREA = 2          # in primo piano: almeno 2 politica Italia e 2 estera
+MAX_PER_TEMA = 2                   # al massimo 2 notizie sullo stesso tema (es. Cuba)
 FINESTRA_ORE = 36                  # notizie più vecchie non entrano
 SOGLIA_SIMILARITA = 0.34
 
@@ -44,7 +45,7 @@ RE_ITALIA_POL = re.compile(
     r"lega|fratelli d'italia|pd|m5s|forza italia|legge di bilancio|ddl|decreto)\b", re.I)
 RE_SPORT_GOSSIP = re.compile(
     r"(\d\s?€|€\s?\d|\bofferta\b|\boffert[ae]\b|\bsconto\b|\bscont[io]\b|\bcoupon\b|\bsu amazon\b|\bprezzo minimo\b)|\b(formula|f1|antonelli|kimi|ferrari|verstappen|pilota|campione del mondo|titolo mondiale|zanicchi|mediaset|vaffa|reality|tronista|influencer|vip|talk show|televisione|tv show|comics|parata|star wars|cosplay|wnba|basket|volley|scudetto|olimpiad\w*|gol|mondiali di|coppa|campionato|concert\w*|ricoverat\w*|serie a|champions|calcio|juventus|inter\b|milan\b|napoli|roma\b|lazio|gp\b|formula 1|motogp|"
-    r"belve|la7|mentana|\bsky\b|\btg\b|rai 1|fantastico|cuccarini|matano|vignetta|ellekappa|donne più potenti|classifica|riavvolge il nastro|rewind|tennis|nba|oroscopo|gossip|grande fratello|sanremo|isola dei famosi|football|premier league)\b", re.I)
+    r"calciomercato|\bmercato\b|belve|la7|mentana|\bsky\b|\btg\b|rai 1|fantastico|cuccarini|matano|vignetta|ellekappa|donne più potenti|classifica|riavvolge il nastro|rewind|tennis|nba|oroscopo|gossip|grande fratello|sanremo|isola dei famosi|football|premier league)\b", re.I)
 RE_AI = re.compile(
     r"\bai\b|\bia\b|intelligenza artificiale|artificial intelligence|openai|anthropic|claude|chatgpt|gemini|"
     r"llm|chatbot|machine learning|deepfake|nvidia|semiconduttor|chip|robot|algoritm|cyber|ciber|"
@@ -60,6 +61,10 @@ RE_CULTURA = re.compile(
 RE_ESTERO = re.compile(
     r"\b(trump|putin|zelensk\w*|ucraina|russia|gaza|israel\w*|hamas|iran\w*|cina|cinese|usa|stati uniti|americ\w*|"
     r"europ\w*|ue|nato|onu|francia|germania|regno unito|medio oriente|venezuela|india|giappone|turchia)\b", re.I)
+RE_SALUTE = re.compile(r"\b(mers|coronavirus|virus|epidemi\w*|pandemi\w*|contagi\w*|ebola|oms|allerta sanitaria|focolaio|vaccin\w*|influenza aviaria|morbillo)\b", re.I)
+RE_ECONOMIA = re.compile(r"\b(pnrr|inflazione|bce|banca centrale|spread|pil|disoccupazione|borsa|borse|petrolio|gas|stipendi|pensioni|tasse|fisco|licenziament\w*|ilva|stellantis)\b", re.I)
+RE_ADDIO = re.compile(r"\b(addio|funerali|funerale|commosso|lutto|ricordo di)\b", re.I)
+RE_ALLARME = re.compile(r"\b(mers|coronavirus|epidemi\w*|pandemi\w*|ebola|focolaio|allerta sanitaria|influenza aviaria|contagi\w*)\b", re.I)
 RE_TERREMOTO = re.compile(r"\b(terremot\w*|sism\w*|scossa|scosse|campi flegrei|eruzion\w*)\b", re.I)
 RE_INCENDIO = re.compile(r"\b(incendi\w*|rogo|fiamme)\b", re.I)
 RE_CRIMINE = re.compile(
@@ -164,6 +169,46 @@ def categoria(g):
     return None
 
 
+def tema(g, cat):
+    t = sorted(g, key=lambda a: (a['source_priority'], -a['pub_ts']))[0]['title']
+    if cat == 'politica':
+        italiana = re.search(r"\b(meloni|schlein|salvini|tajani|mattarella|conte|crosetto|giorgetti|nordio|piantedosi|governo italiano|palazzo chigi|parlamento italiano|camera|senato)\b", t, re.I)
+        if RE_ESTERO.search(t) and not italiana:
+            return 'Politica estera'
+        return 'Politica Italia' if area(g) == 'italia' or italiana else 'Politica estera'
+    if RE_SALUTE.search(t):
+        return 'Salute'
+    if RE_ECONOMIA.search(t):
+        return 'Economia'
+    if RE_GRANDE_EVENTO.search(t) or RE_INCIDENTE.search(t):
+        return 'Cronaca'
+    return 'Attualità'
+
+
+def propri(g):
+    """Nomi propri (parole maiuscole non a inizio titolo): servono a non riempire la pagina con un solo tema."""
+    p = set()
+    for a in g:
+        resto = a['title'].split(' ', 1)[1] if ' ' in a['title'] else ''
+        for w in re.findall(r"\b([A-Z][a-zà-ù]{3,})\b", resto):
+            p.add(w.lower())
+    return p
+
+
+def primo_piano_ammesso(g):
+    """Gruppi che non sono né politica né di un'altra rubrica ma meritano il primo piano."""
+    testo = ' '.join(a['title'] for a in g)
+    fonti = len({a['source'] for a in g})
+    if RE_SPORT_GOSSIP.search(testo) or RE_ADDIO.search(testo):
+        return False
+    if RE_SALUTE.search(testo) and not RE_AI.search(testo):
+        return True
+    if RE_CRIMINE.search(testo) and not RE_GRANDE_EVENTO.search(testo):
+        return False   # cronaca nera ordinaria: no
+    if RE_ECONOMIA.search(testo) and fonti >= 2:
+        return True
+    return fonti >= 3
+
 def area(g):
     testo = ' '.join(a['title'] for a in g)
     if RE_ITALIA_POL.search(testo):
@@ -185,21 +230,27 @@ def carica_glossario():
 GLOSSARIO = carica_glossario()
 
 
-def contesto(testo):
-    """Riquadro «per capire»: sfondo noto per i temi riconosciuti nel testo (max 2)."""
-    t = norm(testo)
-    trovati = []
-    for voce_g in GLOSSARIO:
-        if any(re.search(r"\b" + re.escape(norm(p)) + r"\b", t) for p in voce_g['parole']):
-            trovati.append({'tema': voce_g['tema'], 'testo': voce_g['testo']})
-        if len(trovati) >= 2:
-            break
-    return trovati
+def contesto(titolo, testo):
+    """Riquadro «per capire»: sfondo noto per i temi riconosciuti (max 2), quelli nel titolo per primi."""
+    def trova(t):
+        t = norm(t)
+        trovati = []
+        for v in GLOSSARIO:
+            pos = [m.start() for p in v['parole'] for m in [re.search(r"\b" + re.escape(norm(p)) + r"\b", t)] if m]
+            if pos:
+                trovati.append((min(pos), v))
+        return [v for _, v in sorted(trovati, key=lambda x: x[0])]
+    ordine = []
+    for v in trova(titolo) + trova(testo):
+        if v not in ordine:
+            ordine.append(v)
+    return [{'tema': v['tema'], 'testo': v['testo']} for v in ordine[:2]]
 
 
 def pulisci(t):
     t = re.sub(r"<[^>]+>", " ", t or '')
     t = re.sub(r"\s*(L'articolo|Il post|The post)\s.*? (proviene da|appeared first on).*$", '', t, flags=re.S)
+    t = re.sub(r"\s*\[(…|\.\.\.)\]\s*(L'articolo|Il post|The post)\b.*$", '…', t, flags=re.S)
     return re.sub(r"\s+", ' ', t).strip()
 
 
@@ -217,8 +268,8 @@ def voce(g, cat):
         desc = desc[:480].rsplit(' ', 1)[0] + '…'
     return {
         'category': cat,
-        'contesto': contesto(' '.join(a['title'] + ' ' + pulisci(a.get('description', '')) for a in g)),
-        'area': area(g) if cat == 'politica' else None,
+        'contesto': contesto(' '.join(a['title'] for a in g), ' '.join(pulisci(a.get('description', '')) for a in g)),
+        'area': area(g) if cat in ('politica', 'primopiano') else None,
         'title': principale['title'],
         'summary': desc,
         'link': principale['link'],
@@ -236,35 +287,58 @@ def main():
     arts = [a for a in dati['articles'] if a['pub_ts'] >= adesso - FINESTRA_ORE * 3600]
 
     gruppi = clusterizza(arts)
-    per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': []}
+    per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': []}
     for g in gruppi:
         c = categoria(g)
         if c:
             per_cat[c].append((punteggio(g, adesso), g))
+        elif primo_piano_ammesso(g):
+            per_cat['altro'].append((punteggio(g, adesso), g))
     for v in per_cat.values():
         v.sort(key=lambda x: -x[0])
 
-    # Politica: le 5 più significative (più fonti indipendenti), almeno 2 Italia e 2 mondo
-    pol = per_cat['politica']
-    scelte, usati = [], set()
+    # In primo piano: le 12 notizie più importanti del giorno. Politica Italia/estera
+    # (almeno 2 + 2), poi tutto ciò che è molto coperto o grave: salute, economia, grandi eventi.
+    def bonus(g):  # allarmi sanitari: importanti anche se li copre una sola testata
+        return 25 if RE_ALLARME.search(' '.join(a['title'] for a in g)) else 0
+    cand = [(s_, g, 'politica') for s_, g in per_cat['politica']] + \
+           [(s_ + bonus(g), g, 'altro') for s_, g in per_cat['altro'] + per_cat['cronaca']]
+    cand.sort(key=lambda x: -x[0])
+    scelte, temi_usati = [], {}
+
+    def prova(s_, g, kind):
+        pn = propri(g)
+        if any(temi_usati.get(w, 0) >= MAX_PER_TEMA for w in pn):
+            return False
+        for w in pn:
+            temi_usati[w] = temi_usati.get(w, 0) + 1
+        scelte.append((s_, g, kind))
+        return True
+
     for ar in ('italia', 'mondo'):
-        for s, g in [x for x in pol if area(x[1]) == ar][:MIN_POLITICA_PER_AREA]:
-            scelte.append((s, g)); usati.add(id(g))
-    for s, g in pol:
-        if len(scelte) >= QUOTE['politica']:
+        n = 0
+        for s_, g, kind in cand:
+            if n >= MIN_POLITICA_PER_AREA:
+                break
+            if kind == 'politica' and area(g) == ar and prova(s_, g, kind):
+                n += 1
+    ids = {id(x[1]) for x in scelte}
+    for s_, g, kind in cand:
+        if len(scelte) >= QUOTE['primopiano']:
             break
-        if id(g) not in usati:
-            scelte.append((s, g)); usati.add(id(g))
+        if id(g) not in ids and prova(s_, g, kind):
+            ids.add(id(g))
     scelte.sort(key=lambda x: -x[0])
-    out = [voce(g, 'politica') for _, g in scelte[:QUOTE['politica']]]
+    out = []
+    for s_, g, kind in scelte[:QUOTE['primopiano']]:
+        v = voce(g, 'primopiano')
+        v['tema'] = tema(g, 'politica' if kind == 'politica' else 'altro')
+        out.append(v)
 
     out += [voce(g, 'tech') for _, g in per_cat['tech'][:QUOTE['tech']]]
     out += [voce(g, 'cultura') for _, g in per_cat['cultura'][:QUOTE['cultura']]]
     out += [voce(g, 'scienza') for _, g in per_cat['scienza'][:QUOTE['scienza']]]
 
-    # Cronaca: solo grandi eventi, massimo 2
-    for s, g in per_cat['cronaca'][:2]:
-        out.append(voce(g, 'cronaca'))
 
     # 'articles' mantiene il formato del vecchio articles.json, così anche una pagina
     # che non conosce 'items' continua a funzionare.
