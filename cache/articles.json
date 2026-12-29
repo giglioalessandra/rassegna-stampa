@@ -1,6 +1,6 @@
 {
- "generated_at": 1798505622,
- "updated_at": 1798505622,
+ "generated_at": 1798531177,
+ "updated_at": 1798531177,
  "quotas": {
   "politica": 5,
   "tech": 4,
@@ -12,61 +12,66 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     },
     {
-     "tema": "Medio Oriente",
-     "testo": "Il Medio Oriente è attraversato da più conflitti collegati: Israele contro Hamas e Hezbollah, l'Iran con i suoi alleati armati, e la Siria che cerca di ricostruirsi dopo la caduta di Assad nel dicembre 2024."
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
-   "area": "mondo",
-   "title": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
-   "summary": "(Adnkronos) - L'attacco a Cuba apre una nuova fase della politica estera dell'amministrazione americana, il cui obiettivo potrebbe essere quello di provocare il collasso del regime cubano dall'interno. Lucio Caracciolo, direttore e fondatore di Limes, all’Adnkronos ha spiegato cosa potrebbe esserci dietro la scelta di Trump",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
-   "pub_ts": 1798503167,
-   "n_sources": 9,
+   "area": "italia",
+   "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”",
+   "summary": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero […] L'articolo Cuba, gli esperti smontano…",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
+   "pub_ts": 1798529078,
+   "n_sources": 10,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
-     "title": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti"
-    },
-    {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/trump_annuncio_attacco_di_precisione_contro_cuba_per_eliminare_programma_droni_e_missili-425829876/?rss",
-     "title": "Trump: “Attacco di precisione contro Cuba per eliminare il programma di droni e missili”"
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
+     "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/storia-crisi-stati-uniti-cuba/",
-     "title": "Come siamo arrivati fin qui, tra Stati Uniti e Cuba"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/dem-spingono-per-limpeachment-contro-trump-dopo-lattacco-a-cuba_0e085fc1-fee9-439f-bbc3-85d60f492050.html",
+     "title": "Dem spingono per l'impeachment contro Trump dopo l'attacco a Cuba"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/trump-cuba-era-una-minaccia-per-gli-stati-uniti-dovevamo-intervenire-296b16e5-064c-41cf-982d-1441185a0e98.html",
-     "title": "Trump: \"Cuba era una minaccia per gli Stati Uniti, dovevamo intervenire\""
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/schlein-il-governo-condanni-lattacco-usa-a-cuba-si-attivi-per-fermare-trump_fb9f5734-1829-40e0-b9d1-16f956ba09f1.html",
+     "title": "Schlein, il governo condanni l'attacco Usa a Cuba, si attivi per fermare Trump"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/economia/cuba_5p7PJONeE8C1pXwWfKG7O0",
-     "title": "Cuba, Caracciolo (Limes): \"Trump ha giocato grosso, ora deve ottenere la caduta del regime entro pochi mesi\""
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-trump-nichel-cobalto_6grm0QsB11TyYMzdE9kiec",
+     "title": "Cuba, l'attacco di Trump: cobalto e nichel sono il vero obiettivo Usa"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/29/cuba-attacco-usa-foto-trump/",
+     "title": "Cuba, l’attacco Usa e le foto che smentiscono Trump: «Una gaffe clamorosa»"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/",
-     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/",
+     "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”"
     },
     {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
-     "title": "Che cosa si intende per «attacco di precisione»"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/cuba-le-piazze-italiane-contro-lattacco-di-trump-cortei-davanti-a-consolati-in-1000-a-firenze-5c77a99f-3392-4887-95ec-dfed36e4ccc7.html",
+     "title": "Cuba, le piazze italiane contro l'attacco di Trump: cortei davanti a consolati. In 1000 a Firenze"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/il-congresso-avverte-trump-non-ci-sono-minacce-imminenti-su-cuba-iw71ay3x",
-     "title": "Il Congresso avverte Trump: «Non ci sono minacce imminenti su Cuba»"
+     "link": "https://www.editorialedomani.it/idee/commenti/attacco-usa-cuba-trump-anni-60-remake-horror-trash-gla3j9aa",
+     "title": "Attacco a Cuba, Trump ritorna agli anni ‘60. Ma il remake è horror trash"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/28/bombardamento-cuba-droni-trump-notizie/8614802/",
+     "title": "Cuba, gli esperti smontano le foto dei droni mostrate da Trump. E lui ammette: “Non pensiamo ci avrebbero attaccati”"
     },
     {
      "name": "Nicola Porro",
@@ -87,12 +92,12 @@
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "mondo",
+   "area": "italia",
    "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”",
    "summary": "Mosca e Pechino schierate con L’Avana, hanno chiesto all’Onu una riunione immediata del Consiglio di sicurezza fissato per oggi, ma “possono sfruttare la guerra lanciata da Trump in Ucraina e nel Pacifico a Taiwan”",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/alleati_cuba_contro_attacco_usa_russia_cina_iran_reazioni-425831556/?rss",
-   "pub_ts": 1798502400,
-   "n_sources": 7,
+   "pub_ts": 1798527613,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
@@ -101,19 +106,24 @@
      "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_010bcfb8-499b-4d08-afe2-76d595dfa882.html",
-     "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba"
-    },
-    {
      "name": "ANSA Europa",
      "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/costa-su-cuba-il-diritto-internazionale-si-applica-a-tutti-ovunque_df7a38be-d5e4-41a7-ac9f-2399196c77f3.html",
      "title": "Costa su Cuba: \"Il diritto internazionale si applica a tutti, ovunque\""
     },
     {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/guterres-attacco-usa-a-cuba-viola-il-diritto-internazionale_b6ca401d-ca38-4041-9238-4b413d3671e2.html",
+     "title": "Guterres, attacco Usa a Cuba viola il diritto internazionale"
+    },
+    {
      "name": "ANSA Politica",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_fc136838-97e1-41fc-b984-8dc78e6e9d58.html",
      "title": "P. Chigi, per Cuba si rispetti il diritto internazionale, evitare l'escalation"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/29/guido-crosetto-attacco-usa-cuba-russia/",
+     "title": "Crosetto: «L’attacco degli Usa a Cuba? Colpa della Russia che ha invaso l’Ucraina»"
     },
     {
      "name": "la Repubblica",
@@ -136,130 +146,170 @@
    "category": "politica",
    "contesto": [
     {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "mondo",
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "summary": "Con questi Stati Uniti, con questo presidente è evidente che di “occidente” ce ne sono almeno due. E l’Europa avrebbe l’occasione davvero storica di alzare il braccio e di dire no, non ci sto, non ci riconosciamo in questa politica, anzi la osteggiamo apertamente",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "pub_ts": 1798502400,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-     "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/",
-     "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
-     "title": "«Non abbiamo ancora finito»"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/commenti/dottrina-donroe-su-cuba-lue-puo-ancora-farsi-sentire-ub5r6wbb",
-     "title": "Dottrina “Donroe” su Cuba: l’Ue può ancora farsi sentire"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-28-dicembre-2026/",
-     "title": "L’invasione di Cuba non è ancora un’invasione"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
     {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
-   "summary": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-   "pub_ts": 1798489647,
-   "n_sources": 5,
+   "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG",
+   "summary": "La dichiarazione dell’Alta rappresentante Kaja Kallas, la quale ha invitato «tutte le parti a esercitare la massima moderazione, a evitare ulteriori azioni militari e a ridurre le tensioni». Lettera di Lula alle Nazioni unite, Pechino torna a condannare l’attacco di Trump",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
+   "pub_ts": 1798530966,
+   "n_sources": 7,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-     "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
+     "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG"
     },
     {
      "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/28/kallas-evitare-ogni-escalation-a-cuba-si-torni-alla-diplomazia_01477771-0c3a-43bb-b226-ac326b5cd3c4.html",
-     "title": "Kallas: \"Evitare ogni escalation a Cuba, si torni alla diplomazia\""
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/29/appello-kallas-su-moderazione-a-cuba-con-sostegno-ue-a-26-manca-la-slovacchia_27844421-40f7-4155-a261-db408613e5e7.html",
+     "title": "Appello Kallas su moderazione a Cuba con sostegno Ue a 26, manca la Slovacchia"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
-     "title": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
+     "title": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni"
     },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-trump-raid-cambio-regime-attacchi_2Y2TQx7Zs0oiIzKIOG4Rug",
-     "title": "Cuba, Trump: \"Operazione pianificata, possibili altri raid. Isola è base per spie e potenze straniere\" - Diretta"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/cuba-tajani-chiediamo-usa-cessare-attacchi-e-posizione-governo-AJ9iRjyC",
-     "title": "Cuba, Palazzo Chigi: «Meloni in contatto con Tajani, si evitino ulteriori azioni militari»"
-    }
-   ]
-  },
-  {
-   "category": "politica",
-   "contesto": [
-    {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
-    },
-    {
-     "tema": "Cina e Taiwan",
-     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
-    }
-   ],
-   "area": "italia",
-   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
-   "summary": "In Italia, non ci sono soltanto manifestazioni di solidarietà a Cuba, ma anche divisioni e momenti di tensione tra gli stessi cubani residenti nello Stivale: alcuni vedono nell'attacco statunitense una prospettiva di libertà",
-   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
-   "pub_ts": 1798485540,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
      "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza"
     },
     {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/cuba-stati-uniti-intervento-militare-guerra-ultime-notizie-oggi-29-dicembre-y40e5z7x",
+     "title": "Cuba, la Slovacchia non firma l’appello Ue. Oggi la riunione del Consiglio di sicurezza Onu"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/diretta/cuba_usa_attacco_news_oggi-425831905/",
+     "title": "Cuba-Usa, le news di oggi. Pechino: “Noi contro uso arbitrario della forza”. La Slovacchia non firma l’appello Ue"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/12/29/cuba-attacco-trump-diretta-news-29-dicembre/8615025/",
+     "title": "Cuba, 26 Paesi Ue sostengono l’appello di Kallas alla “moderazione”. Pechino contraria “all’uso arbitrario della forza”"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
+   "area": "mondo",
+   "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo",
+   "summary": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
+   "pub_ts": 1798526850,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
+     "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/28/news/perche_trump_ha_attaccato_cuba_cosa_sta_succedendo-425829945/?rss",
+     "title": "Il raid di precisione, il ruolo di Rubio e le difficoltà in Iran: cosa sta succedendo a Cuba e perché Trump attacca"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/governo-gb-preoccupato-per-lattacco-a-cuba-ma-non-condanna-gli-usa_f13f210c-5e4c-4649-aa36-aec4b34b8d57.html",
-     "title": "Governo Gb 'preoccupato' per l'attacco a Cuba, ma non condanna gli Usa"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/lavana-cuba-non-e-una-minaccia-ne-per-gli-usa-ne-per-altri_e6f896f7-6f80-49f8-a739-627593b650ed.html",
+     "title": "L'Avana, 'Cuba non è una minaccia né per gli Usa né per altri'"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/le-prime-pagine-di-oggi-4776/",
+     "title": "Le prime pagine di oggi"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/cuba-divisioni-sullattacco-usa-a-torino-tensioni-tra-manifestanti-ce-chi-spera-e-chi-condanna-908b7f89-f799-4140-b9a5-c75d69551eb2.html",
-     "title": "Cuba, divisioni sull'attacco Usa: a Torino tensioni tra manifestanti. C'è chi spera e chi condanna"
+     "link": "https://www.rainews.it/video/2026/12/trump-cuba-era-una-minaccia-per-gli-stati-uniti-dovevamo-intervenire-296b16e5-064c-41cf-982d-1441185a0e98.html",
+     "title": "Trump: \"Cuba era una minaccia per gli Stati Uniti, dovevamo intervenire\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-una-minaccia-per-gli-stati-uniti-i-droni-in-uneconomia-distrutta-dal-bloqueo_3jR4WIr0qJFOB9EcnZK4bK",
+     "title": "Cuba una minaccia per gli Stati Uniti? I droni in un'economia distrutta dal 'bloqueo'"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/che-cosa-si-intende-attacco-precisione-AJgEZeyC",
+     "title": "Che cosa si intende per «attacco di precisione»"
+    }
+   ]
+  },
+  {
+   "category": "politica",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+   "summary": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato […] L'articolo Missile russo in…",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
+   "pub_ts": 1798523880,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
+     "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/stubb-sente-putin-ha-riconosciuto-violazione-missile-per-malfunzionamento_daf576e1-294b-4c62-85cf-5c8f5892dfcb.html",
+     "title": "Stubb sente Putin, 'ha riconosciuto violazione missile per malfunzionamento'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-putin-scuse-missile-finlandia-errore-lavrov-no-cessate-il-fuoco-permanente-fico-a-mosca-2731b125-f604-41ab-9342-70970f3a1c91.html",
+     "title": "Putin si scusa per il missile in Finlandia: \"Un errore\". Lavrov: \"No al cessate il fuoco permanente\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/",
+     "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/28/vladimir-putin-sconfinamento-missile-malfunzionamento/",
+     "title": "Putin ha attribuito a un guasto lo sconfinamento del missile in Finlandia"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/finlandia-putin-stubb-missile-confine_6pnThdMX6LmexbrbAY4axY",
+     "title": "Putin telefona a Stubb: \"Missile russo in Finlandia per guasto tecnico\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/28/missile-russo-finlandia-putin-telefona-stubb-guasto-tecnico/8614682/",
+     "title": "Missile russo in Finlandia, Putin telefona a Stubb: “Entrato nello spazio aereo per un guasto tecnico”. Poi smentisce drone al confine polacco"
     }
    ]
   },
@@ -302,6 +352,34 @@
   },
   {
    "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Claude raccoglieva dati all'insaputa degli utenti, il caso privacy che travolge Anthropic",
+   "summary": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+   "pub_ts": 1798527605,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+     "title": "Claude raccoglieva dati all'insaputa degli utenti, il caso privacy che travolge Anthropic"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/app-android-ios-claude-raccoglievano-dati/",
+     "title": "Anche le app Android e iOS di Claude raccoglievano dati"
+    }
+   ]
+  },
+  {
+   "category": "tech",
    "contesto": [],
    "area": null,
    "title": "Internet, nel 2026 in Italia il traffico cresce del 65% grazie a video, social e cloud. IA marginale",
@@ -327,29 +405,6 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968",
-   "summary": "Il bagliore immortalato dagli astronauti di ritorno dalla Luna potrebbe essere quello di una bomba all’idrogeno da tre megatoni fatta esplodere dalla Cina",
-   "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
-   "pub_ts": 1798478816,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
-     "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/apollo-8-il-lampo-di-un-test-nucleare-nelle-foto-del-1968-lindizio-scoperto-dallia-37a7a768-d4c9-4ade-9d02-793ff23b51dc.html",
-     "title": "Apollo 8, il lampo di un test nucleare nelle foto del 1968? L’indizio scoperto dall’IA"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
    "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
    "summary": "Sondaggio YouGov, richieste regole più severe per rallentare lo sviluppo senza bloccarlo",
    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
@@ -368,41 +423,18 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
-   "summary": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-   "pub_ts": 1798485443,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-     "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cultura/2026/12/28/news/murdoku_libro_piu_venduto_2026_libro_gioco_manuel_garand-425830789/",
-     "title": "“Murdoku” è il libro più venduto dell’anno nel Paese dei lettori che vogliono tornare bambini"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-oltre-250000-copie_2X1UTlIYm4hVU3WiGsfyE2",
-     "title": "'Murdoku' è il libro più venduto in Italia nel 2026 con oltre 250.000 copie"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Raoul Bova lascia Don Matteo, l’annuncio sui social: «Non è stata una mia scelta»",
+   "title": "Raoul Bova non è stato confermato come protagonista di Don Matteo",
    "summary": "L’annuncio dell’attore con un post su Instagram: “Motivi economici e di rinnovamento editoriale. Avrei voluto salutarvi in un altro modo. Lo faccio con il dispiacere di non poter continuare questo cammino insieme”",
-   "link": "https://www.open.online/2026/12/28/raoul-bova-lascia-don-matteo-don-massimo-perche/",
-   "pub_ts": 1798493599,
+   "link": "https://www.ilpost.it/2026/12/29/raoul-bova-lascia-don-matteo/",
+   "pub_ts": 1798527752,
    "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/raoul-bova-lascia-don-matteo/",
+     "title": "Raoul Bova non è stato confermato come protagonista di Don Matteo"
+    },
     {
      "name": "Open",
      "link": "https://www.open.online/2026/12/28/raoul-bova-lascia-don-matteo-don-massimo-perche/",
@@ -411,11 +443,6 @@
     {
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/raoul_bova_addio_don_matteo-425831483/?rss",
-     "title": "Raoul Bova, addio a “Don Matteo”: “Non è stata una mia scelta”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/raoul_bova_addio_don_matteo-425831483/",
      "title": "Raoul Bova, addio a “Don Matteo”: “Non è stata una mia scelta”"
     }
    ]
@@ -440,6 +467,29 @@
      "name": "Adnkronos Cultura",
      "link": "https://www.adnkronos.com/cultura/joan-miro-larte-che-diventa-poesia-a-palermo-113-opere-raccontano-il-genio-senza-tempo-del-maestro-catalano_20z7cvJmkTBIhwkM3bAqe",
      "title": "Joan Miró, l'arte che diventa poesia: a Palermo 113 opere raccontano il genio senza tempo del maestro catalano"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
+   "summary": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
+   "pub_ts": 1798485443,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
+     "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe"
+    },
+    {
+     "name": "Adnkronos Cultura",
+     "link": "https://www.adnkronos.com/cultura/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-oltre-250000-copie_2X1UTlIYm4hVU3WiGsfyE2",
+     "title": "'Murdoku' è il libro più venduto in Italia nel 2026 con oltre 250.000 copie"
     }
    ]
   },
@@ -498,22 +548,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale",
-   "summary": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
-   "pub_ts": 1798457286,
+   "title": "Amare ciò che è ingiusto. La magia di Harry Potter nonostante J.K. Rowling",
+   "summary": "In questi giorni l’uscita della nuova serie HBO ha riacceso le polemiche contro l’autrice della saga. Ma i miti sopravvivono a chi li crea",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/harry_potter_serie_transfobia_jk_rowling-425830982/?rss",
+   "pub_ts": 1798528265,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
-     "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/harry_potter_serie_transfobia_jk_rowling-425830982/?rss",
+     "title": "Amare ciò che è ingiusto. La magia di Harry Potter nonostante J.K. Rowling"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154/?rss",
-     "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/harry_potter_serie_transfobia_jk_rowling-425830982/",
+     "title": "Amare ciò che è ingiusto. La magia di Harry Potter nonostante J.K. Rowling"
     }
    ]
   },
@@ -565,35 +615,35 @@
   },
   {
    "category": "scienza",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Giappone",
+     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
+    }
+   ],
    "area": null,
-   "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti",
-   "summary": "Due storie di ricerca al Bambino Gesù di Roma raccontano come lo studio di patologie che colpiscono pochissimi pazienti possa aiutare a comprendere i meccanismi biologici di malattie più diffuse e aprire nuove prospettive terapeutiche, dall’osteoporosi alle patologie infiammatorie croniche",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
-   "pub_ts": 1798416000,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Una mappa per comprendere la diplomazia spaziale",
+   "summary": "La diplomazia dello spazio non passa più solo dalle Nazioni Unite, ma da una rete di accordi, forum e alleanze. Su Science, Saadia Pekkanen dell’Università di Washington propone una mappa per orientarsi, basata su quanto sono vincolanti le regole e quanto è formale l’organizzazione. Stati Uniti, Cina e Giappone guidano i forum più in vista, ma la stabilità, sostiene, dipenderà dal dialogo",
+   "link": "https://www.media.inaf.it/2026/12/29/mappa-diplomazia-spaziale/",
+   "pub_ts": 1798527503,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
-     "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/?rss",
-     "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti"
+     "name": "Media INAF",
+     "link": "https://www.media.inaf.it/2026/12/29/mappa-diplomazia-spaziale/",
+     "title": "Una mappa per comprendere la diplomazia spaziale"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
-   "description": "(Adnkronos) - L'attacco a Cuba apre una nuova fase della politica estera dell'amministrazione americana, il cui obiettivo potrebbe essere quello di provocare il collasso del regime cubano dall'interno. Lucio Caracciolo, direttore e fondatore di Limes, all’Adnkronos ha spiegato cosa potrebbe esserci dietro la scelta di Trump",
-   "pub_ts": 1798503167,
-   "source": "ANSA Mondo",
+   "title": "Bolton: “Trump agisce senza un vero piano, a Cuba è un flop come in Iran”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_bolton_trump_non_ha_vero_piano_flop-425831257/?rss",
+   "description": "“Non pensiamo che ci avrebbero attaccati”. È lo stesso Donald Trump, nella conferenza stampa a Mar-a-Lago, in Florida, ad ammettere che Washington non si aspettava un attacco da parte di Cuba. Il presidente americano giustifica il bombardamento dell’Avana con l’accumulo di armi che definisce “molto sofisticate” e con il rischio che, prima o poi, potessero […] L'articolo Cuba, gli esperti smontano…",
+   "pub_ts": 1798529078,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
@@ -601,34 +651,34 @@
    "title": "Gli alleati di Cuba contro l’attacco Usa, dalla Russia alla Cina: “Operazione illegale”",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/alleati_cuba_contro_attacco_usa_russia_cina_iran_reazioni-425831556/?rss",
    "description": "Mosca e Pechino schierate con L’Avana, hanno chiesto all’Onu una riunione immediata del Consiglio di sicurezza fissato per oggi, ma “possono sfruttare la guerra lanciata da Trump in Ucraina e nel Pacifico a Taiwan”",
-   "pub_ts": 1798502400,
+   "pub_ts": 1798527613,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "description": "Con questi Stati Uniti, con questo presidente è evidente che di “occidente” ce ne sono almeno due. E l’Europa avrebbe l’occasione davvero storica di alzare il braccio e di dire no, non ci sto, non ci riconosciamo in questa politica, anzi la osteggiamo apertamente",
-   "pub_ts": 1798502400,
-   "source": "Repubblica Esteri",
+   "title": "Attacco Usa a Cuba, Pechino: 'Uso arbitrario della forza. A rischio la pace nei Caraibi e in tutta l'America Latina' - IL LIVEBLOG",
+   "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/attacco-usa-a-cuba-pechino-uso-arbitrario-della-forza.-a-rischio-la-pace_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
+   "description": "La dichiarazione dell’Alta rappresentante Kaja Kallas, la quale ha invitato «tutte le parti a esercitare la massima moderazione, a evitare ulteriori azioni militari e a ridurre le tensioni». Lettera di Lula alle Nazioni unite, Pechino torna a condannare l’attacco di Trump",
+   "pub_ts": 1798530966,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-   "description": "Al ministero riunione del ministro con gli ambasciatori d’area e i dirigenti del dicastero innanzitutto per fare il punto sulla nuova condizione politica nella regione e verificare le necessità di assistenza ai connazionali",
-   "pub_ts": 1798489647,
+   "title": "PRIME PAGINE | Trump attacca Cuba, un raid mirato ma minaccia l'affondo",
+   "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/29/prime-pagine-trump-attacca-cuba-un-raid-mirato-ma-minaccia-laffondo_486e860f-228a-4e05-a5be-042a3fecfa98.html",
+   "description": "Per molti dietro il raid statunitense si nasconde il tentativo di distrarre l’opinione pubblica Usa dalle difficoltà legate al conflitto in Medio Oriente e rilanciare l’immagine della Casa Bianca",
+   "pub_ts": 1798526850,
    "source": "ANSA",
    "source_priority": 1,
    "section": "politica"
   },
   {
-   "title": "Attacco Usa su Cuba, l’Europa si spacca sulla condanna all’uso della forza",
-   "link": "https://www.repubblica.it/esteri/2026/12/28/news/attacco_usa_cuba_europa_spaccata_condanna-425831301/?rss",
-   "description": "In Italia, non ci sono soltanto manifestazioni di solidarietà a Cuba, ma anche divisioni e momenti di tensione tra gli stessi cubani residenti nello Stivale: alcuni vedono nell'attacco statunitense una prospettiva di libertà",
-   "pub_ts": 1798485540,
+   "title": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/putin_fico_slovacchia_stubb_finlandia_missile-425831686/?rss",
+   "description": "Il presidente finlandese Alexander Stubb ha ricevuto oggi la telefonata del presidente russo Vladimir Putin. Al centro del colloquio il missile da crociera russo abbattuto dall’aeronautica militare di Helsinki lo scorso 23 dicembre, che tanto clamore ha provocato soprattutto a Bruxelles. Putin ha riconosciuto che il missile era russo e ha spiegato che era entrato […] L'articolo Missile russo in…",
+   "pub_ts": 1798523880,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "politica"
@@ -643,20 +693,20 @@
    "section": "tech"
   },
   {
-   "title": "Internet, nel 2026 in Italia il traffico cresce del 65% grazie a video, social e cloud. IA marginale",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/internet_2026_dati_open_fiber_italia-425830519/?rss",
-   "description": "Open Fiber, che conta 4,6 milioni di linee su fibra, ha analizzato i flussi di traffico della propria infrastruttura. YouTube, Netflix, Instagram, Facebook e TikTok, generano da sole oltre il 45% del traffico in download",
-   "pub_ts": 1798490160,
+   "title": "Claude raccoglieva dati all'insaputa degli utenti, il caso privacy che travolge Anthropic",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937/?rss",
+   "description": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende",
+   "pub_ts": 1798527605,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Un’AI ha scoperto un test termonucleare in una foto del 1968",
-   "link": "https://www.ilpost.it/flashes/test-nucleare-foto-1968/",
-   "description": "Il bagliore immortalato dagli astronauti di ritorno dalla Luna potrebbe essere quello di una bomba all’idrogeno da tre megatoni fatta esplodere dalla Cina",
-   "pub_ts": 1798478816,
-   "source": "Il Post",
+   "title": "Internet, nel 2026 in Italia il traffico cresce del 65% grazie a video, social e cloud. IA marginale",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/28/news/internet_2026_dati_open_fiber_italia-425830519/?rss",
+   "description": "Open Fiber, che conta 4,6 milioni di linee su fibra, ha analizzato i flussi di traffico della propria infrastruttura. YouTube, Netflix, Instagram, Facebook e TikTok, generano da sole oltre il 45% del traffico in download",
+   "pub_ts": 1798490160,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
@@ -670,20 +720,11 @@
    "section": "tech"
   },
   {
-   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-   "description": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "pub_ts": 1798485443,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Raoul Bova lascia Don Matteo, l’annuncio sui social: «Non è stata una mia scelta»",
-   "link": "https://www.open.online/2026/12/28/raoul-bova-lascia-don-matteo-don-massimo-perche/",
+   "title": "Raoul Bova non è stato confermato come protagonista di Don Matteo",
+   "link": "https://www.ilpost.it/2026/12/29/raoul-bova-lascia-don-matteo/",
    "description": "L’annuncio dell’attore con un post su Instagram: “Motivi economici e di rinnovamento editoriale. Avrei voluto salutarvi in un altro modo. Lo faccio con il dispiacere di non poter continuare questo cammino insieme”",
-   "pub_ts": 1798493599,
-   "source": "Open",
+   "pub_ts": 1798527752,
+   "source": "Il Post",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -692,6 +733,15 @@
    "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
    "description": "(Adnkronos) - Dalle litografie ai libri d'artista, dalle riviste alle copertine dei dischi: al Real Albergo dei Poveri un viaggio nell'universo creativo del grande surrealista. Il curatore Achille Bonito Oliva: \"Uno degli artisti più attuali che ci siano\"",
    "pub_ts": 1798486466,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
+   "description": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
+   "pub_ts": 1798485443,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -715,11 +765,11 @@
    "section": "cultura"
   },
   {
-   "title": "Bentornati al sud spodesta gli Avengers negli incassi di Natale",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/bentornati-al-sud-spodesta-gli-avengers-negli-incassi-di-natale_8db84ee7-e9f9-46ed-9dac-d73f66f9ad8f.html",
-   "description": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”",
-   "pub_ts": 1798457286,
-   "source": "ANSA Cinema",
+   "title": "Amare ciò che è ingiusto. La magia di Harry Potter nonostante J.K. Rowling",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/harry_potter_serie_transfobia_jk_rowling-425830982/?rss",
+   "description": "In questi giorni l’uscita della nuova serie HBO ha riacceso le polemiche contro l’autrice della saga. Ma i miti sopravvivono a chi li crea",
+   "pub_ts": 1798528265,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -742,11 +792,11 @@
    "section": "scienza"
   },
   {
-   "title": "L’osso fantasma e la febbre di Diana: quando una malattia rarissima parla di tutti",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/28/news/osso_fantasma_malattia_rara-425822052/",
-   "description": "Due storie di ricerca al Bambino Gesù di Roma raccontano come lo studio di patologie che colpiscono pochissimi pazienti possa aiutare a comprendere i meccanismi biologici di malattie più diffuse e aprire nuove prospettive terapeutiche, dall’osteoporosi alle patologie infiammatorie croniche",
-   "pub_ts": 1798416000,
-   "source": "la Repubblica",
+   "title": "Una mappa per comprendere la diplomazia spaziale",
+   "link": "https://www.media.inaf.it/2026/12/29/mappa-diplomazia-spaziale/",
+   "description": "La diplomazia dello spazio non passa più solo dalle Nazioni Unite, ma da una rete di accordi, forum e alleanze. Su Science, Saadia Pekkanen dell’Università di Washington propone una mappa per orientarsi, basata su quanto sono vincolanti le regole e quanto è formale l’organizzazione. Stati Uniti, Cina e Giappone guidano i forum più in vista, ma la stabilità, sostiene, dipenderà dal dialogo",
+   "pub_ts": 1798527503,
+   "source": "Media INAF",
    "source_priority": 1,
    "section": "scienza"
   }
