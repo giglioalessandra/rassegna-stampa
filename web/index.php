@@ -181,7 +181,7 @@ function erroreSchermo(msg) {
 
 function salvaLocale(d) { try { localStorage.setItem('rassegna_dati_v2', JSON.stringify(d)); } catch (e) {} }
 function leggiLocale() {
-  try { var g = localStorage.getItem('rassegna_dati_v2'); return g ? JSON.parse(g) : null; } catch (e) { return null; }
+  try { var g = localStorage.getItem('rassegna_dati_v2'); return g ? leggiJson(g) : null; } catch (e) { return null; }
 }
 
 function mostraErrore(err) {
@@ -200,6 +200,13 @@ function mostraErrore(err) {
    vecchi, che non aprono i link HTTPS di GitHub); poi GitHub come riserva. */
 var URL_LOCALI = ['articles.json', 'cache/articles.json'];
 
+/* Il browser dei vecchi Kindle non ha l'oggetto JSON: si legge il file con un metodo di riserva
+   (il file arriva dal tuo stesso sito o da GitHub, quindi è fidato). */
+function leggiJson(t) {
+  if (typeof JSON !== 'undefined' && JSON.parse) return JSON.parse(t);
+  return (new Function('return (' + t + ');'))();
+}
+
 function scarica(url, ok, ko) {
   var x = new XMLHttpRequest();
   x.open('GET', url + (url.indexOf('?') < 0 ? '?t=' : '&t=') + new Date().getTime(), true);
@@ -207,7 +214,7 @@ function scarica(url, ok, ko) {
     if (x.readyState !== 4) return;
     try {
       if (x.status !== 200) throw new Error('risposta ' + x.status);
-      var dati = JSON.parse(x.responseText);
+      var dati = leggiJson(x.responseText);
       if (!dati || !dati.items || !dati.items.length) throw new Error('file vuoto o in un formato vecchio');
       ok(dati);
     } catch (err) { ko(err); }
