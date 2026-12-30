@@ -77,6 +77,14 @@ section.cronaca h2 span{background:#b79cf0}section.cronaca .card{border-top-colo
   <main id="contenuto"><p class="stato">Scarico le notizie…</p></main>
 </div>
 <script>
+/* Rimedi per i browser molto vecchi (Kindle): funzioni che mancano vengono aggiunte. */
+if (!String.prototype.trim) { String.prototype.trim = function () { return this.replace(/^\s+|\s+$/g, ''); }; }
+if (!Date.now) { Date.now = function () { return new Date().getTime(); }; }
+if (!Array.prototype.forEach) { Array.prototype.forEach = function (f, t) { for (var i = 0; i < this.length; i++) { if (i in this) f.call(t, this[i], i, this); } }; }
+if (!Array.prototype.filter) { Array.prototype.filter = function (f, t) { var r = []; for (var i = 0; i < this.length; i++) { if (i in this && f.call(t, this[i], i, this)) r.push(this[i]); } return r; }; }
+if (!Array.prototype.map) { Array.prototype.map = function (f, t) { var r = []; for (var i = 0; i < this.length; i++) { r[i] = f.call(t, this[i], i, this); } return r; }; }
+if (!Array.prototype.indexOf) { Array.prototype.indexOf = function (x) { for (var i = 0; i < this.length; i++) { if (this[i] === x) return i; } return -1; }; }
+
 /* ===================================================================
    Le notizie stanno su GitHub e le scarica il browser: il server
    Altervista non può collegarsi all'esterno. Se GitHub non risponde,
