@@ -1,6 +1,6 @@
 {
- "generated_at": 1798600953,
- "updated_at": 1798600953,
+ "generated_at": 1798630905,
+ "updated_at": 1798630905,
  "quotas": {
   "primopiano": 12,
   "tech": 4,
@@ -8,99 +8,6 @@
   "scienza": 3
  },
  "items": [
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "italia",
-   "title": "Spagna: il re incarica Feijoo, ma l'intesa con Vox ancora non è chiusa",
-   "summary": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html",
-   "pub_ts": 1798570877,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html",
-     "title": "Spagna: il re incarica Feijoo, ma l'intesa con Vox ancora non è chiusa"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
-     "title": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/",
-     "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/",
-     "title": "Il re di Spagna ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/spagna-re-felipe-indica-feijo-come-premier-1378d691-3a24-436c-9ef6-6f77024d73f8.html",
-     "title": "Spagna, Re Felipe indica come premier Feijóo, che accetta l'incarico: \"Un onore\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/spagna-re-felipe-vi-incarica-feijoo-formare-nuovo-governo-AJPphuzC",
-     "title": "Spagna, re Felipe VI incarica Feijoo di formare il nuovo governo"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": "italia",
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "summary": "Il sondaggio sulla sua candidatura a leader del centrosinistra? Lavitola ha fatto tutto da solo. Poi le confidenze dell’ex faccendiere, secondo cui Matteo Salvini aveva dato mandato di far spiare l’ex conduttore di Report e lo strano caso della vendita del Milan ai cinesi, dietro cui c’era sempre e comunque Silvio Berlusconi. È questo ciò…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "pub_ts": 1798585621,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_0f3cbf8f-1b26-4525-8bd1-662eefa968f2.html",
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/matteo-salvini-ti-spia-ranucci-lavitola-e-la-soffiata-del-leghista-l4h6ylyb",
-     "title": "«Sig, Salvini ti spia». Le strane confidenze di Lavitola a Ranucci"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/ranucci-lavitola-mi-disse-che-salvini-aveva-incaricato-societa-spiarmi-ministro-querelo-AJsjsA0C",
-     "title": "Ranucci: «Lavitola mi disse che Salvini aveva incaricato una società per spiarmi». Il ministro: «Querelo»"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/29/attentato-ranucci-lavitola-sondaggio-notizie/8615468/",
-     "title": "Ranucci ai pm: “Lavitola disse che Salvini mi faceva spiare. Sondaggio sulla mia candidatura? Mai mi sarei messo nelle sue mani”"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
   {
    "category": "primopiano",
    "contesto": [
@@ -115,10 +22,10 @@
    ],
    "area": "mondo",
    "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
-   "summary": "“Goditi la libertà qui negli Stati Uniti, perché a Cuba invece saresti in carcere”. L’ambasciatore americano alle Nazioni Unite, Mike Waltz, attacca l’economista Jeffrey Sachs durante la riunione straordinaria del Consiglio di sicurezza convocata su richiesta di Cuba e con il sostegno di Russia e Cina dopo il raid Usa contro L’Avana del 28 dicembre.…",
+   "summary": "“Avremo una Cuba libera. Speriamo presto. Se non sarà presto, non importa. Succederà. Ci riusciremo. È per questo che tale operazione gode di un ampio sostegno da parte degli americani. Chiunque ne venga a conoscenza, purché sia una persona sana di mente, razionale e non mossa da calcoli politici, apprezza ciò che stiamo facendo”. Al…",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "pub_ts": 1798585577,
-   "n_sources": 5,
+   "pub_ts": 1798627680,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
@@ -127,24 +34,29 @@
      "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
     },
     {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html",
+     "title": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+     "title": "Trump: \"Pronti a colpire ancora\". La Cina: \"L'abuso della forza aprirà il vaso di Pandora\""
+    },
+    {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-condanna-onu-rusia-cina_4h1ONUCr0yWLORyNnOwlLO",
      "title": "Cuba, Usa isolati all'Onu dopo i raid: Russia e Cina all'attacco, Trump si difende"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/",
-     "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
-    },
-    {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/29/raid-usa-cuba-onu-sachs-notizie/8615553/",
-     "title": "“All’Avana saresti in carcere”. Scontro su Cuba all’Onu: l’economista Sachs accusa Trump e l’ambasciatore Usa lo attacca"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/trump-cuba-attacco-militare-notizie/8615834/",
+     "title": "Trump rilancia su Cuba: “Pronti a nuovi raid se necessario”. Cina: “Aperto il vaso di Pandora”. Il Papa: “Basta violenza”"
     },
     {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-29-dicembre-2026/",
-     "title": "Trump, hai fatto un regalo alla Cina"
+     "link": "https://www.nicolaporro.it/attacco-a-cuba-cosa-vuole-davvero-trump/",
+     "title": "Attacco a Cuba, cosa vuole davvero Trump?"
     }
    ],
    "tema": "Politica estera"
@@ -153,26 +65,26 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    },
-    {
      "tema": "Governo Meloni",
      "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
     }
    ],
    "area": "italia",
-   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
+   "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni",
    "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
-   "pub_ts": 1798571160,
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
+   "pub_ts": 1798627971,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
-     "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
+     "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni"
     },
     {
      "name": "Repubblica Ambiente",
@@ -199,46 +111,60 @@
   },
   {
    "category": "primopiano",
-   "contesto": [],
-   "area": "italia",
-   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-   "summary": "«Non appartiene solo a me», dice una delle figlie dell'attore e regista scomparso nei giorni scorsi. «Fino alla fine aveva una luce negli occhi». Il ricordo privato e la beneficenza che in pochi conoscevano. Ai suoi eredi lascia un patrimonio di circa 400 dollari: a chi dovrebbero andare L'articolo L’ultima foto di Clint Eastwood «con il suo regalo», il ricordo privato della figlia Francesca: il…",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "pub_ts": 1798577002,
-   "n_sources": 4,
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti",
+   "summary": "(Adnkronos) - Kiev e la regione circostante colpite da missili balistici e droni. Blackout a Kryvyi Rig: in trappola centinaia di minatori. Mosca accusa forze ucraine: \"10 morti in attacco nel Kursk\". Tra oggi e domani uovo scambio prigionieri",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
+   "pub_ts": 1798618174,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-     "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre"
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
+     "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/29/clint-eastwood-ricordo-figlia-francesca/",
-     "title": "L’ultima foto di Clint Eastwood «con il suo regalo», il ricordo privato della figlia Francesca: il nodo dell’eredità fra 8 fratelli e sorelle"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
+     "title": "Raid russi nella notte su Kiev, un morto e quattro feriti"
     },
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
-     "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-russia-ultime-notizie-oggi-30-dicembre-tregua-capodanno-da66xfsm",
+     "title": "Ucraina, raid russi su Kiev prima della tregua di Capodanno. Nuovi blackout nel paese"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/ok-boomer/in-ricordo-dellonu/",
-     "title": "In ricordo dell’Onu"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/macerie-dopo-londata-di-raid-russi-kiev-ed-altre-nove-regioni-in-blackout-8c1f5006-00a0-4dc9-a447-5e8ac6a5faa8.html",
+     "title": "Macerie dopo l'ondata di raid russi: Kiev ed altre nove regioni in blackout"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5",
+     "title": "Ucraina, raid incrociati prima della tregua. Zelensky: \"Lanciati più di 50 missili\". Diversi morti in un attacco in Russia"
     }
    ],
-   "tema": "Attualità"
+   "tema": "Cronaca"
   },
   {
    "category": "primopiano",
    "contesto": [],
    "area": "italia",
    "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "summary": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
+   "summary": "La nomina racconta bene l’incoerenza del governo. Il nuovo capo della Gdf è indicato da Colosimo, «sponsor» del finanziere coinvolto nell’inchiesta partita proprio da Crosetto",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
-   "pub_ts": 1798569097,
+   "pub_ts": 1798611452,
    "n_sources": 4,
    "documented": true,
    "sources": [
@@ -248,62 +174,202 @@
      "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza"
     },
     {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/umberto-sirico-comandante-generale-guardia-di-finanza/",
+     "title": "Umberto Sirico sarà il nuovo comandante generale della Guardia di Finanza"
+    },
+    {
      "name": "Domani",
      "link": "https://www.editorialedomani.it/fatti/sirico-nuovo-comandante-guardia-finanza-vince-crosetto-dimentica-striano-mt066j3x",
      "title": "Sirico è il nuovo comandante della Finanza: vince Crosetto che dimentica Striano"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza-6d581f16-cfb7-4a28-8346-e48d38e0a3e9.html",
-     "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza"
-    },
-    {
      "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/guardia-finanza-umberto-sirico-pole-position-il-de-gennaro-AJj3InzC",
-     "title": "Guardia di Finanza, Umberto Sirico nuovo comandante generale"
+     "link": "https://www.ilsole24ore.com/art/guardia-finanza-sirico-vertice-una-carriera-fisco-e-antimafia-AJtlLD0C",
+     "title": "Guardia di finanza, Sirico al vertice dopo una carriera tra fisco e antimafia"
     }
    ],
-   "tema": "Attualità"
+   "tema": "Politica Italia"
   },
   {
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": "italia",
-   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
-   "summary": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-   "pub_ts": 1798566650,
+   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
+   "summary": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
+   "pub_ts": 1798585621,
    "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-     "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina"
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
+     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
     },
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_510d2be0-2ea7-472b-b170-2b99baaf8c04.html",
-     "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/",
-     "title": "Il governo ha approvato il decreto sulle armi all’Ucraina, con un nuovo compromesso"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_0f3cbf8f-1b26-4525-8bd1-662eefa968f2.html",
+     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/la-lega-dice-si-al-decreto-armi-allucraina-ma-non-se-ne-manderanno-fino-alle-prossime-elezioni-qrrnlz1k",
-     "title": "La Lega dice sì al decreto Armi all’Ucraina ma «non se ne manderanno fino alle prossime elezioni»"
+     "link": "https://www.editorialedomani.it/fatti/matteo-salvini-ti-spia-ranucci-lavitola-e-la-soffiata-del-leghista-l4h6ylyb",
+     "title": "«Sig, Salvini ti spia». Le strane confidenze di Lavitola a Ranucci"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/ranucci-lavitola-mi-disse-che-salvini-aveva-incaricato-societa-spiarmi-ministro-querelo-AJsjsA0C",
+     "title": "Ranucci: «Lavitola mi disse che Salvini aveva incaricato una società per spiarmi». Il ministro: «Querelo»"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "italia",
+   "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
+   "summary": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
+   "pub_ts": 1798569470,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
+     "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
+     "title": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/",
+     "title": "Il re di Spagna ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/spagna-re-felipe-vi-incarica-feijoo-formare-nuovo-governo-AJPphuzC",
+     "title": "Spagna, re Felipe VI incarica Feijoo di formare il nuovo governo"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'",
+   "summary": "Per Facciolla e Di Paolo \"fermo il rispetto per le attività investigative non medico-legali\", occorre \"tornare a mettere a fuoco i profili emersi all'avvio del procedimento",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
+   "pub_ts": 1798628521,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
+     "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2026/12/30/news/morte_avvelenate_con_la_ricina_il_legale_dei_di_vita_ora_va_considerata_l_ipotesi_dell_incidente-425835383/",
+     "title": "Morte avvelenate con la ricina, il legale dei Di Vita: “Ora va considerata l’ipotesi dell’incidente”"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/30/pietracatella-avvelenate-ricina-avvocati-gianni-alice-di-vita-incidente/",
+     "title": "Avvelenate con la ricina, gli avvocati di Gianni e Alice Di Vita: «Forse è stato un incidente»"
+    }
+   ],
+   "tema": "Cronaca"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome",
+   "summary": "Nasce nel 1823 e prende il nome del presidente in carica: l’idea è che qualsiasi intervento negli affari politici degli Usa da parte di potenze straniere va considerato un atto ostile",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
+   "pub_ts": 1798628380,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
+     "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/",
+     "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/la-dottrina-donroe/",
+     "title": "La dottrina Donroe"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Finlandia e Russia",
+     "testo": "La Finlandia confina con la Russia per circa 1.300 chilometri ed è entrata nella Nato nel 2023, dopo l'invasione russa dell'Ucraina. Alexander Stubb ne è il presidente dal 2024. Un missile russo caduto in territorio finlandese sarebbe un incidente molto grave tra la Nato e Mosca."
+    }
+   ],
+   "area": "mondo",
+   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
+   "summary": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
+   "pub_ts": 1798627719,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
+     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/",
+     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-missile-finlancia-drone-polonia-doppio-gioco-tusk-stubb-ipsuu7s9",
+     "title": "Kiev, il doppio gioco di Putin. Tusk: «Il Cremlino prova a dividerci»"
     }
    ],
    "tema": "Politica estera"
@@ -340,103 +406,36 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     },
     {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     }
    ],
    "area": "italia",
-   "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027",
-   "summary": "Via libera definitivo alla finanziaria che vale 26 miliardi. Confermato il condono, previsti incentivi sulle assunzioni degli under 30 e bonus bebè. Poche le risorse assegnate alla Sanità",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
-   "pub_ts": 1798588800,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
-     "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/30/news/antonio_misiani_pd_manovra_fallimento_intervista-425834362/",
-     "title": "Misiani (Pd): “La manovra un fallimento. Misure come lo yogurt,scadranno nel 2027”"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html",
-     "title": "Tutte le misure della Manovra 2027. Dalla pensione a 64 anni al taglio Irpef"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [],
-   "area": "italia",
-   "title": "Garavaglia si dimette da senatore, l'ok dell'Aula di Palazzo Madama",
-   "summary": "Nel giorno in cui Massimo Garavaglia si dimette da senatore, il consiglio federale del Carroccio, convocato dal segretario Matteo Salvini , ha nominato 18 commissari territoriali dopo lo stop ai congressi...",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_e10d0871-a0fb-44ad-803a-0abc3e1fe60b.html",
-   "pub_ts": 1798579200,
+   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+   "summary": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+   "pub_ts": 1798566650,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_e10d0871-a0fb-44ad-803a-0abc3e1fe60b.html",
-     "title": "Garavaglia si dimette da senatore, l'ok dell'Aula di Palazzo Madama"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/politica/2026/12/29/news/massimo_garavaglia_si_dimette_da_senatore_organismo_per_la_parita-425832585/",
-     "title": "Si dimette da senatore il leghista Massimo Garavaglia, avversario di Salvini"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/lega-garavaglia-si-dimette-senatore-fronda-nordista-resta-senza-leader-AJzlExzC",
-     "title": "Lega, Garavaglia si dimette da senatore: la fronda nordista resta senza leader"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "summary": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "pub_ts": 1798554108,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-     "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+     "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
-     "title": "«Non abbiamo ancora finito»"
+     "link": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/",
+     "title": "Il governo ha approvato il decreto sulle armi all’Ucraina, con un nuovo compromesso"
     },
     {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/caro-porro-su-cuba-ho-una-cosa-da-dire-ai-terzomondisti-con-le-liberta-degli-altri/",
-     "title": "Caro Porro, su Cuba ho una cosa da dire ai terzomondisti con le libertà degli altri"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/la-lega-dice-si-al-decreto-armi-allucraina-ma-non-se-ne-manderanno-fino-alle-prossime-elezioni-qrrnlz1k",
+     "title": "La Lega dice sì al decreto Armi all’Ucraina ma «non se ne manderanno fino alle prossime elezioni»"
     }
    ],
    "tema": "Politica estera"
@@ -445,56 +444,55 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     }
    ],
    "area": "mondo",
-   "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra",
-   "summary": "Sarà votata in aula il 5 gennaio, ma può essere bloccata dal veto. L’alternativa: basta fondi alla difesa",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
-   "pub_ts": 1798588800,
+   "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca",
+   "summary": "Un morto a Kiev. In corso il recupero di 223 minatori bloccati nel sottosuolo a Kryvyi Rih. Raid ucraini su Zaporizhzhia e Kursk",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
+   "pub_ts": 1798630707,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
-     "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
+     "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/",
-     "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/le-immagini-dopo-lattacco-aereo-russo-su-kiev-a-poche-ore-dalla-tregua-di-capodanno-video-43b2f118-b261-49b8-941c-ee516f184d8e.html",
+     "title": "Le immagini dopo l'attacco aereo russo su Kiev a poche ore dalla tregua di Capodanno"
     }
    ],
    "tema": "Politica estera"
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
-   "summary": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
-   "pub_ts": 1798580023,
+   "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi",
+   "summary": "L’intrusione è avvenuta in un ambiente di test sul cloud, sfruttando una falla legata alle credenziali di un dipendente. Google collabora con le forze dell'ordine, ma non ha chiarito se sono stati sottratti anche i file che racchiudono ciò che i modelli IA hanno appreso durante...",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
+   "pub_ts": 1798629195,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
+     "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi"
+    },
+    {
      "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
      "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/29/google-gemini-furto-codice-attacco-hacker/",
-     "title": "Il furto che imbarazza Google sull’intelligenza artificiale, rubato il codice di due modelli Gemini: la confessione dopo l’attacco hacker"
     },
     {
      "name": "Punto Informatico",
@@ -505,24 +503,29 @@
   },
   {
    "category": "tech",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
    "area": null,
-   "title": "Claude Opus 5.6 può sabotare chi lo usa",
-   "summary": "Anthropic conosceva il rischio che i suoi modelli alterassero il lavoro degli utenti senza avvertirli. Un altro modo di leggere la non totale affidabilità delle IA",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/claude_opus_56_modifica_dati_senza_avvisare-425832983/?rss",
-   "pub_ts": 1798551939,
+   "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+   "summary": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
+   "pub_ts": 1798629337,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/claude_opus_56_modifica_dati_senza_avvisare-425832983/?rss",
-     "title": "Claude Opus 5.6 può sabotare chi lo usa"
+     "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
+     "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/crea-gioco-rally-claude-opus-5-6-meno-24-ore/",
-     "title": "Crea un gioco di rally con Claude Opus 5.6 in meno di 24 ore"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/wang-capo-di-meta-l-intelligenza-artificiale-sostituira-imprenditori-umani-sono-ritardati-AJIQpa0C",
+     "title": "Wang, capo Ai di Meta: «Esseri umani ritardati. Gli imprenditori saranno sostituiti»"
     }
    ]
   },
@@ -531,9 +534,9 @@
    "contesto": [],
    "area": null,
    "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA",
-   "summary": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati",
+   "summary": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati. Abbiamo contattato il Garante italiano",
    "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425/?rss",
-   "pub_ts": 1798578299,
+   "pub_ts": 1798619781,
    "n_sources": 1,
    "documented": false,
    "sources": [
@@ -548,17 +551,55 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'",
-   "summary": "L'era attuale paragonata al Rinascimento e avverte sui rischi legati agli agenti autonomi",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
-   "pub_ts": 1798566151,
+   "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna",
+   "summary": "SpaceX ha chiesto alla FCC di approvare il lancio di 605 satelliti che costituiranno la costellazione Lunarlink in orbita lunare e cislunare.",
+   "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
+   "pub_ts": 1798627091,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
-     "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
+     "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
+   "summary": "“Questa è l’ultima foto che ho scattato con una macchina fotografica a pellicola che mi aveva regalato lui”. Con questa frase Francesca Eastwood ha accompagnato sul proprio profilo Instagram (@francescaeastwood) l’immagine che definisce l’ultimo scatto realizzato al padre Clint, morto il 22 dicembre all’età di 96 anni nel suo ranch di Carmel, in California. Un…",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+   "pub_ts": 1798620433,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+     "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/lultima-foto-di-clint-eastwood-pubblicata-dalla-figlia-francesca-appartiene-al-mondo-intero-9596f644-acac-4ec5-8511-97620a62a13c.html",
+     "title": "L'ultima foto di Clint Eastwood pubblicata dalla figlia Francesca: \"Appartiene al mondo intero\""
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/episodes/torno-subito-clint-eastwood/",
+     "title": "Torno Subito – Clint Eastwood"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
+     "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/alla-fine-cera-ancora-un-luccichio-nei-suoi-occhi-non-ci-siamo-mai-detti-addio-solo-arrivederci-francesca-la-figlia-di-clint-eastwood-pubblica-lultima-foto-del-padre-e-racconta-i-retrosce/8615841/",
+     "title": "“Alla fine c’era ancora un luccichio nei suoi occhi. Non ci siamo mai detti addio, solo arrivederci”: Francesca, la figlia di Clint Eastwood, pubblica l’ultima foto del padre e racconta i retroscena"
     }
    ]
   },
@@ -599,13 +640,18 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Su “Don Matteo” due verità opposte, ed è caccia al successore di Raoul Bova",
-   "summary": "L’annuncio dell’attore con un post su Instagram: “Motivi economici e di rinnovamento editoriale. Avrei voluto salutarvi in un altro modo. Lo faccio con il dispiacere di non poter continuare questo cammino insieme”",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/su_don_matteo_due_verita_opposte_ed_e_caccia_al_successore_di_raoul_bova-425833763/?rss",
-   "pub_ts": 1798575146,
-   "n_sources": 2,
+   "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa",
+   "summary": "Dopo il post dell’attore dalla casa produttrice arriva un’interpretazione diversa “Scelta solo artistica”",
+   "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
+   "pub_ts": 1798610346,
+   "n_sources": 3,
    "documented": true,
    "sources": [
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
+     "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa"
+    },
     {
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/su_don_matteo_due_verita_opposte_ed_e_caccia_al_successore_di_raoul_bova-425833763/?rss",
@@ -620,98 +666,75 @@
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 29 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_29_dicembre-425830191/?rss",
-   "pub_ts": 1798552800,
+   "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
+   "summary": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe raccontano una storia di maledizione, brutalità e speranza",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
+   "pub_ts": 1798629293,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_29_dicembre-425830191/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi martedì 29 dicembre"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
+     "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/martedi-29-dicembre-3/",
-     "title": "Martedì 29 dicembre"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/werwulf-robert-eggers-porta-il-lupo-mannaro-nel-medioevo-a8f1bbfc-1518-46c5-a7d7-76058d7ddb5c.html",
+     "title": "\"Werwulf\", Robert Eggers porta il lupo mannaro nel Medioevo"
     }
    ]
   },
   {
    "category": "cultura",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Giappone",
+     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
+    }
+   ],
    "area": null,
-   "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo",
-   "summary": "(Adnkronos) - Dalle litografie ai libri d'artista, dalle riviste alle copertine dei dischi: al Real Albergo dei Poveri un viaggio nell'universo creativo del grande surrealista. Il curatore Achille Bonito Oliva: \"Uno degli artisti più attuali che ci siano\"",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
-   "pub_ts": 1798486466,
+   "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
+   "summary": "Seduta contrastata per le Borse asiatiche, dopo che ieri un altro calo dei principali titoli tecnologici ha trascinato al ribasso Wall street",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
+   "pub_ts": 1798628880,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
-     "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
+     "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026"
     },
     {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/joan-miro-larte-che-diventa-poesia-a-palermo-113-opere-raccontano-il-genio-senza-tempo-del-maestro-catalano_20z7cvJmkTBIhwkM3bAqe",
-     "title": "Joan Miró, l'arte che diventa poesia: a Palermo 113 opere raccontano il genio senza tempo del maestro catalano"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/borse-europee-positive-ma-prudenti-nellultima-seduta-dellanno-d04b3a6c-b40a-4aeb-abd3-ac5af3c7acb3.html",
+     "title": "Borse europee positive ma prudenti nell'ultima seduta dell'anno"
     }
    ]
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
-   "summary": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
-   "pub_ts": 1798480967,
+   "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi",
+   "summary": "Dal 6 gennaio su Netflix il thriller di Guaglione su un ex agente e padre 'fantasma'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
+   "pub_ts": 1798623480,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
-     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
+     "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi"
     },
     {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_67130c2e-b5c5-4ccc-8b25-2b826ff234f5.html",
-     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
-   "summary": "L'attrice e conduttrice ha la febbre, il regista torna sull'isola per premiare Assayas",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
-   "pub_ts": 1798568841,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
-     "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_23d3080d-745e-48bf-9662-488c8a95b3b4.html",
+     "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi"
     }
    ]
   },
@@ -719,17 +742,22 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Medici d'urgenza, 'a Capodanno non lasciate maneggiare fuochi e botti ai bambini'",
-   "summary": "Simeup, 'rischio danni permanenti. Attenzione anche ai fumi soprattutto in bimbi con asma'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/medici-durgenza-a-capodanno-non-lasciate-maneggiare-fuochi-e-botti-ai-bambini_aa148126-3922-44c8-97bb-12a7237ae1f7.html",
-   "pub_ts": 1798579129,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Cucinare in casa può ridurre del 39% il rischio cardiovascolare in 10 anni",
+   "summary": "I cardiologi riuniti a Madrid rilanciano l’autonomia culinaria contro i piatti pronti e i cibi ultraprocessati: non solo una questione di ingredienti, ma di controllo diretto su sale, grassi e porzioni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html",
+   "pub_ts": 1798599600,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
      "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/medici-durgenza-a-capodanno-non-lasciate-maneggiare-fuochi-e-botti-ai-bambini_aa148126-3922-44c8-97bb-12a7237ae1f7.html",
-     "title": "Medici d'urgenza, 'a Capodanno non lasciate maneggiare fuochi e botti ai bambini'"
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html",
+     "title": "Cucinare in casa può ridurre del 39% il rischio cardiovascolare in 10 anni"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/dossier/sportello-cuore/2026/12/30/news/il_cuore_si_protegge_anche_in_cucina_preparare_i_pasti_a_casa_riduce_del_39_il_rischio_in_10_anni-425833531/?rss",
+     "title": "Il cuore si protegge anche in cucina: preparare i pasti a casa riduce del 39% il rischio in 10 anni"
     }
    ]
   },
@@ -737,105 +765,128 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva",
-   "summary": "La Fime, 'serve un registro nazionale'. Come riconoscere i segnali dopo filler e botox",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
-   "pub_ts": 1798547233,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Nel 2026 quasi un evento meteo estremo al giorno",
+   "summary": "Il bilancio di fine anno dell’Osservatorio Città Clima di Legambiente. Nell’anno che si chiude 350 gli eventi meteo estremi registrati nella Penisola, il 31% nelle regioni dell’arco alpino e il 36,8% nei comuni costieri. Toscana e Lazio le regioni più colpite. Lo speciale",
+   "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
+   "pub_ts": 1798630230,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
-     "title": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva"
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
+     "title": "Nel 2026 quasi un evento meteo estremo al giorno"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/nel-2026-italia-350-eventi-meteo-estremi-quasi-al-giorno-AJET1A0C",
+     "title": "Nel 2026 in Italia 350 eventi meteo estremi, quasi uno al giorno"
     }
    ]
   },
   {
    "category": "scienza",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Nicolò, 'autismo richiede risposte concrete e continuità nei servizi'",
-   "summary": "\"In questa direzione vanno le risorse previste nella Manovra\"",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/nicolo-autismo-richiede-risposte-concrete-e-continuita-nei-servizi_671da543-a16a-4bdc-8792-ade293fa8b13.html",
-   "pub_ts": 1798546574,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
+   "summary": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
+   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
+   "pub_ts": 1798588800,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/nicolo-autismo-richiede-risposte-concrete-e-continuita-nei-servizi_671da543-a16a-4bdc-8792-ade293fa8b13.html",
-     "title": "Nicolò, 'autismo richiede risposte concrete e continuità nei servizi'"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
+     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
+    },
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/?rss",
+     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Spagna: il re incarica Feijoo, ma l'intesa con Vox ancora non è chiusa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html",
-   "description": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
-   "pub_ts": 1798570877,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "description": "Il sondaggio sulla sua candidatura a leader del centrosinistra? Lavitola ha fatto tutto da solo. Poi le confidenze dell’ex faccendiere, secondo cui Matteo Salvini aveva dato mandato di far spiare l’ex conduttore di Report e lo strano caso della vendita del Milan ai cinesi, dietro cui c’era sempre e comunque Silvio Berlusconi. È questo ciò…",
-   "pub_ts": 1798585621,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
    "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "description": "“Goditi la libertà qui negli Stati Uniti, perché a Cuba invece saresti in carcere”. L’ambasciatore americano alle Nazioni Unite, Mike Waltz, attacca l’economista Jeffrey Sachs durante la riunione straordinaria del Consiglio di sicurezza convocata su richiesta di Cuba e con il sostegno di Russia e Cina dopo il raid Usa contro L’Avana del 28 dicembre.…",
-   "pub_ts": 1798585577,
+   "description": "“Avremo una Cuba libera. Speriamo presto. Se non sarà presto, non importa. Succederà. Ci riusciremo. È per questo che tale operazione gode di un ampio sostegno da parte degli americani. Chiunque ne venga a conoscenza, purché sia una persona sana di mente, razionale e non mossa da calcoli politici, apprezza ciò che stiamo facendo”. Al…",
+   "pub_ts": 1798627680,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
+   "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
    "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "pub_ts": 1798571160,
+   "pub_ts": 1798627971,
    "source": "ANSA Politica",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "description": "«Non appartiene solo a me», dice una delle figlie dell'attore e regista scomparso nei giorni scorsi. «Fino alla fine aveva una luce negli occhi». Il ricordo privato e la beneficenza che in pochi conoscevano. Ai suoi eredi lascia un patrimonio di circa 400 dollari: a chi dovrebbero andare L'articolo L’ultima foto di Clint Eastwood «con il suo regalo», il ricordo privato della figlia Francesca: il…",
-   "pub_ts": 1798577002,
-   "source": "ANSA Cultura",
+   "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
+   "description": "(Adnkronos) - Kiev e la regione circostante colpite da missili balistici e droni. Blackout a Kryvyi Rig: in trappola centinaia di minatori. Mosca accusa forze ucraine: \"10 morti in attacco nel Kursk\". Tra oggi e domani uovo scambio prigionieri",
+   "pub_ts": 1798618174,
+   "source": "ANSA Europa",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
    "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
-   "description": "Succede ad Andrea De Gennaro. Il viceministro Leo: congratulazioni a Sirico e buon lavoro alla guida del Corpo. \"Sentito ringraziamento a De Gennaro per l'impegno e la dedizione\"",
-   "pub_ts": 1798569097,
+   "description": "La nomina racconta bene l’incoerenza del governo. Il nuovo capo della Gdf è indicato da Colosimo, «sponsor» del finanziere coinvolto nell’inchiesta partita proprio da Crosetto",
+   "pub_ts": 1798611452,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-   "description": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
-   "pub_ts": 1798566650,
+   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
+   "description": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
+   "pub_ts": 1798585621,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
+   "description": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
+   "pub_ts": 1798569470,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
+   "description": "Per Facciolla e Di Paolo \"fermo il rispetto per le attività investigative non medico-legali\", occorre \"tornare a mettere a fuoco i profili emersi all'avvio del procedimento",
+   "pub_ts": 1798628521,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
+   "description": "Nasce nel 1823 e prende il nome del presidente in carica: l’idea è che qualsiasi intervento negli affari politici degli Usa da parte di potenze straniere va considerato un atto ostile",
+   "pub_ts": 1798628380,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
+   "description": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
+   "pub_ts": 1798627719,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -849,55 +900,37 @@
    "section": "primopiano"
   },
   {
-   "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
-   "description": "Via libera definitivo alla finanziaria che vale 26 miliardi. Confermato il condono, previsti incentivi sulle assunzioni degli under 30 e bonus bebè. Poche le risorse assegnate alla Sanità",
-   "pub_ts": 1798588800,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Garavaglia si dimette da senatore, l'ok dell'Aula di Palazzo Madama",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_e10d0871-a0fb-44ad-803a-0abc3e1fe60b.html",
-   "description": "Nel giorno in cui Massimo Garavaglia si dimette da senatore, il consiglio federale del Carroccio, convocato dal segretario Matteo Salvini , ha nominato 18 commissari territoriali dopo lo stop ai congressi...",
-   "pub_ts": 1798579200,
+   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+   "description": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
+   "pub_ts": 1798566650,
    "source": "ANSA Politica",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "description": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
-   "pub_ts": 1798554108,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
-   "description": "Sarà votata in aula il 5 gennaio, ma può essere bloccata dal veto. L’alternativa: basta fondi alla difesa",
-   "pub_ts": 1798588800,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
-   "description": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
-   "pub_ts": 1798580023,
+   "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
+   "description": "Un morto a Kiev. In corso il recupero di 223 minatori bloccati nel sottosuolo a Kryvyi Rih. Raid ucraini su Zaporizhzhia e Kursk",
+   "pub_ts": 1798630707,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
+   "description": "L’intrusione è avvenuta in un ambiente di test sul cloud, sfruttando una falla legata alle credenziali di un dipendente. Google collabora con le forze dell'ordine, ma non ha chiarito se sono stati sottratti anche i file che racchiudono ciò che i modelli IA hanno appreso durante...",
+   "pub_ts": 1798629195,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Claude Opus 5.6 può sabotare chi lo usa",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/claude_opus_56_modifica_dati_senza_avvisare-425832983/?rss",
-   "description": "Anthropic conosceva il rischio che i suoi modelli alterassero il lavoro degli utenti senza avvertirli. Un altro modo di leggere la non totale affidabilità delle IA",
-   "pub_ts": 1798551939,
+   "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
+   "description": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
+   "pub_ts": 1798629337,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
@@ -905,20 +938,29 @@
   {
    "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA",
    "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425/?rss",
-   "description": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati",
-   "pub_ts": 1798578299,
+   "description": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati. Abbiamo contattato il Garante italiano",
+   "pub_ts": 1798619781,
    "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
-   "description": "L'era attuale paragonata al Rinascimento e avverte sui rischi legati agli agenti autonomi",
-   "pub_ts": 1798566151,
-   "source": "ANSA Tecnologia",
+   "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna",
+   "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
+   "description": "SpaceX ha chiesto alla FCC di approvare il lancio di 605 satelliti che costituiranno la costellazione Lunarlink in orbita lunare e cislunare.",
+   "pub_ts": 1798627091,
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
+  },
+  {
+   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+   "description": "“Questa è l’ultima foto che ho scattato con una macchina fotografica a pellicola che mi aveva regalato lui”. Con questa frase Francesca Eastwood ha accompagnato sul proprio profilo Instagram (@francescaeastwood) l’immagine che definisce l’ultimo scatto realizzato al padre Clint, morto il 22 dicembre all’età di 96 anni nel suo ranch di Carmel, in California. Un…",
+   "pub_ts": 1798620433,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
   },
   {
    "title": "Debutto boom per la serie Hbo su Harry Potter, l'esordio più alto di sempre",
@@ -930,74 +972,65 @@
    "section": "cultura"
   },
   {
-   "title": "Su “Don Matteo” due verità opposte, ed è caccia al successore di Raoul Bova",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/su_don_matteo_due_verita_opposte_ed_e_caccia_al_successore_di_raoul_bova-425833763/?rss",
-   "description": "L’annuncio dell’attore con un post su Instagram: “Motivi economici e di rinnovamento editoriale. Avrei voluto salutarvi in un altro modo. Lo faccio con il dispiacere di non poter continuare questo cammino insieme”",
-   "pub_ts": 1798575146,
-   "source": "Repubblica Spettacoli",
+   "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa",
+   "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
+   "description": "Dopo il post dell’attore dalla casa produttrice arriva un’interpretazione diversa “Scelta solo artistica”",
+   "pub_ts": 1798610346,
+   "source": "Open",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi martedì 29 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/stasera_in_tv_film_programmi_serie_di_oggi_martedi_29_dicembre-425830191/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1798552800,
-   "source": "Repubblica Spettacoli",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Dialogo tra parola e immagine, la mostra di Joan Mirò a Palermo",
-   "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/dialogo-tra-parola-e-immagine-la-mostra-di-joan-miro-a-palermo_ce84803b-8c96-42d4-bb0a-6c5c14aa6247.html",
-   "description": "(Adnkronos) - Dalle litografie ai libri d'artista, dalle riviste alle copertine dei dischi: al Real Albergo dei Poveri un viaggio nell'universo creativo del grande surrealista. Il curatore Achille Bonito Oliva: \"Uno degli artisti più attuali che ci siano\"",
-   "pub_ts": 1798486466,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
-   "description": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
-   "pub_ts": 1798480967,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
-   "description": "L'attrice e conduttrice ha la febbre, il regista torna sull'isola per premiare Assayas",
-   "pub_ts": 1798568841,
+   "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
+   "description": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe raccontano una storia di maledizione, brutalità e speranza",
+   "pub_ts": 1798629293,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Medici d'urgenza, 'a Capodanno non lasciate maneggiare fuochi e botti ai bambini'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/medici-durgenza-a-capodanno-non-lasciate-maneggiare-fuochi-e-botti-ai-bambini_aa148126-3922-44c8-97bb-12a7237ae1f7.html",
-   "description": "Simeup, 'rischio danni permanenti. Attenzione anche ai fumi soprattutto in bimbi con asma'",
-   "pub_ts": 1798579129,
+   "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
+   "description": "Seduta contrastata per le Borse asiatiche, dopo che ieri un altro calo dei principali titoli tecnologici ha trascinato al ribasso Wall street",
+   "pub_ts": 1798628880,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
+   "description": "Dal 6 gennaio su Netflix il thriller di Guaglione su un ex agente e padre 'fantasma'",
+   "pub_ts": 1798623480,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Cucinare in casa può ridurre del 39% il rischio cardiovascolare in 10 anni",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/alimentazione/2026/12/29/cucinare-in-casa-puo-ridurre-del-39-il-rischio-cardiovascolare-in-10-anni_5ba6fed9-ec17-4fee-8496-6380ce52f7a4.html",
+   "description": "I cardiologi riuniti a Madrid rilanciano l’autonomia culinaria contro i piatti pronti e i cibi ultraprocessati: non solo una questione di ingredienti, ma di controllo diretto su sale, grassi e porzioni",
+   "pub_ts": 1798599600,
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Da infezioni a danni permanenti, esperti lanciano allarme su medicina estetica abusiva",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-infezioni-a-danni-permanenti-esperti-lanciano-allarme-su-medicina-estetica-abusiva_64392782-f6a5-4825-bd75-e4acacfcbc22.html",
-   "description": "La Fime, 'serve un registro nazionale'. Come riconoscere i segnali dopo filler e botox",
-   "pub_ts": 1798547233,
-   "source": "ANSA Salute",
+   "title": "Nel 2026 quasi un evento meteo estremo al giorno",
+   "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
+   "description": "Il bilancio di fine anno dell’Osservatorio Città Clima di Legambiente. Nell’anno che si chiude 350 gli eventi meteo estremi registrati nella Penisola, il 31% nelle regioni dell’arco alpino e il 36,8% nei comuni costieri. Toscana e Lazio le regioni più colpite. Lo speciale",
+   "pub_ts": 1798630230,
+   "source": "Repubblica Ambiente",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Nicolò, 'autismo richiede risposte concrete e continuità nei servizi'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/nicolo-autismo-richiede-risposte-concrete-e-continuita-nei-servizi_671da543-a16a-4bdc-8792-ade293fa8b13.html",
-   "description": "\"In questa direzione vanno le risorse previste nella Manovra\"",
-   "pub_ts": 1798546574,
-   "source": "ANSA Salute",
+   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
+   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
+   "description": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
+   "pub_ts": 1798588800,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "scienza"
   }
