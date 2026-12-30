@@ -41,6 +41,7 @@ h3.sotto{margin:22px 0 2px;font-size:.78rem;letter-spacing:.1em;text-transform:u
 .avviso{background:#fff;border:1px solid #e4dfd4;border-left:5px solid #b3402a;border-radius:10px;padding:14px 16px;margin:16px 0;font-size:.95rem}
 .ricarica{margin-top:10px;padding:10px 18px;background:#1f5fb3;color:#fff;border:0;border-radius:10px;font-size:.95rem;font-weight:700;cursor:pointer}
 .stato{color:#656d78;text-align:center;padding:36px 12px}
+a.indietro{display:inline-block;margin:6px 0 18px;padding:12px 22px;border-radius:10px;background:#1d2127;color:#fff;font-weight:700;font-size:1rem;text-decoration:none}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid #e4dfd4;color:#656d78;font-size:.85rem}
 a:focus-visible{outline:3px solid #1f5fb3;outline-offset:2px}
 section.primopiano h2 span{background:#b3402a}section.primopiano .card{border-top-color:#b3402a}section.primopiano .etichetta{color:#b3402a}
@@ -54,6 +55,7 @@ nav.indice a.scienza i{background:#1f8a5b}
 section.cronaca h2 span{background:#6b4aa0}section.cronaca .card{border-top-color:#6b4aa0}section.cronaca .etichetta{color:#6b4aa0}
 nav.indice a.cronaca i{background:#6b4aa0}
 @media (prefers-color-scheme:dark){
+a.indietro{background:#ebe9e4;color:#1d2127}
 body{background:#15171a;color:#ebe9e4}.testata .sopra,.testata .data,.meta,.sottotitolo,h3.sotto,.stato,footer{color:#9aa3b0}header.testata{border-bottom-color:#ebe9e4}nav.indice{background:#15171a;border-bottom-color:#2f343b}nav.indice a{background:#1e2125;border-color:#2f343b;color:#ebe9e4}nav.indice a:hover{background:#2f343b}.card,.avviso{background:#1e2125;border-color:#2f343b}.card h3,.card h3 a{color:#ebe9e4}.capire{background:#2b2512;border-color:#5b4a1b;border-left-color:#d9a92b;color:#ecd9a0}footer{border-top-color:#2f343b}
   .riass{color:#c9ced5}
   .badge.ok{background:#173323;color:#7ed4a1}
@@ -105,6 +107,19 @@ var BLOCCHI = [
 ];
 var GIORNI = ['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
 var MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+
+/* Pulsante «Indietro»: sul Kindle porta al Casa Hub (da una pagina web non si può
+   tornare alla home del Kindle: per quella c'è il tasto Home); altrove torna alla pagina
+   aperta prima, se c'è, altrimenti al Casa Hub. */
+var URL_HUB = '../hub.html';
+function configuraIndietro() {
+  var b = document.getElementById('indietro');
+  if (!b) return;
+  var kindle = /Kindle|Silk/i.test(navigator.userAgent || '');
+  if (!kindle && window.history.length > 1 && document.referrer) {
+    b.onclick = function () { window.history.back(); return false; };
+  }
+}
 
 function esc(t) {
   return String(t == null ? '' : t).replace(/&/g,'&amp;').replace(/</g,'&lt;')
@@ -172,12 +187,14 @@ function disegna(dati, avviso) {
     }
     html += '</section>';
   });
+  html += '<p style="text-align:center;margin-top:34px"><a class="indietro" id="indietro" href="' + URL_HUB + '">&larr; Indietro</a></p>';
   html += '<footer>' + items.length + ' notizie selezionate da fonti italiane. «Confermata» significa che più ' +
           'testate hanno riportato lo stesso fatto; le fonti sono sotto ogni notizia.</footer>';
   var indice = document.getElementById('indice');
   indice.innerHTML = nav;
   indice.style.display = nav ? '' : 'none';
   document.getElementById('contenuto').innerHTML = html;
+  configuraIndietro();
 }
 
 function erroreSchermo(msg) {
