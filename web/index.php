@@ -41,6 +41,9 @@ h3.sotto{margin:22px 0 2px;font-size:.78rem;letter-spacing:.1em;text-transform:u
 .avviso{background:#fff;border:1px solid #e4dfd4;border-left:5px solid #b3402a;border-radius:10px;padding:14px 16px;margin:16px 0;font-size:.95rem}
 .ricarica{margin-top:10px;padding:10px 18px;background:#1f5fb3;color:#fff;border:0;border-radius:10px;font-size:.95rem;font-weight:700;cursor:pointer}
 .stato{color:#656d78;text-align:center;padding:36px 12px}
+a.torna{display:block;margin:34px 0 0;padding:16px 10px;border:3px solid #000;background:#fff;color:#000;text-align:center;text-decoration:none;font-size:1.25rem;font-weight:700;-webkit-border-radius:10px;border-radius:10px}
+a.torna svg{width:34px;height:34px;vertical-align:middle;margin-right:12px}
+a.torna span{vertical-align:middle}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid #e4dfd4;color:#656d78;font-size:.85rem}
 a:focus-visible{outline:3px solid #1f5fb3;outline-offset:2px}
 section.primopiano h2 span{background:#b3402a}section.primopiano .card{border-top-color:#b3402a}section.primopiano .etichetta{color:#b3402a}
@@ -54,6 +57,7 @@ nav.indice a.scienza i{background:#1f8a5b}
 section.cronaca h2 span{background:#6b4aa0}section.cronaca .card{border-top-color:#6b4aa0}section.cronaca .etichetta{color:#6b4aa0}
 nav.indice a.cronaca i{background:#6b4aa0}
 @media (prefers-color-scheme:dark){
+a.torna{background:#1e2125;border-color:#ebe9e4;color:#ebe9e4}
 body{background:#15171a;color:#ebe9e4}.testata .sopra,.testata .data,.meta,.sottotitolo,h3.sotto,.stato,footer{color:#9aa3b0}header.testata{border-bottom-color:#ebe9e4}nav.indice{background:#15171a;border-bottom-color:#2f343b}nav.indice a{background:#1e2125;border-color:#2f343b;color:#ebe9e4}nav.indice a:hover{background:#2f343b}.card,.avviso{background:#1e2125;border-color:#2f343b}.card h3,.card h3 a{color:#ebe9e4}.capire{background:#2b2512;border-color:#5b4a1b;border-left-color:#d9a92b;color:#ecd9a0}footer{border-top-color:#2f343b}
   .riass{color:#c9ced5}
   .badge.ok{background:#173323;color:#7ed4a1}
@@ -75,6 +79,7 @@ section.cronaca h2 span{background:#b79cf0}section.cronaca .card{border-top-colo
   </header>
   <nav class="indice" id="indice" aria-label="Sezioni" style="display:none"></nav>
   <main id="contenuto"><p class="stato">Scarico le notizie…</p></main>
+  <a class="torna" href="../kindle/" title="Torna alla home Kindle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 12h3v10h6v-6h4v6h6V12h3z" fill="currentColor"/></svg><span>Home Kindle</span></a>
 </div>
 <script>
 /* Rimedi per i browser molto vecchi (Kindle): funzioni che mancano vengono aggiunte. */
