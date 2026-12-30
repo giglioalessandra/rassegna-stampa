@@ -1,6 +1,6 @@
 {
- "generated_at": 1798630905,
- "updated_at": 1798630905,
+ "generated_at": 1798658297,
+ "updated_at": 1798658297,
  "quotas": {
   "primopiano": 12,
   "tech": 4,
@@ -12,46 +12,109 @@
    "category": "primopiano",
    "contesto": [
     {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Gli auguri di Putin a Prodi, ex premier che vuole il dialogo",
+   "summary": "C’è un solo italiano nell’elenco dei leader ed ex leader mondiali ai quali Vladimir Putin ha inviato gli auguri di Natale e di buon anno: Romano Prodi (nella foto l’incontro bilaterale Russia Italia del 2007). Nella lista diffusa dal Cremlino, accanto ai nomi del presidente americano Donald Trump, di quello cinese Xi Jinping e di…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa-e-prodi.-lex-premier_fb882e56-366c-4e5c-9477-fd752b65cccb.html",
+   "pub_ts": 1798656792,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa-e-prodi.-lex-premier_fb882e56-366c-4e5c-9477-fd752b65cccb.html",
+     "title": "Gli auguri di Putin a Prodi, ex premier che vuole il dialogo"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-ho-parlato-con-putin-ho-la-netta-limpressione-che-voglia-la-pace_3932c7f5-a031-4887-9280-c1f143fb8fbd.html",
+     "title": "Trump, 'ho parlato con Putin, ho la netta l'impressione che voglia la pace'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/lista-auguri-capodanno-ue-putin_QBbmlP7YnvWRtLkKR9bPq",
+     "title": "Da Trump a Prodi, chi c'è (e chi no) negli auguri di Putin per Capodanno"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/30/news/putin_auguri_buon_anno_prodi_2027_pace-425835596/",
+     "title": "Putin, auguri di buon anno a Prodi. La replica del Professore: “Spero che nel 2027 torni la pace”"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/sport-italiano-nel-2026-come-andata-vittorie-atleti-crisi-calcio/",
+     "title": "Che anno, per lo sport italiano"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/auguri-putin-trump-prodi-cremlino-notizie/8616298/",
+     "title": "Putin, auguri di buon anno a Trump, Xi, Castro e al Papa: Prodi unico italiano nella lista. Lui: “Spero che torni la pace”"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/imbarazzo-a-sinistra-gli-auguri-di-putin-solo-a-prodi/",
+     "title": "Imbarazzo a sinistra: gli auguri di Putin solo a Prodi"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
-   "summary": "“Avremo una Cuba libera. Speriamo presto. Se non sarà presto, non importa. Succederà. Ci riusciremo. È per questo che tale operazione gode di un ampio sostegno da parte degli americani. Chiunque ne venga a conoscenza, purché sia una persona sana di mente, razionale e non mossa da calcoli politici, apprezza ciò che stiamo facendo”. Al…",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "pub_ts": 1798627680,
-   "n_sources": 6,
+   "title": "Trump sente Putin, 'vuole la pace'. Nuovi negoziati a gennaio. Esplode un palazzo a Kiev",
+   "summary": "Il presidente Usa ha ribadito che «la pazienza dell’America nei confronti della dittatura cubana non è infinita» e che gli Stati Uniti si riservano «ogni opzione» per difendere i propri interessi. Lula chiama Dìaz-Canel, Milei e Bukele si schierano con Trump",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/la-francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina.-il-cremlino-una-provocazione_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "pub_ts": 1798656568,
+   "n_sources": 7,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/la-francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina.-il-cremlino-una-provocazione_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+     "title": "Trump sente Putin, 'vuole la pace'. Nuovi negoziati a gennaio. Esplode un palazzo a Kiev"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html",
+     "title": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba"
+    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
      "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html",
-     "title": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'"
-    },
-    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
-     "title": "Trump: \"Pronti a colpire ancora\". La Cina: \"L'abuso della forza aprirà il vaso di Pandora\""
+     "link": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
+     "title": "Trump: \"Ho parlato con Putin, vuole la pace\". Nuovo round di colloqui Russia-Ucraina-Usa a gennaio"
     },
     {
      "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-condanna-onu-rusia-cina_4h1ONUCr0yWLORyNnOwlLO",
-     "title": "Cuba, Usa isolati all'Onu dopo i raid: Russia e Cina all'attacco, Trump si difende"
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-trump-news-oggi_4FRQLnWR5hjf2SIIeMPZIA",
+     "title": "Trump: \"Colloqui molto positivi con Cuba ma pronti a nuovo attacco se necessario\". Diaz-Canel contesta prove Usa: \"Droni non erano una minaccia\""
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/trump-cuba-attacco-militare-notizie/8615834/",
-     "title": "Trump rilancia su Cuba: “Pronti a nuovi raid se necessario”. Cina: “Aperto il vaso di Pandora”. Il Papa: “Basta violenza”"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/cuba-stati-uniti-intervento-militare-ultime-notizie-oggi-30-dicembre-vab50uk2",
+     "title": "Trump: «Rubio sta avendo colloqui positivi con Cuba». Leone XIV: «Seguo con preoccupazione»"
     },
     {
      "name": "Nicola Porro",
@@ -65,32 +128,108 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     },
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     }
    ],
    "area": "italia",
-   "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni",
-   "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
-   "pub_ts": 1798627971,
-   "n_sources": 5,
+   "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace",
+   "summary": "Il suo dodicesimo discorso agli italiani non sarà un bilancio del 2026. Non citerà Ucraina, Medio Oriente e Cuba ma difenderà il multilateralismo. Nessuna invasione di campo",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+   "pub_ts": 1798655460,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
-     "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+     "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace"
     },
     {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/2026/12/29/news/ecobonus_2027-425830511/?rss",
-     "title": "Ecobonus 2027: cosa cambia dal primo gennaio"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/mattarella-prepara-il-dodicesimo-messaggio-di-fine-anno-dalla-galleria-dei-busti-8ffca8b5-c0f2-4b16-9766-fc2d91b843a9.html",
+     "title": "Mattarella prepara il dodicesimo messaggio di fine anno dalla Galleria dei Busti"
     },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344/",
+     "title": "La fiducia, i giovani e la pace: l’anticipazione del 12esimo discorso di fine 2026 di Mattarella"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/fiducia-pace-e-giovani-messaggio-fine-anno-mattarella-AJa7Hy0C",
+     "title": "Fiducia, pace e giovani nel messaggio di fine anno di Mattarella"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Monito della Cina agli Usa dopo l’attacco a Cuba: “Aperto il vaso di Pandora”",
+   "summary": "I Paesi latini al vertice \"Scudo delle Americhe\". Il Papa: \"Urge dialogo\". Scontro al Consiglio di sicurezza Onu, Guterres: \"Attacco illegale\". Rubio avverte Castro jr. \"Collaborate o nuovi raid\". Il 5 voto alla Camera Usa per limitare i poteri",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/monito_cina_usa_dopo_attacco_cuba_aperto_vaso_di_pandora-425836442/?rss",
+   "pub_ts": 1798654575,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/monito_cina_usa_dopo_attacco_cuba_aperto_vaso_di_pandora-425836442/?rss",
+     "title": "Monito della Cina agli Usa dopo l’attacco a Cuba: “Aperto il vaso di Pandora”"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/monito_cina_usa_dopo_attacco_cuba_aperto_vaso_di_pandora-425836442/",
+     "title": "Monito della Cina agli Usa dopo l’attacco a Cuba: “Aperto il vaso di Pandora”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+     "title": "Trump: \"Pronti a colpire ancora\". La Cina: \"L'abuso della forza aprirà il vaso di Pandora\""
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-29-dicembre-2026/",
+     "title": "Trump, hai fatto un regalo alla Cina"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    },
+    {
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+    }
+   ],
+   "area": "italia",
+   "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
+   "summary": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato il Bilancio di previsione dello Stato per l’anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. Lo si legge sul sito...",
+   "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
+   "pub_ts": 1798654140,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
     {
      "name": "Il Post",
      "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
@@ -102,9 +241,48 @@
      "title": "La manovra è legge: via libera del Senato"
     },
     {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/il-presidente-mattarella-promulga-legge-bilancio-il-2027-AJ1KI80C",
+     "title": "Il presidente Mattarella promulga la legge di Bilancio per il 2027"
+    },
+    {
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/politicoquotidiano/legge-di-bilancio-2027-via-libera-definitivo-cosa-cambia-per-tasse-pensioni-e-famiglie/",
      "title": "Legge di Bilancio 2027, via libera definitivo: cosa cambia per tasse, pensioni e famiglie"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "mondo",
+   "title": "I tre video che hanno messo Gucci nei guai",
+   "summary": "Il Ceo di Kering riconosce errori nelle sue parole durante una riunione con Gucci e annuncia un impegno rinnovato per migliorare prodotti, clienti e team, valorizzando l’artigianalità italiana",
+   "link": "https://www.ilpost.it/2026/12/30/video-gucci-de-meo-bellettini-kering/",
+   "pub_ts": 1798644638,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/video-gucci-de-meo-bellettini-kering/",
+     "title": "I tre video che hanno messo Gucci nei guai"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2026/12/30/news/de_meo_video_scuse_gucci_kering-425835969/",
+     "title": "Kering, le scuse dell’ad de Meo in un video: “Affermazioni su clienti e team Gucci fuori luogo”"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/caso-kering-ceo-de-meo-affermazioni-clienti-e-team-fuori-luogo-me-ne-scuso-AJvrnr0C",
+     "title": "Caso Kering, il ceo de Meo: «Affermazioni su clienti e team fuori luogo, me ne scuso»"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/gucci-nuovo-video-di-de-meo-i-clienti-piu-ricchi-matti-da-mungere-come-mucche/",
+     "title": "Gucci, nuovo video di de Meo: i clienti più ricchi «matti» da mungere «come mucche»"
     }
    ],
    "tema": "Attualità"
@@ -115,47 +293,33 @@
     {
      "tema": "Guerra in Ucraina",
      "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     }
    ],
    "area": "mondo",
-   "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti",
-   "summary": "(Adnkronos) - Kiev e la regione circostante colpite da missili balistici e droni. Blackout a Kryvyi Rig: in trappola centinaia di minatori. Mosca accusa forze ucraine: \"10 morti in attacco nel Kursk\". Tra oggi e domani uovo scambio prigionieri",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
-   "pub_ts": 1798618174,
-   "n_sources": 5,
+   "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
+   "summary": "Un’esplosione si è verificata in un edificio adibito a uffici a Kiev, nel quartiere Sviatoshynskyi, provocando il parziale crollo della struttura e facendo divampare incendi in due punti. I soccorritori hanno tratto in salvo quattro uomini, ora ricoverati in ospedale. L’edificio, un centro direzionale di sei piani, si trova inoltre nei pressi della sede del…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_9258b627-e02d-485d-8400-2700e57eaede.html",
+   "pub_ts": 1798650582,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Europa",
-     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
-     "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti"
-    },
-    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
-     "title": "Raid russi nella notte su Kiev, un morto e quattro feriti"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-russia-ultime-notizie-oggi-30-dicembre-tregua-capodanno-da66xfsm",
-     "title": "Ucraina, raid russi su Kiev prima della tregua di Capodanno. Nuovi blackout nel paese"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_9258b627-e02d-485d-8400-2700e57eaede.html",
+     "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/macerie-dopo-londata-di-raid-russi-kiev-ed-altre-nove-regioni-in-blackout-8c1f5006-00a0-4dc9-a447-5e8ac6a5faa8.html",
-     "title": "Macerie dopo l'ondata di raid russi: Kiev ed altre nove regioni in blackout"
+     "link": "https://www.rainews.it/video/2026/12/le-immagini-dopo-lattacco-aereo-russo-su-kiev-a-poche-ore-dalla-tregua-di-capodanno-video-43b2f118-b261-49b8-941c-ee516f184d8e.html",
+     "title": "Le immagini dopo l'attacco aereo russo su Kiev a poche ore dalla tregua di Capodanno"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-20-dicembre-2026_48RDqDJaHCVIDmb0Tq1sv5",
-     "title": "Ucraina, raid incrociati prima della tregua. Zelensky: \"Lanciati più di 50 missili\". Diversi morti in un attacco in Russia"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/esplosione-kiev-centro-nucleare-notizie/8616397/",
+     "title": "Kiev, esplosione vicino al centro per la sicurezza nucleare. Fonti ucraine: “Non è un attacco russo”"
     }
    ],
-   "tema": "Cronaca"
+   "tema": "Politica estera"
   },
   {
    "category": "primopiano",
@@ -165,7 +329,7 @@
    "summary": "La nomina racconta bene l’incoerenza del governo. Il nuovo capo della Gdf è indicato da Colosimo, «sponsor» del finanziere coinvolto nell’inchiesta partita proprio da Crosetto",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
    "pub_ts": 1798611452,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -182,53 +346,9 @@
      "name": "Domani",
      "link": "https://www.editorialedomani.it/fatti/sirico-nuovo-comandante-guardia-finanza-vince-crosetto-dimentica-striano-mt066j3x",
      "title": "Sirico è il nuovo comandante della Finanza: vince Crosetto che dimentica Striano"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/guardia-finanza-sirico-vertice-una-carriera-fisco-e-antimafia-AJtlLD0C",
-     "title": "Guardia di finanza, Sirico al vertice dopo una carriera tra fisco e antimafia"
     }
    ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": "italia",
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "summary": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "pub_ts": 1798585621,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_0f3cbf8f-1b26-4525-8bd1-662eefa968f2.html",
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/matteo-salvini-ti-spia-ranucci-lavitola-e-la-soffiata-del-leghista-l4h6ylyb",
-     "title": "«Sig, Salvini ti spia». Le strane confidenze di Lavitola a Ranucci"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/ranucci-lavitola-mi-disse-che-salvini-aveva-incaricato-societa-spiarmi-ministro-querelo-AJsjsA0C",
-     "title": "Ranucci: «Lavitola mi disse che Salvini aveva incaricato una società per spiarmi». Il ministro: «Querelo»"
-    }
-   ],
-   "tema": "Politica Italia"
+   "tema": "Attualità"
   },
   {
    "category": "primopiano",
@@ -243,18 +363,13 @@
    "summary": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
    "pub_ts": 1798569470,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
      "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo"
-    },
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
-     "title": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'"
     },
     {
      "name": "Il Post",
@@ -271,35 +386,6 @@
   },
   {
    "category": "primopiano",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'",
-   "summary": "Per Facciolla e Di Paolo \"fermo il rispetto per le attività investigative non medico-legali\", occorre \"tornare a mettere a fuoco i profili emersi all'avvio del procedimento",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
-   "pub_ts": 1798628521,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
-     "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/12/30/news/morte_avvelenate_con_la_ricina_il_legale_dei_di_vita_ora_va_considerata_l_ipotesi_dell_incidente-425835383/",
-     "title": "Morte avvelenate con la ricina, il legale dei Di Vita: “Ora va considerata l’ipotesi dell’incidente”"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/30/pietracatella-avvelenate-ricina-avvocati-gianni-alice-di-vita-incidente/",
-     "title": "Avvelenate con la ricina, gli avvocati di Gianni e Alice Di Vita: «Forse è stato un incidente»"
-    }
-   ],
-   "tema": "Cronaca"
-  },
-  {
-   "category": "primopiano",
    "contesto": [
     {
      "tema": "Donald Trump",
@@ -311,164 +397,88 @@
     }
    ],
    "area": "mondo",
-   "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome",
-   "summary": "Nasce nel 1823 e prende il nome del presidente in carica: l’idea è che qualsiasi intervento negli affari politici degli Usa da parte di potenze straniere va considerato un atto ostile",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
-   "pub_ts": 1798628380,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
-     "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/",
-     "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/la-dottrina-donroe/",
-     "title": "La dottrina Donroe"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    },
-    {
-     "tema": "Finlandia e Russia",
-     "testo": "La Finlandia confina con la Russia per circa 1.300 chilometri ed è entrata nella Nato nel 2023, dopo l'invasione russa dell'Ucraina. Alexander Stubb ne è il presidente dal 2024. Un missile russo caduto in territorio finlandese sarebbe un incidente molto grave tra la Nato e Mosca."
-    }
-   ],
-   "area": "mondo",
-   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
-   "summary": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-   "pub_ts": 1798627719,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/",
-     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-missile-finlancia-drone-polonia-doppio-gioco-tusk-stubb-ipsuu7s9",
-     "title": "Kiev, il doppio gioco di Putin. Tusk: «Il Cremlino prova a dividerci»"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "MERS",
-     "testo": "La MERS (sindrome respiratoria del Medio Oriente) è una malattia causata da un coronavirus, diverso da quello del Covid-19. Fu identificata nel 2012 in Arabia Saudita; si trasmette dai dromedari all'uomo e solo raramente da persona a persona. È grave: uccide circa un terzo dei malati. Per questo i casi fuori dalla penisola arabica, soprattutto senza un'esposizione nota, vengono seguiti con attenzione dall'Oms."
-    },
-    {
-     "tema": "Oms",
-     "testo": "L'Oms (Organizzazione mondiale della sanità) è l'agenzia dell'Onu che coordina la salute globale. Dichiara le emergenze sanitarie internazionali, come è accaduto per il Covid-19 nel 2020, e dà indicazioni ai governi."
-    }
-   ],
-   "area": "italia",
-   "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare",
-   "summary": "I casi sono stati segnalati a Urumqi, nella regione dello Xinjiang. Nessuno dei pazienti aveva viaggiato fuori città nelle due settimane precedenti ai sintomi né riferiva contatti con cammelli. L'Oms monitora 367 contatti: finora nessuna trasmissione secondaria rilevata L'articolo MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare sembra essere il…",
-   "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
-   "pub_ts": 1798528393,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Galileo",
-     "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
-     "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare"
-    }
-   ],
-   "tema": "Salute"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
-   "summary": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-   "pub_ts": 1798566650,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-     "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni/",
-     "title": "Il governo ha approvato il decreto sulle armi all’Ucraina, con un nuovo compromesso"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/la-lega-dice-si-al-decreto-armi-allucraina-ma-non-se-ne-manderanno-fino-alle-prossime-elezioni-qrrnlz1k",
-     "title": "La Lega dice sì al decreto Armi all’Ucraina ma «non se ne manderanno fino alle prossime elezioni»"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    },
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    }
-   ],
-   "area": "mondo",
-   "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca",
-   "summary": "Un morto a Kiev. In corso il recupero di 223 minatori bloccati nel sottosuolo a Kryvyi Rih. Raid ucraini su Zaporizhzhia e Kursk",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
-   "pub_ts": 1798630707,
+   "title": "Trump, cena indigesta a Mar-a-Lago: invita i presidenti “amici” dell’America Latina ma in molti disertano",
+   "summary": "Il tycoon all’incontro dello Shield of the Americas, l’alleanza politico-militare lanciata dal presidente Usa contro i cartelli della droga: “Colpirò di nuovo Cuba se necessario”",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/trump_cena_mar_a_lago_cuba_presidenti_rifiutano-425834563/?rss",
+   "pub_ts": 1798634317,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
-     "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/trump_cena_mar_a_lago_cuba_presidenti_rifiutano-425834563/?rss",
+     "title": "Trump, cena indigesta a Mar-a-Lago: invita i presidenti “amici” dell’America Latina ma in molti disertano"
     },
     {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/trump_cena_mar_a_lago_cuba_presidenti_rifiutano-425834563/",
+     "title": "Trump, cena indigesta a Mar-a-Lago: invita i presidenti “amici” dell’America Latina ma in molti disertano"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
+    },
+    {
+     "tema": "Cina e Taiwan",
+     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+   "summary": "Riconosciuto come decima reincarnazione del Bogd, terza carica nel buddismo tibetano, è stato intronizzato ieri a Ulan Bator. Nato negli Stati Uniti ma da genitori mongoli, la sua identità resta segreta e compare sempre insieme al fratello gemello. La nomina riaccende lo scontro con Pechino",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+   "pub_ts": 1798619184,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+     "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/",
+     "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Hezbollah e Libano",
+     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
+   "area": "mondo",
+   "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese",
+   "summary": "Prosegue il braccio di ferro tra il movimento sciita e il governo sul disarmo dei miliziani. Due missili contro un autobus carico di armi. Dal primo gennaio cambia il mandato della missione Unifil",
+   "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
+   "pub_ts": 1798652220,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/le-immagini-dopo-lattacco-aereo-russo-su-kiev-a-poche-ore-dalla-tregua-di-capodanno-video-43b2f118-b261-49b8-941c-ee516f184d8e.html",
-     "title": "Le immagini dopo l'attacco aereo russo su Kiev a poche ore dalla tregua di Capodanno"
+     "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
+     "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/israele-bombardamento-bus-libano/",
+     "title": "L’esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah"
     }
    ],
    "tema": "Politica estera"
@@ -477,27 +487,50 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi",
-   "summary": "L’intrusione è avvenuta in un ambiente di test sul cloud, sfruttando una falla legata alle credenziali di un dipendente. Google collabora con le forze dell'ordine, ma non ha chiarito se sono stati sottratti anche i file che racchiudono ciò che i modelli IA hanno appreso durante...",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
-   "pub_ts": 1798629195,
+   "title": "Raccolta dati: confermata sanzione di 25 milioni per Meta",
+   "summary": "Il gruppo di Mark Zuckerberg ha deciso di non proseguire il contenzioso con l'Autorità italiana. La sanzione risale al 2024 e riguarda le informazioni personali di milioni di utenti di Facebook e Instagram",
+   "link": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+   "pub_ts": 1798655520,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
-     "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+     "title": "Raccolta dati: confermata sanzione di 25 milioni per Meta"
     },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/30/meta-paga-multa-dati-raccolti-elezioni-italia/",
+     "title": "Meta rinuncia al ricorso contro il Garante della privacy: pagherà 25 milioni per i dati raccolti prima delle elezioni italiane"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/meta-rinuncia-causa-privacy-scatta-multa-25-milioni-i-dati-raccolti-prima-voto-2022-AJm7Tk0C",
+     "title": "Meta rinuncia alla causa sulla privacy, scatta la multa da 25 milioni per i dati raccolti prima del voto 2022"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
+   "summary": "Il gruppo rinuncia al ricorso sulla raccolta dati per le elezioni del 2022",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
+   "pub_ts": 1798650529,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
-     "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker"
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
+     "title": "Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante"
     },
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/google-conferma-furto-codice-due-modelli-gemini/",
-     "title": "Google conferma furto del codice di due modelli Gemini"
+     "name": "ANSA Tecnologia",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/30/ansa-focus-meta-alza-bandiera-bianca-definitiva-la-multa-da-25-milioni-del_073554d9-dafd-42a2-9b8e-59000362112a.html",
+     "title": ">ANSA-FOCUS/ Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante"
     }
    ]
   },
@@ -510,17 +543,17 @@
     }
    ],
    "area": null,
-   "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+   "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
    "summary": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
    "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-   "pub_ts": 1798629337,
+   "pub_ts": 1798646172,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Tecnologia",
      "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-     "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa"
+     "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa"
     },
     {
      "name": "Sole 24 Ore Mondo",
@@ -533,35 +566,131 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA",
-   "summary": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati. Abbiamo contattato il Garante italiano",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425/?rss",
-   "pub_ts": 1798619781,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
+   "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
+   "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
+   "pub_ts": 1798639848,
+   "n_sources": 2,
+   "documented": true,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425/?rss",
-     "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
+     "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027"
+    },
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2026/12/29/news/ecobonus_2027-425830511/?rss",
+     "title": "Ecobonus 2027: cosa cambia dal primo gennaio"
     }
    ]
   },
   {
-   "category": "tech",
-   "contesto": [],
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
    "area": null,
-   "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna",
-   "summary": "SpaceX ha chiesto alla FCC di approvare il lancio di 605 satelliti che costituiranno la costellazione Lunarlink in orbita lunare e cislunare.",
-   "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
-   "pub_ts": 1798627091,
-   "n_sources": 1,
-   "documented": false,
+   "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+   "summary": "“Sono un soldato e penso che qualsiasi scelta l’azienda abbia deciso di prendere, io abbia solamente il compito e il dovere di rispettarla”: così Pierluigi Diaco ha annunciato ai telespettatori di BellaMà la sospensione del programma per quasi due mesi. Il conduttore, nel corso della puntata di mercoledì 30 dicembre, si è ritagliato uno spazio…",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
+   "pub_ts": 1798650415,
+   "n_sources": 6,
+   "documented": true,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
-     "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
+     "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/30/news/bellama__stop_temporaneo_per_diaco_dal_4_gennaio_al_22_febbraio_avviate_iniziative_disciplinari-425835987/?rss",
+     "title": "BellaMa’, stop per Diaco, avviate iniziative disciplinari: “Sono in buona fede, sono un soldato”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/rai-sospende-bellama-diaco-iniziative-disciplinari-cosa-e-successo-fi6bncc8",
+     "title": "La Rai sospende BellaMà e avvia iniziative disciplinari. Diaco: «Le esperienze più dolorose servono a crescere»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/30/news/bellama__stop_temporaneo_per_diaco_dal_4_gennaio_al_22_febbraio_avviate_iniziative_disciplinari-425835987/",
+     "title": "BellaMa’, stop per Diaco, avviate iniziative disciplinari: “Sono in buona fede, sono un soldato”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/le-esperienze-anche-le-piu-dolorose-servono-a-crescere-a-imparare-e-a-ricominciare-la-buona-fede-che-mi-ha-sempre-attraversato-puo-essere-stata-tradita-da-un-tono-cosi-pierluigi-diaco/8616257/",
+     "title": "“Le esperienze, anche le più dolorose, servono a crescere, a imparare e a ricominciare. La buona fede che mi ha sempre attraversato può essere stata tradita da un tono o da un vocabolario”: Pierluigi Diaco sulla sospensione di BellaMà"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/rai-cala-la-mannaia-su-diaco-sospeso-da-bella-ma/",
+     "title": "Rai cala la mannaia su Diaco: sospeso da BellaMa’"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare",
+   "summary": "Gira ancora per il mondo a spargere il suo credo di vita, uno di quelli che ci autorizza a pensare che la cultura rock qualcosa di buono nel mondo l’abbia portata",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
+   "pub_ts": 1798643855,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
+     "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/30/news/patti_smith_80_anni_rock_storia-425835551/?rss",
+     "title": "Patti Smith, artista in ogni sua cellula: gli 80 anni della poetessa del rock"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/80-anni-di-patti-smith-artisa-rock-poesia-pittura-2046120b-1f33-44e3-a1ac-0020a9976a0b.html",
+     "title": "Musica: Patti Smith, 80 anni da sacerdotessa del rock"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/patti-smith-in-trenta-foto/",
+     "title": "Patti Smith in trenta foto"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
+   "summary": "Alcuni teli bianchi nascondono la vista del memoriale temporaneo a turisti e passanti, la critica dei parenti",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
+   "pub_ts": 1798657866,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
+     "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco"
+    },
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/agliardi-un-vodcast-con-sopravvissuti-di-crans-montana-la-luce-dopo-la-notte_7d173c9d-274f-4db2-ad71-8d012a6891e5.html",
+     "title": "Agliardi, un vodcast con sopravvissuti di Crans Montana, la luce dopo la notte"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/crans-montana-barriere-sul-memoriale-dividono-madri-sopravvissuti-e-turisti-6195d8bd-541b-44ba-bf9a-9c64683da4df.html",
+     "title": "Crans-Montana: alcune barriere davanti al memoriale dividono madri, sopravvissuti e turisti"
     }
    ]
   },
@@ -570,21 +699,16 @@
    "contesto": [],
    "area": null,
    "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-   "summary": "“Questa è l’ultima foto che ho scattato con una macchina fotografica a pellicola che mi aveva regalato lui”. Con questa frase Francesca Eastwood ha accompagnato sul proprio profilo Instagram (@francescaeastwood) l’immagine che definisce l’ultimo scatto realizzato al padre Clint, morto il 22 dicembre all’età di 96 anni nel suo ranch di Carmel, in California. Un…",
+   "summary": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "pub_ts": 1798620433,
-   "n_sources": 5,
+   "pub_ts": 1798606839,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
      "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
      "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/lultima-foto-di-clint-eastwood-pubblicata-dalla-figlia-francesca-appartiene-al-mondo-intero-9596f644-acac-4ec5-8511-97620a62a13c.html",
-     "title": "L'ultima foto di Clint Eastwood pubblicata dalla figlia Francesca: \"Appartiene al mondo intero\""
     },
     {
      "name": "Il Post",
@@ -595,11 +719,6 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
      "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/alla-fine-cera-ancora-un-luccichio-nei-suoi-occhi-non-ci-siamo-mai-detti-addio-solo-arrivederci-francesca-la-figlia-di-clint-eastwood-pubblica-lultima-foto-del-padre-e-racconta-i-retrosce/8615841/",
-     "title": "“Alla fine c’era ancora un luccichio nei suoi occhi. Non ci siamo mai detti addio, solo arrivederci”: Francesca, la figlia di Clint Eastwood, pubblica l’ultima foto del padre e racconta i retroscena"
     }
    ]
   },
@@ -611,7 +730,7 @@
    "summary": "La nuova serie di Hbo tratta dai libri di J.K. Rowling riaccende la polemica sulle posizioni transfobiche della scrittrice. Da Natale la comunità Lgbtqia+ si interroga sulla liceità di accendere la tv. Ma il rischio è di delegare ad altri il compito di definire rispettabili le opere che si vorrebbero vedere, leggere e ascoltare",
    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/debutto-boom-per-la-serie-hbo-su-harry-potter-lesordio-piu-alto_d0cd978f-40e1-4802-9959-01048318ff18.html",
    "pub_ts": 1798557695,
-   "n_sources": 4,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
@@ -628,11 +747,6 @@
      "name": "Domani",
      "link": "https://www.editorialedomani.it/idee/cultura/harry-potter-dilemma-morale-rowling-transfobia-difesa-liberta-vedere-serie-tv-kmlvfmd2",
      "title": "L’opera è di tutti, non solo dell’autrice. In difesa della libertà di vedere la serie su Harry Potter"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/28/news/harry_potter_serie_transfobia_jk_rowling-425830982/?rss",
-     "title": "Amare ciò che è ingiusto. La magia di Harry Potter nonostante J.K. Rowling"
     }
    ]
   },
@@ -640,101 +754,22 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa",
-   "summary": "Dopo il post dell’attore dalla casa produttrice arriva un’interpretazione diversa “Scelta solo artistica”",
-   "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
-   "pub_ts": 1798610346,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
-     "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/29/news/su_don_matteo_due_verita_opposte_ed_e_caccia_al_successore_di_raoul_bova-425833763/?rss",
-     "title": "Su “Don Matteo” due verità opposte, ed è caccia al successore di Raoul Bova"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/raoul-bova-lascia-don-matteo/",
-     "title": "Raoul Bova non è stato confermato come protagonista di Don Matteo"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
-   "summary": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe raccontano una storia di maledizione, brutalità e speranza",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
-   "pub_ts": 1798629293,
+   "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
+   "summary": "Il regista motiva la decisione con “motivi di salute e anagrafici”. A inizio dicembre era entrato in polemica con la presidente Buontempo per ragioni di trasparenza",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
+   "pub_ts": 1798655728,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
-     "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri"
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
+     "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/werwulf-robert-eggers-porta-il-lupo-mannaro-nel-medioevo-a8f1bbfc-1518-46c5-a7d7-76058d7ddb5c.html",
-     "title": "\"Werwulf\", Robert Eggers porta il lupo mannaro nel Medioevo"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Giappone",
-     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
-    }
-   ],
-   "area": null,
-   "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
-   "summary": "Seduta contrastata per le Borse asiatiche, dopo che ieri un altro calo dei principali titoli tecnologici ha trascinato al ribasso Wall street",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
-   "pub_ts": 1798628880,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
-     "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/borse-europee-positive-ma-prudenti-nellultima-seduta-dellanno-d04b3a6c-b40a-4aeb-abd3-ac5af3c7acb3.html",
-     "title": "Borse europee positive ma prudenti nell'ultima seduta dell'anno"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi",
-   "summary": "Dal 6 gennaio su Netflix il thriller di Guaglione su un ex agente e padre 'fantasma'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
-   "pub_ts": 1798623480,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
-     "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_23d3080d-745e-48bf-9662-488c8a95b3b4.html",
-     "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/30/news/pupi_avati_lascia_cda_centro_sperimentale_di_cinematografia-425836555/?rss",
+     "title": "Pupi Avati: “Lascio l'incarico nel Cda del Centro Sperimentale di Cinematografia”"
     }
    ]
   },
@@ -765,22 +800,17 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Nel 2026 quasi un evento meteo estremo al giorno",
-   "summary": "Il bilancio di fine anno dell’Osservatorio Città Clima di Legambiente. Nell’anno che si chiude 350 gli eventi meteo estremi registrati nella Penisola, il 31% nelle regioni dell’arco alpino e il 36,8% nei comuni costieri. Toscana e Lazio le regioni più colpite. Lo speciale",
-   "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
-   "pub_ts": 1798630230,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
+   "summary": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+   "pub_ts": 1798651184,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
-     "title": "Nel 2026 quasi un evento meteo estremo al giorno"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/nel-2026-italia-350-eventi-meteo-estremi-quasi-al-giorno-AJET1A0C",
-     "title": "Nel 2026 in Italia 350 eventi meteo estremi, quasi uno al giorno"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+     "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro"
     }
    ]
   },
@@ -788,51 +818,82 @@
    "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
-   "summary": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-   "pub_ts": 1798588800,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
+   "summary": "Copertura assicurativa inclusa nel pacchetto base",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
+   "pub_ts": 1798636837,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
-    },
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/?rss",
-     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
+     "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "description": "“Avremo una Cuba libera. Speriamo presto. Se non sarà presto, non importa. Succederà. Ci riusciremo. È per questo che tale operazione gode di un ampio sostegno da parte degli americani. Chiunque ne venga a conoscenza, purché sia una persona sana di mente, razionale e non mossa da calcoli politici, apprezza ciò che stiamo facendo”. Al…",
-   "pub_ts": 1798627680,
-   "source": "Repubblica Esteri",
+   "title": "Gli auguri di Putin a Prodi, ex premier che vuole il dialogo",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa-e-prodi.-lex-premier_fb882e56-366c-4e5c-9477-fd752b65cccb.html",
+   "description": "C’è un solo italiano nell’elenco dei leader ed ex leader mondiali ai quali Vladimir Putin ha inviato gli auguri di Natale e di buon anno: Romano Prodi (nella foto l’incontro bilaterale Russia Italia del 2007). Nella lista diffusa dal Cremlino, accanto ai nomi del presidente americano Donald Trump, di quello cinese Xi Jinping e di…",
+   "pub_ts": 1798656792,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Primo Cdm del 2027 il 12 gennaio, in mattinata la conferenza di inizio anno di Meloni",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/primo-cdm-del-2027-il-12-gennaio-in-mattinata-la-conferenza-di-inizio-anno-di-meloni_1d787d7f-7d09-4160-9097-5f5f198d9f3d.html",
-   "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "pub_ts": 1798627971,
+   "title": "Trump sente Putin, 'vuole la pace'. Nuovi negoziati a gennaio. Esplode un palazzo a Kiev",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/la-francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina.-il-cremlino-una-provocazione_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "description": "Il presidente Usa ha ribadito che «la pazienza dell’America nei confronti della dittatura cubana non è infinita» e che gli Stati Uniti si riservano «ogni opzione» per difendere i propri interessi. Lula chiama Dìaz-Canel, Milei e Bukele si schierano con Trump",
+   "pub_ts": 1798656568,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+   "description": "Il suo dodicesimo discorso agli italiani non sarà un bilancio del 2026. Non citerà Ucraina, Medio Oriente e Cuba ma difenderà il multilateralismo. Nessuna invasione di campo",
+   "pub_ts": 1798655460,
    "source": "ANSA Politica",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "La vigilia della nuova tregua non ferma i raid russi, 11 morti",
-   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/30/la-vigilia-della-nuova-tregua-non-ferma-i-raid-russi-11-morti_c1a87a65-5949-45af-9c49-0e919b60c556.html",
-   "description": "(Adnkronos) - Kiev e la regione circostante colpite da missili balistici e droni. Blackout a Kryvyi Rig: in trappola centinaia di minatori. Mosca accusa forze ucraine: \"10 morti in attacco nel Kursk\". Tra oggi e domani uovo scambio prigionieri",
-   "pub_ts": 1798618174,
-   "source": "ANSA Europa",
+   "title": "Monito della Cina agli Usa dopo l’attacco a Cuba: “Aperto il vaso di Pandora”",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/monito_cina_usa_dopo_attacco_cuba_aperto_vaso_di_pandora-425836442/?rss",
+   "description": "I Paesi latini al vertice \"Scudo delle Americhe\". Il Papa: \"Urge dialogo\". Scontro al Consiglio di sicurezza Onu, Guterres: \"Attacco illegale\". Rubio avverte Castro jr. \"Collaborate o nuovi raid\". Il 5 voto alla Camera Usa per limitare i poteri",
+   "pub_ts": 1798654575,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
+   "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
+   "description": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato il Bilancio di previsione dello Stato per l’anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. Lo si legge sul sito...",
+   "pub_ts": 1798654140,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "I tre video che hanno messo Gucci nei guai",
+   "link": "https://www.ilpost.it/2026/12/30/video-gucci-de-meo-bellettini-kering/",
+   "description": "Il Ceo di Kering riconosce errori nelle sue parole durante una riunione con Gucci e annuncia un impegno rinnovato per migliorare prodotti, clienti e team, valorizzando l’artigianalità italiana",
+   "pub_ts": 1798644638,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_9258b627-e02d-485d-8400-2700e57eaede.html",
+   "description": "Un’esplosione si è verificata in un edificio adibito a uffici a Kiev, nel quartiere Sviatoshynskyi, provocando il parziale crollo della struttura e facendo divampare incendi in due punti. I soccorritori hanno tratto in salvo quattro uomini, ora ricoverati in ospedale. L’edificio, un centro direzionale di sei piani, si trova inoltre nei pressi della sede del…",
+   "pub_ts": 1798650582,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -846,15 +907,6 @@
    "section": "primopiano"
   },
   {
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "description": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
-   "pub_ts": 1798585621,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
    "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
    "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
    "description": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
@@ -864,100 +916,100 @@
    "section": "primopiano"
   },
   {
-   "title": "Morte avvelenate, il legale: 'Ora bisogna considerare l'ipotesi incidente'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/morte-avvelenate-legale-ora-considerare-lipotesi-incidente_c969dd9d-5cef-45a4-ad55-cf64f9b6b29d.html",
-   "description": "Per Facciolla e Di Paolo \"fermo il rispetto per le attività investigative non medico-legali\", occorre \"tornare a mettere a fuoco i profili emersi all'avvio del procedimento",
-   "pub_ts": 1798628521,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Dalla dottrina Monroe a quella Donroe: cos’è la teoria evocata da Trump e perché ha cambiato il nome",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/cuba_trump_evoca_dottrina_donroe_cosa_e_perche_cambiato_nome_dottrina_monroe-425834811/?rss",
-   "description": "Nasce nel 1823 e prende il nome del presidente in carica: l’idea è che qualsiasi intervento negli affari politici degli Usa da parte di potenze straniere va considerato un atto ostile",
-   "pub_ts": 1798628380,
+   "title": "Trump, cena indigesta a Mar-a-Lago: invita i presidenti “amici” dell’America Latina ma in molti disertano",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/trump_cena_mar_a_lago_cuba_presidenti_rifiutano-425834563/?rss",
+   "description": "Il tycoon all’incontro dello Shield of the Americas, l’alleanza politico-militare lanciata dal presidente Usa contro i cartelli della droga: “Colpirò di nuovo Cuba se necessario”",
+   "pub_ts": 1798634317,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-   "description": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
-   "pub_ts": 1798627719,
+   "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+   "description": "Riconosciuto come decima reincarnazione del Bogd, terza carica nel buddismo tibetano, è stato intronizzato ieri a Ulan Bator. Nato negli Stati Uniti ma da genitori mongoli, la sua identità resta segreta e compare sempre insieme al fratello gemello. La nomina riaccende lo scontro con Pechino",
+   "pub_ts": 1798619184,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare",
-   "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
-   "description": "I casi sono stati segnalati a Urumqi, nella regione dello Xinjiang. Nessuno dei pazienti aveva viaggiato fuori città nelle due settimane precedenti ai sintomi né riferiva contatti con cammelli. L'Oms monitora 367 contatti: finora nessuna trasmissione secondaria rilevata L'articolo MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare sembra essere il…",
-   "pub_ts": 1798528393,
-   "source": "Galileo",
+   "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese",
+   "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
+   "description": "Prosegue il braccio di ferro tra il movimento sciita e il governo sul disarmo dei miliziani. Due missili contro un autobus carico di armi. Dal primo gennaio cambia il mandato della missione Unifil",
+   "pub_ts": 1798652220,
+   "source": "Rai News",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
-   "description": "Così, giocando con le parole, tutti possono dire di aver vinto: Meloni perché ha approvato il decreto prima di fine anno come da intenzioni, Salvini perché può comunque ripetere che «non ci sarà nessuna nuova autorizzazione per nessun tipo di nuove armi»",
-   "pub_ts": 1798566650,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Massiccio attacco russo prima della tregua di Capodanno. La Francia pronta a valutare l'intercettazione di missili di Mosca",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-la-francia-pronta-a-valutare_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
-   "description": "Un morto a Kiev. In corso il recupero di 223 minatori bloccati nel sottosuolo a Kryvyi Rih. Raid ucraini su Zaporizhzhia e Kursk",
-   "pub_ts": 1798630707,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Google, criminal hacker ruba codice di due versioni di Gemini 4. Quali sono i rischi",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/google_criminal_hacker_gemini_4_codice-425834762/?rss",
-   "description": "L’intrusione è avvenuta in un ambiente di test sul cloud, sfruttando una falla legata alle credenziali di un dipendente. Google collabora con le forze dell'ordine, ma non ha chiarito se sono stati sottratti anche i file che racchiudono ciò che i modelli IA hanno appreso durante...",
-   "pub_ts": 1798629195,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Wang, capo Ai di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-   "description": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
-   "pub_ts": 1798629337,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425/?rss",
-   "description": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati. Abbiamo contattato il Garante italiano",
-   "pub_ts": 1798619781,
-   "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "SpaceX Lunarlink: 605 satelliti per le comunicazioni Terra-Luna",
-   "link": "https://www.punto-informatico.it/spacex-lunarlink-605-satelliti-comunicazioni-terra-luna/",
-   "description": "SpaceX ha chiesto alla FCC di approvare il lancio di 605 satelliti che costituiranno la costellazione Lunarlink in orbita lunare e cislunare.",
-   "pub_ts": 1798627091,
+   "title": "Raccolta dati: confermata sanzione di 25 milioni per Meta",
+   "link": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+   "description": "Il gruppo di Mark Zuckerberg ha deciso di non proseguire il contenzioso con l'Autorità italiana. La sanzione risale al 2024 e riguarda le informazioni personali di milioni di utenti di Facebook e Instagram",
+   "pub_ts": 1798655520,
    "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
+   "title": "Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
+   "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/30/a-meta-una-sanzione-di-25-milioni-di-euro-gruppo-rinuncia-a-causa-con-garante_ddf5aad3-bbf4-445f-a02b-643fae8a2084.html",
+   "description": "Il gruppo rinuncia al ricorso sulla raccolta dati per le elezioni del 2022",
+   "pub_ts": 1798650529,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
+   "description": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
+   "pub_ts": 1798646172,
+   "source": "Repubblica Tecnologia",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
+   "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
+   "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
+   "pub_ts": 1798639848,
+   "source": "Punto Informatico",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
+   "description": "“Sono un soldato e penso che qualsiasi scelta l’azienda abbia deciso di prendere, io abbia solamente il compito e il dovere di rispettarla”: così Pierluigi Diaco ha annunciato ai telespettatori di BellaMà la sospensione del programma per quasi due mesi. Il conduttore, nel corso della puntata di mercoledì 30 dicembre, si è ritagliato uno spazio…",
+   "pub_ts": 1798650415,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
+   "description": "Gira ancora per il mondo a spargere il suo credo di vita, uno di quelli che ci autorizza a pensare che la cultura rock qualcosa di buono nel mondo l’abbia portata",
+   "pub_ts": 1798643855,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
+   "description": "Alcuni teli bianchi nascondono la vista del memoriale temporaneo a turisti e passanti, la critica dei parenti",
+   "pub_ts": 1798657866,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
    "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "description": "“Questa è l’ultima foto che ho scattato con una macchina fotografica a pellicola che mi aveva regalato lui”. Con questa frase Francesca Eastwood ha accompagnato sul proprio profilo Instagram (@francescaeastwood) l’immagine che definisce l’ultimo scatto realizzato al padre Clint, morto il 22 dicembre all’età di 96 anni nel suo ranch di Carmel, in California. Un…",
-   "pub_ts": 1798620433,
+   "description": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
+   "pub_ts": 1798606839,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -972,37 +1024,10 @@
    "section": "cultura"
   },
   {
-   "title": "Chi sarà Don Matteo dopo Raoul Bova: i quattro nomi e il candidato a sorpresa",
-   "link": "https://www.open.online/2026/12/30/raoul-bova-don-matteo-chi-lo-sostituisce/",
-   "description": "Dopo il post dell’attore dalla casa produttrice arriva un’interpretazione diversa “Scelta solo artistica”",
-   "pub_ts": 1798610346,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
-   "description": "Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe raccontano una storia di maledizione, brutalità e speranza",
-   "pub_ts": 1798629293,
-   "source": "ANSA Cinema",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
-   "description": "Seduta contrastata per le Borse asiatiche, dopo che ieri un altro calo dei principali titoli tecnologici ha trascinato al ribasso Wall street",
-   "pub_ts": 1798628880,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "Edoardo Leo, con mia figlia Anita in Senza volto ci siamo trattati da colleghi",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/edoardo-leo-con-mia-figlia-anita-in-senza-volto-ci-siamo-trattati_3cf4478f-99b6-4c54-ad96-034a3e2f1a4a.html",
-   "description": "Dal 6 gennaio su Netflix il thriller di Guaglione su un ex agente e padre 'fantasma'",
-   "pub_ts": 1798623480,
+   "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
+   "description": "Il regista motiva la decisione con “motivi di salute e anagrafici”. A inizio dicembre era entrato in polemica con la presidente Buontempo per ragioni di trasparenza",
+   "pub_ts": 1798655728,
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
@@ -1017,20 +1042,20 @@
    "section": "scienza"
   },
   {
-   "title": "Nel 2026 quasi un evento meteo estremo al giorno",
-   "link": "https://www.repubblica.it/green-and-blue/dossier/2026-un-anno-estremo/2026/12/30/news/nel_2026_quasi_un_evento_meteo_estremo_al_giorno-425835387/?rss",
-   "description": "Il bilancio di fine anno dell’Osservatorio Città Clima di Legambiente. Nell’anno che si chiude 350 gli eventi meteo estremi registrati nella Penisola, il 31% nelle regioni dell’arco alpino e il 36,8% nei comuni costieri. Toscana e Lazio le regioni più colpite. Lo speciale",
-   "pub_ts": 1798630230,
-   "source": "Repubblica Ambiente",
+   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+   "description": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
+   "pub_ts": 1798651184,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-   "description": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
-   "pub_ts": 1798588800,
-   "source": "la Repubblica",
+   "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
+   "description": "Copertura assicurativa inclusa nel pacchetto base",
+   "pub_ts": 1798636837,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
   }
