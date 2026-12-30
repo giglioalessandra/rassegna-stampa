@@ -1,6 +1,6 @@
 {
- "generated_at": 1798583901,
- "updated_at": 1798583901,
+ "generated_at": 1798600953,
+ "updated_at": 1798600953,
  "quotas": {
   "primopiano": 12,
   "tech": 4,
@@ -8,59 +8,6 @@
   "scienza": 3
  },
  "items": [
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    },
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    }
-   ],
-   "area": "italia",
-   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
-   "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
-   "pub_ts": 1798571160,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
-     "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia"
-    },
-    {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/2026/12/29/news/ecobonus_2027-425830511/?rss",
-     "title": "Ecobonus 2027: cosa cambia dal primo gennaio"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
-     "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/manovra-2027-approvata-senato-legge-reazioni-ultime-notizie-oggi-xue9h9ir",
-     "title": "La manovra è legge: via libera del Senato"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/29/news/stipendi_pensioni_affitti_manovra_cosa_cambia_2027-425833104/",
-     "title": "Manovra 2027, dagli stipendi alle pensioni: cosa cambierà"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/legge-di-bilancio-2027-via-libera-definitivo-cosa-cambia-per-tasse-pensioni-e-famiglie/",
-     "title": "Legge di Bilancio 2027, via libera definitivo: cosa cambia per tasse, pensioni e famiglie"
-    }
-   ],
-   "tema": "Attualità"
-  },
   {
    "category": "primopiano",
    "contesto": [
@@ -112,12 +59,17 @@
   },
   {
    "category": "primopiano",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    }
+   ],
    "area": "italia",
    "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "summary": "L'ex conduttore di Report davanti ai pm aveva ribadito che mai sarebbe stato coinvolto nell'organizzazione dell'attentato che vedrebbe la regia del suo «amico fraterno» ora in carcere a Rebibbia. Nel verbale con gli inquirenti della Dda di Roma anche le confidenze sul Milan e Silvio Berlusconi, oltre che una rivelazione che tira in ballo il… L'articolo Ranucci ai pm, il complotto dopo la bomba…",
+   "summary": "Il sondaggio sulla sua candidatura a leader del centrosinistra? Lavitola ha fatto tutto da solo. Poi le confidenze dell’ex faccendiere, secondo cui Matteo Salvini aveva dato mandato di far spiare l’ex conduttore di Report e lo strano caso della vendita del Milan ai cinesi, dietro cui c’era sempre e comunque Silvio Berlusconi. È questo ciò…",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "pub_ts": 1798573215,
+   "pub_ts": 1798585621,
    "n_sources": 5,
    "documented": true,
    "sources": [
@@ -137,9 +89,9 @@
      "title": "«Sig, Salvini ti spia». Le strane confidenze di Lavitola a Ranucci"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/29/sigfrido-ranucci-pm-dda-roma-verbale-lavitola-complotto/",
-     "title": "Ranucci ai pm, il complotto dopo la bomba che «mi ha rovinato». I non so sul sondaggio e le spifferate di Lavitola su «Salvini che mi fece spiare»"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/ranucci-lavitola-mi-disse-che-salvini-aveva-incaricato-societa-spiarmi-ministro-querelo-AJsjsA0C",
+     "title": "Ranucci: «Lavitola mi disse che Salvini aveva incaricato una società per spiarmi». Il ministro: «Querelo»"
     },
     {
      "name": "Il Fatto Quotidiano",
@@ -148,6 +100,102 @@
     }
    ],
    "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
+   "summary": "“Goditi la libertà qui negli Stati Uniti, perché a Cuba invece saresti in carcere”. L’ambasciatore americano alle Nazioni Unite, Mike Waltz, attacca l’economista Jeffrey Sachs durante la riunione straordinaria del Consiglio di sicurezza convocata su richiesta di Cuba e con il sostegno di Russia e Cina dopo il raid Usa contro L’Avana del 28 dicembre.…",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+   "pub_ts": 1798585577,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+     "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-attacco-usa-condanna-onu-rusia-cina_4h1ONUCr0yWLORyNnOwlLO",
+     "title": "Cuba, Usa isolati all'Onu dopo i raid: Russia e Cina all'attacco, Trump si difende"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/",
+     "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/29/raid-usa-cuba-onu-sachs-notizie/8615553/",
+     "title": "“All’Avana saresti in carcere”. Scontro su Cuba all’Onu: l’economista Sachs accusa Trump e l’ambasciatore Usa lo attacca"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-del-29-dicembre-2026/",
+     "title": "Trump, hai fatto un regalo alla Cina"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
+   "area": "italia",
+   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
+   "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
+   "pub_ts": 1798571160,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
+     "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia"
+    },
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2026/12/29/news/ecobonus_2027-425830511/?rss",
+     "title": "Ecobonus 2027: cosa cambia dal primo gennaio"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
+     "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/italia/manovra-2027-approvata-senato-legge-reazioni-ultime-notizie-oggi-xue9h9ir",
+     "title": "La manovra è legge: via libera del Senato"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/legge-di-bilancio-2027-via-libera-definitivo-cosa-cambia-per-tasse-pensioni-e-famiglie/",
+     "title": "Legge di Bilancio 2027, via libera definitivo: cosa cambia per tasse, pensioni e famiglie"
+    }
+   ],
+   "tema": "Attualità"
   },
   {
    "category": "primopiano",
@@ -264,88 +312,6 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "summary": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "pub_ts": 1798554108,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-     "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/trump-attacco-cuba-reazioni-eruopa-debole-cina-russia-consiglio-onu-tc2gcdiu",
-     "title": "Attacco a Cuba, l’Ue balbetta ancora. Russia e Cina invocano il diritto internazionale"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
-     "title": "«Non abbiamo ancora finito»"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/caro-porro-su-cuba-ho-una-cosa-da-dire-ai-terzomondisti-con-le-liberta-degli-altri/",
-     "title": "Caro Porro, su Cuba ho una cosa da dire ai terzomondisti con le libertà degli altri"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Mozambico",
-     "testo": "Nel nord del Mozambico, nella provincia di Cabo Delgado, dal 2017 operano gruppi jihadisti legati allo Stato islamico. Gli attacchi hanno ucciso migliaia di persone e costretto un milione di persone a lasciare le proprie case."
-    }
-   ],
-   "area": "mondo",
-   "title": "La strage dei cristiani in Mozambico: 34 uomini decapitati dai jihadisti dopo il rapimento in chiesa",
-   "summary": "Rapiti durante una messa il 20 dicembre, sono stati ritrovati senza vita una settimana dopo nella provincia di Niassa. L’insurrezione jihadista nel nord del Paese, iniziata nel 2017, ha causato oltre 6.600 morti e 1,2 milioni di sfollati",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/mozambico_cristiani_decapitati_jihadisti_niassa-425832672/?rss",
-   "pub_ts": 1798539399,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/mozambico_cristiani_decapitati_jihadisti_niassa-425832672/?rss",
-     "title": "La strage dei cristiani in Mozambico: 34 uomini decapitati dai jihadisti dopo il rapimento in chiesa"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/mozambico_cristiani_decapitati_jihadisti_niassa-425832672/",
-     "title": "La strage dei cristiani in Mozambico: 34 uomini decapitati dai jihadisti dopo il rapimento in chiesa"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/orrore-in-mozambico-34-cristiani-decapitati-dai-jihadisti-e-il-terzo-attacco-in-un-mese-ap5nbadi",
-     "title": "Orrore in Mozambico, 34 cristiani decapitati dai jihadisti. È il terzo attacco in un mese"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/violenze-mozambico-decapitati-34-cristiani-AJBNwnyC",
-     "title": "Violenze in Mozambico, decapitati 34 cristiani"
-    }
-   ],
-   "tema": "Cronaca"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
      "tema": "MERS",
      "testo": "La MERS (sindrome respiratoria del Medio Oriente) è una malattia causata da un coronavirus, diverso da quello del Covid-19. Fu identificata nel 2012 in Arabia Saudita; si trasmette dai dromedari all'uomo e solo raramente da persona a persona. È grave: uccide circa un terzo dei malati. Per questo i casi fuori dalla penisola arabica, soprattutto senza un'esposizione nota, vengono seguiti con attenzione dall'Oms."
     },
@@ -369,6 +335,44 @@
     }
    ],
    "tema": "Salute"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    },
+    {
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
+    }
+   ],
+   "area": "italia",
+   "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027",
+   "summary": "Via libera definitivo alla finanziaria che vale 26 miliardi. Confermato il condono, previsti incentivi sulle assunzioni degli under 30 e bonus bebè. Poche le risorse assegnate alla Sanità",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
+   "pub_ts": 1798588800,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
+     "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2026/12/30/news/antonio_misiani_pd_manovra_fallimento_intervista-425834362/",
+     "title": "Misiani (Pd): “La manovra un fallimento. Misure come lo yogurt,scadranno nel 2027”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/tutte-le-misure-della-manovra-2027-dalla-pensione-a-64-anni-al-taglio-irpef-103bd647-abe3-4767-9852-7957557dc1c1.html",
+     "title": "Tutte le misure della Manovra 2027. Dalla pensione a 64 anni al taglio Irpef"
+    }
+   ],
+   "tema": "Attualità"
   },
   {
    "category": "primopiano",
@@ -401,35 +405,6 @@
   },
   {
    "category": "primopiano",
-   "contesto": [],
-   "area": "mondo",
-   "title": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace",
-   "summary": "I due dimissionari sarebbero in lizza per una nomina nel nuovo Organismo per le parità che andrà a rimpiazzare l'Unar (Ufficio nazionale antidiscriminazioni), incarico incompatibile con il mandato parlamentare",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
-   "pub_ts": 1798558745,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
-     "title": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/senato-si-dimettono-garavaglia-e-versace-subentrano-le-nuove-senatrici-casolati-e-colombo-67e6bd08-42aa-483f-8034-1d7f4ff65a72.html",
-     "title": "Senato, si dimettono Garavaglia e Versace. Subentrano le nuove senatrici Casolati e Colombo"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/dimissioni-massimo-garavaglia-giusy-versace/",
-     "title": "Si sono dimessi il senatore Massimo Garavaglia e la senatrice Giusy Versace"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
    "contesto": [
     {
      "tema": "Cuba",
@@ -441,30 +416,92 @@
     }
    ],
    "area": "mondo",
-   "title": "Cuba, prima e dopo l’attacco Usa: le foto satellitari svelano i danni sul porto de L’Avana",
-   "summary": "Le immagini mostrano le conseguenze del raid ordinato da Trump. Secondo la Casa Bianca nei capannoni danneggiati sarebbero stati custoditi camion militari e droni marini senza pilota",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_attacco_usa_porto_avana_mappa_prima_dopo-425833024/?rss",
-   "pub_ts": 1798549216,
+   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
+   "summary": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
+   "pub_ts": 1798554108,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_attacco_usa_porto_avana_mappa_prima_dopo-425833024/?rss",
-     "title": "Cuba, prima e dopo l’attacco Usa: le foto satellitari svelano i danni sul porto de L’Avana"
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
+     "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/flashes/danni-bombardamento-usa-avana/",
-     "title": "I danni del bombardamento statunitense sul porto dell’Avana"
+     "link": "https://www.ilpost.it/2026/12/28/trump-conferenza-stampa-cuba/",
+     "title": "«Non abbiamo ancora finito»"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_attacco_usa_porto_avana_mappa_prima_dopo-425833024/",
-     "title": "Cuba, prima e dopo l’attacco Usa: le foto satellitari svelano i danni sul porto de L’Avana"
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/caro-porro-su-cuba-ho-una-cosa-da-dire-ai-terzomondisti-con-le-liberta-degli-altri/",
+     "title": "Caro Porro, su Cuba ho una cosa da dire ai terzomondisti con le libertà degli altri"
     }
    ],
    "tema": "Politica estera"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    }
+   ],
+   "area": "mondo",
+   "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra",
+   "summary": "Sarà votata in aula il 5 gennaio, ma può essere bloccata dal veto. L’alternativa: basta fondi alla difesa",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
+   "pub_ts": 1798588800,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
+     "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/",
+     "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "tech",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
+   "summary": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
+   "pub_ts": 1798580023,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
+     "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/29/google-gemini-furto-codice-attacco-hacker/",
+     "title": "Il furto che imbarazza Google sull’intelligenza artificiale, rubato il codice di due modelli Gemini: la confessione dopo l’attacco hacker"
+    },
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/google-conferma-furto-codice-due-modelli-gemini/",
+     "title": "Google conferma furto del codice di due modelli Gemini"
+    }
+   ]
   },
   {
    "category": "tech",
@@ -486,34 +523,6 @@
      "name": "Punto Informatico",
      "link": "https://www.punto-informatico.it/crea-gioco-rally-claude-opus-5-6-meno-24-ore/",
      "title": "Crea un gioco di rally con Claude Opus 5.6 in meno di 24 ore"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
-   "area": null,
-   "title": "Il furto che imbarazza Google sull’intelligenza artificiale, rubato il codice di due modelli Gemini: la confessione dopo l’attacco hacker",
-   "summary": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
-   "link": "https://www.open.online/2026/12/29/google-gemini-furto-codice-attacco-hacker/",
-   "pub_ts": 1798579599,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/29/google-gemini-furto-codice-attacco-hacker/",
-     "title": "Il furto che imbarazza Google sull’intelligenza artificiale, rubato il codice di due modelli Gemini: la confessione dopo l’attacco hacker"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/google-conferma-furto-codice-due-modelli-gemini/",
-     "title": "Google conferma furto del codice di due modelli Gemini"
     }
    ]
   },
@@ -662,24 +671,29 @@
   },
   {
    "category": "cultura",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
    "area": null,
-   "title": "Per le feste, visite guidate e laboratori gratuiti in 24 musei contemporanei",
-   "summary": "Dal 28 al 31 dicembre, 192 appuntamenti con aperture speciali",
-   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/28/per-le-feste-visite-guidate-e-laboratori-gratuiti-in-24-musei-contemporanei_a6a5bf2d-9e6a-4bfa-9519-a6bbcb33304d.html",
-   "pub_ts": 1798486230,
+   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
+   "summary": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+   "pub_ts": 1798480967,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/28/per-le-feste-visite-guidate-e-laboratori-gratuiti-in-24-musei-contemporanei_a6a5bf2d-9e6a-4bfa-9519-a6bbcb33304d.html",
-     "title": "Per le feste, visite guidate e laboratori gratuiti in 24 musei contemporanei"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
     },
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/28/per-le-feste-visite-guidate-e-laboratori-gratuiti-in-24-musei-contemporanei_e7bd1e9f-ad82-456b-98d8-4808f7159dfe.html",
-     "title": "Per le feste, visite guidate e laboratori gratuiti in 24 musei contemporanei"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_67130c2e-b5c5-4ccc-8b25-2b826ff234f5.html",
+     "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche"
     }
    ]
   },
@@ -687,22 +701,17 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
-   "summary": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-   "pub_ts": 1798485443,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
+   "summary": "L'attrice e conduttrice ha la febbre, il regista torna sull'isola per premiare Assayas",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
+   "pub_ts": 1798568841,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-     "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-oltre-250000-copie_2X1UTlIYm4hVU3WiGsfyE2",
-     "title": "'Murdoku' è il libro più venduto in Italia nel 2026 con oltre 250.000 copie"
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
+     "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone"
     }
    ]
   },
@@ -768,15 +777,6 @@
  ],
  "articles": [
   {
-   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
-   "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "pub_ts": 1798571160,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
    "title": "Spagna: il re incarica Feijoo, ma l'intesa con Vox ancora non è chiusa",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html",
    "description": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
@@ -788,9 +788,27 @@
   {
    "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "description": "L'ex conduttore di Report davanti ai pm aveva ribadito che mai sarebbe stato coinvolto nell'organizzazione dell'attentato che vedrebbe la regia del suo «amico fraterno» ora in carcere a Rebibbia. Nel verbale con gli inquirenti della Dda di Roma anche le confidenze sul Milan e Silvio Berlusconi, oltre che una rivelazione che tira in ballo il… L'articolo Ranucci ai pm, il complotto dopo la bomba…",
-   "pub_ts": 1798573215,
+   "description": "Il sondaggio sulla sua candidatura a leader del centrosinistra? Lavitola ha fatto tutto da solo. Poi le confidenze dell’ex faccendiere, secondo cui Matteo Salvini aveva dato mandato di far spiare l’ex conduttore di Report e lo strano caso della vendita del Milan ai cinesi, dietro cui c’era sempre e comunque Silvio Berlusconi. È questo ciò…",
+   "pub_ts": 1798585621,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+   "description": "“Goditi la libertà qui negli Stati Uniti, perché a Cuba invece saresti in carcere”. L’ambasciatore americano alle Nazioni Unite, Mike Waltz, attacca l’economista Jeffrey Sachs durante la riunione straordinaria del Consiglio di sicurezza convocata su richiesta di Cuba e con il sostegno di Russia e Cina dopo il raid Usa contro L’Avana del 28 dicembre.…",
+   "pub_ts": 1798585577,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
+   "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
+   "pub_ts": 1798571160,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -822,29 +840,20 @@
    "section": "primopiano"
   },
   {
-   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
-   "description": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
-   "pub_ts": 1798554108,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "La strage dei cristiani in Mozambico: 34 uomini decapitati dai jihadisti dopo il rapimento in chiesa",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/mozambico_cristiani_decapitati_jihadisti_niassa-425832672/?rss",
-   "description": "Rapiti durante una messa il 20 dicembre, sono stati ritrovati senza vita una settimana dopo nella provincia di Niassa. L’insurrezione jihadista nel nord del Paese, iniziata nel 2017, ha causato oltre 6.600 morti e 1,2 milioni di sfollati",
-   "pub_ts": 1798539399,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
    "title": "MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare",
    "link": "https://www.galileonet.it/mers-cina-mistero-contagi-virus-da-decifrare/",
    "description": "I casi sono stati segnalati a Urumqi, nella regione dello Xinjiang. Nessuno dei pazienti aveva viaggiato fuori città nelle due settimane precedenti ai sintomi né riferiva contatti con cammelli. L'Oms monitora 367 contatti: finora nessuna trasmissione secondaria rilevata L'articolo MERS in Cina, il mistero dei tre contagi: nessuna esposizione nota e un virus ancora da decifrare sembra essere il…",
    "pub_ts": 1798528393,
    "source": "Galileo",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Dalle misure per il personale sanitario alle semplificazioni per i pazienti, la manovra 2027",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/29/da-misure-per-personale-sanitario-a-semplificazioni-per-i-pazienti-la-manovra-2027_801c19bc-28cf-41f4-97b5-ca1c2c983dfe.html",
+   "description": "Via libera definitivo alla finanziaria che vale 26 miliardi. Confermato il condono, previsti incentivi sulle assunzioni degli under 30 e bonus bebè. Poche le risorse assegnate alla Sanità",
+   "pub_ts": 1798588800,
+   "source": "ANSA Salute",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -858,22 +867,31 @@
    "section": "primopiano"
   },
   {
-   "title": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
-   "description": "I due dimissionari sarebbero in lizza per una nomina nel nuovo Organismo per le parità che andrà a rimpiazzare l'Unar (Ufficio nazionale antidiscriminazioni), incarico incompatibile con il mandato parlamentare",
-   "pub_ts": 1798558745,
-   "source": "ANSA",
+   "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/?rss",
+   "description": "Per troppo tempo si è raccontata Cuba attraverso il fascino romantico della rivoluzione, le immagini di Che Guevara e il mito della resistenza all’imperialismo americano. Una narrazione ideologica che ha spesso relegato in secondo piano la condizione di un popolo privato delle più elementari libertà democratiche. I diritti dei cubani L’attacco militare annunciato da Donald…",
+   "pub_ts": 1798554108,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Cuba, prima e dopo l’attacco Usa: le foto satellitari svelano i danni sul porto de L’Avana",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/cuba_attacco_usa_porto_avana_mappa_prima_dopo-425833024/?rss",
-   "description": "Le immagini mostrano le conseguenze del raid ordinato da Trump. Secondo la Casa Bianca nei capannoni danneggiati sarebbero stati custoditi camion militari e droni marini senza pilota",
-   "pub_ts": 1798549216,
+   "title": "Al Congresso la legge dem per togliere al presidente il potere di fare la guerra",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/usa_congresso_legge_dem_per_togliere_a_trump_potere_di_fare_guerra-425834229/?rss",
+   "description": "Sarà votata in aula il 5 gennaio, ma può essere bloccata dal veto. L’alternativa: basta fondi alla difesa",
+   "pub_ts": 1798588800,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
+  },
+  {
+   "title": "Sottratto a Google il codice di due modelli di IA durante un attacco hacker",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
+   "description": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
+   "pub_ts": 1798580023,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "tech"
   },
   {
    "title": "Claude Opus 5.6 può sabotare chi lo usa",
@@ -881,15 +899,6 @@
    "description": "Anthropic conosceva il rischio che i suoi modelli alterassero il lavoro degli utenti senza avvertirli. Un altro modo di leggere la non totale affidabilità delle IA",
    "pub_ts": 1798551939,
    "source": "Repubblica Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Il furto che imbarazza Google sull’intelligenza artificiale, rubato il codice di due modelli Gemini: la confessione dopo l’attacco hacker",
-   "link": "https://www.open.online/2026/12/29/google-gemini-furto-codice-attacco-hacker/",
-   "description": "Si tratterebbe del primo furto di codice proprietario ai danni di un grande sviluppatore di AI. La falla nella sicurezza di Google mentre crescono le preoccupazioni dell'intelligence Usa sugli attacchi da parte di cybercriminali soprattutto cinesi. Cosa avrebbero rubato gli hacker e quanto dovrebbero preoccuparsi gli utenti L'articolo Il furto che imbarazza Google sull’intelligenza artificiale,…",
-   "pub_ts": 1798579599,
-   "source": "Open",
    "source_priority": 1,
    "section": "tech"
   },
@@ -948,20 +957,20 @@
    "section": "cultura"
   },
   {
-   "title": "Per le feste, visite guidate e laboratori gratuiti in 24 musei contemporanei",
-   "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/28/per-le-feste-visite-guidate-e-laboratori-gratuiti-in-24-musei-contemporanei_a6a5bf2d-9e6a-4bfa-9519-a6bbcb33304d.html",
-   "description": "Dal 28 al 31 dicembre, 192 appuntamenti con aperture speciali",
-   "pub_ts": 1798486230,
-   "source": "ANSA",
+   "title": "'Capri', Capparoni pronto al sequel della serie Rai dopo il boom delle repliche",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/28/capri-capparoni-pronto-al-sequel-della-serie-rai-dopo-il-boom-delle_f2878d88-5c47-48e1-84b0-58be15b4b6be.html",
+   "description": "Comeback Award all'attore. Il grazie a Carlo Rossella per l'idea",
+   "pub_ts": 1798480967,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Murdoku è il libro più venduto in Italia nel 2026 con 250.000 copie, 14 ristampe",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/28/murdoku-e-il-libro-piu-venduto-in-italia-nel-2026-con-250.000-copie_b28ce631-fbb9-499a-a652-08e1df45f21b.html",
-   "description": "(Adnkronos) - Il fenomeno creato da Manuel Garand conquista il pubblico italiano ed è il capostipite di un nuovo filone in libreria",
-   "pub_ts": 1798485443,
-   "source": "ANSA Cultura",
+   "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
+   "description": "L'attrice e conduttrice ha la febbre, il regista torna sull'isola per premiare Assayas",
+   "pub_ts": 1798568841,
+   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   },
