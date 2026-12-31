@@ -1,6 +1,6 @@
 {
- "generated_at": 1798698132,
- "updated_at": 1798698132,
+ "generated_at": 1798698445,
+ "updated_at": 1798698445,
  "quotas": {
   "primopiano": 12,
   "locale": 5,
@@ -201,6 +201,35 @@
     }
    ],
    "tema": "Cronaca"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "italia",
+   "title": "I libri letti da SALTO nel 2026",
+   "summary": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
+   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+   "pub_ts": 1798650600,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+     "title": "I libri letti da SALTO nel 2026"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/libri-piu-belli-che-abbiamo-letto-2026-consigli-redazione-domani-f0epw1dj",
+     "title": "I libri più belli che abbiamo letto nel 2026"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/articoli-piu-letti-post-2026/",
+     "title": "Gli articoli più letti sul Post nel 2026"
+    }
+   ],
+   "tema": "Attualità"
   },
   {
    "category": "primopiano",
@@ -412,34 +441,6 @@
      "name": "Il Sole 24 Ore Società",
      "link": "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C",
      "title": "Dall’Italia una candidatura per la gara Ue sulle grandi Gigafactory dell’Ia"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    },
-    {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
-    }
-   ],
-   "area": "mondo",
-   "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
-   "summary": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
-   "pub_ts": 1798697407,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
-     "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati"
     }
    ],
    "tema": "Politica estera"
@@ -760,6 +761,33 @@
   },
   {
    "category": "locale",
+   "contesto": [
+    {
+     "tema": "Bressanone",
+     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
+    }
+   ],
+   "area": null,
+   "title": "Capodanno nel mondo e in campagna",
+   "summary": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "pub_ts": 1798625242,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+     "title": "Silvester in der Welt und im Land"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Silvester in der Welt und im Land",
+   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird (oder auch nicht).",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
    "contesto": [],
    "area": null,
    "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
@@ -836,42 +864,28 @@
    "category": "locale",
    "contesto": [
     {
-     "tema": "Bressanone",
-     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
+     "tema": "Alto Adige e autonomia",
+     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
     }
    ],
    "area": null,
-   "title": "La festa di Capodanno in piazza si farà: Bressanone cambia idea in poche ore dopo averlo annullato",
-   "summary": "BRESSANONE. Contrordine, si festeggia. Nel giro di un giorno Bressanone ha cambiato idea e il Capodanno in piazza Duomo, dato per spacciato, è tornato in calendario. In formato ridotto, ma c'è.",
-   "link": "https://www.ildolomiti.it/cronaca/2026/la-festa-di-capodanno-in-piazza-si-fara-bressanone-cambia-idea-dopo-lannullamento",
-   "pub_ts": 1798648667,
+   "title": "Il 2026 è lo slogan",
+   "summary": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "pub_ts": 1798689600,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2026/la-festa-di-capodanno-in-piazza-si-fara-bressanone-cambia-idea-dopo-lannullamento",
-     "title": "La festa di Capodanno in piazza si farà: Bressanone cambia idea in poche ore dopo averlo annullato"
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+     "title": "Il 2026 in sei parole"
     }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Questura Bolzano, nel 2026 260 arresti e 47 chili di droga sequestrata",
-   "summary": "Dall'app YouPol 493 segnalazioni soprattutto per droga e bullismo",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/questura-bolzano-nel-2026-260-arresti-e-47-chili-di-droga-sequestrata_227c56e2-ec51-4986-9f15-86a72fa1235d.html",
-   "pub_ts": 1798626634,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/questura-bolzano-nel-2026-260-arresti-e-47-chili-di-droga-sequestrata_227c56e2-ec51-4986-9f15-86a72fa1235d.html",
-     "title": "Questura Bolzano, nel 2026 260 arresti e 47 chili di droga sequestrata"
-    }
-   ]
+   ],
+   "lingua": "de",
+   "title_orig": "Il 2026 in sei parole",
+   "summary_orig": "Südtirol war erstmals Gastgeber der Olympischen Winterspiele und stritt um Bettenstopp, Wahlkreis und Remigration. Nationalisten und Hitzesommer beschäftigen auch Europa.",
+   "tradotto": true
   }
  ],
  "articles": [
@@ -908,6 +922,15 @@
    "description": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
    "pub_ts": 1798696563,
    "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "I libri letti da SALTO nel 2026",
+   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+   "description": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
+   "pub_ts": 1798650600,
+   "source": "Salto.bz",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -971,15 +994,6 @@
    "description": "Sembrava che la candidatura saltasse, come facevano pensare le indiscrezioni di stampa. E invece il portavoce della Commissione europea Thomas Regnier ha confermato all’Ansa che l’Italia ha inviato la candidatura per la gara europea sulle grandi Gigafactory dell’intelligenza artificiale, nell’ambito del programma promosso dall’Unione europea attraverso EuroHpc. Regnier ha spiegato che sono cinque…",
    "pub_ts": 1798659927,
    "source": "Il Fatto Quotidiano",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
-   "description": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
-   "pub_ts": 1798697407,
-   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -1101,6 +1115,15 @@
    "section": "scienza"
   },
   {
+   "title": "Capodanno nel mondo e in campagna",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "description": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
+   "pub_ts": 1798625242,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
    "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
    "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
    "description": "Lo documentano i dati gps di una cerva dotata di radiocollare",
@@ -1128,20 +1151,11 @@
    "section": "locale"
   },
   {
-   "title": "La festa di Capodanno in piazza si farà: Bressanone cambia idea in poche ore dopo averlo annullato",
-   "link": "https://www.ildolomiti.it/cronaca/2026/la-festa-di-capodanno-in-piazza-si-fara-bressanone-cambia-idea-dopo-lannullamento",
-   "description": "BRESSANONE. Contrordine, si festeggia. Nel giro di un giorno Bressanone ha cambiato idea e il Capodanno in piazza Duomo, dato per spacciato, è tornato in calendario. In formato ridotto, ma c'è.",
-   "pub_ts": 1798648667,
-   "source": "Il Dolomiti",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Questura Bolzano, nel 2026 260 arresti e 47 chili di droga sequestrata",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/questura-bolzano-nel-2026-260-arresti-e-47-chili-di-droga-sequestrata_227c56e2-ec51-4986-9f15-86a72fa1235d.html",
-   "description": "Dall'app YouPol 493 segnalazioni soprattutto per droga e bullismo",
-   "pub_ts": 1798626634,
-   "source": "ANSA Trentino-Alto Adige",
+   "title": "Il 2026 è lo slogan",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "description": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
+   "pub_ts": 1798689600,
+   "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   }
