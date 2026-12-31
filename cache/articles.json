@@ -1,8 +1,9 @@
 {
- "generated_at": 1798698445,
- "updated_at": 1798698445,
+ "generated_at": 1798701702,
+ "updated_at": 1798701702,
  "quotas": {
-  "primopiano": 12,
+  "mondo": 8,
+  "italia": 6,
   "locale": 5,
   "tech": 4,
   "cultura": 6,
@@ -10,25 +11,30 @@
  },
  "items": [
   {
-   "category": "primopiano",
+   "category": "mondo",
    "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
     {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
-   "summary": "La guerra in Ucraina, la ricerca di un accordo di pace, le possibili soluzioni per evitare un’escalation delle tensioni tra Cuba e Stati Uniti. Sono stati questi i temi al centro del colloquio telefonico avuto oggi dal presidente russo Vladimir Putin e dal presidente americano Donald Trump, durante il quale è stato concordato anche un…",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
-   "pub_ts": 1798685040,
-   "n_sources": 8,
+   "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+   "summary": "(Adnkronos) - Il cessate il fuoco, iniziato alle 22.01 ora italiana, durerà 48 ore. Cremlino: \"Concordato con Usa nuovo ciclo colloqui ad Abu Dhabi\". Zelensky: \"Più a lungo cinismo Putin resterà impunito, più durerà guerra\"",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "pub_ts": 1798699098,
+   "n_sources": 6,
    "documented": true,
    "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+     "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'"
+    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
@@ -40,19 +46,9 @@
      "title": "Putin a Trump, 'la Russia non vuole un breve armistizio ma una pace solida'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/e-entrata-in-vigore-la-tregua-di-48-ore-per-capodanno-e0ce3d44-98b7-48a4-8b8f-9409cae28fb0.html",
-     "title": "Scattata la tregua di 48 ore per Capodanno"
-    },
-    {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/ucraina-russia-tregua-capodanno_7riYVQFEcaLOzhLhIM04Zp",
      "title": "Ucraina-Russia, in vigore tregua di Capodanno. Trump sente Putin: \"Vuole la pace, nuovi negoziati a gennaio\""
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/",
-     "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”"
     },
     {
      "name": "Il Post",
@@ -63,49 +59,80 @@
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/guerra-ucraina-russia-ultime-notizie-oggi-30-dicembre-tregua-capodanno-da66xfsm",
      "title": "Ucraina, raid russi su Kiev prima della tregua di Capodanno. Nuovi blackout nel paese"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/telefonata-putin-trump-ucraina-negoziati-oggi/8616340/",
-     "title": "Putin sente Trump: “La Russia vuole una pace solida, non una tregua temporanea”. Concordati nuovi negoziati"
     }
    ],
-   "tema": "Politica estera"
+   "tema": "Politica estera",
+   "paese": "Ucraina"
   },
   {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    }
-   ],
+   "category": "mondo",
+   "contesto": [],
    "area": "mondo",
-   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
-   "summary": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "pub_ts": 1798694640,
-   "n_sources": 6,
+   "title": "Incidente d'autobus in Turchia, almeno 23 morti",
+   "summary": "Un autobus turistico si è ribaltato in un fosso lungo un’autostrada nel nordest della Turchia, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti. Lo ha...",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html",
+   "pub_ts": 1798701384,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-     "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html",
+     "title": "Incidente d'autobus in Turchia, almeno 23 morti"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
-     "title": "Cia: i droni non potevano raggiungere Usa. Diaz-Canel sfida Trump, Cuba non si piegherà all'impero"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+     "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus"
     },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/turchia_incidente_pullman_ribaltato_autostrada_morti-425837309/?rss",
+     "title": "Turchia, pullman turistico si ribalta in autostrada: almeno 23 morti"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/turchia-almeno-23-morti-e-25-feriti-incidente-autobus-turistico-AJmzCY1C",
+     "title": "Turchia, almeno 23 morti e 25 feriti in incidente di autobus turistico"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH",
+     "title": "Turchia, bus turistico si ribalta nell'est: almeno 23 morti e 25 feriti"
+    }
+   ],
+   "tema": "Cronaca",
+   "paese": "Turchia"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Cuba, 007 Usa: \"Il regime è saldo\". Diaz-Canel: \"Non mi inchino a Trump, droni non erano una minaccia\"",
+   "summary": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
+   "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-trump-attacco-regime_3vePKm87CAdEQmTH3wXA6z",
+   "pub_ts": 1798672233,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-trump-attacco-regime_3vePKm87CAdEQmTH3wXA6z",
      "title": "Cuba, 007 Usa: \"Il regime è saldo\". Diaz-Canel: \"Non mi inchino a Trump, droni non erano una minaccia\""
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/trump-minaccia-cuba-pazienza-non-illimitata-f0f5ba70-8ecd-4fdf-a4e5-93e662ccbd71.html",
+     "title": "Trump minaccia Cuba: \"Pazienza non illimitata\""
     },
     {
      "name": "Open",
@@ -116,17 +143,185 @@
      "name": "Domani",
      "link": "https://www.editorialedomani.it/politica/mondo/cuba-stati-uniti-intervento-militare-ultime-notizie-oggi-30-dicembre-vab50uk2",
      "title": "Trump: «Rubio sta avendo colloqui positivi con Cuba». Leone XIV: «Seguo con preoccupazione»"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Cuba"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+   "summary": "Riconosciuto come decima reincarnazione del Bogd, terza carica nel buddismo tibetano, è stato intronizzato ieri a Ulan Bator. Nato negli Stati Uniti ma da genitori mongoli, la sua identità resta segreta e compare sempre insieme al fratello gemello. La nomina riaccende lo scontro...",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+   "pub_ts": 1798698540,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+     "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/dune-3-uscira-in-cina-nonostante-le-polemiche-sul-dalai-lama-fe18be4d-0ba3-4a54-806e-ee1608c32aa8.html",
+     "title": "Dune 3 uscirà in Cina nonostante le polemiche sul Dalai Lama"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/dune-parte-tre-uscita-cina/",
+     "title": "Alla fine in Cina il nuovo “Dune” uscirà come previsto, nonostante le incertezze per i riferimenti al Dalai Lama"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Cina"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Cina e Taiwan",
+     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
+   "area": "italia",
+   "title": "Cosa c’entra Taiwan con Cuba",
+   "summary": "“La Cina esorta gli Stati Uniti a interrompere immediatamente le operazioni militari contro Cuba, nonché il blocco, le sanzioni e ogni altra forma di coercizione e pressione”. A poche ore dall’attacco americano del 28 dicembre contro l’isola caraibica, Pechino ha espresso la propria condanna contro l’ennesimo blitz di Donald Trump. Tracciando un parallelismo con il…",
+   "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
+   "pub_ts": 1798700141,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
+     "title": "Cosa c’entra Taiwan con Cuba"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2026/cuba",
+     "title": "Gli Usa attaccano Cuba, scatta lo stop ai voli: cosa succede a chi ha prenotato e a chi deve rientrare. Le agenzie: \"Assistenza e tutela in una fase di incertezza\""
     },
     {
      "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/cuba-una-minaccia-per-gli-usa-quei-droni-sono-dei-rottami/8616386/",
-     "title": "Cuba una minaccia per gli Usa? Quei droni sono dei rottami"
+     "link": "https://www.ilfattoquotidiano.it/2026/12/31/lattacco-americano-a-cuba-riaccende-un-faro-sui-rapporti-tra-pechino-e-taiwan-fornendo-un-viatico-alle-rivendicazioni-cinesi/8616016/",
+     "title": "L’attacco americano a Cuba riaccende un faro sui rapporti tra Pechino e Taiwan fornendo un viatico alle rivendicazioni cinesi"
     }
    ],
-   "tema": "Politica estera"
+   "tema": "Politica Italia",
+   "paese": "Taiwan"
   },
   {
-   "category": "primopiano",
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027",
+   "summary": "Scambio di auguri per il nuovo anno tra i due presidenti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
+   "pub_ts": 1798698190,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
+     "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel-2027_33e9f57e-0790-4a7d-8617-13aaa3e6ced6.html",
+     "title": "Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Russia"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
+   "area": "mondo",
+   "title": "Trump, l'Iran di nuovo nel mirino: si studia la ripresa della guerra. Esercito israeliano in massima allerta",
+   "summary": "Il presidente Usa non ha ancora deciso, ma il Pentagono avrebbe pronte una serie di opzioni. Teheran minaccia il tycoon con un video",
+   "link": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/?rss",
+   "pub_ts": 1798687408,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/?rss",
+     "title": "Trump, l'Iran di nuovo nel mirino: si studia la ripresa della guerra. Esercito israeliano in massima allerta"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/",
+     "title": "Trump, l’Iran dopo Cuba: si studia la ripresa della guerra. Esercito israeliano in massima allerta"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Iran"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
+   "summary": "Parigi pronta a studiare l'intercettazione dei vettori di Mosca. Un'ipotesi già avanzata da Varsavia che divide la Nato",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+   "pub_ts": 1798676160,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+     "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/abbattere-missili-russi-in-ucraina-la-francia-valuta-cremlino-minaccia--2f317045-7e2c-41a2-b587-55205d2b3ce2.html",
+     "title": "Abbattere missili russi in Ucraina: la Francia valuta, Cremlino minaccia"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Francia"
+  },
+  {
+   "category": "italia",
    "contesto": [
     {
      "tema": "Quirinale e Mattarella",
@@ -174,36 +369,36 @@
    "tema": "Politica Italia"
   },
   {
-   "category": "primopiano",
+   "category": "italia",
    "contesto": [],
-   "area": "mondo",
-   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
-   "summary": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-   "pub_ts": 1798696563,
+   "area": "italia",
+   "title": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'",
+   "summary": "Ci sono sistemi non aggiornati almeno dal 2013 anche in «infrastrutture strategiche» in Italia. I buchi nella rete di sicurezza per banche e società di gas, luce e acqua rischiano di aprire autostrade per i criminali, soprattutto durante i giorni di festa. Quali sono le banche che hanno preferito chiudere i canali digitali fino al… L'articolo Italia sotto attacco hacker, gli stop alle app dei…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html",
+   "pub_ts": 1798698770,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-     "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html",
+     "title": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'"
     },
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/31/news/turchia_incidente_pullman_ribaltato_autostrada_morti-425837309/?rss",
-     "title": "Turchia, pullman turistico si ribalta in autostrada: almeno 23 morti"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/31/attacchi-hacker-allarme-governo-falle-banche-tlc/",
+     "title": "Italia sotto attacco hacker, gli stop alle app dei conti correnti per Capodanno. L’allarme del governo sulle falle di sicurezza per banche e Tlc"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/31/news/turchia_incidente_pullman_ribaltato_autostrada_morti-425837309/",
-     "title": "Turchia, pullman turistico si ribalta in autostrada: almeno 23 morti"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/anthropic-sventa-attacco-hacker-amodei-annuncia-piu-investimenti-in-sicurezza-f7a833a5-20ed-4c61-8649-882a5ed82e52.html",
+     "title": "Anthropic sventa attacco hacker: Amodei annuncia più investimenti in sicurezza"
     }
    ],
-   "tema": "Cronaca"
+   "tema": "Politica Italia"
   },
   {
-   "category": "primopiano",
+   "category": "italia",
    "contesto": [],
    "area": "italia",
    "title": "I libri letti da SALTO nel 2026",
@@ -232,78 +427,31 @@
    "tema": "Attualità"
   },
   {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    },
-    {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    }
-   ],
-   "area": "italia",
-   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
-   "summary": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
-   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
-   "pub_ts": 1798696800,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
-     "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
-     "title": "Cosa c’entra Taiwan con Cuba"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2026/cuba",
-     "title": "Gli Usa attaccano Cuba, scatta lo stop ai voli: cosa succede a chi ha prenotato e a chi deve rientrare. Le agenzie: \"Assistenza e tutela in una fase di incertezza\""
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
+   "category": "italia",
+   "contesto": [],
    "area": "mondo",
-   "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
-   "summary": "Parigi pronta a studiare l'intercettazione dei vettori di Mosca. Un'ipotesi già avanzata da Varsavia che divide la Nato",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
-   "pub_ts": 1798676160,
+   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+   "summary": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+   "pub_ts": 1798700505,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
-     "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+     "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/abbattere-missili-russi-in-ucraina-la-francia-valuta-cremlino-minaccia--2f317045-7e2c-41a2-b587-55205d2b3ce2.html",
-     "title": "Abbattere missili russi in Ucraina: la Francia valuta, Cremlino minaccia"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/31/panama-ricardo-martinelli-condanna-riciclaggio-denaro/",
+     "title": "L’ex presidente di Panama, Ricardo Martinelli, è stato condannato a dieci anni di carcere per riciclaggio"
     }
    ],
    "tema": "Politica estera"
   },
   {
-   "category": "primopiano",
+   "category": "italia",
    "contesto": [
     {
      "tema": "Cuba",
@@ -332,118 +480,160 @@
    "tema": "Politica estera"
   },
   {
-   "category": "primopiano",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Il Presidente della Corte Suprema israeliana: \"I coloni violenti sono terroristi ebrei\"",
-   "summary": "Chi compie attacchi violenti contro i palestinesi in Cisgiordania rientra nella categoria dei “terroristi ebrei” e lo Stato deve trattarli come tali. Lo scrive il presidente della Corte Suprema israeliana,...",
-   "link": "https://www.rainews.it/articoli/2026/12/cisgiordania-il-presidente-della-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei-f2e06341-baa9-416d-8b17-b6066f1a8243.html",
-   "pub_ts": 1798669080,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/cisgiordania-il-presidente-della-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei-f2e06341-baa9-416d-8b17-b6066f1a8243.html",
-     "title": "Il Presidente della Corte Suprema israeliana: \"I coloni violenti sono terroristi ebrei\""
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/presidente-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei-AJmYaM1C",
-     "title": "Il Presidente della Corte Suprema israeliana: «I coloni violenti sono terroristi ebrei»"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "primopiano",
+   "category": "italia",
    "contesto": [
     {
-     "tema": "Hezbollah e Libano",
-     "testo": "Hezbollah è un movimento armato e partito sciita libanese, vicino all'Iran, da decenni in conflitto con Israele. Il Libano ha uno Stato debole e profondamente diviso tra comunità religiose."
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
     },
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Opposizione",
+     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
     }
    ],
    "area": "mondo",
-   "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese",
-   "summary": "Prosegue il braccio di ferro tra il movimento sciita e il governo sul disarmo dei miliziani. Due missili contro un autobus carico di armi. Dal primo gennaio cambia il mandato della missione Unifil",
-   "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
-   "pub_ts": 1798652220,
-   "n_sources": 2,
-   "documented": true,
+   "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+   "summary": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+   "pub_ts": 1798697407,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
-     "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/israele-bombardamento-bus-libano/",
-     "title": "L’esercito israeliano ha bombardato un autobus a Tripoli, in Libano: dice che trasportava armi di Hezbollah"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+     "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati"
     }
    ],
    "tema": "Politica estera"
   },
   {
-   "category": "primopiano",
-   "contesto": [],
-   "area": "italia",
-   "title": "Golden State scarica Draymond Green: il prezzo di voltare pagina",
-   "summary": "Dopo 15 stagioni, 4 anelli e un ruolo decisivo nella rivoluzione tattica dei Warriors, Green lascia la Baia nello scambio per Anthony Davis. La parabola di un talento atipico, capace di fare la differenza lontano dai tabellini ma anche di mettere in difficoltà la propria squadra con i suoi comportamenti",
-   "link": "https://www.editorialedomani.it/sport/golden-state-scarica-draymond-green-prezzo-voltare-pagina-a22eoqkq",
-   "pub_ts": 1798641025,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/sport/golden-state-scarica-draymond-green-prezzo-voltare-pagina-a22eoqkq",
-     "title": "Golden State scarica Draymond Green: il prezzo di voltare pagina"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/draymond-green-golden-state-warriors-nba-trade-wizards/",
-     "title": "I Golden State Warriors hanno scaricato Draymond Green"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
+   "category": "locale",
    "contesto": [
     {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    },
-    {
-     "tema": "Unione europea",
-     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+     "tema": "Bressanone",
+     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
     }
    ],
-   "area": "italia",
-   "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura",
-   "summary": "Sembrava che la candidatura saltasse, come facevano pensare le indiscrezioni di stampa. E invece il portavoce della Commissione europea Thomas Regnier ha confermato all’Ansa che l’Italia ha inviato la candidatura per la gara europea sulle grandi Gigafactory dell’intelligenza artificiale, nell’ambito del programma promosso dall’Unione europea attraverso EuroHpc. Regnier ha spiegato che sono cinque…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
-   "pub_ts": 1798659927,
+   "area": null,
+   "title": "Capodanno nel mondo e nel Paese",
+   "summary": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia (o non si festeggia) a Bolzano, Merano, Bressanone e Brunico.",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "pub_ts": 1798625242,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+     "title": "Silvester in der Welt und im Land"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Silvester in der Welt und im Land",
+   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird (oder auch nicht).",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
+   "summary": "Lo documentano i dati gps di una cerva dotata di radiocollare",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+   "pub_ts": 1798660624,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
-     "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura"
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+     "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica"
     },
     {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C",
-     "title": "Dall’Italia una candidatura per la gara Ue sulle grandi Gigafactory dell’Ia"
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/ambiente/2026/bolzano-cerva-fuga-capodanno-petardi-fuochi-artificio",
+     "title": "Botti e petardi, monitorata la “fuga” di una cerva nella notte di Capodanno: “Ha fatto 4,4 chilometri, molto più del normale: no ai fuochi nelle zone di rifugio degli animali”"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Alto Adige e autonomia",
+     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
     }
    ],
-   "tema": "Politica estera"
+   "area": null,
+   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
+   "summary": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+   "pub_ts": 1798657248,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+     "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/societa/2026/alto-adige-record-caldo-temperature-meteo",
+     "title": "L'anno più caldo di sempre in Alto Adige, tra afa, notti tropicali, siccità e grandine. A Natale le temperature più alte dal 1956"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Smart precipita da una scarpata in un giardino a Merano",
+   "summary": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+   "pub_ts": 1798631305,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+     "title": "Smart precipita da una scarpata in un giardino a Merano"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2026/incidente-smart-merano-scarpata-giardino",
+     "title": "Esce di strada e precipita lungo una scarpata: Smart si schianta nel giardino di un condominio"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Alto Adige e autonomia",
+     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
+    }
+   ],
+   "area": null,
+   "title": "Il 2026 in sei parole",
+   "summary": "L'Alto Adige ha ospitato per la prima volta i Giochi Olimpici Invernali e si è trovato al centro di controversie riguardanti il blocco dei posti letto, la circoscrizione elettorale e la rimigrazione. Anche l'Europa è alle prese con i nazionalisti e le estati afose.",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "pub_ts": 1798689600,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+     "title": "Il 2026 in sei parole"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Il 2026 in sei parole",
+   "summary_orig": "Südtirol war erstmals Gastgeber der Olympischen Winterspiele und stritt um Bettenstopp, Wahlkreis und Remigration. Nationalisten und Hitzesommer beschäftigen auch Europa.",
+   "tradotto": true
   },
   {
    "category": "tech",
@@ -500,22 +690,17 @@
    "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
-   "summary": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
-   "pub_ts": 1798639848,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Crittografia vulnerabile e PQC: NSA indica gli algoritmi a rischio",
+   "summary": "La NSA invita ad accelerare il passaggio alla crittografia post-quantistica e indica gli algoritmi più esposti ai rischi legati all'AI.",
+   "link": "https://www.punto-informatico.it/crittografia-vulnerabile-pqc-nsa-indica-algoritmi-rischio/",
+   "pub_ts": 1798701038,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
-     "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027"
-    },
-    {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/2026/12/29/news/ecobonus_2027-425830511/?rss",
-     "title": "Ecobonus 2027: cosa cambia dal primo gennaio"
+     "link": "https://www.punto-informatico.it/crittografia-vulnerabile-pqc-nsa-indica-algoritmi-rischio/",
+     "title": "Crittografia vulnerabile e PQC: NSA indica gli algoritmi a rischio"
     }
    ]
   },
@@ -534,6 +719,65 @@
      "name": "ANSA Tecnologia",
      "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
      "title": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Qubrics, l’album dei quasar è (quasi) completo",
+   "summary": "Sono 1053, hanno tutti una conferma spettroscopica e brillavano quando l'universo aveva tra 1,2 e 2,6 miliardi di anni. Li raccoglie la Qubrics Collection, censimento a guida Inaf dei quasar più luminosi dell'universo lontano. Per trovarli, più che algoritmi sempre più sofisticati, è servito cambiare la domanda da porre all'intelligenza artificiale. Primo autore dello studio, in uscita su A&A, è…",
+   "link": "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
+   "pub_ts": 1798700317,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Media INAF",
+     "link": "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
+     "title": "Qubrics, l’album dei quasar è (quasi) completo"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
+   "summary": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+   "pub_ts": 1798651184,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Salute",
+     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+     "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
+   "summary": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
+   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+   "pub_ts": 1798648534,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+     "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato"
     }
    ]
   },
@@ -704,244 +948,71 @@
      "title": "Boom del cinema in sala nel 2026, si torna al pre-Covid. Sul podio Odissea, Zalone e Spider-Man"
     }
    ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
-   "summary": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
-   "pub_ts": 1798651184,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
-     "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
-   "summary": "Copertura assicurativa inclusa nel pacchetto base",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
-   "pub_ts": 1798636837,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
-     "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
-   "summary": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
-   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-   "pub_ts": 1798648534,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-     "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [
-    {
-     "tema": "Bressanone",
-     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
-    }
-   ],
-   "area": null,
-   "title": "Capodanno nel mondo e in campagna",
-   "summary": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
-   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
-   "pub_ts": 1798625242,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
-     "title": "Silvester in der Welt und im Land"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Silvester in der Welt und im Land",
-   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird (oder auch nicht).",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
-   "summary": "Lo documentano i dati gps di una cerva dotata di radiocollare",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
-   "pub_ts": 1798660624,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
-     "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/ambiente/2026/bolzano-cerva-fuga-capodanno-petardi-fuochi-artificio",
-     "title": "Botti e petardi, monitorata la “fuga” di una cerva nella notte di Capodanno: “Ha fatto 4,4 chilometri, molto più del normale: no ai fuochi nelle zone di rifugio degli animali”"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [
-    {
-     "tema": "Alto Adige e autonomia",
-     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
-    }
-   ],
-   "area": null,
-   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
-   "summary": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-   "pub_ts": 1798657248,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-     "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/societa/2026/alto-adige-record-caldo-temperature-meteo",
-     "title": "L'anno più caldo di sempre in Alto Adige, tra afa, notti tropicali, siccità e grandine. A Natale le temperature più alte dal 1956"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Smart precipita da una scarpata in un giardino a Merano",
-   "summary": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
-   "pub_ts": 1798631305,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
-     "title": "Smart precipita da una scarpata in un giardino a Merano"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2026/incidente-smart-merano-scarpata-giardino",
-     "title": "Esce di strada e precipita lungo una scarpata: Smart si schianta nel giardino di un condominio"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [
-    {
-     "tema": "Alto Adige e autonomia",
-     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
-    }
-   ],
-   "area": null,
-   "title": "Il 2026 è lo slogan",
-   "summary": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
-   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
-   "pub_ts": 1798689600,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
-     "title": "Il 2026 in sei parole"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Il 2026 in sei parole",
-   "summary_orig": "Südtirol war erstmals Gastgeber der Olympischen Winterspiele und stritt um Bettenstopp, Wahlkreis und Remigration. Nationalisten und Hitzesommer beschäftigen auch Europa.",
-   "tradotto": true
   }
  ],
  "articles": [
   {
-   "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
-   "description": "La guerra in Ucraina, la ricerca di un accordo di pace, le possibili soluzioni per evitare un’escalation delle tensioni tra Cuba e Stati Uniti. Sono stati questi i temi al centro del colloquio telefonico avuto oggi dal presidente russo Vladimir Putin e dal presidente americano Donald Trump, durante il quale è stato concordato anche un…",
-   "pub_ts": 1798685040,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
-   "description": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
-   "pub_ts": 1798694640,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
-   "description": "Un dialogo con i cittadini, un appello ai giovani, e la vicinanza a chi lavora e chi è malato. Il presidente della Repubblica si terrà lontanissimo dalle polemiche politiche. Senza rinunciare a parlare di pace, per lui un concetto indivisibile dalla libertà",
-   "pub_ts": 1798697591,
+   "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "description": "(Adnkronos) - Il cessate il fuoco, iniziato alle 22.01 ora italiana, durerà 48 ore. Cremlino: \"Concordato con Usa nuovo ciclo colloqui ad Abu Dhabi\". Zelensky: \"Più a lungo cinismo Putin resterà impunito, più durerà guerra\"",
+   "pub_ts": 1798699098,
    "source": "ANSA",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "mondo"
   },
   {
-   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-   "description": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
-   "pub_ts": 1798696563,
-   "source": "ANSA Mondo",
+   "title": "Incidente d'autobus in Turchia, almeno 23 morti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html",
+   "description": "Un autobus turistico si è ribaltato in un fosso lungo un’autostrada nel nordest della Turchia, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti. Lo ha...",
+   "pub_ts": 1798701384,
+   "source": "ANSA",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "mondo"
   },
   {
-   "title": "I libri letti da SALTO nel 2026",
-   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
-   "description": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
-   "pub_ts": 1798650600,
-   "source": "Salto.bz",
+   "title": "Cuba, 007 Usa: \"Il regime è saldo\". Diaz-Canel: \"Non mi inchino a Trump, droni non erano una minaccia\"",
+   "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-trump-attacco-regime_3vePKm87CAdEQmTH3wXA6z",
+   "description": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
+   "pub_ts": 1798672233,
+   "source": "Adnkronos Esteri",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "mondo"
   },
   {
-   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
-   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
-   "description": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
-   "pub_ts": 1798696800,
-   "source": "Domani",
+   "title": "Il bambino sacro della Mongolia al centro di una nuova sfida tra il Dalai Lama e la Cina",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/bambino_11_anni_nuovo_leader_spirituale_mongolia_sfida_dalai_lama_cina-425834931/?rss",
+   "description": "Riconosciuto come decima reincarnazione del Bogd, terza carica nel buddismo tibetano, è stato intronizzato ieri a Ulan Bator. Nato negli Stati Uniti ma da genitori mongoli, la sua identità resta segreta e compare sempre insieme al fratello gemello. La nomina riaccende lo scontro...",
+   "pub_ts": 1798698540,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "mondo"
+  },
+  {
+   "title": "Cosa c’entra Taiwan con Cuba",
+   "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
+   "description": "“La Cina esorta gli Stati Uniti a interrompere immediatamente le operazioni militari contro Cuba, nonché il blocco, le sanzioni e ogni altra forma di coercizione e pressione”. A poche ore dall’attacco americano del 28 dicembre contro l’isola caraibica, Pechino ha espresso la propria condanna contro l’ennesimo blitz di Donald Trump. Tracciando un parallelismo con il…",
+   "pub_ts": 1798700141,
+   "source": "Il Post",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
+   "description": "Scambio di auguri per il nuovo anno tra i due presidenti",
+   "pub_ts": 1798698190,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Trump, l'Iran di nuovo nel mirino: si studia la ripresa della guerra. Esercito israeliano in massima allerta",
+   "link": "https://www.repubblica.it/esteri/2026/12/31/news/trump_guerra_stati_uniti_iran_ripresa_israele_allerta-425837304/?rss",
+   "description": "Il presidente Usa non ha ancora deciso, ma il Pentagono avrebbe pronte una serie di opzioni. Teheran minaccia il tycoon con un video",
+   "pub_ts": 1798687408,
+   "source": "Repubblica Esteri",
+   "source_priority": 1,
+   "section": "mondo"
   },
   {
    "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
@@ -950,7 +1021,43 @@
    "pub_ts": 1798676160,
    "source": "ANSA Mondo",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "mondo"
+  },
+  {
+   "title": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+   "description": "Un dialogo con i cittadini, un appello ai giovani, e la vicinanza a chi lavora e chi è malato. Il presidente della Repubblica si terrà lontanissimo dalle polemiche politiche. Senza rinunciare a parlare di pace, per lui un concetto indivisibile dalla libertà",
+   "pub_ts": 1798697591,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "L'allarme da Anthropic: 'Abbiamo impedito un attacco hacker'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/lallarme-da-anthropic-abbiamo-impedito-un-attacco-hacker_29e0d73e-e7c4-49af-8eea-7bb4ecb988a9.html",
+   "description": "Ci sono sistemi non aggiornati almeno dal 2013 anche in «infrastrutture strategiche» in Italia. I buchi nella rete di sicurezza per banche e società di gas, luce e acqua rischiano di aprire autostrade per i criminali, soprattutto durante i giorni di festa. Quali sono le banche che hanno preferito chiudere i canali digitali fino al… L'articolo Italia sotto attacco hacker, gli stop alle app dei…",
+   "pub_ts": 1798698770,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "I libri letti da SALTO nel 2026",
+   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+   "description": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
+   "pub_ts": 1798650600,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+   "description": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+   "pub_ts": 1798700505,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "italia"
   },
   {
    "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
@@ -959,43 +1066,61 @@
    "pub_ts": 1798675200,
    "source": "Repubblica Esteri",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "italia"
   },
   {
-   "title": "Il Presidente della Corte Suprema israeliana: \"I coloni violenti sono terroristi ebrei\"",
-   "link": "https://www.rainews.it/articoli/2026/12/cisgiordania-il-presidente-della-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei-f2e06341-baa9-416d-8b17-b6066f1a8243.html",
-   "description": "Chi compie attacchi violenti contro i palestinesi in Cisgiordania rientra nella categoria dei “terroristi ebrei” e lo Stato deve trattarli come tali. Lo scrive il presidente della Corte Suprema israeliana,...",
-   "pub_ts": 1798669080,
-   "source": "Rai News",
+   "title": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
+   "description": "Giovani Pd aderiscono all'appello di quelli 5s, Avs e +E. Renzi in campo, se serve ci sono",
+   "pub_ts": 1798697407,
+   "source": "ANSA Politica",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "italia"
   },
   {
-   "title": "Libano, proteste di Hezbollah a Beirut. Raid israeliano a Tripoli, nel nord del Paese",
-   "link": "https://www.rainews.it/video/2026/12/libano-proteste-di-hezbollah-a-beirut-raid-israeliano-a-tripoli-8e572b40-6c2e-4a20-a40f-1244b08f13aa.html",
-   "description": "Prosegue il braccio di ferro tra il movimento sciita e il governo sul disarmo dei miliziani. Due missili contro un autobus carico di armi. Dal primo gennaio cambia il mandato della missione Unifil",
-   "pub_ts": 1798652220,
-   "source": "Rai News",
+   "title": "Capodanno nel mondo e nel Paese",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "description": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia (o non si festeggia) a Bolzano, Merano, Bressanone e Brunico.",
+   "pub_ts": 1798625242,
+   "source": "Salto.bz",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "locale"
   },
   {
-   "title": "Golden State scarica Draymond Green: il prezzo di voltare pagina",
-   "link": "https://www.editorialedomani.it/sport/golden-state-scarica-draymond-green-prezzo-voltare-pagina-a22eoqkq",
-   "description": "Dopo 15 stagioni, 4 anelli e un ruolo decisivo nella rivoluzione tattica dei Warriors, Green lascia la Baia nello scambio per Anthony Davis. La parabola di un talento atipico, capace di fare la differenza lontano dai tabellini ma anche di mettere in difficoltà la propria squadra con i suoi comportamenti",
-   "pub_ts": 1798641025,
-   "source": "Domani",
+   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+   "description": "Lo documentano i dati gps di una cerva dotata di radiocollare",
+   "pub_ts": 1798660624,
+   "source": "ANSA Trentino-Alto Adige",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "locale"
   },
   {
-   "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
-   "description": "Sembrava che la candidatura saltasse, come facevano pensare le indiscrezioni di stampa. E invece il portavoce della Commissione europea Thomas Regnier ha confermato all’Ansa che l’Italia ha inviato la candidatura per la gara europea sulle grandi Gigafactory dell’intelligenza artificiale, nell’ambito del programma promosso dall’Unione europea attraverso EuroHpc. Regnier ha spiegato che sono cinque…",
-   "pub_ts": 1798659927,
-   "source": "Il Fatto Quotidiano",
+   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+   "description": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
+   "pub_ts": 1798657248,
+   "source": "ANSA Trentino-Alto Adige",
    "source_priority": 1,
-   "section": "primopiano"
+   "section": "locale"
+  },
+  {
+   "title": "Smart precipita da una scarpata in un giardino a Merano",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+   "description": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
+   "pub_ts": 1798631305,
+   "source": "ANSA Trentino-Alto Adige",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Il 2026 in sei parole",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "description": "L'Alto Adige ha ospitato per la prima volta i Giochi Olimpici Invernali e si è trovato al centro di controversie riguardanti il blocco dei posti letto, la circoscrizione elettorale e la rimigrazione. Anche l'Europa è alle prese con i nazionalisti e le estati afose.",
+   "pub_ts": 1798689600,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
   },
   {
    "title": "Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
@@ -1016,10 +1141,10 @@
    "section": "tech"
   },
   {
-   "title": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
-   "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
-   "description": "In arrivo importanti novità per chi punta al miglioramento energetico della propria abitazione. Tetto di spesa unico e detrazioni al 50% per i lavori nella casa di residenza, al 36% per gli altri immobili",
-   "pub_ts": 1798639848,
+   "title": "Crittografia vulnerabile e PQC: NSA indica gli algoritmi a rischio",
+   "link": "https://www.punto-informatico.it/crittografia-vulnerabile-pqc-nsa-indica-algoritmi-rischio/",
+   "description": "La NSA invita ad accelerare il passaggio alla crittografia post-quantistica e indica gli algoritmi più esposti ai rischi legati all'AI.",
+   "pub_ts": 1798701038,
    "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
@@ -1032,6 +1157,33 @@
    "source": "ANSA Tecnologia",
    "source_priority": 1,
    "section": "tech"
+  },
+  {
+   "title": "Qubrics, l’album dei quasar è (quasi) completo",
+   "link": "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
+   "description": "Sono 1053, hanno tutti una conferma spettroscopica e brillavano quando l'universo aveva tra 1,2 e 2,6 miliardi di anni. Li raccoglie la Qubrics Collection, censimento a guida Inaf dei quasar più luminosi dell'universo lontano. Per trovarli, più che algoritmi sempre più sofisticati, è servito cambiare la domanda da porre all'intelligenza artificiale. Primo autore dello studio, in uscita su A&A, è…",
+   "pub_ts": 1798700317,
+   "source": "Media INAF",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
+   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
+   "description": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
+   "pub_ts": 1798651184,
+   "source": "ANSA Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
+   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+   "description": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
+   "pub_ts": 1798648534,
+   "source": "Repubblica Salute",
+   "source_priority": 1,
+   "section": "scienza"
   },
   {
    "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
@@ -1086,78 +1238,6 @@
    "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
-  },
-  {
-   "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
-   "description": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
-   "pub_ts": 1798651184,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/30/imprese-sportive-nuova-polizza-per-chi-contrasta-abusi-e-discriminazioni-nello_76ceae40-5ca7-4b23-98a4-59b4349c130c.html",
-   "description": "Copertura assicurativa inclusa nel pacchetto base",
-   "pub_ts": 1798636837,
-   "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
-   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-   "description": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
-   "pub_ts": 1798648534,
-   "source": "Repubblica Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Capodanno nel mondo e in campagna",
-   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
-   "description": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
-   "pub_ts": 1798625242,
-   "source": "Salto.bz",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
-   "description": "Lo documentano i dati gps di una cerva dotata di radiocollare",
-   "pub_ts": 1798660624,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-   "description": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
-   "pub_ts": 1798657248,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Smart precipita da una scarpata in un giardino a Merano",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
-   "description": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
-   "pub_ts": 1798631305,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Il 2026 è lo slogan",
-   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
-   "description": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
-   "pub_ts": 1798689600,
-   "source": "Salto.bz",
-   "source_priority": 1,
-   "section": "locale"
   }
  ]
 }
