@@ -17,10 +17,11 @@ Solo libreria standard.   Uso: python3 curate.py [cartella_cache]
 import json, os, re, sys, unicodedata
 from datetime import datetime, timezone
 
-QUOTE = {'primopiano': 12, 'tech': 4, 'cultura': 6, 'scienza': 3}
+QUOTE = {'primopiano': 12, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
 MIN_POLITICA_PER_AREA = 2          # in primo piano: almeno 2 politica Italia e 2 estera
 MAX_PER_TEMA = 2                   # al massimo 2 notizie sullo stesso tema (es. Cuba)
 FINESTRA_ORE = 36                  # notizie più vecchie non entrano
+FINESTRA_LOCALE_ORE = 72           # le notizie locali sono meno frequenti
 SOGLIA_SIMILARITA = 0.34
 
 STOP = set("""il lo la i gli le un uno una di a da in con su per tra fra e ed o ma che chi cui non
@@ -65,6 +66,20 @@ RE_SALUTE = re.compile(r"\b(mers|coronavirus|virus|epidemi\w*|pandemi\w*|contagi
 RE_ECONOMIA = re.compile(r"\b(pnrr|inflazione|bce|banca centrale|spread|pil|disoccupazione|borsa|borse|petrolio|gas|stipendi|pensioni|tasse|fisco|licenziament\w*|ilva|stellantis)\b", re.I)
 RE_ADDIO = re.compile(r"\b(addio|funerali|funerale|commosso|lutto|ricordo di)\b", re.I)
 RE_ALLARME = re.compile(r"\b(mers|coronavirus|epidemi\w*|pandemi\w*|ebola|focolaio|allerta sanitaria|influenza aviaria|contagi\w*)\b", re.I)
+RE_ALTOADIGE = re.compile(r"\b(bolzano|alto adige|s[uü]dtirol\w*|bressanone|brixen|merano|brunico|vipiteno|val d'isarco|valle isarco|isarco|plose|varna|novacella|kompatscher|svp|provincia autonoma di bolzano|dolomiti altoatesine|altoatesin\w*|sudtirolese|sudtirolesi)\b", re.I)
+RE_BRESSANONE = re.compile(r"\b(bressanone|brixen|val d'isarco|valle isarco|isarco|plose|varna|novacella|velturno|naz-sciaves|luson)\b", re.I)
+PAROLE_IT = set("il lo la gli le un una di che per con non sono del della dei delle nel nella sul alla dal anche più come questo questa ha hanno essere stato stata".split())
+PAROLE_DE = set("der die das und nicht für mit von dem den ist sind ein eine auf auch sich wird werden im zum zur bei nach wie oder aber".split())
+
+
+def e_italiano(a):
+    """Salto pubblica in due lingue: si tengono solo gli articoli scritti in italiano."""
+    p = re.findall(r"[a-zàèéìòùäöüß']+", (a['title'] + ' ' + a.get('description', '')).lower())
+    it = sum(1 for w in p if w in PAROLE_IT)
+    de = sum(1 for w in p if w in PAROLE_DE)
+    return it >= de and not re.search(r"[äöüß]", a['title'].lower())
+
+
 RE_TERREMOTO = re.compile(r"\b(terremot\w*|sism\w*|scossa|scosse|campi flegrei|eruzion\w*)\b", re.I)
 RE_INCENDIO = re.compile(r"\b(incendi\w*|rogo|fiamme)\b", re.I)
 RE_CRIMINE = re.compile(
@@ -130,6 +145,13 @@ def categoria(g):
     sezioni = {a['section'] for a in g}
     testo = ' '.join(a['title'] for a in g)
     fonti = {a['source'] for a in g}
+    if sezioni == {'locale'}:
+        if RE_SPORT_GOSSIP.search(testo):
+            return None
+        # fonti che coprono anche il Trentino: serve un riferimento all'Alto Adige
+        if not any(a['source'] == 'Salto.bz' for a in g) and not RE_ALTOADIGE.search(testo + ' ' + ' '.join(a.get('description', '') for a in g)):
+            return None
+        return 'locale'
     cronaca = any(a['source'] == 'ANSA Cronaca' for a in g) and not (sezioni & {'tech', 'varia_scienza', 'varia_cultura'})
     if RE_SPORT_GOSSIP.search(testo):
         return None
@@ -284,10 +306,12 @@ def main():
     cartella = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cache')
     dati = json.load(open(os.path.join(cartella, 'raw.json'), encoding='utf-8'))
     adesso = int(datetime.now(timezone.utc).timestamp())
-    arts = [a for a in dati['articles'] if a['pub_ts'] >= adesso - FINESTRA_ORE * 3600]
+    arts = [a for a in dati['articles']
+            if a['pub_ts'] >= adesso - (FINESTRA_LOCALE_ORE if a['section'] == 'locale' else FINESTRA_ORE) * 3600
+            and (a['section'] != 'locale' or e_italiano(a))]
 
     gruppi = clusterizza(arts)
-    per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': []}
+    per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': [], 'locale': []}
     for g in gruppi:
         c = categoria(g)
         if c:
@@ -335,9 +359,14 @@ def main():
         v['tema'] = tema(g, 'politica' if kind == 'politica' else 'altro')
         out.append(v)
 
+    # Notizie locali: le 5 più rilevanti (più fonti, più recenti, bonus Bressanone/Val d'Isarco)
+    loc = sorted(per_cat['locale'], key=lambda x: -(x[0] + (6 if any(a['source'] == 'Salto.bz' for a in x[1]) else 0) + (8 if RE_BRESSANONE.search(' '.join(a['title'] + ' ' + a.get('description', '') for a in x[1])) else 0)))
+    out_loc = [voce(g, 'locale') for _, g in loc[:QUOTE['locale']]]
+
     out += [voce(g, 'tech') for _, g in per_cat['tech'][:QUOTE['tech']]]
     out += [voce(g, 'cultura') for _, g in per_cat['cultura'][:QUOTE['cultura']]]
     out += [voce(g, 'scienza') for _, g in per_cat['scienza'][:QUOTE['scienza']]]
+    out += out_loc
 
 
     # 'articles' mantiene il formato del vecchio articles.json, così anche una pagina

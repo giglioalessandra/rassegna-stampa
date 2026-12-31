@@ -56,6 +56,7 @@ section.scienza h2 span{background:#1f8a5b}section.scienza .card{border-top-colo
 nav.indice a.scienza i{background:#1f8a5b}
 section.cronaca h2 span{background:#6b4aa0}section.cronaca .card{border-top-color:#6b4aa0}section.cronaca .etichetta{color:#6b4aa0}
 nav.indice a.cronaca i{background:#6b4aa0}
+section.locale h2 span{background:#b8650a}section.locale .card{border-top-color:#b8650a}section.locale .etichetta{color:#b8650a}nav.indice a.locale i{background:#b8650a}
 @media (prefers-color-scheme:dark){
 a.torna{background:#1e2125;border-color:#ebe9e4;color:#ebe9e4}
 body{background:#15171a;color:#ebe9e4}.testata .sopra,.testata .data,.meta,.sottotitolo,h3.sotto,.stato,footer{color:#9aa3b0}header.testata{border-bottom-color:#ebe9e4}nav.indice{background:#15171a;border-bottom-color:#2f343b}nav.indice a{background:#1e2125;border-color:#2f343b;color:#ebe9e4}nav.indice a:hover{background:#2f343b}.card,.avviso{background:#1e2125;border-color:#2f343b}.card h3,.card h3 a{color:#ebe9e4}.capire{background:#2b2512;border-color:#5b4a1b;border-left-color:#d9a92b;color:#ecd9a0}footer{border-top-color:#2f343b}
@@ -68,6 +69,7 @@ section.tech h2 span{background:#7eb0ff}section.tech .card{border-top-color:#7eb
 section.cultura h2 span{background:#cf9cf0}section.cultura .card{border-top-color:#cf9cf0}section.cultura .etichetta{color:#cf9cf0}nav.indice a.cultura i{background:#cf9cf0}
 section.scienza h2 span{background:#6fcf97}section.scienza .card{border-top-color:#6fcf97}section.scienza .etichetta{color:#6fcf97}nav.indice a.scienza i{background:#6fcf97}
 section.cronaca h2 span{background:#b79cf0}section.cronaca .card{border-top-color:#b79cf0}section.cronaca .etichetta{color:#b79cf0}nav.indice a.cronaca i{background:#b79cf0}
+section.locale h2 span{background:#f0b35f}section.locale .card{border-top-color:#f0b35f}section.locale .etichetta{color:#f0b35f}nav.indice a.locale i{background:#f0b35f}
 }
 @media (min-width:700px){body{font-size:19px}.testata h1{font-size:2.9rem}}
 </style></head><body>
@@ -103,6 +105,7 @@ var URL_NOTIZIE = 'https://raw.githubusercontent.com/' + GITHUB_UTENTE + '/' +
 
 var BLOCCHI = [
   ['primopiano', 'In primo piano', 'Le notizie più importanti del giorno: politica, salute, economia, grandi eventi'],
+  ['locale',   'Alto Adige e Bressanone', 'Le cinque notizie locali più rilevanti'],
   ['tech',     'AI e tecnologia', ''],
   ['cultura',  'Cultura e società', 'Cinema, libri, arte e costume: Italia ed Europa'],
   ['scienza',  'Scienza e ambiente', ''],
