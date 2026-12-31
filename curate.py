@@ -17,7 +17,7 @@ Solo libreria standard.   Uso: python3 curate.py [cartella_cache]
 import hashlib, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
-QUOTE = {'mondo': 8, 'italia': 6, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
+QUOTE = {'mondo': 5, 'italia': 5, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
 MIN_POLITICA_PER_AREA = 2          # in primo piano: almeno 2 politica Italia e 2 estera
 MAX_PER_TEMA = 2                   # al massimo 2 notizie sullo stesso tema (es. Cuba)
 FINESTRA_ORE = 36                  # notizie più vecchie non entrano
