@@ -32,6 +32,7 @@ h3.sotto{margin:22px 0 2px;font-size:.78rem;letter-spacing:.1em;text-transform:u
 .capire{background:#fff6e0;border:1px solid #e8c872;border-left:5px solid #d9a92b;border-radius:8px;padding:10px 14px;margin:0 0 12px;color:#5d4a12;font-size:.93rem;line-height:1.55}
 .capire b.tit{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:3px}
 .capire p{margin:0 0 6px}.capire p:last-child{margin-bottom:0}
+.lingua{margin:0 0 10px;font-size:.8rem;font-style:italic;color:#656d78}
 .fonti{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-items:center;align-items:center}
 .badge{font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:6px;margin:0 8px 6px 0}
 .badge.ok{background:#dff1e6;color:#17613a}
@@ -141,6 +142,11 @@ function scheda(i, adesso, grande) {
   h += '<span class="quando">' + esc(quando(i.pub_ts, adesso)) + '</span></div>';
   h += '<h3><a href="' + esc(urlSicuro(i.link)) + '" target="_blank" rel="noopener">' + esc(i.title) + '</a></h3>';
   if (riass) h += '<p class="riass">' + esc(riass) + '</p>';
+  if (i.lingua === 'de') {
+    h += '<p class="lingua">' + (i.tradotto
+      ? 'Tradotto dal tedesco' + (i.title_orig ? ' · originale: «' + esc(i.title_orig) + '»' : '')
+      : 'Articolo in tedesco (traduzione non disponibile)') + '</p>';
+  }
   if (i.contesto && i.contesto.length) {
     h += '<div class="capire"><b class="tit">Per capire</b>';
     i.contesto.forEach(function (c) { h += '<p><strong>' + esc(c.tema) + '.</strong> ' + esc(c.testo) + '</p>'; });

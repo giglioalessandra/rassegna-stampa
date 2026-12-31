@@ -14,7 +14,7 @@ tutte le fonti che lo documentano: più fonti indipendenti = notizia più solida
 
 Solo libreria standard.   Uso: python3 curate.py [cartella_cache]
 """
-import json, os, re, sys, unicodedata
+import hashlib, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 QUOTE = {'primopiano': 12, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
@@ -302,13 +302,71 @@ def voce(g, cat):
     }
 
 
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+DIAGNOSI_TRADUZIONE = []
+
+
+def _chiama(url):
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def traduci_raw(testo):
+    """Tedesco -> italiano, con servizi gratuiti (nessuna chiave). Restituisce None se falliscono tutti."""
+    q = urllib.parse.quote(testo)
+    try:  # 1) endpoint pubblico di Google Traduttore
+        d = _chiama('https://translate.googleapis.com/translate_a/single?client=gtx&sl=de&tl=it&dt=t&q=' + q)
+        t = ''.join(p[0] for p in d[0] if p and p[0])
+        if t.strip():
+            return t.strip()
+    except Exception as e:
+        DIAGNOSI_TRADUZIONE.append('google: %s' % e)
+    try:  # 2) MyMemory (limite gratuito giornaliero)
+        d = _chiama('https://api.mymemory.translated.net/get?langpair=de|it&q=' + q)
+        t = d['responseData']['translatedText']
+        if t and 'MYMEMORY WARNING' not in t.upper():
+            return t.strip()
+    except Exception as e:
+        DIAGNOSI_TRADUZIONE.append('mymemory: %s' % e)
+    return None
+
+
+def traduci(testo, cache):
+    testo = (testo or '').strip()
+    if not testo:
+        return ''
+    k = hashlib.sha1(testo.encode('utf-8')).hexdigest()
+    if k in cache:
+        return cache[k]
+    t = traduci_raw(testo[:480])
+    if t:
+        cache[k] = t
+    return t
+
+
+def traduci_voce(v, cache):
+    """Traduce titolo e riassunto di una voce tedesca. True se riesce."""
+    t = traduci(v['title'], cache)
+    if not t:
+        return False
+    riass = traduci(v['summary'], cache) if v['summary'] else ''
+    v['title_orig'], v['summary_orig'] = v['title'], v['summary']
+    v['title'], v['summary'] = t, riass or ''
+    v['tradotto'] = True
+    v['contesto'] = contesto(v['title'], v['summary'])
+    return True
+
+
 def main():
     cartella = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cache')
     dati = json.load(open(os.path.join(cartella, 'raw.json'), encoding='utf-8'))
     adesso = int(datetime.now(timezone.utc).timestamp())
     arts = [a for a in dati['articles']
             if a['pub_ts'] >= adesso - (FINESTRA_LOCALE_ORE if a['section'] == 'locale' else FINESTRA_ORE) * 3600
-            and (a['section'] != 'locale' or e_italiano(a))]
+            ]
+    for a in arts:
+        a['lingua'] = 'it' if a['section'] != 'locale' or e_italiano(a) else 'de'
 
     gruppi = clusterizza(arts)
     per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': [], 'locale': []}
@@ -361,7 +419,30 @@ def main():
 
     # Notizie locali: le 5 più rilevanti (più fonti, più recenti, bonus Bressanone/Val d'Isarco)
     loc = sorted(per_cat['locale'], key=lambda x: -(x[0] + (6 if any(a['source'] == 'Salto.bz' for a in x[1]) else 0) + (8 if RE_BRESSANONE.search(' '.join(a['title'] + ' ' + a.get('description', '') for a in x[1])) else 0)))
-    out_loc = [voce(g, 'locale') for _, g in loc[:QUOTE['locale']]]
+    cache_tr_path = os.path.join(cartella, 'traduzioni.json')
+    try:
+        cache_tr = json.load(open(cache_tr_path, encoding='utf-8'))
+    except Exception:
+        cache_tr = {}
+    out_loc = []
+    for _, g in loc:
+        if len(out_loc) >= QUOTE['locale']:
+            break
+        v = voce(g, 'locale')
+        if all(a['lingua'] == 'de' for a in g):
+            v['lingua'] = 'de'
+            if not traduci_voce(v, cache_tr):
+                # traduzione non riuscita: resta in tedesco solo se è importante
+                if not (v['n_sources'] >= 2 or RE_BRESSANONE.search(v['title'] + ' ' + v['summary'])):
+                    continue
+                v['tradotto'] = False
+        out_loc.append(v)
+    try:
+        json.dump(cache_tr, open(cache_tr_path, 'w', encoding='utf-8'), ensure_ascii=False)
+    except Exception:
+        pass
+    if DIAGNOSI_TRADUZIONE:
+        print('Traduzione, problemi:', ' | '.join(sorted(set(DIAGNOSI_TRADUZIONE)))[:600])
 
     out += [voce(g, 'tech') for _, g in per_cat['tech'][:QUOTE['tech']]]
     out += [voce(g, 'cultura') for _, g in per_cat['cultura'][:QUOTE['cultura']]]
