@@ -1,6 +1,6 @@
 {
- "generated_at": 1798701702,
- "updated_at": 1798701702,
+ "generated_at": 1798703526,
+ "updated_at": 1798703526,
  "quotas": {
   "mondo": 8,
   "italia": 6,
@@ -69,7 +69,7 @@
    "contesto": [],
    "area": "mondo",
    "title": "Incidente d'autobus in Turchia, almeno 23 morti",
-   "summary": "Un autobus turistico si è ribaltato in un fosso lungo un’autostrada nel nordest della Turchia, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti. Lo ha...",
+   "summary": "(Adnkronos) - L'autobus diretto a Tbilisi, in Georgia, è precipitato in un dirupo di circa 50 metri dopo essere uscito di strada a causa del ghiaccio",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html",
    "pub_ts": 1798701384,
    "n_sources": 5,
@@ -103,6 +103,50 @@
    ],
    "tema": "Cronaca",
    "paese": "Turchia"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+   "summary": "È l'unico italiano e uno dei soli tre europei occidentali nella lista di Mosca, accanto a Fico e Schröder. Il gesto rimanda ai cordiali rapporti Ue-Russia degli anni alla Commissione. Messaggi anche a Trump, Xi Jinping e Papa Leone XIV",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
+   "pub_ts": 1798702585,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
+     "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/putin-invia-gli-auguri-di-capodanno-a-prodi-lex-premier-spero-che-nel-2027-torni-la-pace-0afbe002-6d23-4cec-8912-15c275cb8778.html",
+     "title": "Putin invia gli auguri di Capodanno a Prodi. L'ex premier: \"Spero che nel 2027 torni la pace\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/lista-auguri-capodanno-ue-putin_QBbmlP7YnvWRtLkKR9bPq",
+     "title": "Da Trump a Prodi, chi c'è (e chi no) negli auguri di Putin per Capodanno"
+    },
+    {
+     "name": "Nicola Porro",
+     "link": "https://www.nicolaporro.it/putin-scrive-a-prodi-e-lui-fa-il-fuoriclasse/",
+     "title": "Putin scrive a Prodi. E lui fa il fuoriclasse"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Russia"
   },
   {
    "category": "mondo",
@@ -185,72 +229,28 @@
   },
   {
    "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Cina e Taiwan",
-     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
-    },
-    {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    }
-   ],
-   "area": "italia",
-   "title": "Cosa c’entra Taiwan con Cuba",
-   "summary": "“La Cina esorta gli Stati Uniti a interrompere immediatamente le operazioni militari contro Cuba, nonché il blocco, le sanzioni e ogni altra forma di coercizione e pressione”. A poche ore dall’attacco americano del 28 dicembre contro l’isola caraibica, Pechino ha espresso la propria condanna contro l’ennesimo blitz di Donald Trump. Tracciando un parallelismo con il…",
-   "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
-   "pub_ts": 1798700141,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
-     "title": "Cosa c’entra Taiwan con Cuba"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2026/cuba",
-     "title": "Gli Usa attaccano Cuba, scatta lo stop ai voli: cosa succede a chi ha prenotato e a chi deve rientrare. Le agenzie: \"Assistenza e tutela in una fase di incertezza\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/lattacco-americano-a-cuba-riaccende-un-faro-sui-rapporti-tra-pechino-e-taiwan-fornendo-un-viatico-alle-rivendicazioni-cinesi/8616016/",
-     "title": "L’attacco americano a Cuba riaccende un faro sui rapporti tra Pechino e Taiwan fornendo un viatico alle rivendicazioni cinesi"
-    }
-   ],
-   "tema": "Politica Italia",
-   "paese": "Taiwan"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
+   "contesto": [],
    "area": "mondo",
-   "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027",
-   "summary": "Scambio di auguri per il nuovo anno tra i due presidenti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
-   "pub_ts": 1798698190,
+   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+   "summary": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+   "pub_ts": 1798700505,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
-     "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+     "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel-2027_33e9f57e-0790-4a7d-8617-13aaa3e6ced6.html",
-     "title": "Xi a Putin: Cina e Russia 'mantengano contatti stretti' anche nel 2027"
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/31/panama-ricardo-martinelli-condanna-riciclaggio-denaro/",
+     "title": "L’ex presidente di Panama, Ricardo Martinelli, è stato condannato a dieci anni di carcere per riciclaggio"
     }
    ],
    "tema": "Politica estera",
-   "paese": "Russia"
+   "paese": "America Latina"
   },
   {
    "category": "mondo",
@@ -399,56 +399,41 @@
   },
   {
    "category": "italia",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
    "area": "italia",
-   "title": "I libri letti da SALTO nel 2026",
-   "summary": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
-   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
-   "pub_ts": 1798650600,
+   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
+   "summary": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
+   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+   "pub_ts": 1798696800,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
-     "title": "I libri letti da SALTO nel 2026"
-    },
-    {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/idee/cultura/libri-piu-belli-che-abbiamo-letto-2026-consigli-redazione-domani-f0epw1dj",
-     "title": "I libri più belli che abbiamo letto nel 2026"
+     "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+     "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/articoli-piu-letti-post-2026/",
-     "title": "Gli articoli più letti sul Post nel 2026"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "italia",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
-   "summary": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
-   "pub_ts": 1798700505,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
-     "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht"
+     "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
+     "title": "Cosa c’entra Taiwan con Cuba"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/panama-ricardo-martinelli-condanna-riciclaggio-denaro/",
-     "title": "L’ex presidente di Panama, Ricardo Martinelli, è stato condannato a dieci anni di carcere per riciclaggio"
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2026/cuba",
+     "title": "Gli Usa attaccano Cuba, scatta lo stop ai voli: cosa succede a chi ha prenotato e a chi deve rientrare. Le agenzie: \"Assistenza e tutela in una fase di incertezza\""
     }
    ],
-   "tema": "Politica estera"
+   "tema": "Politica Italia"
   },
   {
    "category": "italia",
@@ -508,6 +493,25 @@
    "tema": "Politica estera"
   },
   {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Sentenza a febbraio sulla legge elettorale, incognita voto anticipato",
+   "summary": "Prende quota l'obiettivo delle urne a maggio. Da gennaio le convention del centrodestra",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html",
+   "pub_ts": 1798652539,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html",
+     "title": "Sentenza a febbraio sulla legge elettorale, incognita voto anticipato"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
    "category": "locale",
    "contesto": [
     {
@@ -517,7 +521,7 @@
    ],
    "area": null,
    "title": "Capodanno nel mondo e nel Paese",
-   "summary": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia (o non si festeggia) a Bolzano, Merano, Bressanone e Brunico.",
+   "summary": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia a Bolzano, Merano, Bressanone e Brunico.",
    "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
    "pub_ts": 1798625242,
    "n_sources": 1,
@@ -531,7 +535,7 @@
    ],
    "lingua": "de",
    "title_orig": "Silvester in der Welt und im Land",
-   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird (oder auch nicht).",
+   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird.",
    "tradotto": true
   },
   {
@@ -660,29 +664,19 @@
   },
   {
    "category": "tech",
-   "contesto": [
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
-    }
-   ],
+   "contesto": [],
    "area": null,
-   "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
-   "summary": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-   "pub_ts": 1798646172,
-   "n_sources": 2,
-   "documented": true,
+   "title": "A2A down: sito e app offline da una settimana dopo l’attacco",
+   "summary": "A una settimana dallo spegnimento di sito e app, i canali digitali di A2A rimangono offline: nuova comunicazione dell'azienda sull'attacco.",
+   "link": "https://www.punto-informatico.it/a2a-down-sito-app-offline-una-settimana-dopo-attacco/",
+   "pub_ts": 1798702833,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Tecnologia",
-     "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-     "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/wang-capo-di-meta-l-intelligenza-artificiale-sostituira-imprenditori-umani-sono-ritardati-AJIQpa0C",
-     "title": "Wang, capo Ai di Meta: «Esseri umani ritardati. Gli imprenditori saranno sostituiti»"
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/a2a-down-sito-app-offline-una-settimana-dopo-attacco/",
+     "title": "A2A down: sito e app offline da una settimana dopo l’attacco"
     }
    ]
   },
@@ -724,6 +718,24 @@
   },
   {
    "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "La migrazione dimenticata dei primi Sapiens",
+   "summary": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abitò l'Oman per 14mila anni, in un periodo precedente alla della migrazione che portò la nostra specie a colonizzare l’intero pianeta L'articolo La migrazione dimenticata dei primi Sapiens sembra essere il primo su Galileo .",
+   "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+   "pub_ts": 1798701618,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+     "title": "La migrazione dimenticata dei primi Sapiens"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
    "contesto": [
     {
      "tema": "Intelligenza artificiale",
@@ -760,24 +772,6 @@
      "name": "ANSA Salute",
      "link": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/30/ansa-focusrischi-da-botti-e-super-cenoni-i-consigli-per-un-capodanno-sicuro_13d4ab88-5304-4052-b5c2-25299bb2ae74.html",
      "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
-   "summary": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
-   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-   "pub_ts": 1798648534,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-     "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato"
     }
    ]
   },
@@ -849,18 +843,13 @@
   },
   {
    "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Ministero della Cultura",
-     "testo": "Il ministero della Cultura gestisce musei, patrimonio e fondi per cinema e spettacolo. Il ministro è Alessandro Giuli, in carica da settembre 2024."
-    }
-   ],
+   "contesto": [],
    "area": null,
    "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
-   "summary": "Uno esce, altri stanno per entrare. Pupi Avati si dimette dal consiglio di amministrazione del Centro Sperimentale di Cinematografia, il ministro della Cultura Alessandro Giuli manda gli ispettori. Il regista ha salutato mercoledì sera, con un messaggio diffuso dall’Ansa: “Motivi di salute e anagrafici mi impediscono di proseguire”. Gli ispettori partiranno a breve, risulta al…",
+   "summary": "Il regista motiva la decisione con “motivi di salute e anagrafici”. A inizio dicembre era entrato in polemica con la presidente Buontempo per ragioni di trasparenza",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
-   "pub_ts": 1798661479,
-   "n_sources": 3,
+   "pub_ts": 1798655728,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
@@ -872,11 +861,34 @@
      "name": "Repubblica Spettacoli",
      "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/30/news/pupi_avati_lascia_cda_centro_sperimentale_di_cinematografia-425836555/?rss",
      "title": "Pupi Avati: “Lascio l'incarico nel Cda del Centro Sperimentale di Cinematografia”"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    }
+   ],
+   "area": null,
+   "title": "Dai Fontaines D.C. a Olivia Rodrigo: i 10 dischi del 2026 da recuperare",
+   "summary": "Scelti per i nostri lettori gli album più rilevanti dell’anno: orgoglio irlandese, gli effetti dell’Intelligenza artificiale, ma anche il lutto, il ritorno delle chitarre, sperimentazioni elettroniche",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/31/news/dischi_migliori_2026_fontaines_dc_olivia_rodrigo-425837443/?rss",
+   "pub_ts": 1798702868,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/31/news/dischi_migliori_2026_fontaines_dc_olivia_rodrigo-425837443/?rss",
+     "title": "Dai Fontaines D.C. a Olivia Rodrigo: i 10 dischi del 2026 da recuperare"
     },
     {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/30/centro-sperimentale-cinematografia-avati-ispettori-notizie/8616580/",
-     "title": "Centro Sperimentale di Cinematografia, Pupi Avati si dimette e Giuli manda gli ispettori"
+     "name": "Sole 24 Ore Cultura",
+     "link": "https://www.ilsole24ore.com/art/tutti-dischi-che-hanno-definito-2026-AJR8QYzC",
+     "title": "Tutti i dischi che hanno definito il 2026"
     }
    ]
   },
@@ -925,29 +937,6 @@
      "title": "Il 2027 è l’anno di Generali: ecco il terzo tempo del risiko"
     }
    ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++",
-   "summary": "Più 25% di incassi, come nel 2016, e 85,5 milioni di biglietti venduti, in linea con il 2018. Oltre a “Buen Camino” gli italiani più visti sono la coppia Siani-Bisio e il film su Giulia Cecchettin",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
-   "pub_ts": 1798644321,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
-     "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/30/news/cinema_sale_2026_boom_biglietti_incassi_odissea_zalone_spider_man-425836030/?rss",
-     "title": "Boom del cinema in sala nel 2026, si torna al pre-Covid. Sul podio Odissea, Zalone e Spider-Man"
-    }
-   ]
   }
  ],
  "articles": [
@@ -963,9 +952,18 @@
   {
    "title": "Incidente d'autobus in Turchia, almeno 23 morti",
    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/incidente-dautobus-in-turchia-almeno-23-morti_2061bea9-d3f8-4639-af63-5509977b05e5.html",
-   "description": "Un autobus turistico si è ribaltato in un fosso lungo un’autostrada nel nordest della Turchia, a poche ore di viaggio dalla Georgia, causando 23 morti e 25 feriti. Lo ha...",
+   "description": "(Adnkronos) - L'autobus diretto a Tbilisi, in Georgia, è precipitato in un dirupo di circa 50 metri dopo essere uscito di strada a causa del ghiaccio",
    "pub_ts": 1798701384,
    "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Putin augura buon anno a Trump, Xi, Castro, il Papa. E anche a Prodi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-augura-buon-anno-a-trump-xi-castro-il-papa.-e-anche-a-prodi_1ba95df2-7f16-4d7a-ab03-8345ff9d6361.html",
+   "description": "È l'unico italiano e uno dei soli tre europei occidentali nella lista di Mosca, accanto a Fico e Schröder. Il gesto rimanda ai cordiali rapporti Ue-Russia degli anni alla Commissione. Messaggi anche a Trump, Xi Jinping e Papa Leone XIV",
+   "pub_ts": 1798702585,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "mondo"
   },
@@ -988,20 +986,11 @@
    "section": "mondo"
   },
   {
-   "title": "Cosa c’entra Taiwan con Cuba",
-   "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
-   "description": "“La Cina esorta gli Stati Uniti a interrompere immediatamente le operazioni militari contro Cuba, nonché il blocco, le sanzioni e ogni altra forma di coercizione e pressione”. A poche ore dall’attacco americano del 28 dicembre contro l’isola caraibica, Pechino ha espresso la propria condanna contro l’ennesimo blitz di Donald Trump. Tracciando un parallelismo con il…",
-   "pub_ts": 1798700141,
-   "source": "Il Post",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Gli auguri di Xi a Putin: 'Cina e Russia mantengano contatti stretti' anche nel 2027",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/gli-auguri-di-xi-a-putin-cina-e-russia-mantengano-contatti-stretti-anche-nel_d6f50f9f-88dc-4506-a379-49338303bb3a.html",
-   "description": "Scambio di auguri per il nuovo anno tra i due presidenti",
-   "pub_ts": 1798698190,
-   "source": "ANSA",
+   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+   "description": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+   "pub_ts": 1798700505,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "mondo"
   },
@@ -1042,20 +1031,11 @@
    "section": "italia"
   },
   {
-   "title": "I libri letti da SALTO nel 2026",
-   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
-   "description": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
-   "pub_ts": 1798650600,
-   "source": "Salto.bz",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
-   "description": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
-   "pub_ts": 1798700505,
-   "source": "ANSA Mondo",
+   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
+   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+   "description": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
+   "pub_ts": 1798696800,
+   "source": "Domani",
    "source_priority": 1,
    "section": "italia"
   },
@@ -1078,9 +1058,18 @@
    "section": "italia"
   },
   {
+   "title": "Sentenza a febbraio sulla legge elettorale, incognita voto anticipato",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html",
+   "description": "Prende quota l'obiettivo delle urne a maggio. Da gennaio le convention del centrodestra",
+   "pub_ts": 1798652539,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
    "title": "Capodanno nel mondo e nel Paese",
    "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
-   "description": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia (o non si festeggia) a Bolzano, Merano, Bressanone e Brunico.",
+   "description": "Cosa si fa il 31 dicembre in altri Paesi – e dove si festeggia a Bolzano, Merano, Bressanone e Brunico.",
    "pub_ts": 1798625242,
    "source": "Salto.bz",
    "source_priority": 1,
@@ -1132,11 +1121,11 @@
    "section": "tech"
   },
   {
-   "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
-   "link": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434/?rss",
-   "description": "Nell’ultimo anno si sono susseguiti i per la verità ipocriti allarmi sui pericoli dell’Intelligenza artificiale da parte degli stessi autori della rivoluzione più dirompente del nuovo secolo: Dario...",
-   "pub_ts": 1798646172,
-   "source": "Repubblica Tecnologia",
+   "title": "A2A down: sito e app offline da una settimana dopo l’attacco",
+   "link": "https://www.punto-informatico.it/a2a-down-sito-app-offline-una-settimana-dopo-attacco/",
+   "description": "A una settimana dallo spegnimento di sito e app, i canali digitali di A2A rimangono offline: nuova comunicazione dell'azienda sull'attacco.",
+   "pub_ts": 1798702833,
+   "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
@@ -1159,6 +1148,15 @@
    "section": "tech"
   },
   {
+   "title": "La migrazione dimenticata dei primi Sapiens",
+   "link": "https://www.galileonet.it/migrazione-dimenticata-primi-sapiens/",
+   "description": "Uno studio su Science descrive un gruppo di sapiens provenienti dall'Africa che abitò l'Oman per 14mila anni, in un periodo precedente alla della migrazione che portò la nostra specie a colonizzare l’intero pianeta L'articolo La migrazione dimenticata dei primi Sapiens sembra essere il primo su Galileo .",
+   "pub_ts": 1798701618,
+   "source": "Galileo",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
    "title": "Qubrics, l’album dei quasar è (quasi) completo",
    "link": "https://www.media.inaf.it/2026/12/31/qubrics-album-dei-quasar/",
    "description": "Sono 1053, hanno tutti una conferma spettroscopica e brillavano quando l'universo aveva tra 1,2 e 2,6 miliardi di anni. Li raccoglie la Qubrics Collection, censimento a guida Inaf dei quasar più luminosi dell'universo lontano. Per trovarli, più che algoritmi sempre più sofisticati, è servito cambiare la domanda da porre all'intelligenza artificiale. Primo autore dello studio, in uscita su A&A, è…",
@@ -1173,15 +1171,6 @@
    "description": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
    "pub_ts": 1798651184,
    "source": "ANSA Salute",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
-   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
-   "description": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
-   "pub_ts": 1798648534,
-   "source": "Repubblica Salute",
    "source_priority": 1,
    "section": "scienza"
   },
@@ -1206,9 +1195,18 @@
   {
    "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
    "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_f6089f9f-7645-4b10-86f6-ef6ea6817a3a.html",
-   "description": "Uno esce, altri stanno per entrare. Pupi Avati si dimette dal consiglio di amministrazione del Centro Sperimentale di Cinematografia, il ministro della Cultura Alessandro Giuli manda gli ispettori. Il regista ha salutato mercoledì sera, con un messaggio diffuso dall’Ansa: “Motivi di salute e anagrafici mi impediscono di proseguire”. Gli ispettori partiranno a breve, risulta al…",
-   "pub_ts": 1798661479,
+   "description": "Il regista motiva la decisione con “motivi di salute e anagrafici”. A inizio dicembre era entrato in polemica con la presidente Buontempo per ragioni di trasparenza",
+   "pub_ts": 1798655728,
    "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Dai Fontaines D.C. a Olivia Rodrigo: i 10 dischi del 2026 da recuperare",
+   "link": "https://www.repubblica.it/spettacoli/musica/2026/12/31/news/dischi_migliori_2026_fontaines_dc_olivia_rodrigo-425837443/?rss",
+   "description": "Scelti per i nostri lettori gli album più rilevanti dell’anno: orgoglio irlandese, gli effetti dell’Intelligenza artificiale, ma anche il lutto, il ritorno delle chitarre, sperimentazioni elettroniche",
+   "pub_ts": 1798702868,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
@@ -1227,15 +1225,6 @@
    "description": "Al termine dell’Opas su Mps, Intesa Sanpaolo diventerà primo azionista del Leone ma avrà poteri limitati. I nuovi equilibri con Del Vecchio, Caltagirone e Benetton. Le mire di Unicredit. Il futuro del ceo Donnet",
    "pub_ts": 1798652819,
    "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++",
-   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
-   "description": "Più 25% di incassi, come nel 2016, e 85,5 milioni di biglietti venduti, in linea con il 2018. Oltre a “Buen Camino” gli italiani più visti sono la coppia Siani-Bisio e il film su Giulia Cecchettin",
-   "pub_ts": 1798644321,
-   "source": "ANSA Cinema",
    "source_priority": 1,
    "section": "cultura"
   }
