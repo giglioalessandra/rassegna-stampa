@@ -202,5 +202,71 @@
   "url": "https://www.ilsole24ore.com/rss/italia.xml",
   "section": "misto",
   "priority": 3
+ },
+ {
+  "name": "Salto.bz",
+  "url": "https://www.salto.bz/it/feed",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Salto.bz (rss)",
+  "url": "https://www.salto.bz/it/rss.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Salto.bz (feed2)",
+  "url": "https://www.salto.bz/it/rss",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Alto Adige",
+  "url": "https://www.altoadige.it/rss",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Alto Adige (home)",
+  "url": "https://www.altoadige.it/rss/homepage.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Rai TGR Bolzano",
+  "url": "https://www.rainews.it/rss/tgr/bolzano",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Trentino-Alto Adige",
+  "url": "https://www.ansa.it/trentino/notizie/trentino_rss.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Alto Adige",
+  "url": "https://www.ansa.it/trentino-altoadige/notizie/trentino-altoadige_rss.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Provincia di Bolzano",
+  "url": "https://news.provincia.bz.it/it/rss",
+  "section": "locale",
+  "priority": 2
+ },
+ {
+  "name": "Corriere dell'Alto Adige",
+  "url": "https://corrierealtoadige.corriere.it/rss/",
+  "section": "locale",
+  "priority": 2
+ },
+ {
+  "name": "Il Dolomiti",
+  "url": "https://www.ildolomiti.it/rss.xml",
+  "section": "locale",
+  "priority": 3
  }
 ]
