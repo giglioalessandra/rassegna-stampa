@@ -186,12 +186,6 @@
   "priority": 2
  },
  {
-  "name": "Cinematografo",
-  "url": "https://www.cinematografo.it/feed/",
-  "section": "varia_cultura",
-  "priority": 2
- },
- {
   "name": "Rivista Studio",
   "url": "https://www.rivistastudio.com/feed/",
   "section": "varia_cultura",
@@ -202,5 +196,23 @@
   "url": "https://www.ilsole24ore.com/rss/italia.xml",
   "section": "misto",
   "priority": 3
+ },
+ {
+  "name": "Salto.bz",
+  "url": "https://www.salto.bz/it/rss.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "ANSA Trentino-Alto Adige",
+  "url": "https://www.ansa.it/trentino/notizie/trentino_rss.xml",
+  "section": "locale",
+  "priority": 1
+ },
+ {
+  "name": "Il Dolomiti",
+  "url": "https://www.ildolomiti.it/rss.xml",
+  "section": "locale",
+  "priority": 2
  }
 ]

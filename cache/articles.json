@@ -1,8 +1,9 @@
 {
- "generated_at": 1798678631,
- "updated_at": 1798678631,
+ "generated_at": 1798698445,
+ "updated_at": 1798698445,
  "quotas": {
   "primopiano": 12,
+  "locale": 5,
   "tech": 4,
   "cultura": 6,
   "scienza": 3
@@ -12,27 +13,22 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
    "area": "mondo",
-   "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+   "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
    "summary": "La guerra in Ucraina, la ricerca di un accordo di pace, le possibili soluzioni per evitare un’escalation delle tensioni tra Cuba e Stati Uniti. Sono stati questi i temi al centro del colloquio telefonico avuto oggi dal presidente russo Vladimir Putin e dal presidente americano Donald Trump, durante il quale è stato concordato anche un…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
-   "pub_ts": 1798673219,
-   "n_sources": 9,
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
+   "pub_ts": 1798685040,
+   "n_sources": 8,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
-     "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'"
-    },
     {
      "name": "Repubblica Esteri",
      "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
@@ -40,13 +36,13 @@
     },
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html",
-     "title": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba"
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/putin-a-trump-la-russia-non-vuole-un-breve-armistizio-ma-una-pace-solida_c4728fbf-3657-46c0-b88c-3e32dd32b47d.html",
+     "title": "Putin a Trump, 'la Russia non vuole un breve armistizio ma una pace solida'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
-     "title": "Trump: \"Ho parlato con Putin, vuole la pace\". Nuovo round di colloqui Russia-Ucraina-Usa a gennaio"
+     "link": "https://www.rainews.it/maratona/2026/12/e-entrata-in-vigore-la-tregua-di-48-ore-per-capodanno-e0ce3d44-98b7-48a4-8b8f-9409cae28fb0.html",
+     "title": "Scattata la tregua di 48 ore per Capodanno"
     },
     {
      "name": "Adnkronos Esteri",
@@ -80,26 +76,31 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    },
-    {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
     }
    ],
    "area": "mondo",
-   "title": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
    "summary": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html",
-   "pub_ts": 1798672233,
-   "n_sources": 5,
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+   "pub_ts": 1798694640,
+   "n_sources": 6,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html",
-     "title": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+     "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+     "title": "Cia: i droni non potevano raggiungere Usa. Diaz-Canel sfida Trump, Cuba non si piegherà all'impero"
     },
     {
      "name": "Adnkronos Esteri",
@@ -137,17 +138,17 @@
     }
    ],
    "area": "italia",
-   "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace",
+   "title": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
    "summary": "Un dialogo con i cittadini, un appello ai giovani, e la vicinanza a chi lavora e chi è malato. Il presidente della Repubblica si terrà lontanissimo dalle polemiche politiche. Senza rinunciare a parlare di pace, per lui un concetto indivisibile dalla libertà",
    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
-   "pub_ts": 1798661684,
+   "pub_ts": 1798697591,
    "n_sources": 5,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Politica",
+     "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
-     "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace"
+     "title": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'"
     },
     {
      "name": "Domani",
@@ -176,27 +177,56 @@
    "category": "primopiano",
    "contesto": [],
    "area": "mondo",
-   "title": "Abu Omar, arresto lampo in Egitto ma la pena è prescritta",
-   "summary": "Il pm che a Milano aveva indagato sul sequestro dell’imam da parte della Cia, nel 2003: “Potrebbe essere stata una scelta del Cairo per dimostrare di essere sensibile alle esigenze della nostra giustizia”",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html",
-   "pub_ts": 1798656849,
+   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+   "summary": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+   "pub_ts": 1798696563,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html",
-     "title": "Abu Omar, arresto lampo in Egitto ma la pena è prescritta"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+     "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/turchia_incidente_pullman_ribaltato_autostrada_morti-425837309/?rss",
+     "title": "Turchia, pullman turistico si ribalta in autostrada: almeno 23 morti"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/2026/12/30/news/spataro_intervista_abu_omar_arresto_egitto-425836681/",
-     "title": "Spataro: “Il caso Abu Omar un segnale dell’Egitto all’Italia su Regeni, ma pesa il segreto di Stato”"
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/turchia_incidente_pullman_ribaltato_autostrada_morti-425837309/",
+     "title": "Turchia, pullman turistico si ribalta in autostrada: almeno 23 morti"
+    }
+   ],
+   "tema": "Cronaca"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [],
+   "area": "italia",
+   "title": "I libri letti da SALTO nel 2026",
+   "summary": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
+   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+   "pub_ts": 1798650600,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+     "title": "I libri letti da SALTO nel 2026"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/idee/cultura/libri-piu-belli-che-abbiamo-letto-2026-consigli-redazione-domani-f0epw1dj",
+     "title": "I libri più belli che abbiamo letto nel 2026"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/egitto-arresta-abu-omar-imam-milano/",
-     "title": "Il breve arresto in Egitto di Abu Omar, l’ex imam di Milano rapito nel 2003 dalla CIA"
+     "link": "https://www.ilpost.it/2026/12/30/articoli-piu-letti-post-2026/",
+     "title": "Gli articoli più letti sul Post nel 2026"
     }
    ],
    "tema": "Attualità"
@@ -205,140 +235,101 @@
    "category": "primopiano",
    "contesto": [
     {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
     },
     {
-     "tema": "Finlandia e Russia",
-     "testo": "La Finlandia confina con la Russia per circa 1.300 chilometri ed è entrata nella Nato nel 2023, dopo l'invasione russa dell'Ucraina. Alexander Stubb ne è il presidente dal 2024. Un missile russo caduto in territorio finlandese sarebbe un incidente molto grave tra la Nato e Mosca."
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
     }
    ],
-   "area": "mondo",
-   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
-   "summary": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-   "pub_ts": 1798627719,
+   "area": "italia",
+   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
+   "summary": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
+   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+   "pub_ts": 1798696800,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/",
-     "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino"
-    },
-    {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-missile-finlancia-drone-polonia-doppio-gioco-tusk-stubb-ipsuu7s9",
-     "title": "Kiev, il doppio gioco di Putin. Tusk: «Il Cremlino prova a dividerci»"
+     "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+     "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/30/cosa-centra-taiwan-con-cuba/",
+     "title": "Cosa c’entra Taiwan con Cuba"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2026/cuba",
+     "title": "Gli Usa attaccano Cuba, scatta lo stop ai voli: cosa succede a chi ha prenotato e a chi deve rientrare. Le agenzie: \"Assistenza e tutela in una fase di incertezza\""
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "primopiano",
+   "contesto": [
+    {
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
+    },
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
+   "summary": "Parigi pronta a studiare l'intercettazione dei vettori di Mosca. Un'ipotesi già avanzata da Varsavia che divide la Nato",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+   "pub_ts": 1798676160,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+     "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2026/12/abbattere-missili-russi-in-ucraina-la-francia-valuta-cremlino-minaccia--2f317045-7e2c-41a2-b587-55205d2b3ce2.html",
+     "title": "Abbattere missili russi in Ucraina: la Francia valuta, Cremlino minaccia"
     }
    ],
    "tema": "Politica estera"
   },
   {
    "category": "primopiano",
-   "contesto": [],
-   "area": "italia",
-   "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "summary": "La nomina racconta bene l’incoerenza del governo. Il nuovo capo della Gdf è indicato da Colosimo, «sponsor» del finanziere coinvolto nell’inchiesta partita proprio da Crosetto",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
-   "pub_ts": 1798611452,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
-     "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/umberto-sirico-comandante-generale-guardia-di-finanza/",
-     "title": "Umberto Sirico sarà il nuovo comandante generale della Guardia di Finanza"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/sirico-nuovo-comandante-guardia-finanza-vince-crosetto-dimentica-striano-mt066j3x",
-     "title": "Sirico è il nuovo comandante della Finanza: vince Crosetto che dimentica Striano"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "primopiano",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
-    },
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
     }
    ],
-   "area": "italia",
-   "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
-   "summary": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato il Bilancio di previsione dello Stato per l’anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. Lo si legge sul sito...",
-   "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
-   "pub_ts": 1798654140,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
-     "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te"
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/il-presidente-mattarella-promulga-legge-bilancio-il-2027-AJ1KI80C",
-     "title": "Il presidente Mattarella promulga la legge di Bilancio per il 2027"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/legge-di-bilancio-2027-via-libera-definitivo-cosa-cambia-per-tasse-pensioni-e-famiglie/",
-     "title": "Legge di Bilancio 2027, via libera definitivo: cosa cambia per tasse, pensioni e famiglie"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "primopiano",
-   "contesto": [
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "italia",
-   "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
-   "summary": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
-   "pub_ts": 1798569470,
-   "n_sources": 3,
+   "area": "mondo",
+   "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
+   "summary": "In Florida, il luogo più vicino a Cuba tra disdette dei vacanzieri e il ricordo della crisi dei missili: “Non c’è nessun pericolo”",
+   "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/?rss",
+   "pub_ts": 1798675200,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
-     "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo"
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/?rss",
+     "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/29/spagna-feijoo-governo-incarico/",
-     "title": "Il re di Spagna ha incaricato il leader del Partito Popolare Alberto Núñez Feijóo di formare un governo"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/spagna-re-felipe-vi-incarica-feijoo-formare-nuovo-governo-AJPphuzC",
-     "title": "Spagna, re Felipe VI incarica Feijoo di formare il nuovo governo"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/",
+     "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”"
     }
    ],
-   "tema": "Politica Italia"
+   "tema": "Politica estera"
   },
   {
    "category": "primopiano",
@@ -423,27 +414,36 @@
   },
   {
    "category": "primopiano",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Intelligenza artificiale",
+     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+    },
+    {
+     "tema": "Unione europea",
+     "testo": "L'Unione europea ha 27 paesi membri. La Commissione, presieduta da Ursula von der Leyen, propone le leggi; il Parlamento europeo (eletto dai cittadini) e il Consiglio (i governi) le approvano."
+    }
+   ],
    "area": "italia",
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "summary": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "pub_ts": 1798573215,
+   "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura",
+   "summary": "Sembrava che la candidatura saltasse, come facevano pensare le indiscrezioni di stampa. E invece il portavoce della Commissione europea Thomas Regnier ha confermato all’Ansa che l’Italia ha inviato la candidatura per la gara europea sulle grandi Gigafactory dell’intelligenza artificiale, nell’ambito del programma promosso dall’Unione europea attraverso EuroHpc. Regnier ha spiegato che sono cinque…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
+   "pub_ts": 1798659927,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
+     "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/matteo-salvini-ti-spia-ranucci-lavitola-e-la-soffiata-del-leghista-l4h6ylyb",
-     "title": "«Sig, Salvini ti spia». Le strane confidenze di Lavitola a Ranucci"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C",
+     "title": "Dall’Italia una candidatura per la gara Ue sulle grandi Gigafactory dell’Ia"
     }
    ],
-   "tema": "Politica Italia"
+   "tema": "Politica estera"
   },
   {
    "category": "tech",
@@ -550,7 +550,7 @@
    "summary": "La decisione arriva dopo un audit interno all’azienda che ha fatto luce sul caso dell’intervista ad Alberto Ravagnani e sulle testimonianze di alcuni dipendenti che riportavano un clima di lavoro tossico dentro al programma di Rai 2",
    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
    "pub_ts": 1798669549,
-   "n_sources": 5,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
@@ -569,11 +569,6 @@
      "title": "La Rai sospende BellaMà e avvia iniziative disciplinari. Diaco: «Le esperienze più dolorose servono a crescere»"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/30/news/bellama__stop_temporaneo_per_diaco_dal_4_gennaio_al_22_febbraio_avviate_iniziative_disciplinari-425835987/",
-     "title": "BellaMa’, stop per Diaco, avviate iniziative disciplinari: “Sono in buona fede, sono un soldato”"
-    },
-    {
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/rai-cala-la-mannaia-su-diaco-sospeso-da-bella-ma/",
      "title": "Rai cala la mannaia su Diaco: sospeso da BellaMa’"
@@ -584,32 +579,27 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare",
-   "summary": "Gira ancora per il mondo a spargere il suo credo di vita, uno di quelli che ci autorizza a pensare che la cultura rock qualcosa di buono nel mondo l’abbia portata",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
-   "pub_ts": 1798643855,
-   "n_sources": 4,
+   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
+   "summary": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+   "pub_ts": 1798693203,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
-     "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2026/12/30/news/patti_smith_80_anni_rock_storia-425835551/?rss",
-     "title": "Patti Smith, artista in ogni sua cellula: gli 80 anni della poetessa del rock"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/80-anni-di-patti-smith-artisa-rock-poesia-pittura-2046120b-1f33-44e3-a1ac-0020a9976a0b.html",
-     "title": "Musica: Patti Smith, 80 anni da sacerdotessa del rock"
+     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+     "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre"
     },
     {
      "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/30/patti-smith-in-trenta-foto/",
-     "title": "Patti Smith in trenta foto"
+     "link": "https://www.ilpost.it/episodes/torno-subito-frankie-valli/",
+     "title": "Torno Subito – Frankie Valli"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
+     "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”"
     }
    ]
   },
@@ -650,62 +640,6 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
-   "summary": "Alcuni teli bianchi nascondono la vista del memoriale temporaneo a turisti e passanti, la critica dei parenti",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
-   "pub_ts": 1798657866,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
-     "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/agliardi-un-vodcast-con-sopravvissuti-di-crans-montana-la-luce-dopo-la-notte_7d173c9d-274f-4db2-ad71-8d012a6891e5.html",
-     "title": "Agliardi, un vodcast con sopravvissuti di Crans Montana, la luce dopo la notte"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/crans-montana-barriere-sul-memoriale-dividono-madri-sopravvissuti-e-turisti-6195d8bd-541b-44ba-bf9a-9c64683da4df.html",
-     "title": "Crans-Montana: alcune barriere davanti al memoriale dividono madri, sopravvissuti e turisti"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-   "summary": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "pub_ts": 1798606839,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-     "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/episodes/torno-subito-clint-eastwood/",
-     "title": "Torno Subito – Clint Eastwood"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/29/news/francesca_eastwood_svela_l_ultima_foto_scattata_a_papa_clint_nei_suoi_occhi_una_luce_speciale-425834202/?rss",
-     "title": "Francesca Eastwood svela l’ultima foto scattata a papà Clint: “Nei suoi occhi una luce speciale”"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
    "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright",
    "summary": "Da Capodanno 'liberi' anche Charlot, l'elefantino Babar e la canzone di Casablanca",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_bf517ad2-d7b9-4b90-b42a-9f9cd9fa3dfd.html",
@@ -726,25 +660,48 @@
    ]
   },
   {
-   "category": "scienza",
+   "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
-   "summary": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-   "pub_ts": 1798588800,
+   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
+   "summary": "Al termine dell’Opas su Mps, Intesa Sanpaolo diventerà primo azionista del Leone ma avrà poteri limitati. I nuovi equilibri con Del Vecchio, Caltagirone e Benetton. Le mire di Unicredit. Il futuro del ceo Donnet",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
+   "pub_ts": 1798652819,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
+     "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027"
     },
     {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/?rss",
-     "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati"
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/economia/banche-2027-anno-generali-terzo-tempo-risiko-mps-intesa-tsw8rvpt",
+     "title": "Il 2027 è l’anno di Generali: ecco il terzo tempo del risiko"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++",
+   "summary": "Più 25% di incassi, come nel 2016, e 85,5 milioni di biglietti venduti, in linea con il 2018. Oltre a “Buen Camino” gli italiani più visti sono la coppia Siani-Bisio e il film su Giulia Cecchettin",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
+   "pub_ts": 1798644321,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
+     "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/cinema/2026/12/30/news/cinema_sale_2026_boom_biglietti_incassi_odissea_zalone_spider_man-425836030/?rss",
+     "title": "Boom del cinema in sala nel 2026, si torna al pre-Covid. Sul podio Odissea, Zalone e Spider-Man"
     }
    ]
   },
@@ -783,77 +740,223 @@
      "title": "Imprese sportive, nuova polizza per chi contrasta abusi e discriminazioni nello sport"
     }
    ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
+   "summary": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
+   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+   "pub_ts": 1798648534,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Salute",
+     "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+     "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Bressanone",
+     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
+    }
+   ],
+   "area": null,
+   "title": "Capodanno nel mondo e in campagna",
+   "summary": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "pub_ts": 1798625242,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+     "title": "Silvester in der Welt und im Land"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Silvester in der Welt und im Land",
+   "summary_orig": "Was man in anderen Ländern am 31. Dezember treibt – und wo in Bozen, Meran, Brixen und Bruneck gefeiert wird (oder auch nicht).",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
+   "summary": "Lo documentano i dati gps di una cerva dotata di radiocollare",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+   "pub_ts": 1798660624,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+     "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/ambiente/2026/bolzano-cerva-fuga-capodanno-petardi-fuochi-artificio",
+     "title": "Botti e petardi, monitorata la “fuga” di una cerva nella notte di Capodanno: “Ha fatto 4,4 chilometri, molto più del normale: no ai fuochi nelle zone di rifugio degli animali”"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Alto Adige e autonomia",
+     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
+    }
+   ],
+   "area": null,
+   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
+   "summary": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+   "pub_ts": 1798657248,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+     "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/societa/2026/alto-adige-record-caldo-temperature-meteo",
+     "title": "L'anno più caldo di sempre in Alto Adige, tra afa, notti tropicali, siccità e grandine. A Natale le temperature più alte dal 1956"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Smart precipita da una scarpata in un giardino a Merano",
+   "summary": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+   "pub_ts": 1798631305,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Trentino-Alto Adige",
+     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+     "title": "Smart precipita da una scarpata in un giardino a Merano"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2026/incidente-smart-merano-scarpata-giardino",
+     "title": "Esce di strada e precipita lungo una scarpata: Smart si schianta nel giardino di un condominio"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Alto Adige e autonomia",
+     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
+    }
+   ],
+   "area": null,
+   "title": "Il 2026 è lo slogan",
+   "summary": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "pub_ts": 1798689600,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+     "title": "Il 2026 in sei parole"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Il 2026 in sei parole",
+   "summary_orig": "Südtirol war erstmals Gastgeber der Olympischen Winterspiele und stritt um Bettenstopp, Wahlkreis und Remigration. Nationalisten und Hitzesommer beschäftigen auch Europa.",
+   "tradotto": true
   }
  ],
  "articles": [
   {
-   "title": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "title": "La telefonata Trump-Putin: “Ripartono i negoziati su Kiev”",
+   "link": "https://www.repubblica.it/esteri/2026/12/30/news/ucraina_telefonata_trump_putin_negoziati_nuovo_round-425836429/?rss",
    "description": "La guerra in Ucraina, la ricerca di un accordo di pace, le possibili soluzioni per evitare un’escalation delle tensioni tra Cuba e Stati Uniti. Sono stati questi i temi al centro del colloquio telefonico avuto oggi dal presidente russo Vladimir Putin e dal presidente americano Donald Trump, durante il quale è stato concordato anche un…",
-   "pub_ts": 1798673219,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html",
-   "description": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
-   "pub_ts": 1798672233,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Mattarella, stagione difficile, ritrovare la fiducia e ricercare la pace",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
-   "description": "Un dialogo con i cittadini, un appello ai giovani, e la vicinanza a chi lavora e chi è malato. Il presidente della Repubblica si terrà lontanissimo dalle polemiche politiche. Senza rinunciare a parlare di pace, per lui un concetto indivisibile dalla libertà",
-   "pub_ts": 1798661684,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Abu Omar, arresto lampo in Egitto ma la pena è prescritta",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html",
-   "description": "Il pm che a Milano aveva indagato sul sequestro dell’imam da parte della Cia, nel 2003: “Potrebbe essere stata una scelta del Cairo per dimostrare di essere sensibile alle esigenze della nostra giustizia”",
-   "pub_ts": 1798656849,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "primopiano"
-  },
-  {
-   "title": "Putin si scusa con la Finlandia per il missile russo, il raro passo indietro del Cremlino",
-   "link": "https://www.repubblica.it/esteri/2026/12/30/news/putin_scuse_finlandia_missile_russo_errore_tecnico-425835198/?rss",
-   "description": "Il capo del Cremlino ammette che il missile finito in Finlandia era russo, una violazione per un «malfunzionamento». Ma Mosca disconosce il drone precipitato in Polonia, nonostante le prove raccolte. Per il presidente polacco si tratta di uno strategico doppiopesismo. Gli attacchi sull’Ucraina alla vigilia della tregua di Capodanno",
-   "pub_ts": 1798627719,
+   "pub_ts": 1798685040,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Il Cdm nomina Sirico comandante generale della Guardia di Finanza",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/il-cdm-nomina-sirico-comandante-generale-della-guardia-di-finanza_9755a2f7-a681-4c86-b355-f2ff3c11b1c8.html",
-   "description": "La nomina racconta bene l’incoerenza del governo. Il nuovo capo della Gdf è indicato da Colosimo, «sponsor» del finanziere coinvolto nell’inchiesta partita proprio da Crosetto",
-   "pub_ts": 1798611452,
-   "source": "ANSA Cronaca",
+   "title": "Trump processato all’Onu Guterres: “Attacco illegale”. Ed è scontro tra Usa e Cuba",
+   "link": "https://www.repubblica.it/esteri/2026/12/29/news/trump_processato_onu_guterres_attacco_illegale_scontro_usa_cuba-425834205/?rss",
+   "description": "Secondo le valutazioni degli 007 americani citate dalla Cnn, il blitz di lunedì difficilmente farà cadere il governo dell'Avana. Intanto Cuba rompe le relazioni e invoca il diritto alla legittima difesa, mentre spunta il giallo delle scommesse sospette su Polymarket e per la Casa Bianca si apre un complesso dilemma politico ed elettorale. L'articolo Cuba, perché l’attacco di Trump non è servito a…",
+   "pub_ts": 1798694640,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Cosa cambia per te con la legge di bilancio: ma proprio per te",
-   "link": "https://www.ilpost.it/2026/12/29/cosa-cambia-per-te-legge-bilancio/",
-   "description": "Il presidente della Repubblica, Sergio Mattarella, ha promulgato il Bilancio di previsione dello Stato per l’anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. Lo si legge sul sito...",
-   "pub_ts": 1798654140,
-   "source": "Il Post",
+   "title": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/mattarella-stagione-difficile-ritrovare-la-fiducia-e-ricercare-la-pace_898a48eb-4667-4a7c-b57b-b7e54c4752c7.html",
+   "description": "Un dialogo con i cittadini, un appello ai giovani, e la vicinanza a chi lavora e chi è malato. Il presidente della Repubblica si terrà lontanissimo dalle polemiche politiche. Senza rinunciare a parlare di pace, per lui un concetto indivisibile dalla libertà",
+   "pub_ts": 1798697591,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "primopiano"
   },
   {
-   "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
-   "link": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/?rss",
-   "description": "«Sua maestà il re ha proposto Alberto Nunez Feijoo alla presidenza del governo». Lo ha annunciato la presidente del Congresso spagnolo, Cayetana Alvarez de Toledo, in dichiarazioni ai media dopo...",
-   "pub_ts": 1798569470,
+   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
+   "description": "Il mezzo è caduto in una scarpata a causa del ghiaccio, era in viaggio verso la Georgia",
+   "pub_ts": 1798696563,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "I libri letti da SALTO nel 2026",
+   "link": "https://salto.bz/it/article/29122026/i-libri-letti-da-salto-nel-2026",
+   "description": "Consigli di prosa da gustare lentamente ( Il grande monumento di Alberto Ravasio, La casa del dormiveglia di Sandro Campani e Amanti elementari di Paolo Sortino) e quella invece da saltare ( La confessione di Elsa di Gianrico Carofiglio, Abbiatene cura di “Autore del XXI secolo” e Lasciarsi tardi di Donatella Di Pietrantonio)",
+   "pub_ts": 1798650600,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Quasi tutti condannano il blitz, Meloni invece no. Cosa pensano gli italiani dell’attacco a Cuba",
+   "link": "https://www.editorialedomani.it/politica/italia/sondaggio-izi-cosa-pensano-italiani-attacco-cuba-centrodestra-campo-largo-goiuwiy7",
+   "description": "TRENTO. Dopo l'attacco americano a Cuba, e sulla scia delle tensioni internazionali con conseguenti restrizioni allo spazio aereo cubano, diverse compagnie aeree tra cui Neos hanno sospeso i collegamenti con l'isola fino al 4 gen",
+   "pub_ts": 1798696800,
+   "source": "Domani",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_7c0e9b02-e5e4-4ae2-b876-fe3f017fedd5.html",
+   "description": "Parigi pronta a studiare l'intercettazione dei vettori di Mosca. Un'ipotesi già avanzata da Varsavia che divide la Nato",
+   "pub_ts": 1798676160,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "primopiano"
+  },
+  {
+   "title": "Miraggi a Key West: i cocktail Hemingway e la paura della guerra. “È come nel 1962”",
+   "link": "https://www.repubblica.it/esteri/2026/12/31/news/cuba_usa_reportage_key_west_esuli_paura_guerra-425837056/?rss",
+   "description": "In Florida, il luogo più vicino a Cuba tra disdette dei vacanzieri e il ricordo della crisi dei missili: “Non c’è nessun pericolo”",
+   "pub_ts": 1798675200,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "primopiano"
@@ -886,11 +989,11 @@
    "section": "primopiano"
   },
   {
-   "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-   "description": "Nella sua testimonianza ai pm l’ex conduttore racconta che il faccendiere gli rivelò dell’interesse del leader leghista nel carpire informazioni. L’aiuto di Bocchino per bloccare i pezzi sul Riformista",
-   "pub_ts": 1798573215,
-   "source": "ANSA Cronaca",
+   "title": "Gigafactory in Europa per l’intelligenza artificiale: l’Italia invia la sua candidatura",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/30/gigafactory-intelligenza-artificiale-italia-candidatura-notizie/8616512/",
+   "description": "Sembrava che la candidatura saltasse, come facevano pensare le indiscrezioni di stampa. E invece il portavoce della Commissione europea Thomas Regnier ha confermato all’Ansa che l’Italia ha inviato la candidatura per la gara europea sulle grandi Gigafactory dell’intelligenza artificiale, nell’ambito del programma promosso dall’Unione europea attraverso EuroHpc. Regnier ha spiegato che sono cinque…",
+   "pub_ts": 1798659927,
+   "source": "Il Fatto Quotidiano",
    "source_priority": 1,
    "section": "primopiano"
   },
@@ -940,10 +1043,10 @@
    "section": "cultura"
   },
   {
-   "title": "Patti Smith, a 80 anni è sempre intatta la voglia di creare",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/29/patti-smith-80-anni-sempre-pronta-a-inventare_7b43fc90-19a2-4d89-a4cd-e6baa6abbc5a.html",
-   "description": "Gira ancora per il mondo a spargere il suo credo di vita, uno di quelli che ci autorizza a pensare che la cultura rock qualcosa di buono nel mondo l’abbia portata",
-   "pub_ts": 1798643855,
+   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
+   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+   "description": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
+   "pub_ts": 1798693203,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
@@ -958,24 +1061,6 @@
    "section": "cultura"
   },
   {
-   "title": "Crans-Montana, il Comune copre il memoriale con un telo bianco",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html",
-   "description": "Alcuni teli bianchi nascondono la vista del memoriale temporaneo a turisti e passanti, la critica dei parenti",
-   "pub_ts": 1798657866,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-   "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-   "description": "L’attrice, settima degli otto figli del celebre attore scomparso il 22 dicembre all’età di 96 anni, ricorda il leggendario padre condividendo sui social uno scatto inedito accompagnato da un commovente messaggio: «Non ci siamo mai detti addio, solo arrivederci».",
-   "pub_ts": 1798606839,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
    "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright",
    "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_bf517ad2-d7b9-4b90-b42a-9f9cd9fa3dfd.html",
    "description": "Da Capodanno 'liberi' anche Charlot, l'elefantino Babar e la canzone di Casablanca",
@@ -985,13 +1070,22 @@
    "section": "cultura"
   },
   {
-   "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
-   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745/",
-   "description": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei pazienti",
-   "pub_ts": 1798588800,
-   "source": "la Repubblica",
+   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
+   "description": "Al termine dell’Opas su Mps, Intesa Sanpaolo diventerà primo azionista del Leone ma avrà poteri limitati. I nuovi equilibri con Del Vecchio, Caltagirone e Benetton. Le mire di Unicredit. Il futuro del ceo Donnet",
+   "pub_ts": 1798652819,
+   "source": "ANSA Cultura",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "cultura"
+  },
+  {
+   "title": "++ Per cinema in sala un 2026 da boom, +25% in un anno, incassi mai così alti dal 2016 ++",
+   "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html",
+   "description": "Più 25% di incassi, come nel 2016, e 85,5 milioni di biglietti venduti, in linea con il 2018. Oltre a “Buen Camino” gli italiani più visti sono la coppia Siani-Bisio e il film su Giulia Cecchettin",
+   "pub_ts": 1798644321,
+   "source": "ANSA Cinema",
+   "source_priority": 1,
+   "section": "cultura"
   },
   {
    "title": "Rischi da botti e super cenoni, i consigli per un Capodanno sicuro",
@@ -1010,6 +1104,60 @@
    "source": "ANSA Salute",
    "source_priority": 1,
    "section": "scienza"
+  },
+  {
+   "title": "Colesterolo, l’Europa vieta le statine vegetali a base di riso rosso fermentato",
+   "link": "https://www.repubblica.it/salute/2026/12/30/news/colesterolo_l_europa_vieta_le_statine_vegetali_a_base_di_riso_rosso_fermentato-425836236/?rss",
+   "description": "Il divieto in vigore da qualche giorno ma le scorte potranno essere smaltite. Il motivo: non c’è una dose considerata sicura e gli effetti collaterali sono simili a quelli dei farmaci. Che cosa deve fare chi le utilizza",
+   "pub_ts": 1798648534,
+   "source": "Repubblica Salute",
+   "source_priority": 1,
+   "section": "scienza"
+  },
+  {
+   "title": "Capodanno nel mondo e in campagna",
+   "link": "https://salto.bz/it/article/30122026/silvester-der-welt-und-im-land",
+   "description": "Cosa si fa il 31 dicembre all'estero - e dove si festeggia (o no) a Bolzano, Merano, Bressanone e Brunico.",
+   "pub_ts": 1798625242,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Capodanno, petardi e fuochi d'artificio disturbano la fauna selvatica",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/capodanno-petardi-e-fuochi-dartificio-disturbano-la-fauna-selvatica_9ff638a7-ba01-41a5-9e5b-df0a918ec4b5.html",
+   "description": "Lo documentano i dati gps di una cerva dotata di radiocollare",
+   "pub_ts": 1798660624,
+   "source": "ANSA Trentino-Alto Adige",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
+   "description": "BOLZANO. Il giorno di Natale, a Casere, in fondo alla Valle Aurina, c'erano 137 centimetri di neve. Non se n'erano mai visti tanti, in quel giorno, da quando si misura, cioè dal 1981.",
+   "pub_ts": 1798657248,
+   "source": "ANSA Trentino-Alto Adige",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Smart precipita da una scarpata in un giardino a Merano",
+   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/smart-precipita-da-una-scarpata-in-un-giardino-a-merano_27c4d164-9dbb-4ba0-9dd6-0b92c88d1d48.html",
+   "description": "MERANO. Un brusco risveglio per alcuni cittadini di Merano, che nella notte tra il 29 e il 30 dicembre hanno trovato una Smart nel giardino del proprio complesso residenziale.",
+   "pub_ts": 1798631305,
+   "source": "ANSA Trentino-Alto Adige",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Il 2026 è lo slogan",
+   "link": "https://salto.bz/it/article/30122026/il-2026-sei-parole",
+   "description": "L’Alto Adige ospitò per la prima volta le Olimpiadi invernali e si contese su restrizioni di posti letto, collegi elettorali e remigrazione. Nazionalisti ed estati calde preoccupano anche l’Europa.",
+   "pub_ts": 1798689600,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
   }
  ]
 }
