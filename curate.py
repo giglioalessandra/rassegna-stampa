@@ -223,6 +223,10 @@ def primo_piano_ammesso(g):
     fonti = len({a['source'] for a in g})
     if RE_SPORT_GOSSIP.search(testo) or RE_ADDIO.search(testo):
         return False
+    if any(a['source'] == 'Salto.bz' for a in g):
+        return False   # le notizie di Salto stanno solo nella sezione locale
+    if RE_AI.search(testo) and not RE_POLITICA.search(testo):
+        return False   # AI e tecnologia hanno la loro sezione
     if RE_SALUTE.search(testo) and not RE_AI.search(testo):
         return True
     if RE_CRIMINE.search(testo) and not RE_GRANDE_EVENTO.search(testo):
@@ -398,6 +402,7 @@ PAESI = [
     ('Egitto', r"egitto|egiziano|cairo"),
     ('Libia', r"libia|libico|tripoli|bengasi"),
     ('Arabia Saudita e Golfo', r"arabia saudita|saudita|emirati|qatar|golfo persico"),
+    ('America Latina', r"panama|colombia|petro\b|cile|perù|peru|bolivia|ecuador|honduras|nicaragua|guatemala|haiti"),
     ('Argentina', r"argentina|milei|buenos aires"),
     ('Brasile', r"brasile|brasiliano|lula|bolsonaro"),
     ('Messico', r"messico|messicano|sheinbaum"),
