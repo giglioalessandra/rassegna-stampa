@@ -17,7 +17,7 @@ Solo libreria standard.   Uso: python3 curate.py [cartella_cache]
 import hashlib, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
-QUOTE = {'primopiano': 12, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
+QUOTE = {'mondo': 8, 'italia': 6, 'locale': 5, 'tech': 4, 'cultura': 6, 'scienza': 3}
 MIN_POLITICA_PER_AREA = 2          # in primo piano: almeno 2 politica Italia e 2 estera
 MAX_PER_TEMA = 2                   # al massimo 2 notizie sullo stesso tema (es. Cuba)
 FINESTRA_ORE = 36                  # notizie più vecchie non entrano
@@ -46,7 +46,7 @@ RE_ITALIA_POL = re.compile(
     r"lega|fratelli d'italia|pd|m5s|forza italia|legge di bilancio|ddl|decreto)\b", re.I)
 RE_SPORT_GOSSIP = re.compile(
     r"(\d\s?€|€\s?\d|\bofferta\b|\boffert[ae]\b|\bsconto\b|\bscont[io]\b|\bcoupon\b|\bsu amazon\b|\bprezzo minimo\b)|\b(formula|f1|antonelli|kimi|ferrari|verstappen|pilota|campione del mondo|titolo mondiale|zanicchi|mediaset|vaffa|reality|tronista|influencer|vip|talk show|televisione|tv show|comics|parata|star wars|cosplay|wnba|basket|volley|scudetto|olimpiad\w*|gol|mondiali di|coppa|campionato|concert\w*|ricoverat\w*|serie a|champions|calcio|juventus|inter\b|milan\b|napoli|roma\b|lazio|gp\b|formula 1|motogp|"
-    r"calciomercato|\bmercato\b|belve|la7|mentana|\bsky\b|\btg\b|rai 1|fantastico|cuccarini|matano|vignetta|ellekappa|donne più potenti|classifica|riavvolge il nastro|rewind|tennis|nba|oroscopo|gossip|grande fratello|sanremo|isola dei famosi|football|premier league)\b", re.I)
+    r"\bsport\w*|golden state|lakers|draymond|allenator\w*|partita|stagione sportiva|calciomercato|\bmercato\b|belve|la7|mentana|\bsky\b|\btg\b|rai 1|fantastico|cuccarini|matano|vignetta|ellekappa|donne più potenti|classifica|riavvolge il nastro|rewind|tennis|nba|oroscopo|gossip|grande fratello|sanremo|isola dei famosi|football|premier league)\b", re.I)
 RE_AI = re.compile(
     r"\bai\b|\bia\b|intelligenza artificiale|artificial intelligence|openai|anthropic|claude|chatgpt|gemini|"
     r"llm|chatbot|machine learning|deepfake|nvidia|semiconduttor|chip|robot|algoritm|cyber|ciber|"
@@ -291,7 +291,7 @@ def voce(g, cat):
     return {
         'category': cat,
         'contesto': contesto(' '.join(a['title'] for a in g), ' '.join(pulisci(a.get('description', '')) for a in g)),
-        'area': area(g) if cat in ('politica', 'primopiano') else None,
+        'area': area(g) if cat in ('politica', 'mondo', 'italia') else None,
         'title': principale['title'],
         'summary': desc,
         'link': principale['link'],
@@ -358,6 +358,148 @@ def traduci_voce(v, cache):
     return True
 
 
+# ---------------------------------------------------------------- paesi
+# Paesi «bersaglio»: se un titolo ne cita uno, la notizia va sotto quel paese.
+# Le grandi potenze (Usa, Russia, Cina, Ue) valgono solo se non c'è un paese più specifico.
+PAESI = [
+    ('Cuba', r"cuba|cubano|cubani|avana|díaz-canel|diaz-canel"),
+    ('Venezuela', r"venezuela|maduro|caracas"),
+    ('Ucraina', r"ucraina|ucraino|ucraini|zelensk\w*|kiev|kyiv"),
+    ('Israele e Palestina', r"israel\w*|gaza|hamas|palestin\w*|cisgiordania|netanyahu|knesset"),
+    ('Iran', r"iran|iraniano|iraniani|teheran|hormuz"),
+    ('Libano', r"libano|hezbollah|beirut"),
+    ('Siria', r"siria|siriano|siriani|damasco"),
+    ('Iraq', r"iraq|iracheno|baghdad|bagdad"),
+    ('Yemen', r"yemen|houthi"),
+    ('Turchia', r"turchia|turco|erdogan|ankara"),
+    ('Finlandia', r"finlandia|finlandese|helsinki|stubb"),
+    ('Groenlandia e Danimarca', r"groenlandia|danimarca|danese"),
+    ('Francia', r"francia|francese|francesi|macron|parigi"),
+    ('Germania', r"germania|tedesco|tedeschi|merz|berlino|afd|bundestag"),
+    ('Regno Unito', r"regno unito|britannic\w*|londra|starmer"),
+    ('Spagna', r"spagna|spagnolo|spagnoli|madrid|sanchez|sánchez|moncloa"),
+    ('Polonia', r"polonia|polacco|polacchi|varsavia"),
+    ('Ungheria', r"ungheria|orban|orbán|budapest"),
+    ('Slovacchia', r"slovacchia|fico\b|bratislava"),
+    ('Serbia e Balcani', r"serbia|serbo|kosovo|balcani|bosnia|albania|belgrado"),
+    ('Grecia', r"grecia|greco|greci|atene"),
+    ('India', r"india|indiano|indiani|modi\b|nuova delhi"),
+    ('Pakistan', r"pakistan|pakistano|islamabad"),
+    ('Afghanistan', r"afghanistan|talebani|kabul"),
+    ('Giappone', r"giappone|giapponese|tokyo|takaichi"),
+    ('Corea', r"corea|nordcoreano|seul|pyongyang"),
+    ('Taiwan', r"taiwan|taipei"),
+    ('Myanmar', r"myanmar|birmania"),
+    ('Sudan', r"sudan|khartoum"),
+    ('Mozambico', r"mozambico|cabo delgado"),
+    ('Nigeria', r"nigeria"),
+    ('Etiopia', r"etiopia|eritrea"),
+    ('Congo', r"congo|rdc"),
+    ('Egitto', r"egitto|egiziano|cairo"),
+    ('Libia', r"libia|libico|tripoli|bengasi"),
+    ('Arabia Saudita e Golfo', r"arabia saudita|saudita|emirati|qatar|golfo persico"),
+    ('Argentina', r"argentina|milei|buenos aires"),
+    ('Brasile', r"brasile|brasiliano|lula|bolsonaro"),
+    ('Messico', r"messico|messicano|sheinbaum"),
+    ('Canada', r"canada|canadese|ottawa|carney"),
+    ('Australia', r"australia|australiano|sydney|canberra"),
+]
+POTENZE = [
+    ('Stati Uniti', r"stati uniti|usa|u\.s\.a|americano|americani|america\b|trump|casa bianca|washington|rubio|vance|hegseth|bolton|pentagono|congresso americano|midterm|democratici|repubblicani|fed\b"),
+    ('Russia', r"russia|russo|russi|putin|cremlino|mosca|lavrov|peskov"),
+    ('Cina', r"cina|cinese|cinesi|pechino|xi jinping"),
+    ('Unione europea', r"unione europea|\bue\b|bruxelles|von der leyen|commissione europea|parlamento europeo|consiglio europeo"),
+    ('Nato e Onu', r"\bnato\b|\bonu\b|consiglio di sicurezza"),
+]
+_PAESI_RE = [(n, re.compile(r"\b(" + r + r")\b", re.I)) for n, r in PAESI]
+_POT_RE = [(n, re.compile(r"\b(" + r + r")\b", re.I)) for n, r in POTENZE]
+RE_ITALIANA_FORTE = re.compile(
+    r"\b(meloni|schlein|salvini|tajani|mattarella|conte|crosetto|giorgetti|nordio|piantedosi|renzi|calenda|"
+    r"palazzo chigi|governo italiano|parlamento italiano|camera dei deputati|senato della repubblica|manovra|"
+    r"quirinale|fratelli d'italia|forza italia|lega|pd|m5s|farnesina|italiani|italiano)\b", re.I)
+
+
+def paese(g):
+    """Paese (o potenza) a cui attribuire la notizia, guardando il titolo principale. None se non è estera."""
+    titolo = sorted(g, key=lambda a: (a['source_priority'], -a['pub_ts']))[0]['title']
+    for lista in (_PAESI_RE, _POT_RE):
+        trovati = []
+        for nome, rx in lista:
+            m = rx.search(titolo)
+            if m:
+                trovati.append((m.start(), nome))
+        if trovati:
+            return sorted(trovati)[0][1]
+    # niente nel titolo: guarda tutti i titoli del gruppo
+    testo = ' '.join(a['title'] for a in g)
+    for lista in (_PAESI_RE, _POT_RE):
+        for nome, rx in lista:
+            if rx.search(testo):
+                return nome
+    return None
+
+
+def estera(g, kind):
+    titolo = sorted(g, key=lambda a: (a['source_priority'], -a['pub_ts']))[0]['title']
+    if RE_ITALIANA_FORTE.search(titolo):
+        return False
+    p = paese(g)
+    if p:
+        return True
+    return kind == 'politica' and area(g) == 'mondo' and bool(RE_ESTERO.search(titolo))
+
+
+# ---------------------------------------------------------------- storico (niente ripetizioni da un giorno all'altro)
+GIORNI_STORICO = 7
+SOGLIA_RIPETUTA = 0.55
+
+
+def oggi_roma(adesso):
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.fromtimestamp(adesso, ZoneInfo('Europe/Rome')).strftime('%Y-%m-%d')
+    except Exception:
+        return datetime.fromtimestamp(adesso, timezone.utc).strftime('%Y-%m-%d')
+
+
+def carica_storico(percorso):
+    try:
+        d = json.load(open(percorso, encoding='utf-8'))
+        d.setdefault('links', {}); d.setdefault('titoli', [])
+        return d
+    except Exception:
+        return {'links': {}, 'titoli': []}
+
+
+def gia_proposta_prima(g, storico, oggi):
+    """True se questo fatto è stato proposto in un giorno precedente a oggi."""
+    for a in g:
+        d = storico['links'].get(a['link'])
+        if d and d < oggi:
+            return True
+    tt = {p for a in g for p in tok_titolo(a)}
+    for t in storico['titoli']:
+        if t['data'] >= oggi:
+            continue
+        ts = set(t['tok'])
+        inter = len(tt & ts)
+        if inter >= 3 and inter / max(1, len(tt | ts)) >= SOGLIA_RIPETUTA:
+            return True
+    return False
+
+
+def registra(storico, voci_gruppi, oggi):
+    for v, g in voci_gruppi:
+        for a in g:
+            storico['links'].setdefault(a['link'], oggi)
+        tt = sorted({p for a in g for p in tok_titolo(a)})
+        if not any(t['data'] == oggi and t['tok'] == tt for t in storico['titoli']):
+            storico['titoli'].append({'data': oggi, 'tok': tt})
+    limite = (datetime.strptime(oggi, '%Y-%m-%d') - __import__('datetime').timedelta(days=GIORNI_STORICO)).strftime('%Y-%m-%d')
+    storico['links'] = {l: d for l, d in storico['links'].items() if d >= limite}
+    storico['titoli'] = [t for t in storico['titoli'] if t['data'] >= limite]
+
+
 def main():
     cartella = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cache')
     dati = json.load(open(os.path.join(cartella, 'raw.json'), encoding='utf-8'))
@@ -368,9 +510,17 @@ def main():
     for a in arts:
         a['lingua'] = 'it' if a['section'] != 'locale' or e_italiano(a) else 'de'
 
+    oggi = oggi_roma(adesso)
+    percorso_storico = os.path.join(cartella, 'storico.json')
+    storico = carica_storico(percorso_storico)
+
     gruppi = clusterizza(arts)
     per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': [], 'locale': []}
+    scartate_ieri = 0
     for g in gruppi:
+        if gia_proposta_prima(g, storico, oggi):
+            scartate_ieri += 1
+            continue
         c = categoria(g)
         if c:
             per_cat[c].append((punteggio(g, adesso), g))
@@ -379,45 +529,65 @@ def main():
     for v in per_cat.values():
         v.sort(key=lambda x: -x[0])
 
-    # In primo piano: le 12 notizie più importanti del giorno. Politica Italia/estera
-    # (almeno 2 + 2), poi tutto ciò che è molto coperto o grave: salute, economia, grandi eventi.
     def bonus(g):  # allarmi sanitari: importanti anche se li copre una sola testata
         return 25 if RE_ALLARME.search(' '.join(a['title'] for a in g)) else 0
-    cand = [(s_, g, 'politica') for s_, g in per_cat['politica']] + \
-           [(s_ + bonus(g), g, 'altro') for s_, g in per_cat['altro'] + per_cat['cronaca']]
-    cand.sort(key=lambda x: -x[0])
-    scelte, temi_usati = [], {}
+    generali = [(s_, g, 'politica') for s_, g in per_cat['politica']] + \
+               [(s_ + bonus(g), g, 'altro') for s_, g in per_cat['altro'] + per_cat['cronaca']]
+    generali.sort(key=lambda x: -x[0])
 
-    def prova(s_, g, kind):
+    registro = []   # (voce, gruppo) scelti: servono per lo storico
+
+    def crea(g, cat, kind):
+        v = voce(g, cat)
+        v['tema'] = tema(g, 'politica' if kind == 'politica' else 'altro')
+        registro.append((v, g))
+        return v
+
+    # --- Nel mondo: raggruppato per paese, una notizia per paese (due solo se entrambe molto importanti)
+    estere = [(s_, g, k) for s_, g, k in generali if estera(g, k)]
+    per_paese, ordine_paesi = {}, []
+    for s_, g, k in estere:
+        p = paese(g) or 'Internazionale'
+        per_paese.setdefault(p, []).append((s_, g, k))
+        if p not in ordine_paesi:
+            ordine_paesi.append(p)
+    scelte_mondo = []
+    for p in ordine_paesi:
+        lista = per_paese[p]            # già in ordine di punteggio
+        scelte_mondo.append((lista[0][0], p, lista[0]))
+        if len(lista) > 1:
+            s2, g2, k2 = lista[1]
+            n2 = len({a['source'] for a in g2})
+            if n2 >= 4 and s2 >= 0.7 * lista[0][0]:
+                scelte_mondo.append((s2, p, lista[1]))
+    scelte_mondo.sort(key=lambda x: -x[0])
+    scelte_mondo = scelte_mondo[:QUOTE['mondo']]
+    # i paesi sono mostrati raggruppati, nell'ordine del loro articolo più importante
+    ordine_vis = []
+    for _, p, _ in scelte_mondo:
+        if p not in ordine_vis:
+            ordine_vis.append(p)
+    out_mondo = []
+    for p in ordine_vis:
+        for s_, pp, (sc, g, k) in [x for x in scelte_mondo if x[1] == p]:
+            v = crea(g, 'mondo', k)
+            v['paese'] = p
+            out_mondo.append(v)
+
+    # --- In Italia: politica italiana, economia, salute, grandi eventi (max 2 per tema)
+    italiane = [(s_, g, k) for s_, g, k in generali if not estera(g, k)]
+    temi_usati, out_it = {}, []
+    for s_, g, k in italiane:
+        if len(out_it) >= QUOTE['italia']:
+            break
         pn = propri(g)
         if any(temi_usati.get(w, 0) >= MAX_PER_TEMA for w in pn):
-            return False
+            continue
         for w in pn:
             temi_usati[w] = temi_usati.get(w, 0) + 1
-        scelte.append((s_, g, kind))
-        return True
+        out_it.append(crea(g, 'italia', k))
 
-    for ar in ('italia', 'mondo'):
-        n = 0
-        for s_, g, kind in cand:
-            if n >= MIN_POLITICA_PER_AREA:
-                break
-            if kind == 'politica' and area(g) == ar and prova(s_, g, kind):
-                n += 1
-    ids = {id(x[1]) for x in scelte}
-    for s_, g, kind in cand:
-        if len(scelte) >= QUOTE['primopiano']:
-            break
-        if id(g) not in ids and prova(s_, g, kind):
-            ids.add(id(g))
-    scelte.sort(key=lambda x: -x[0])
-    out = []
-    for s_, g, kind in scelte[:QUOTE['primopiano']]:
-        v = voce(g, 'primopiano')
-        v['tema'] = tema(g, 'politica' if kind == 'politica' else 'altro')
-        out.append(v)
-
-    # Notizie locali: le 5 più rilevanti (più fonti, più recenti, bonus Bressanone/Val d'Isarco)
+    # --- Notizie locali: le 5 più rilevanti (più fonti, più recenti, bonus Bressanone/Val d'Isarco)
     loc = sorted(per_cat['locale'], key=lambda x: -(x[0] + (6 if any(a['source'] == 'Salto.bz' for a in x[1]) else 0) + (8 if RE_BRESSANONE.search(' '.join(a['title'] + ' ' + a.get('description', '') for a in x[1])) else 0)))
     cache_tr_path = os.path.join(cartella, 'traduzioni.json')
     try:
@@ -436,6 +606,7 @@ def main():
                 if not (v['n_sources'] >= 2 or RE_BRESSANONE.search(v['title'] + ' ' + v['summary'])):
                     continue
                 v['tradotto'] = False
+        registro.append((v, g))
         out_loc.append(v)
     try:
         json.dump(cache_tr, open(cache_tr_path, 'w', encoding='utf-8'), ensure_ascii=False)
@@ -444,11 +615,22 @@ def main():
     if DIAGNOSI_TRADUZIONE:
         print('Traduzione, problemi:', ' | '.join(sorted(set(DIAGNOSI_TRADUZIONE)))[:600])
 
-    out += [voce(g, 'tech') for _, g in per_cat['tech'][:QUOTE['tech']]]
-    out += [voce(g, 'cultura') for _, g in per_cat['cultura'][:QUOTE['cultura']]]
-    out += [voce(g, 'scienza') for _, g in per_cat['scienza'][:QUOTE['scienza']]]
-    out += out_loc
+    def semplici(cat):
+        r = []
+        for _, g in per_cat[cat][:QUOTE[cat]]:
+            v = voce(g, cat); registro.append((v, g)); r.append(v)
+        return r
+    out_tech, out_sci, out_cul = semplici('tech'), semplici('scienza'), semplici('cultura')
 
+    # ordine di lettura: mondo, Italia, locale, tecnologia, scienza, cultura e società
+    out = out_mondo + out_it + out_loc + out_tech + out_sci + out_cul
+
+    registra(storico, registro, oggi)
+    try:
+        json.dump(storico, open(percorso_storico, 'w', encoding='utf-8'), ensure_ascii=False)
+    except Exception:
+        pass
+    print('Scartate perché già proposte nei giorni scorsi:', scartate_ieri)
 
     # 'articles' mantiene il formato del vecchio articles.json, così anche una pagina
     # che non conosce 'items' continua a funzionare.

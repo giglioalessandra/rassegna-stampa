@@ -47,8 +47,10 @@ a.torna svg{width:34px;height:34px;vertical-align:middle;margin-right:12px}
 a.torna span{vertical-align:middle}
 footer{margin-top:40px;padding-top:14px;border-top:1px solid #e4dfd4;color:#656d78;font-size:.85rem}
 a:focus-visible{outline:3px solid #1f5fb3;outline-offset:2px}
-section.primopiano h2 span{background:#b3402a}section.primopiano .card{border-top-color:#b3402a}section.primopiano .etichetta{color:#b3402a}
-nav.indice a.primopiano i{background:#b3402a}
+section.mondo h2 span{background:#b3402a}section.mondo .card{border-top-color:#b3402a}section.mondo .etichetta{color:#b3402a}
+section.italia h2 span{background:#a02c5a}section.italia .card{border-top-color:#a02c5a}section.italia .etichetta{color:#a02c5a}
+nav.indice a.mondo i{background:#b3402a}
+nav.indice a.italia i{background:#a02c5a}
 section.tech h2 span{background:#1f5fb3}section.tech .card{border-top-color:#1f5fb3}section.tech .etichetta{color:#1f5fb3}
 nav.indice a.tech i{background:#1f5fb3}
 section.cultura h2 span{background:#8a3fa8}section.cultura .card{border-top-color:#8a3fa8}section.cultura .etichetta{color:#8a3fa8}
@@ -65,7 +67,8 @@ body{background:#15171a;color:#ebe9e4}.testata .sopra,.testata .data,.meta,.sott
   .badge.ok{background:#173323;color:#7ed4a1}
   .badge.uno{background:#35290f;color:#f0c46a}
   .pill{background:#1c2432;border-color:#2c3c58;color:#8db4ff}
-section.primopiano h2 span{background:#ef8a74}section.primopiano .card{border-top-color:#ef8a74}section.primopiano .etichetta{color:#ef8a74}nav.indice a.primopiano i{background:#ef8a74}
+section.mondo h2 span{background:#ef8a74}section.mondo .card{border-top-color:#ef8a74}section.mondo .etichetta{color:#ef8a74}nav.indice a.mondo i{background:#ef8a74}
+section.italia h2 span{background:#e58fb3}section.italia .card{border-top-color:#e58fb3}section.italia .etichetta{color:#e58fb3}nav.indice a.italia i{background:#e58fb3}
 section.tech h2 span{background:#7eb0ff}section.tech .card{border-top-color:#7eb0ff}section.tech .etichetta{color:#7eb0ff}nav.indice a.tech i{background:#7eb0ff}
 section.cultura h2 span{background:#cf9cf0}section.cultura .card{border-top-color:#cf9cf0}section.cultura .etichetta{color:#cf9cf0}nav.indice a.cultura i{background:#cf9cf0}
 section.scienza h2 span{background:#6fcf97}section.scienza .card{border-top-color:#6fcf97}section.scienza .etichetta{color:#6fcf97}nav.indice a.scienza i{background:#6fcf97}
@@ -105,12 +108,12 @@ var URL_NOTIZIE = 'https://raw.githubusercontent.com/' + GITHUB_UTENTE + '/' +
                   GITHUB_REPO + '/' + GITHUB_RAMO + '/cache/articles.json';
 
 var BLOCCHI = [
-  ['primopiano', 'In primo piano', 'Le notizie più importanti del giorno: politica, salute, economia, grandi eventi'],
+  ['mondo',    'Nel mondo', 'Politica estera, un paese alla volta: per ognuno la notizia più rilevante'],
+  ['italia',   'In Italia', 'Politica, economia, salute e grandi fatti'],
   ['locale',   'Alto Adige e Bressanone', 'Le cinque notizie locali più rilevanti'],
   ['tech',     'AI e tecnologia', ''],
-  ['cultura',  'Cultura e società', 'Cinema, libri, arte e costume: Italia ed Europa'],
   ['scienza',  'Scienza e ambiente', ''],
-  ['cronaca',  'Cronaca: grandi eventi', '']
+  ['cultura',  'Cultura e società', 'Cinema, libri, arte e costume: Italia ed Europa']
 ];
 var GIORNI = ['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
 var MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
@@ -179,8 +182,12 @@ function disegna(dati, avviso) {
     nav += '<a href="#' + b[0] + '" class="' + b[0] + '"><i></i>' + esc(b[1]) + '</a>';
     html += '<section class="' + b[0] + '" id="' + b[0] + '"><h2><span></span>' + esc(b[1]) + '</h2>' +
             (b[2] ? '<p class="sottotitolo">' + esc(b[2]) + '</p>' : '');
-    if (b[0] === 'primopiano') {
-      sel.forEach(function (i, k) { html += scheda(i, adesso, k === 0); });
+    if (b[0] === 'mondo') {
+      var ultimo = '';
+      sel.forEach(function (i, k) {
+        if ((i.paese || '') !== ultimo) { ultimo = i.paese || ''; html += '<h3 class="sotto">' + esc(ultimo || 'Internazionale') + '</h3>'; }
+        html += scheda(i, adesso, k === 0);
+      });
     } else {
       sel.forEach(function (i) { html += scheda(i, adesso, false); });
     }
