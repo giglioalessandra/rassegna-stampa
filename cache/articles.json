@@ -1,6 +1,6 @@
 {
- "generated_at": 1798756424,
- "updated_at": 1798756424,
+ "generated_at": 1798774791,
+ "updated_at": 1798774791,
  "quotas": {
   "mondo": 5,
   "italia": 5,
@@ -12,48 +12,67 @@
  "items": [
   {
    "category": "mondo",
-   "contesto": [],
+   "contesto": [
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
    "area": "mondo",
-   "title": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
-   "summary": "«Circa 60 persone» potrebbero aver perso la vita dopo che una valanga di neve ha colpito un villaggio nella regione del Kashmir amministrata dall’India: lo ha dichiarato il ministro capo...",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
-   "pub_ts": 1798736124,
-   "n_sources": 6,
+   "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
+   "summary": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
+   "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
+   "pub_ts": 1798761600,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
-     "title": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi"
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
+     "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato"
     },
     {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/",
+     "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Cuba"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+   "summary": "La misura \"entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register\" precisa la Casa Bianca",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+   "pub_ts": 1798759980,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_de176cdb-c05a-4e7a-8b3e-5e9c9d08d330.html",
-     "title": "India, 'valanga su villaggio nel Kashmir, 60 persone potrebbero essere morte'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+     "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/india-morti-in-valanga-in-kashmir-nevicate-regione-himalayana-12df1488-9eb5-4320-a719-5384a66b1c9a.html",
-     "title": "India: almeno 65 morti in valanga in Kashmir"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/kashmir-india-valanga-morti/",
-     "title": "Una valanga ha travolto un villaggio nel territorio indiano del Jammu e Kashmir: sono morte almeno 65 persone"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/valanga-kashmir-india-morti_zbk0pvEt0jcanjm0kKMAw",
-     "title": "Valanga in Kashmir, almeno 65 morti: sepolto un villaggio"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/india-valanga-villaggio-kashmir-si-temono-60-morti-AJ0CRc1C",
-     "title": "India, valanga su villaggio nel Kashmir: si temono 60 morti"
+     "link": "https://www.rainews.it/articoli/2026/12/trump-alza-al-35-i-dazi-sulle-auto-canadesi-carney-misure-ingiustificate-2f31ba77-07be-4c3b-b4a5-87ac4b223b82.html",
+     "title": "Trump alza al 35% i dazi sulle auto canadesi. Carney: \"Misure ingiustificate\""
     }
    ],
-   "tema": "Cronaca",
-   "paese": "India"
+   "tema": "Politica estera",
+   "paese": "Canada"
   },
   {
    "category": "mondo",
@@ -67,132 +86,115 @@
      "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
     }
    ],
-   "area": "mondo",
-   "title": "I video dello scambio di prigionieri di San Silvestro tra Russia e Ucraina",
-   "summary": "La tregua di Capodanno tra Russia e Ucraina entrata in vigore alle 22 italiane è già stata violata. A Kharkiv un drone russo ha colpito un’auto privata uccidendo un bambino e ferendo il padre e un altro figlio. L’attacco è stato denunciato dal sindaco della città, Igor Terekhov, che ha riferito su Telegram dell’impatto di…",
-   "link": "https://www.rainews.it/video/2026/12/i-video-dello-scambio-di-prigionieri-di-san-silvestro-tra-russia-e-ucraina-d697731c-3f62-4c73-bf6c-0fc0c54c7c49.html",
-   "pub_ts": 1798732460,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/i-video-dello-scambio-di-prigionieri-di-san-silvestro-tra-russia-e-ucraina-d697731c-3f62-4c73-bf6c-0fc0c54c7c49.html",
-     "title": "I video dello scambio di prigionieri di San Silvestro tra Russia e Ucraina"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/seconda-tregua-russia-ucraina/",
-     "title": "La Russia ha già violato la tregua di Capodanno"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/guerra-russia-ucraina-tregua-capodanno-raid-attacchi-scambio-prigionieri-ultime-notizie-oggi-31-dicembre-tjlxx3dz",
-     "title": "Ucraina, droni su Kharkiv nonostante la tregua. Mosca e Kiev liberano 1.400 prigionieri in due giorni"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-tregua-capodanno-news-oggi-ultime-notizie_7qsYbJiIJ3YHzprpoy2YzK",
-     "title": "Ucraina-Russia, in vigore la tregua. Putin nel messaggio di Capodanno: \"Vinceremo noi\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/tregua-ucraina-drone-russo-kharkiv-notizie/8617085/",
-     "title": "Ucraina: “Già violata la tregua di Capodanno, un drone russo ha ucciso un bambino”. Nuovo scambio di prigionieri tra Mosca e Kiev"
-    }
-   ],
-   "tema": "Politica estera",
-   "paese": "Ucraina"
-  },
-  {
-   "category": "mondo",
-   "contesto": [],
    "area": "italia",
-   "title": "Fuochi d'artificio venduti a minori, 3 denunciati a Brunico",
-   "summary": "Oltre un milione di persone lungo la baia per uno degli spettacoli più attesi al mondo. La pioggia non ferma la festa: nove tonnellate di fuochi pirotecnici hanno acceso il cielo sopra l’Harbour Bridge e l’Opera House",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/31/fuochi-dartificio-venduti-a-minori-3-denunciati-a-brunico_59341945-0cba-4699-a80b-01acffebe83d.html",
-   "pub_ts": 1798730499,
-   "n_sources": 3,
+   "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'",
+   "summary": "L'ex consorte del fondatore di Forza Italia ha preso parte a un viaggio organizzato dai Radicali: «Putin giocava con il mio cane Dudù»",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
+   "pub_ts": 1798737723,
+   "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/31/fuochi-dartificio-venduti-a-minori-3-denunciati-a-brunico_59341945-0cba-4699-a80b-01acffebe83d.html",
-     "title": "Fuochi d'artificio venduti a minori, 3 denunciati a Brunico"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
+     "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/come-funziona-smaltimento-fuochi-artificio-illegali/",
-     "title": "Come si smaltiscono i fuochi d’artificio illegali"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/sydney-accoglie-il-2027-un-mare-di-fuochi-dartificio-illumina-il-porto-2d40a049-99cd-447d-adda-b04d13831944.html",
-     "title": "Sydney accoglie il 2027: un mare di fuochi d’artificio illumina il porto"
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/31/francesca-pascale-capodanno-kiev-ucraina/",
+     "title": "Francesca Pascale vola a Kiev per Capodanno: «Qui si difende anche la nostra libertà. Ci vorrebbe Berlusconi, non Tajani»"
     }
    ],
-   "tema": "Attualità",
-   "paese": "Australia"
-  },
-  {
-   "category": "mondo",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
-   "summary": "(Adnkronos) - L'autobus diretto a Tbilisi, in Georgia, è precipitato in un dirupo di circa 50 metri dopo essere uscito di strada a causa del ghiaccio",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-   "pub_ts": 1798701384,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-     "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/turchia-almeno-23-morti-e-25-feriti-incidente-autobus-turistico-AJmzCY1C",
-     "title": "Turchia, almeno 23 morti e 25 feriti in incidente di autobus turistico"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/incidente-autobus-turchia-oggi_7jDxSahNAAyDhe5Zf1ImOH",
-     "title": "Turchia, bus turistico si ribalta nell'est: almeno 23 morti e 25 feriti"
-    }
-   ],
-   "tema": "Cronaca",
-   "paese": "Turchia"
+   "tema": "Politica Italia",
+   "paese": "Ucraina"
   },
   {
    "category": "mondo",
    "contesto": [
     {
-     "tema": "Guerra a Gaza",
-     "testo": "Il 7 ottobre 2023 Hamas ha attaccato Israele uccidendo circa 1.200 persone e rapendone più di 250. Israele ha risposto con una guerra a Gaza che ha causato decine di migliaia di morti palestinesi e una gravissima crisi umanitaria. Da allora si alternano tregue, trattative e nuove violenze."
+     "tema": "Nato",
+     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
     }
    ],
    "area": "mondo",
-   "title": "Sole e mare tropicale, l'ultimo dell'anno a Palermo",
-   "summary": "Come altre decine di migliaia di persone, Lina vive al Cairo in fuga da bombe, fame e devastazione. I suoi parenti vivono ancora nella Striscia",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/sole-e-mare-tropicale-lultimo-dellanno-a-palermo_028f720f-a4f2-4d11-8260-9410612c87d2.html",
-   "pub_ts": 1798741380,
+   "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia",
+   "summary": "Il rito martedì scorso a Ulaanbaatar. Nominato decimo Jebtsundamba Khutuktu, il bimbo, vestito coi vivaci abiti buddisti rossi, è stato omaggiato con sciarpe cerimoniali, scritture e altre offerte religiose. Ma il rito ha causato la protesta cinese",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
+   "pub_ts": 1798726320,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/sole-e-mare-tropicale-lultimo-dellanno-a-palermo_028f720f-a4f2-4d11-8260-9410612c87d2.html",
-     "title": "Sole e mare tropicale, l'ultimo dell'anno a Palermo"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
+     "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/ultimo-dell-anno-a-gaza-la-speranza-che-non-muore-fiorani-storia-di-lina-cairo-b48b73b0-0211-4ae9-bccb-6736633e3881.html",
-     "title": "L'ultimo dell'anno a Gaza, una speranza che non muore"
+     "link": "https://www.rainews.it/articoli/2026/12/ha-11-anni-ed-e-nato-negli-stati-uniti-il-decimo-bogd-buddista-insediato-in-mongolia-75ae1f50-c699-4399-9f91-6bf31f22aedd.html",
+     "title": "Ha 11 anni ed è nato negli Stati Uniti, il decimo Bogd buddista insediato in Mongolia"
     }
    ],
    "tema": "Politica estera",
-   "paese": "Israele e Palestina"
+   "paese": "Stati Uniti"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Cuba",
+     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+   "summary": "Baghaei, 'bugia degli israeliani a Washington, che la usa come pretesto'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
+   "pub_ts": 1798769648,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
+     "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Iran"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia",
+   "summary": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita. Ho incontrato i familiari e i feriti, mi hanno ringraziato”",
+   "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
+   "pub_ts": 1798743318,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
+     "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/strage-crans-montana-dimissioni-vigili-del-fuoco-strage_1UEXFN2LbgAjwgxb3h0dhC",
+     "title": "Crans Montana, si dimette il capo dei vigili del fuoco a un anno dalla strage: \"Troppo dolore\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://milano.repubblica.it/cronaca/2026/12/31/news/crans_david_vocat_comandante_vigili_fuoco_intervista-425838695/",
+     "title": "Crans, il comandante dei vigili del fuoco: “Dopo la strage lascio questo lavoro, troppo dolore”"
+    }
+   ],
+   "tema": "Attualità"
   },
   {
    "category": "italia",
@@ -200,63 +202,56 @@
     {
      "tema": "Governo Meloni",
      "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     }
    ],
    "area": "italia",
-   "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-   "summary": "Solo poche ore fa il Comune ha fatto rimuovere dal memoriale davanti al Constellation i teloni bianchi contestati dai familiari delle vittime. Nel rogo morirono 41 persone, 6 italiane. Tra i 115 feriti c’è chi è ancora in cura. In Svizzera sono 17 gli indagati, compresi i due proprietari del locale, ma si attende ancora il responso dei periti sulle cause dell’incendio. E restano da chiarire le…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
-   "pub_ts": 1798749757,
-   "n_sources": 9,
+   "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
+   "summary": "La politica si congeda dal 2026 con un plauso bipartisan attorno alle parole del presidente della Repubblica",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
+   "pub_ts": 1798752274,
+   "n_sources": 2,
    "documented": true,
    "sources": [
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
-     "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'"
-    },
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/la-russa-e-fontana-crans-montana-una-ferita-profonda-diritto-a-verita-e-giustizia_24a6f84d-6b90-40be-b6e4-d96338e024c3.html",
-     "title": "La Russa e Fontana, 'Crans-Montana una ferita profonda, diritto a verità e giustizia'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
+     "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/il-comune-crans-montana-oggi-rimuovera-il-telo-bianco-davanti-a-memoriale_b77fb1c6-d14f-4631-830c-8792b43a3626.html",
-     "title": "Il Comune Crans-Montana oggi rimuoverà il telo bianco davanti a memoriale"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/crans-montana-strage-svizzera-teli-memoriale_458wtulxzZVkPvow2Egwd2",
-     "title": "Crans Montana, rimossi i teli attorno al memoriale dopo le proteste"
-    },
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2026/12/messaggio-di-fine-anno-agli-italiani-del-capo-dello-stato-meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto-3f626aa5-a84a-410e-a109-617b098cb36b.html",
+     "title": "Meloni a Mattarella: \"Lavoriamo a un ordine mondiale basato su pace e diritto\""
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "italia",
+   "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»",
+   "summary": "Dopo la nomina di 18 commissari territoriali, il governatore lombardo avrebbe confidato a un amico di voler lasciare. Il retroscena del Foglio",
+   "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
+   "pub_ts": 1798740502,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
     {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/31/crans-montana-messaggio-giorgia-meloni-famiglie-vittime/",
-     "title": "Un anno dalla strage di Crans-Montana, Meloni alle famiglie delle vittime: «Non siete soli, l’Italia al vostro fianco per verità e giustizia»"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/incendio-crans-montana-anniversario-strage/",
-     "title": "Cosa è successo un anno dopo l’incendio di Crans-Montana"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/crans-montana-un-anno-dopo-strage-primo-capodanno-ragazzi-sopravvissuti-indagini-kxalw603",
-     "title": "Crans-Montana, un anno dopo la strage. Il primo Capodanno per i ragazzi sopravvissuti"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/incendio-crans-montana-meloni-vittime-notizie/8617132/",
-     "title": "Meloni alle famiglie delle vittime di Crans-Montana e ai sopravvissuti: “Non siete soli nella ricerca di verità e giustizia”"
+     "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
+     "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»"
     },
     {
      "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/crans-montana-lira-per-i-teloni-a-coprire-il-memoriale-ho-vomitato-e-il-comune-le-fa-smontare/",
-     "title": "Crans Montana, l’ira per i teloni a coprire il memoriale: “Ho vomitato”. E il Comune le fa smontare"
+     "link": "https://www.nicolaporro.it/politicoquotidiano/e-il-certificato-di-morte-della-lega-fontana-lo-sfogo-contro-salvini/",
+     "title": "“È tutto finito, è la morte della Lega”. Fontana, lo sfogo contro Salvini"
     }
    ],
-   "tema": "Attualità"
+   "tema": "Politica Italia"
   },
   {
    "category": "italia",
@@ -264,120 +259,23 @@
     {
      "tema": "Quirinale e Mattarella",
      "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
-    },
-    {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
     }
    ],
    "area": "italia",
-   "title": "Mattarella, il discorso integrale di fine anno",
-   "summary": "Quasi tredici minuti e mezzo di discorso. Un messaggio breve e asciutto quello che il presidente della Repubblica Sergio Mattarella ha voluto rivolgere al Paese nel tradizionale collegamento a reti unificate di Capodanno. Pace e umanità sono state le parole chiave, insieme alla condanna delle “politiche delle cannoniere” e della legge del più forte. Un…",
-   "link": "https://www.rainews.it/video/2026/12/mattarella-discorso-integrale-fine-anno-2026-71b5a136-8ee7-4962-b6e0-2e3ba73df36e.html",
-   "pub_ts": 1798750069,
-   "n_sources": 6,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/mattarella-discorso-integrale-fine-anno-2026-71b5a136-8ee7-4962-b6e0-2e3ba73df36e.html",
-     "title": "Mattarella, il discorso integrale di fine anno"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/mattarella-discorso-fine-anno-2026/",
-     "title": "Il video del discorso di fine anno di Sergio Mattarella"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/31/discorso-fine-anno-2026-mattarella-testo-integrale/",
-     "title": "Il testo integrale del discorso di fine anno di Sergio Mattarella"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/italia/mattarella-messaggio-fine-anno-testo-integrale-cosa-ha-detto-gg6lcq2p",
-     "title": "«La speranza più forte è nel nostro senso di umanità»: il messaggio di fine anno di Mattarella"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/discorso-mattarella-capodanno-video-notizie/8617201/",
-     "title": "Il ricordo per le vittime di Crans, gli eccessi dell’intelligenza artificiale e i giovani come filo conduttore: il video integrale del discorso di Mattarella"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/re-mattarella-ci-fa-la-12esima-predica-il-discorso-di-capodanno/",
-     "title": "Re Mattarella ci fa la 12esima predica: il discorso di Capodanno"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "italia",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
-   "summary": "“Mentre il mondo è attratto da ciò che è potente, ricco ed efficiente“, la Chiesa è chiamata capovolgere questa logica e “a convertire il suo modo di pensare e di giudicare secondo la logica di colui che per rivestirci si è spogliato e per arricchirci si è fatto povero“. Sono le parole pronunciate da Papa…",
-   "link": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
-   "pub_ts": 1798747200,
-   "n_sources": 4,
-   "documented": true,
+   "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
+   "summary": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+   "pub_ts": 1798752292,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
-     "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_5bce1932-3715-4d6f-b1e7-13240c2be9da.html",
-     "title": "Il Papa, 'guardiamo il mondo dal basso, con gli occhi di chi soffre'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/maratona/2026/12/il-papa-e-i-riti-per-il-nuovo-anno-te-deum-in-san-pietro-messa-per-la-pace-653ca5e9-8f23-47b6-9579-52bbd894506f.html",
-     "title": "Il Papa e il nuovo anno: \"Tenere viva la speranza, guardare al contrasto fra umili e potenti\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/papa-leone-te-deum-chiesa-notizie/8617154/",
-     "title": "Papa Leone al Te Deum di fine anno: “Mondo attratto da potere e ricchezza. Dobbiamo guardare con gli occhi di chi soffre”"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+     "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'"
     }
    ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "italia",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Donna di 80 anni uccisa a martellate nel Barese, il marito ha confessato",
-   "summary": "Una donna, Vincenza Luiso, di 80 anni, è stata uccisa dal marito, di 82, a Cassano delle Murge, in provincia di Bari. L’omicidio è avvenuto poco prima delle 11. Secondo una prima ricostruzione, l’uomo avrebbe colpito la moglie alla testa con un martello mentre era seduta in cucina. L’arma è stata trovata accanto al corpo.…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_31d9c8d3-5990-4713-b2a2-ee3d801a2b38.html",
-   "pub_ts": 1798728049,
-   "n_sources": 4,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_31d9c8d3-5990-4713-b2a2-ee3d801a2b38.html",
-     "title": "Donna di 80 anni uccisa a martellate nel Barese, il marito ha confessato"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/31/bari-cassano-delle-murge-donna-80-anni-uccisa-martellate-marito-confessa/",
-     "title": "Cassano delle Murge, donna di 80 anni presa a martellate e uccisa in casa: confessa il marito 82enne"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/82enne-uccide-moglie-tragedia-a-cassano-murge-0ee90330-0536-4526-9955-8856958490b9.html",
-     "title": "82enne uccide moglie a martellate e confessa il delitto"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/omicidio-cassano-murge-anziana-martellate-notizie/8616995/",
-     "title": "Donna di 80 anni uccisa a martellate nel Barese: il marito ha confessato"
-    }
-   ],
-   "tema": "Attualità"
+   "tema": "Politica Italia"
   },
   {
    "category": "italia",
@@ -387,32 +285,22 @@
      "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     },
     {
-     "tema": "Intelligenza artificiale",
-     "testo": "OpenAI è la società americana di ChatGPT, il chatbot che nel 2022 ha reso popolare l'intelligenza artificiale generativa. Oggi competono con lei Google, Anthropic, Meta e altri, con investimenti enormi in chip e data center."
+     "tema": "Guerra in Ucraina",
+     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
     }
    ],
    "area": "italia",
-   "title": "Mattarella: \"Stagione difficile. No alla politica delle cannoniere e del colonialismo\"",
-   "summary": "La condanna del “nuovo colonialismo” e della “politica delle cannoniere”, con i Paesi più forti che “si spartiscono i Continenti”. Il richiamo diretto alla pace, concepita non come un concetto vago e non come “vassallaggio”. E poi un appello ai giovani, i più turbati dai tempi drammatici che viviamo, con un invito a esprimere e…",
-   "link": "https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html",
-   "pub_ts": 1798746240,
-   "n_sources": 3,
-   "documented": true,
+   "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
+   "summary": "",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
+   "pub_ts": 1798737898,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html",
-     "title": "Mattarella: \"Stagione difficile. No alla politica delle cannoniere e del colonialismo\""
-    },
-    {
-     "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/mattarella-no-politica-cannoniere-e-un-nuovo-colonialismo-AJ5Kys1C",
-     "title": "Mattarella: no alla politica delle cannoniere e a un nuovo colonialismo"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/31/mattarella-tornati-indietro-alla-politica-delle-cannoniere-e-nuovo-colonialismo-pace-non-va-confusa-con-vassallaggio/8617183/",
-     "title": "Mattarella: “Siamo tornati alla politica delle cannoniere e a forme di nuovo colonialismo. Non accettiamo che Paesi forti si spartiscano i Continenti. La pace non è vassallaggio”"
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
+     "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe"
     }
    ],
    "tema": "Politica Italia"
@@ -421,100 +309,71 @@
    "category": "locale",
    "contesto": [
     {
-     "tema": "Bressanone",
-     "testo": "Bressanone (Brixen) è la più antica città del Tirolo, nella Valle Isarco, a circa 40 chilometri da Bolzano. Ha circa 22.000 abitanti, è sede vescovile e universitaria (Libera Università di Bolzano) e ai suoi piedi si trova la stazione sciistica della Plose."
-    }
-   ],
-   "area": null,
-   "title": "Software sanità, nuova interrogazione",
-   "summary": "Ploner (Team K) presenta un&#039;interrogazione con 14 domande. Il lungo percorso per collegare le cliniche convenzionate. L&#039;Asl: a Bressanone si usa NGH",
-   "link": "https://salto.bz/it/article/31122026/software-sanita-la-rivolta-si-allarga",
-   "pub_ts": 1798707695,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/31122026/software-sanita-la-rivolta-si-allarga",
-     "title": "Software sanità, nuova interrogazione"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic",
-   "summary": "Guerra eccezionale secondo, Crippa quinto dopo una caduta",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_427ef7c2-2442-4668-9aea-e4339b037d5c.html",
-   "pub_ts": 1798724000,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_427ef7c2-2442-4668-9aea-e4339b037d5c.html",
-     "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/sport/2026/sempre-piu-straordinadia-alla-boclassic-la-fuoriclasse-nonesa-vince-per-la-quarta-volta-di-fila-ed-entra-nella-storia-della-kermesse-bolzanina",
-     "title": "Sempre più \"StraordiNadia\" alla BOclassic: la fuoriclasse nonesa vince per la quarta volta di fila ed entra nella storia della kermesse bolzanina"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [
-    {
      "tema": "Alto Adige e autonomia",
      "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
     }
    ],
    "area": null,
-   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
-   "summary": "SESTO. \"What a year it has been!\", che anno è stato.",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-   "pub_ts": 1798718004,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Trentino-Alto Adige",
-     "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-     "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850"
-    },
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/societa/2026/sinner-bilancio-stagione-infortunio-ginocchio-tennis",
-     "title": "\"Che anno è stato!\". Sinner saluta il 2026 tra i trionfi e il ginocchio operato: \"Non è andata proprio come speravamo, ma mi sento fortunato\""
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Più è radicale, meglio è",
-   "summary": "Dopo Marine Le Pen e Jean-Luc Mélenchon, un terzo radicale è ormai diventato il favorito nella corsa alla presidenza francese: David Lisnard.",
-   "link": "https://salto.bz/it/article/30122026/je-radikaler-umso-besser",
-   "pub_ts": 1798742835,
+   "title": "#Per_Giorno_Libero",
+   "summary": "Ogni secondo venerdì nuove ridipinture su temi altoatesini.",
+   "link": "https://salto.bz/it/zumfreitag2027",
+   "pub_ts": 1798758000,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/je-radikaler-umso-besser",
-     "title": "Je radikaler, umso besser"
+     "link": "https://salto.bz/it/zumfreitag2027",
+     "title": "#Zum_Frei_Tag"
     }
    ],
    "lingua": "de",
-   "title_orig": "Je radikaler, umso besser",
-   "summary_orig": "Nach Marine Le Pen und Jean-Luc Mélenchon ist nun ein dritter Radikaler zum Favoriten im Rennen um die französische Präsidentschaft aufgestiegen: David Lisnard.",
+   "title_orig": "#Zum_Frei_Tag",
+   "summary_orig": "Jeden zweiten Freitag neue Übermalungen zu Südtiroler Themen.",
    "tradotto": true
   },
   {
    "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "E' la miscela che conta",
+   "summary": "Guarda e ascolta! Una recensione SALTO dal punto di vista del reparto video e podcast. Nel 2026 c'era molto da vedere e sempre qualcosa per le orecchie. <img caricamento=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&itok=5Zewhvr4\" larghezza=\"800\" altezza=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
+   "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
+   "pub_ts": 1798711822,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
+     "title": "Die Mischung macht's"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Die Mischung macht's",
+   "summary_orig": "Schauen und hören Sie! Ein SALTO-Rückblick aus der Perspektive der Video- und Podcastabteilung. 2026 gab es einiges zu sehen und immer wieder etwas auf und für die Ohren. <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&amp;itok=5Zewhvr4\" width=\"800\" height=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Ringraziamenti & Neustart",
+   "summary": "Il CdA di Demos 2.0 ringrazia Simonetta Nardin per il lavoro svolto alla guida di SALTO. Außerdem wünschen wir dem neuen Chefredakteur Martin Hanni viel Erfolg! <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/simonetta_nardin_martin_hanni_salto.png?h=8abcec71&amp;itok=jhaXihQf\" width=\"800\" height=\"500\" alt=\"simonetta_nardin_martin_hanni_salto.png\"…",
+   "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
+   "pub_ts": 1798708542,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
+     "title": "Ringraziamenti & Neustart"
+    }
+   ]
+  },
+  {
+   "category": "locale",
    "contesto": [
     {
      "tema": "Alto Adige e autonomia",
@@ -522,26 +381,120 @@
     }
    ],
    "area": null,
-   "title": "“Il punto critico è…”",
-   "summary": "Il governatore regionale Arno Kompatscher critica la compatibilità di Michl Ebner del suo caporedattore con la sua carica di presidente della Camera di commercio.",
-   "link": "https://salto.bz/it/article/30122026/der-kritische-punkt-ist",
-   "pub_ts": 1798713418,
+   "title": "Echi 2026",
+   "summary": "Dieci storie musicali da SALTO: ritratti, interviste e resoconti tra l'Alto Adige, l'Italia, Berlino e i principali palcoscenici del mondo, raccolti per la lettura.",
+   "link": "https://salto.bz/it/article/29122026/nachklang-2026",
+   "pub_ts": 1798704000,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/der-kritische-punkt-ist",
-     "title": "„Der kritische Punkt ist ...“"
+     "link": "https://salto.bz/it/article/29122026/nachklang-2026",
+     "title": "Nachklang 2026"
     }
    ],
    "lingua": "de",
-   "title_orig": "„Der kritische Punkt ist ...“",
-   "summary_orig": "Landeshauptmann Arno Kompatscher kritisiert Michl Ebners Vereinbarkeit seiner Chefredaktionen mit seiner Rolle als Präsident der Handelskammer.",
+   "title_orig": "Nachklang 2026",
+   "summary_orig": "Zehn Musikgeschichten von SALTO – Porträts, Interviews und Berichte zwischen Südtirol, Italien, Berlin und den großen Bühnen der Welt, gesammelt zum Nachlesen.",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Rapporti sull'esperienza nel parlamento regionale",
+   "summary": "Raja Shahed e Nicola Carbone sono intervenuti al Parlamento regionale su invito del presidente del Parlamento regionale Angelo Gennaccaro. Il discorso di Shahed può essere letto su SALTO.",
+   "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
+   "pub_ts": 1798703361,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
+     "title": "Erfahrungsberichte im Landtag"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Erfahrungsberichte im Landtag",
+   "summary_orig": "Raja Shahed und Nicola Carbone sprachen auf Einladung von Landtagspräsident Angelo Gennaccaro im Landtag. Die Rede von Shahed gibt es auf SALTO zum Nachlesen.",
    "tradotto": true
   },
   {
    "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Social, stretta per i minori in California. Rifiutato ricorso Big Tech: nuove regole dall’1 gennaio",
+   "summary": "Google, Meta e TikTok volevano bloccare l’entrata in vigore dei nuovi vincoli. Intanto Snapchat pagherà 500 milioni di dollari per chiudere una disputa con 39 Stati Usa. La piattaforma era stata accusata di creare dipendenza ai giovanissimi",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/31/news/social_minori_california_sentenza_rifiuto_ricorso_big_tech-425837831/?rss",
+   "pub_ts": 1798713656,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Tecnologia",
+     "link": "https://www.repubblica.it/tecnologia/2026/12/31/news/social_minori_california_sentenza_rifiuto_ricorso_big_tech-425837831/?rss",
+     "title": "Social, stretta per i minori in California. Rifiutato ricorso Big Tech: nuove regole dall’1 gennaio"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Anthropic ha rilevato e bloccato un accesso ai sistemi interni",
+   "summary": "Anthropic ha rilevato e bloccato diversi tentativi di accesso ai sistemi interni, evitando il furto di dati, come è invece accaduto per Google.",
+   "link": "https://www.punto-informatico.it/anthropic-rilevato-bloccato-accesso-sistemi-interni/",
+   "pub_ts": 1798725111,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/anthropic-rilevato-bloccato-accesso-sistemi-interni/",
+     "title": "Anthropic ha rilevato e bloccato un accesso ai sistemi interni"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Dipendenza social: Google, Meta e TikTok devono rispettare la legge",
+   "summary": "Un giudice del tribunale di San Jose ha respinto il ricorso di Google, Meta e TikTok, quindi dovranno rimuovere le funzionalità che creano dipendenza,",
+   "link": "https://www.punto-informatico.it/dipendenza-social-google-meta-tiktok-devono-rispettare-legge/",
+   "pub_ts": 1798718399,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/dipendenza-social-google-meta-tiktok-devono-rispettare-legge/",
+     "title": "Dipendenza social: Google, Meta e TikTok devono rispettare la legge"
+    }
+   ]
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok",
+   "summary": "Secondo il New York Times, gli ingegneri di SpaceX hanno utilizzato i modelli Claude di Anthropic per addestrare Grok (tecnica nota come distillazione).",
+   "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
+   "pub_ts": 1798709897,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Punto Informatico",
+     "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
+     "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
    "contesto": [
     {
      "tema": "Intelligenza artificiale",
@@ -549,135 +502,17 @@
     }
    ],
    "area": null,
-   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
-   "summary": "Un'Autorità indipendente, reattori certificati in serie e compensazioni ai Comuni a carico degli operatori. La bozza del decreto è attesa a gennaio in Consiglio dei ministri",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
-   "pub_ts": 1798733484,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
-     "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027"
-    },
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/il-2027-che-ci-aspetta-con-lai-stiamo-cambiando-anche-noi/",
-     "title": "Il 2027 che ci aspetta: con l’AI, stiamo cambiando anche noi"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/il-nucleare-torna-in-italia-ecco-che-cosa-cambiera-nel-2027/",
-     "title": "Il nucleare torna in Italia: ecco che cosa cambierà nel 2027"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
-   "summary": "Media, scovata funzione su Android e iOs, temporanea come per altre festività",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
-   "pub_ts": 1798724311,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
-     "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
-   "summary": "Manager conferma i piani per HarmonyOs, obiettivo è 30 milioni di utenti entro cinque anni",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/31/huawei-sfidera-apple-e-android-fuori-dalla-cina.-e-in-patria-ha-gia-superato_2c92d72b-2ea5-4285-a6b6-7dd0533b1c0c.html",
-   "pub_ts": 1798713474,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Tecnologia",
-     "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/31/huawei-sfidera-apple-e-android-fuori-dalla-cina.-e-in-patria-ha-gia-superato_2c92d72b-2ea5-4285-a6b6-7dd0533b1c0c.html",
-     "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone"
-    }
-   ]
-  },
-  {
-   "category": "tech",
-   "contesto": [],
-   "area": null,
-   "title": "Apple TV: prova gratuita di 7 giorni e tutte le formule per averlo gratis o incluso",
-   "summary": "Dall'abbonamento singolo ad Apple One e Studenti: tutte le strade ufficiali per pagare meno Apple TV.",
-   "link": "https://www.punto-informatico.it/apple-tv-prova-gratuita-di-7-giorni-e-tutte-le-formule-per-averlo-gratis-o-incluso/",
-   "pub_ts": 1798729368,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/apple-tv-prova-gratuita-di-7-giorni-e-tutte-le-formule-per-averlo-gratis-o-incluso/",
-     "title": "Apple TV: prova gratuita di 7 giorni e tutte le formule per averlo gratis o incluso"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri",
-   "summary": "Iss, effetto chiusura scuole. 832mila in più a letto in una settimana. Covid pesa sugli anziani",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
-   "pub_ts": 1798721263,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Salute",
-     "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
-     "title": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Capodanno, cenone salato: 250 milioni di spesa in più",
-   "summary": "I prezzi aumentano, i consumi no. Gli agrumi sono sempre più cari, ma i produttori guadagnano sempre meno",
-   "link": "https://www.rainews.it/video/2026/12/capodanno-cenone-salato-rincari-spenderemo-250-milioni-in-piu-agrumi-magini-tg3-fc96e177-89cc-4310-9d52-665806c0a4be.html",
-   "pub_ts": 1798742040,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2026/12/capodanno-cenone-salato-rincari-spenderemo-250-milioni-in-piu-agrumi-magini-tg3-fc96e177-89cc-4310-9d52-665806c0a4be.html",
-     "title": "Capodanno, cenone salato: 250 milioni di spesa in più"
-    }
-   ]
-  },
-  {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Quattordici tavole per il prossimo giro del Sole",
-   "summary": "Niente dodici mesi: il calendario 2027 dell’Inaf ha quattordici tavole, e ognuna dura il tempo che il Sole impiega ad attraversare una costellazione. Si parte dal Sagittario e al Sagittario si ritorna, passando per Ofiuco, che gli oroscopi ignorano. Ad accompagnare i giorni, le immagini di grandi telescopi da terra e dallo spazio. Il calendario è disponibile in versione digitale",
-   "link": "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
-   "pub_ts": 1798732246,
+   "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai",
+   "summary": "Non soltanto analizzare i dati astronomici, ma anche suggerire agli scienziati quali fenomeni celesti osservare e come farlo. È il nuovo approccio all’intelligenza artificiale proposto per affrontare le sfide scientifiche del Vera C. Rubin Observatory in un articolo pubblicato su Nature Astronomy, firmato da un team internazionale di ricerca con la partecipazione dell’Istituto nazionale di…",
+   "link": "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
+   "pub_ts": 1798714728,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Media INAF",
-     "link": "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
-     "title": "Quattordici tavole per il prossimo giro del Sole"
+     "link": "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
+     "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai"
     }
    ]
   },
@@ -690,22 +525,50 @@
     }
    ],
    "area": null,
-   "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
-   "summary": "La decisione arriva dopo un audit interno all’azienda che ha fatto luce sul caso dell’intervista ad Alberto Ravagnani e sulle testimonianze di alcuni dipendenti che riportavano un clima di lavoro tossico dentro al programma di Rai 2",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
-   "pub_ts": 1798669549,
+   "title": "Premio Tenco, il 2 gennaio su Rai1 lo speciale dedicato all'edizione 2026",
+   "summary": "Lo speciale della 49esima edizione su Rai 1, sabato 2 gennaio",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/premio-tenco-il-2-gennaio-su-rai1-lo-speciale-dedicato-alledizione-2026_ea5a0801-0d3e-4e9c-ac45-44360f0a8c3b.html",
+   "pub_ts": 1798763580,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
-     "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/premio-tenco-il-2-gennaio-su-rai1-lo-speciale-dedicato-alledizione-2026_ea5a0801-0d3e-4e9c-ac45-44360f0a8c3b.html",
+     "title": "Premio Tenco, il 2 gennaio su Rai1 lo speciale dedicato all'edizione 2026"
     },
     {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/fatti/rai-sospende-bellama-diaco-iniziative-disciplinari-cosa-e-successo-fi6bncc8",
-     "title": "La Rai sospende BellaMà e avvia iniziative disciplinari. Diaco: «Le esperienze più dolorose servono a crescere»"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2027/01/premio-tenco-flaco-biondini-tra-le-note-con-guccini-e-diritti-umani--8460367e-85c4-4fa9-ba26-1ea82624b2de.html",
+     "title": "Premio Tenco, \"Flaco\" Biondini tra le note con Guccini e diritti umani"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [
+    {
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
+    }
+   ],
+   "area": null,
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
+   "pub_ts": 1798725600,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2026/12/31/giovedi-31-dicembre-3/",
+     "title": "Giovedì 31 dicembre"
     }
    ]
   },
@@ -713,271 +576,225 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright",
-   "summary": "Da Capodanno 'liberi' anche Charlot, l'elefantino Babar e la canzone di Casablanca",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_bf517ad2-d7b9-4b90-b42a-9f9cd9fa3dfd.html",
-   "pub_ts": 1798653456,
-   "n_sources": 2,
-   "documented": true,
+   "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
+   "summary": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
+   "pub_ts": 1798732313,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
      "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_bf517ad2-d7b9-4b90-b42a-9f9cd9fa3dfd.html",
-     "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright"
-    },
-    {
-     "name": "ANSA Cinema",
-     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_e9ef66e0-d109-4bab-87e8-30e3758abcef.html",
-     "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "L'Aquila Capitale italiana della Cultura, oltre 1.000 eventi in un anno",
-   "summary": "Intervista al sindaco, 'resta eredità immateriale, nessun contraccolpo per il 2027'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/laquila-capitale-italiana-della-cultura-oltre-1.000-eventi-in-un-anno_11b4502e-2caa-44f2-a20d-d8ee226c7467.html",
-   "pub_ts": 1798634206,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/laquila-capitale-italiana-della-cultura-oltre-1.000-eventi-in-un-anno_11b4502e-2caa-44f2-a20d-d8ee226c7467.html",
-     "title": "L'Aquila Capitale italiana della Cultura, oltre 1.000 eventi in un anno"
-    },
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/laquila-chiude-lanno-della-cultura-la-citta-e-diventata-un-brand_76a2ada2-963d-4804-a6c5-62566eadf44c.html",
-     "title": "L'Aquila chiude l'anno della cultura, 'la città è diventata un brand'"
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
+     "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore"
     }
    ]
   }
  ],
  "articles": [
   {
-   "title": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
-   "description": "«Circa 60 persone» potrebbero aver perso la vita dopo che una valanga di neve ha colpito un villaggio nella regione del Kashmir amministrata dall’India: lo ha dichiarato il ministro capo...",
-   "pub_ts": 1798736124,
-   "source": "ANSA",
+   "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
+   "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
+   "description": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
+   "pub_ts": 1798761600,
+   "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "I video dello scambio di prigionieri di San Silvestro tra Russia e Ucraina",
-   "link": "https://www.rainews.it/video/2026/12/i-video-dello-scambio-di-prigionieri-di-san-silvestro-tra-russia-e-ucraina-d697731c-3f62-4c73-bf6c-0fc0c54c7c49.html",
-   "description": "La tregua di Capodanno tra Russia e Ucraina entrata in vigore alle 22 italiane è già stata violata. A Kharkiv un drone russo ha colpito un’auto privata uccidendo un bambino e ferendo il padre e un altro figlio. L’attacco è stato denunciato dal sindaco della città, Igor Terekhov, che ha riferito su Telegram dell’impatto di…",
-   "pub_ts": 1798732460,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Fuochi d'artificio venduti a minori, 3 denunciati a Brunico",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/31/fuochi-dartificio-venduti-a-minori-3-denunciati-a-brunico_59341945-0cba-4699-a80b-01acffebe83d.html",
-   "description": "Oltre un milione di persone lungo la baia per uno degli spettacoli più attesi al mondo. La pioggia non ferma la festa: nove tonnellate di fuochi pirotecnici hanno acceso il cielo sopra l’Harbour Bridge e l’Opera House",
-   "pub_ts": 1798730499,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/turchia-almeno-23-morti-e-25-feriti-in-un-incidente-dautobus_ff3d3dd4-b2b7-459c-ae95-bcba650b00ef.html",
-   "description": "(Adnkronos) - L'autobus diretto a Tbilisi, in Georgia, è precipitato in un dirupo di circa 50 metri dopo essere uscito di strada a causa del ghiaccio",
-   "pub_ts": 1798701384,
+   "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+   "description": "La misura \"entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register\" precisa la Casa Bianca",
+   "pub_ts": 1798759980,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Sole e mare tropicale, l'ultimo dell'anno a Palermo",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/sole-e-mare-tropicale-lultimo-dellanno-a-palermo_028f720f-a4f2-4d11-8260-9410612c87d2.html",
-   "description": "Come altre decine di migliaia di persone, Lina vive al Cairo in fuga da bombe, fame e devastazione. I suoi parenti vivono ancora nella Striscia",
-   "pub_ts": 1798741380,
-   "source": "ANSA Cronaca",
+   "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
+   "description": "L'ex consorte del fondatore di Forza Italia ha preso parte a un viaggio organizzato dai Radicali: «Putin giocava con il mio cane Dudù»",
+   "pub_ts": 1798737723,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
-   "description": "Solo poche ore fa il Comune ha fatto rimuovere dal memoriale davanti al Constellation i teloni bianchi contestati dai familiari delle vittime. Nel rogo morirono 41 persone, 6 italiane. Tra i 115 feriti c’è chi è ancora in cura. In Svizzera sono 17 gli indagati, compresi i due proprietari del locale, ma si attende ancora il responso dei periti sulle cause dell’incendio. E restano da chiarire le…",
-   "pub_ts": 1798749757,
+   "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
+   "description": "Il rito martedì scorso a Ulaanbaatar. Nominato decimo Jebtsundamba Khutuktu, il bimbo, vestito coi vivaci abiti buddisti rossi, è stato omaggiato con sciarpe cerimoniali, scritture e altre offerte religiose. Ma il rito ha causato la protesta cinese",
+   "pub_ts": 1798726320,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
+   "description": "Baghaei, 'bugia degli israeliani a Washington, che la usa come pretesto'",
+   "pub_ts": 1798769648,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia",
+   "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
+   "description": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita. Ho incontrato i familiari e i feriti, mi hanno ringraziato”",
+   "pub_ts": 1798743318,
+   "source": "Open",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
+   "description": "La politica si congeda dal 2026 con un plauso bipartisan attorno alle parole del presidente della Repubblica",
+   "pub_ts": 1798752274,
+   "source": "ANSA Politica",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»",
+   "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
+   "description": "Dopo la nomina di 18 commissari territoriali, il governatore lombardo avrebbe confidato a un amico di voler lasciare. Il retroscena del Foglio",
+   "pub_ts": 1798740502,
+   "source": "Open",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+   "description": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
+   "pub_ts": 1798752292,
    "source": "ANSA",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Mattarella, il discorso integrale di fine anno",
-   "link": "https://www.rainews.it/video/2026/12/mattarella-discorso-integrale-fine-anno-2026-71b5a136-8ee7-4962-b6e0-2e3ba73df36e.html",
-   "description": "Quasi tredici minuti e mezzo di discorso. Un messaggio breve e asciutto quello che il presidente della Repubblica Sergio Mattarella ha voluto rivolgere al Paese nel tradizionale collegamento a reti unificate di Capodanno. Pace e umanità sono state le parole chiave, insieme alla condanna delle “politiche delle cannoniere” e della legge del più forte. Un…",
-   "pub_ts": 1798750069,
-   "source": "Rai News",
+   "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
+   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
+   "description": "",
+   "pub_ts": 1798737898,
+   "source": "ANSA Politica",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
-   "link": "https://www.ansa.it/vaticano/notizie/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_1d8d7ce4-95e2-4c32-b427-996c774c5aad.html",
-   "description": "“Mentre il mondo è attratto da ciò che è potente, ricco ed efficiente“, la Chiesa è chiamata capovolgere questa logica e “a convertire il suo modo di pensare e di giudicare secondo la logica di colui che per rivestirci si è spogliato e per arricchirci si è fatto povero“. Sono le parole pronunciate da Papa…",
-   "pub_ts": 1798747200,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Donna di 80 anni uccisa a martellate nel Barese, il marito ha confessato",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_31d9c8d3-5990-4713-b2a2-ee3d801a2b38.html",
-   "description": "Una donna, Vincenza Luiso, di 80 anni, è stata uccisa dal marito, di 82, a Cassano delle Murge, in provincia di Bari. L’omicidio è avvenuto poco prima delle 11. Secondo una prima ricostruzione, l’uomo avrebbe colpito la moglie alla testa con un martello mentre era seduta in cucina. L’arma è stata trovata accanto al corpo.…",
-   "pub_ts": 1798728049,
-   "source": "ANSA Cronaca",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Mattarella: \"Stagione difficile. No alla politica delle cannoniere e del colonialismo\"",
-   "link": "https://www.rainews.it/articoli/2026/12/mattarella-il-discorso-di-fine-anno-in-diretta-60c6e8c1-c275-4df1-9ba0-efb4f29eddb4.html",
-   "description": "La condanna del “nuovo colonialismo” e della “politica delle cannoniere”, con i Paesi più forti che “si spartiscono i Continenti”. Il richiamo diretto alla pace, concepita non come un concetto vago e non come “vassallaggio”. E poi un appello ai giovani, i più turbati dai tempi drammatici che viviamo, con un invito a esprimere e…",
-   "pub_ts": 1798746240,
-   "source": "Rai News",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Software sanità, nuova interrogazione",
-   "link": "https://salto.bz/it/article/31122026/software-sanita-la-rivolta-si-allarga",
-   "description": "Ploner (Team K) presenta un&#039;interrogazione con 14 domande. Il lungo percorso per collegare le cliniche convenzionate. L&#039;Asl: a Bressanone si usa NGH",
-   "pub_ts": 1798707695,
+   "title": "#Per_Giorno_Libero",
+   "link": "https://salto.bz/it/zumfreitag2027",
+   "description": "Ogni secondo venerdì nuove ridipinture su temi altoatesini.",
+   "pub_ts": 1798758000,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_427ef7c2-2442-4668-9aea-e4339b037d5c.html",
-   "description": "Guerra eccezionale secondo, Crippa quinto dopo una caduta",
-   "pub_ts": 1798724000,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "In Alto Adige il 2026 è stato l'anno più caldo dal 1850",
-   "link": "https://www.ansa.it/trentino/notizie/2026/12/30/in-alto-adige-il-2026-e-stato-lanno-piu-caldo-dal-1850_05e1cd0d-897c-447e-8bf1-c03a81e03ec7.html",
-   "description": "SESTO. \"What a year it has been!\", che anno è stato.",
-   "pub_ts": 1798718004,
-   "source": "ANSA Trentino-Alto Adige",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Più è radicale, meglio è",
-   "link": "https://salto.bz/it/article/30122026/je-radikaler-umso-besser",
-   "description": "Dopo Marine Le Pen e Jean-Luc Mélenchon, un terzo radicale è ormai diventato il favorito nella corsa alla presidenza francese: David Lisnard.",
-   "pub_ts": 1798742835,
+   "title": "E' la miscela che conta",
+   "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
+   "description": "Guarda e ascolta! Una recensione SALTO dal punto di vista del reparto video e podcast. Nel 2026 c'era molto da vedere e sempre qualcosa per le orecchie. <img caricamento=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&itok=5Zewhvr4\" larghezza=\"800\" altezza=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
+   "pub_ts": 1798711822,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "“Il punto critico è…”",
-   "link": "https://salto.bz/it/article/30122026/der-kritische-punkt-ist",
-   "description": "Il governatore regionale Arno Kompatscher critica la compatibilità di Michl Ebner del suo caporedattore con la sua carica di presidente della Camera di commercio.",
-   "pub_ts": 1798713418,
+   "title": "Ringraziamenti & Neustart",
+   "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
+   "description": "Il CdA di Demos 2.0 ringrazia Simonetta Nardin per il lavoro svolto alla guida di SALTO. Außerdem wünschen wir dem neuen Chefredakteur Martin Hanni viel Erfolg! <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/simonetta_nardin_martin_hanni_salto.png?h=8abcec71&amp;itok=jhaXihQf\" width=\"800\" height=\"500\" alt=\"simonetta_nardin_martin_hanni_salto.png\"…",
+   "pub_ts": 1798708542,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
-   "description": "Un'Autorità indipendente, reattori certificati in serie e compensazioni ai Comuni a carico degli operatori. La bozza del decreto è attesa a gennaio in Consiglio dei ministri",
-   "pub_ts": 1798733484,
-   "source": "ANSA Cultura",
+   "title": "Echi 2026",
+   "link": "https://salto.bz/it/article/29122026/nachklang-2026",
+   "description": "Dieci storie musicali da SALTO: ritratti, interviste e resoconti tra l'Alto Adige, l'Italia, Berlino e i principali palcoscenici del mondo, raccolti per la lettura.",
+   "pub_ts": 1798704000,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Rapporti sull'esperienza nel parlamento regionale",
+   "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
+   "description": "Raja Shahed e Nicola Carbone sono intervenuti al Parlamento regionale su invito del presidente del Parlamento regionale Angelo Gennaccaro. Il discorso di Shahed può essere letto su SALTO.",
+   "pub_ts": 1798703361,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Social, stretta per i minori in California. Rifiutato ricorso Big Tech: nuove regole dall’1 gennaio",
+   "link": "https://www.repubblica.it/tecnologia/2026/12/31/news/social_minori_california_sentenza_rifiuto_ricorso_big_tech-425837831/?rss",
+   "description": "Google, Meta e TikTok volevano bloccare l’entrata in vigore dei nuovi vincoli. Intanto Snapchat pagherà 500 milioni di dollari per chiudere una disputa con 39 Stati Usa. La piattaforma era stata accusata di creare dipendenza ai giovanissimi",
+   "pub_ts": 1798713656,
+   "source": "Repubblica Tecnologia",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
-   "description": "Media, scovata funzione su Android e iOs, temporanea come per altre festività",
-   "pub_ts": 1798724311,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
-   "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/31/huawei-sfidera-apple-e-android-fuori-dalla-cina.-e-in-patria-ha-gia-superato_2c92d72b-2ea5-4285-a6b6-7dd0533b1c0c.html",
-   "description": "Manager conferma i piani per HarmonyOs, obiettivo è 30 milioni di utenti entro cinque anni",
-   "pub_ts": 1798713474,
-   "source": "ANSA Tecnologia",
-   "source_priority": 1,
-   "section": "tech"
-  },
-  {
-   "title": "Apple TV: prova gratuita di 7 giorni e tutte le formule per averlo gratis o incluso",
-   "link": "https://www.punto-informatico.it/apple-tv-prova-gratuita-di-7-giorni-e-tutte-le-formule-per-averlo-gratis-o-incluso/",
-   "description": "Dall'abbonamento singolo ad Apple One e Studenti: tutte le strade ufficiali per pagare meno Apple TV.",
-   "pub_ts": 1798729368,
+   "title": "Anthropic ha rilevato e bloccato un accesso ai sistemi interni",
+   "link": "https://www.punto-informatico.it/anthropic-rilevato-bloccato-accesso-sistemi-interni/",
+   "description": "Anthropic ha rilevato e bloccato diversi tentativi di accesso ai sistemi interni, evitando il furto di dati, come è invece accaduto per Google.",
+   "pub_ts": 1798725111,
    "source": "Punto Informatico",
    "source_priority": 1,
    "section": "tech"
   },
   {
-   "title": "Influenza, casi in lieve calo ma più accessi al Pronto soccorso e ricoveri",
-   "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/31/influenza-iss-casi-in-lieve-calo-ma-piu-accessi-a-pronto-soccorso-e-ricoveri_2176fdfc-e622-486d-abe9-2335d2b5f024.html",
-   "description": "Iss, effetto chiusura scuole. 832mila in più a letto in una settimana. Covid pesa sugli anziani",
-   "pub_ts": 1798721263,
-   "source": "ANSA Salute",
+   "title": "Dipendenza social: Google, Meta e TikTok devono rispettare la legge",
+   "link": "https://www.punto-informatico.it/dipendenza-social-google-meta-tiktok-devono-rispettare-legge/",
+   "description": "Un giudice del tribunale di San Jose ha respinto il ricorso di Google, Meta e TikTok, quindi dovranno rimuovere le funzionalità che creano dipendenza,",
+   "pub_ts": 1798718399,
+   "source": "Punto Informatico",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "tech"
   },
   {
-   "title": "Capodanno, cenone salato: 250 milioni di spesa in più",
-   "link": "https://www.rainews.it/video/2026/12/capodanno-cenone-salato-rincari-spenderemo-250-milioni-in-piu-agrumi-magini-tg3-fc96e177-89cc-4310-9d52-665806c0a4be.html",
-   "description": "I prezzi aumentano, i consumi no. Gli agrumi sono sempre più cari, ma i produttori guadagnano sempre meno",
-   "pub_ts": 1798742040,
-   "source": "Rai News",
+   "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok",
+   "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
+   "description": "Secondo il New York Times, gli ingegneri di SpaceX hanno utilizzato i modelli Claude di Anthropic per addestrare Grok (tecnica nota come distillazione).",
+   "pub_ts": 1798709897,
+   "source": "Punto Informatico",
    "source_priority": 1,
-   "section": "scienza"
+   "section": "tech"
   },
   {
-   "title": "Quattordici tavole per il prossimo giro del Sole",
-   "link": "https://www.media.inaf.it/2026/12/31/calendario-inaf-2027/",
-   "description": "Niente dodici mesi: il calendario 2027 dell’Inaf ha quattordici tavole, e ognuna dura il tempo che il Sole impiega ad attraversare una costellazione. Si parte dal Sagittario e al Sagittario si ritorna, passando per Ofiuco, che gli oroscopi ignorano. Ad accompagnare i giorni, le immagini di grandi telescopi da terra e dallo spazio. Il calendario è disponibile in versione digitale",
-   "pub_ts": 1798732246,
+   "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai",
+   "link": "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
+   "description": "Non soltanto analizzare i dati astronomici, ma anche suggerire agli scienziati quali fenomeni celesti osservare e come farlo. È il nuovo approccio all’intelligenza artificiale proposto per affrontare le sfide scientifiche del Vera C. Rubin Observatory in un articolo pubblicato su Nature Astronomy, firmato da un team internazionale di ricerca con la partecipazione dell’Istituto nazionale di…",
+   "pub_ts": 1798714728,
    "source": "Media INAF",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
-   "description": "La decisione arriva dopo un audit interno all’azienda che ha fatto luce sul caso dell’intervista ad Alberto Ravagnani e sulle testimonianze di alcuni dipendenti che riportavano un clima di lavoro tossico dentro al programma di Rai 2",
-   "pub_ts": 1798669549,
+   "title": "Premio Tenco, il 2 gennaio su Rai1 lo speciale dedicato all'edizione 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/premio-tenco-il-2-gennaio-su-rai1-lo-speciale-dedicato-alledizione-2026_ea5a0801-0d3e-4e9c-ac45-44360f0a8c3b.html",
+   "description": "Lo speciale della 49esima edizione su Rai 1, sabato 2 gennaio",
+   "pub_ts": 1798763580,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Dal Dracula di Lugosi al Frankenstein di Karloff, nel 2027 addio al copyright",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/30/dal-dracula-di-lugosi-al-frankenstein-di-karloff-nel-2027-addio-al-copyright_bf517ad2-d7b9-4b90-b42a-9f9cd9fa3dfd.html",
-   "description": "Da Capodanno 'liberi' anche Charlot, l'elefantino Babar e la canzone di Casablanca",
-   "pub_ts": 1798653456,
-   "source": "ANSA Cultura",
+   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre",
+   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1798725600,
+   "source": "Repubblica Spettacoli",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "L'Aquila Capitale italiana della Cultura, oltre 1.000 eventi in un anno",
-   "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/laquila-capitale-italiana-della-cultura-oltre-1.000-eventi-in-un-anno_11b4502e-2caa-44f2-a20d-d8ee226c7467.html",
-   "description": "Intervista al sindaco, 'resta eredità immateriale, nessun contraccolpo per il 2027'",
-   "pub_ts": 1798634206,
+   "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
+   "description": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
+   "pub_ts": 1798732313,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
