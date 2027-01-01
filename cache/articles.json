@@ -1,6 +1,6 @@
 {
- "generated_at": 1798774791,
- "updated_at": 1798774791,
+ "generated_at": 1798806411,
+ "updated_at": 1798806411,
  "quotas": {
   "mondo": 5,
   "italia": 5,
@@ -23,22 +23,57 @@
     }
    ],
    "area": "mondo",
-   "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
-   "summary": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
-   "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
-   "pub_ts": 1798761600,
-   "n_sources": 2,
+   "title": "Raul Castro rompe il silenzio: 'Cuba supererà ogni ostacolo'",
+   "summary": "“Andremo avanti e supereremo tutti gli ostacoli”. Raul Castro ha rotto il silenzio dopo l’attacco militare degli Usa contro le installazioni militari a L’Avana. “Con la convinzione che un 2027 migliore sia possibile, porgo i miei più sinceri auguri a tutti in occasione del nuovo anno e del 68° anniversario del Trionfo della Rivoluzione, certo…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_92f8f330-7641-4aa9-ad71-838449ef4c40.html",
+   "pub_ts": 1798792967,
+   "n_sources": 9,
    "documented": true,
    "sources": [
     {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
-     "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_92f8f330-7641-4aa9-ad71-838449ef4c40.html",
+     "title": "Raul Castro rompe il silenzio: 'Cuba supererà ogni ostacolo'"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+     "title": "Trump: 'Mi aspetto che i Castro lascino Cuba'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/cuba-68-anni-di-rivoluzione-bombe-usa-messaggio-raul-castro-dnjgys4x",
+     "title": "Cuba, il messaggio di Raúl Castro a 68 anni dalla rivoluzione: «Supereremo tutti gli ostacoli»"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/raul-castro-cuba-superera-ogni-ostacolo-trump-non-esclude-truppe-sull-isola-AJqsF91C",
+     "title": "Raul Castro: «Cuba supererà ogni ostacolo». Trump non esclude truppe sull’isola"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/01/cuba-raul-castro-messaggio-trump-attacco-usa/",
+     "title": "Raul Castro rompe il silenzio dopo l’attacco Usa: «Cuba supererà tutti gli ostacoli». La mossa, dopo la provocazione di Trump"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/maratona/2027/01/attacco-americano-a-cuba-droni-avana--acefe7f2-4d73-4003-9f9e-7bb81c430e0f.html",
+     "title": "Raul Castro rompe il silenzio: \"Insieme supereremo tutti gli ostacoli\""
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/cuba-usa-messaggio-raul-castro_5D2d1OECWfvBkZUbn9hZHy",
+     "title": "Cuba, Raul Castro rompe il silenzio con il messaggio di Capodanno: \"Supereremo ogni ostacolo\". Trump non esclude truppe Usa sull'isola"
     },
     {
      "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/",
-     "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato"
+     "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/cuba_usa_attacco_news_oggi-425839128/",
+     "title": "Usa - Cuba, le news. Raúl Castro rompe il silenzio: “Supereremo ogni ostacolo”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/01/attacco-usa-cuba-avana-militari-notizie/8617218/",
+     "title": "Cuba, Raul Castro rompe il silenzio: “Supereremo tutti gli ostacoli”. Ma L’Avana si blinda: soldati e veicoli militari in strada"
     }
    ],
    "tema": "Politica estera",
@@ -50,25 +85,59 @@
     {
      "tema": "Donald Trump",
      "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    },
+    {
+     "tema": "Cina e Taiwan",
+     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
     }
    ],
    "area": "mondo",
-   "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
-   "summary": "La misura \"entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register\" precisa la Casa Bianca",
+   "title": "Dazi Usa al 35% su auto e componenti dal Canada. Pechino: 'Ritorsioni dopo il no alle nostre auto'",
+   "summary": "Pechino ha promesso di adottare misure di ritorsione dopo che Washington ha vietato la vendita dei suoi veicoli negli Stati Uniti, definendo tale mossa “spregevole“. “Adotteremo contromisure risolute per salvaguardare con fermezza la sovranità nazionale, la sicurezza e gli interessi legati allo sviluppo”, ha dichiarato un portavoce del Ministero del Commercio, rimasto anonimo, aggiungendo che […]…",
    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
-   "pub_ts": 1798759980,
-   "n_sources": 2,
+   "pub_ts": 1798806076,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
-     "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'"
+     "title": "Dazi Usa al 35% su auto e componenti dal Canada. Pechino: 'Ritorsioni dopo il no alle nostre auto'"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/trump-dazi-auto-canada-reazioni-effetti-vxn4dqkd",
+     "title": "Più dazi alle auto del Canada: Trump all’attacco. Carney: «Ingiustificato»"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2027/01/01/news/auto_cinesi_usa_cina_dazi_canada_guerra_commerciale-425839203/",
+     "title": "Riparte la guerra commerciale, nuovi dazi Usa contro il Canada. E Pechino risponde a Trump"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
+     "title": "Trump, rialzo dazi su import automotive dal Canada. Bando auto cinesi, Pechino reagisce"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/01/trump-dazi-auto-canada/",
+     "title": "Trump ha aumentato al 35 per cento i dazi sulle auto prodotte in Canada"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/economia/dazi-usa-canada-automotive-ultime-news_7qRNTHvWMhDw3P6HrrwhbN",
+     "title": "Trump alza al 35% i dazi sulle auto dal Canada. Carney: \"Misure ingiustificate e contro gli accordi\""
     },
     {
      "name": "Rai News",
      "link": "https://www.rainews.it/articoli/2026/12/trump-alza-al-35-i-dazi-sulle-auto-canadesi-carney-misure-ingiustificate-2f31ba77-07be-4c3b-b4a5-87ac4b223b82.html",
      "title": "Trump alza al 35% i dazi sulle auto canadesi. Carney: \"Misure ingiustificate\""
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/01/dazi-auto-cinesi-trump-ritorsioni-notizie/8617310/",
+     "title": "Trump alza i dazi sulle auto del Canada. La Cina avverte: “Ritorsioni contro lo spregevole divieto di vendere le nostre vetture negli Usa”"
     }
    ],
    "tema": "Politica estera",
@@ -76,67 +145,58 @@
   },
   {
    "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "italia",
-   "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'",
-   "summary": "L'ex consorte del fondatore di Forza Italia ha preso parte a un viaggio organizzato dai Radicali: «Putin giocava con il mio cane Dudù»",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
-   "pub_ts": 1798737723,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
-     "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/31/francesca-pascale-capodanno-kiev-ucraina/",
-     "title": "Francesca Pascale vola a Kiev per Capodanno: «Qui si difende anche la nostra libertà. Ci vorrebbe Berlusconi, non Tajani»"
-    }
-   ],
-   "tema": "Politica Italia",
-   "paese": "Ucraina"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    }
-   ],
+   "contesto": [],
    "area": "mondo",
-   "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia",
-   "summary": "Il rito martedì scorso a Ulaanbaatar. Nominato decimo Jebtsundamba Khutuktu, il bimbo, vestito coi vivaci abiti buddisti rossi, è stato omaggiato con sciarpe cerimoniali, scritture e altre offerte religiose. Ma il rito ha causato la protesta cinese",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
-   "pub_ts": 1798726320,
-   "n_sources": 2,
+   "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+   "summary": "Il 2026 si chiude con un’altra, ennesima strage di migranti nel Mediterraneo: almeno 25 persone, tra cui molti bambini, sono morte in mare al largo della Tunisia, dopo che il gommone su cui erano a bordo ha urtato la piattaforma petrolifera dismessa Didon. Lo ha denunciato Sea Watch International su X e, secondo i sopravvissuti,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+   "pub_ts": 1798805205,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
-     "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+     "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_2d90bdab-6199-498e-aefa-a99cb9e5077e.html",
+     "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/01/strage-migranti-piattaforma-didon-tunisia-sea-watch/",
+     "title": "«Racconti agghiaccianti, non ne parla nessuno»: la strage di fine anno contro la piattaforma Didon. Il naufragio dei migranti in Tunisia"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/ha-11-anni-ed-e-nato-negli-stati-uniti-il-decimo-bogd-buddista-insediato-in-mongolia-75ae1f50-c699-4399-9f91-6bf31f22aedd.html",
-     "title": "Ha 11 anni ed è nato negli Stati Uniti, il decimo Bogd buddista insediato in Mongolia"
+     "link": "https://www.rainews.it/articoli/2027/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti-780f35bf-fca4-4c50-9c00-c84a5c5354ce.html",
+     "title": "Strage di migranti tra Tunisia e Libia, almeno 25 morti tra cui donne e bambini"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/fatti/strage-migranti-mediterraneo-tunisia-naufragio-soccorsi-sea-watch-pattaforma-didon-sw6dbtb5",
+     "title": "Un’altra strage di migranti al largo della Tunisia. I morti sarebbero almeno 25"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/strage-migranti-largo-tunisia-donne-e-bambini-i-25-morti-AJeioD2C",
+     "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/",
+     "title": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/01/migranti-starge-meditrraneo-notizie/8617300/",
+     "title": "Strage di migranti al largo della Tunisia: “Almeno 25 morti”. Il gommone ha urtato una piattaforma dismessa"
     }
    ],
-   "tema": "Politica estera",
-   "paese": "Stati Uniti"
+   "tema": "Cronaca",
+   "paese": "Libia"
   },
   {
    "category": "mondo",
@@ -146,52 +206,102 @@
      "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     },
     {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     }
    ],
    "area": "mondo",
-   "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
-   "summary": "Baghaei, 'bugia degli israeliani a Washington, che la usa come pretesto'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
-   "pub_ts": 1798769648,
-   "n_sources": 1,
-   "documented": false,
+   "title": "“Esplosioni in Iran”, ma gli Usa negano il raid. Trump: no attacco imminente ma si comportano male",
+   "summary": "Il presidente esclude un nuovo raid nelle prossime ore. Secondo Fox News , però, sarebbero atterrati aerei cisterna americani a Tel Aviv",
+   "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_esplosioni_allarme_stati_uniti_negano_attacco_trump-425838997/?rss",
+   "pub_ts": 1798786680,
+   "n_sources": 3,
+   "documented": true,
    "sources": [
     {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_esplosioni_allarme_stati_uniti_negano_attacco_trump-425838997/?rss",
+     "title": "“Esplosioni in Iran”, ma gli Usa negano il raid. Trump: no attacco imminente ma si comportano male"
+    },
+    {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
-     "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_e1a4a00b-ccb8-4397-8272-77b5dd141ddf.html",
+     "title": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2027/01/trump-afferma-che-non-e-previsto-nulla-di-imminente-contro-liran-ma-che-liran-si-sta-comportando--3eae812d-2298-4004-8a0b-7aa8a3621798.html",
+     "title": "Trump: \"Nessun attacco imminente contro l'Iran, ma si stanno comportando male\""
     }
    ],
    "tema": "Politica estera",
    "paese": "Iran"
   },
   {
-   "category": "italia",
+   "category": "mondo",
    "contesto": [],
    "area": "mondo",
-   "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia",
-   "summary": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita. Ho incontrato i familiari e i feriti, mi hanno ringraziato”",
-   "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
-   "pub_ts": 1798743318,
+   "title": "In Francia esplosione durante un falò di Capodanno, venti i feriti",
+   "summary": "Boato poco prima di mezzanotte a Montataire. Sei persone versano in condizioni critiche, ma non risultano in pericolo di vita. Attivata l'unità di crisi",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html",
+   "pub_ts": 1798776396,
    "n_sources": 3,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html",
+     "title": "In Francia esplosione durante un falò di Capodanno, venti i feriti"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_6f12d892-82fe-4899-8c62-deeb3a029a6f.html",
+     "title": "Francia, esplosione durante un falò causa una ventina di feriti"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/terrore-vicino-a-parigi-esplode-un-falo-venti-feriti-come-torce-umane-adea0591-9305-4153-b4f2-01f2b48c924d.html",
+     "title": "Terrore vicino a Parigi: esplode un falò, venti feriti \"come torce umane\""
+    }
+   ],
+   "tema": "Cronaca",
+   "paese": "Francia"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida",
+   "summary": "Prima ha lanciato una molotov, poi ha sparato alcuni colpi di arma da fuoco dalla finestra di casa sua contro un ristorante etnico; ha ferito tre persone, si è barricato in casa e poi si è tolto la vita. È successo nel centro di Catania nella notte tra San Silvestro e Capodanno, quando le forze…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spara-contro-un-ristorante-etnico-si-barrica-in-casa-e-poi-si-suicida_e0bc825e-14d3-4070-ad2b-680bcb862955.html",
+   "pub_ts": 1798803838,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spara-contro-un-ristorante-etnico-si-barrica-in-casa-e-poi-si-suicida_e0bc825e-14d3-4070-ad2b-680bcb862955.html",
+     "title": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/-luomo-barricato-in-casa-a-catania-si-e-suicidato-_7d9b54dd-7720-4d4c-b31e-182c0551e8f3.html",
+     "title": "++ L'uomo barricato in casa a Catania si è suicidato ++"
+    },
+    {
      "name": "Open",
-     "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
-     "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia"
+     "link": "https://www.open.online/2027/01/01/catania-molotov-spara-ristorante-senegalese-feriti-suicida/",
+     "title": "Catania, lancia una molotov e spara dalla finestra contro un ristorante senegalese: ferisce tre persone, poi si toglie la vita"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/strage-crans-montana-dimissioni-vigili-del-fuoco-strage_1UEXFN2LbgAjwgxb3h0dhC",
-     "title": "Crans Montana, si dimette il capo dei vigili del fuoco a un anno dalla strage: \"Troppo dolore\""
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/catania-spara-contro-ristorante-etnico-e-si-barrica-in-casa-feriti-uomo-morto-415b9824-2cbf-46f8-9bfd-9568cdd8961e.html",
+     "title": "Catania, spara contro ristorante etnico e si barrica in casa: 3 feriti. L'uomo trovato morto"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://milano.repubblica.it/cronaca/2026/12/31/news/crans_david_vocat_comandante_vigili_fuoco_intervista-425838695/",
-     "title": "Crans, il comandante dei vigili del fuoco: “Dopo la strage lascio questo lavoro, troppo dolore”"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/01/sparatoria-catania-ristorante-etnico-notizie/8617277/",
+     "title": "Spara contro un ristorante etnico, si barrica in casa e si toglie la vita: è successo a Catania, l’uomo aveva problemi psichici"
     }
    ],
    "tema": "Attualità"
@@ -202,29 +312,40 @@
     {
      "tema": "Governo Meloni",
      "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    },
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
     }
    ],
    "area": "italia",
-   "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
-   "summary": "La politica si congeda dal 2026 con un plauso bipartisan attorno alle parole del presidente della Repubblica",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
-   "pub_ts": 1798752274,
-   "n_sources": 2,
+   "title": "È morto Ettore Salvini, il padre del leader della Lega",
+   "summary": "L'ex dirigente d'azienda si è spento nella giornata del 31 dicembre: avrebbe compiuto 82 anni il prossimo marzo. Riservato e lontano dai riflettori della politica, nel 2019 aveva raccontato a Panorama l'infanzia e i primi passi del leader della Lega",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+   "pub_ts": 1798803739,
+   "n_sources": 5,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+     "title": "È morto Ettore Salvini, il padre del leader della Lega"
+    },
+    {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
-     "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'"
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-padre-del-leader-della-lega_469c7615-bed1-4457-8ef9-dd3a10b4e89f.html",
+     "title": "E' morto Ettore Salvini, padre del leader della Lega"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2026/12/messaggio-di-fine-anno-agli-italiani-del-capo-dello-stato-meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto-3f626aa5-a84a-410e-a109-617b098cb36b.html",
-     "title": "Meloni a Mattarella: \"Lavoriamo a un ordine mondiale basato su pace e diritto\""
+     "link": "https://www.rainews.it/articoli/2027/01/lutto-per-matteo-salvini-morto-il-padre-ettore-aveva-81-anni-7aca4ccd-3152-4066-85e2-5e20fe501507.html",
+     "title": "Lutto per Matteo Salvini, è morto il padre Ettore: aveva 81 anni"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2027/01/01/news/ettore_salvini_morto_padre_matteo_lega_milano-425839296/",
+     "title": "Ettore Salvini è morto, il padre del vicepremier aveva 81 anni. Di Matteo diceva: “È sempre il nostro bambino”"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/01/matteo-salvini-lutto-morto-padre-ettore-81-anni/",
+     "title": "Lutto per Matteo Salvini, è morto il padre Ettore: aveva 81 anni. Il post sui social: «Un abbraccio speciale a tutti i Papà»"
     }
    ],
    "tema": "Politica Italia"
@@ -232,78 +353,160 @@
   {
    "category": "italia",
    "contesto": [],
+   "area": "mondo",
+   "title": "Crans-Montana, la cerimonia a un anno dalla strage. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi",
+   "summary": "Dopo una notte di veglia e commozione davanti al luogo della strage di un anno fa, a Grone, in Svizzera è il momento del ricordo ma anche della richiesta di giustizia per il rogo di Capodanno al locale Le Constellation di Crans-Montana, costato la vita a 41 persone, tra cui sei italiani. “Per sostenere le…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-cerimonia-a-un-anno-dalla-strage.-il-presidente-svizzero-per-i-risarcimenti_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+   "pub_ts": 1798801213,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-cerimonia-a-un-anno-dalla-strage.-il-presidente-svizzero-per-i-risarcimenti_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+     "title": "Crans-Montana, la cerimonia a un anno dalla strage. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi"
+    },
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-veglia-al-constellation-a-un-anno-esatto-dalla-strage_8ce89b96-8792-4df7-9f48-5364a5822181.html",
+     "title": "Crans-Montana, la veglia al Constellation a un anno esatto dalla strage"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_commemorazione_ufficiale_morti_constellation_grone-425839237/",
+     "title": "Crans, la commemorazione ufficiale. Il presidente Cassis: “Per risarcimenti non aspettare processi”"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-anniversario-giustizia-notizie/8617256/",
+     "title": "Crans-Montana, la cerimonia un anno dopo la strage. Il presidente svizzero Cassis: “Per i risarcimenti non aspettare i processi”"
+    }
+   ],
+   "tema": "Cronaca"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Milano intitolerà una strada a Giulio Regeni, ci sarà anche una panchina gialla",
+   "summary": "L’inaugurazione è fissata per il 15 gennaio tra via Festa del Perdono e largo Dario Fo, dove verrà installata anche una panchina gialla. Quello del capoluogo lombardo sarà il primo caso concreto in una grande città italiana",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/milano-intitolera-una-strada-a-giulio-regeni-ci-sara-anche-una-panchina_efbf6069-c4f1-41ae-8f11-1de7b5c9e664.html",
+   "pub_ts": 1798800871,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/milano-intitolera-una-strada-a-giulio-regeni-ci-sara-anche-una-panchina_efbf6069-c4f1-41ae-8f11-1de7b5c9e664.html",
+     "title": "Milano intitolerà una strada a Giulio Regeni, ci sarà anche una panchina gialla"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/01/milano-via-giulio-regeni-universita-statale-inaugurazione-beppe-sala/",
+     "title": "Milano intitola una via a Giulio Regeni. Sala: «Non solo un ricordo, ma un monito per avere piena giustizia». Ecco dove sarà"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/milano-intitolera-strada-giulio-regeni-ci-sara-anche-panchina-gialla-AJCUMm1C",
+     "title": "Milano intitolerà una strada a Giulio Regeni, ci sarà anche una panchina gialla"
+    }
+   ],
+   "tema": "Attualità"
+  },
+  {
+   "category": "italia",
+   "contesto": [
+    {
+     "tema": "Quirinale e Mattarella",
+     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+    }
+   ],
    "area": "italia",
-   "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»",
-   "summary": "Dopo la nomina di 18 commissari territoriali, il governatore lombardo avrebbe confidato a un amico di voler lasciare. Il retroscena del Foglio",
-   "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
-   "pub_ts": 1798740502,
+   "title": "Mattarella: 'Conflitti di inusitata drammaticità e minacce nucleari'",
+   "summary": "Messaggio al Papa: ci interroga sulle 'prospettive inimmaginabili' della tecnologia. C'è l'illusione che un algoritmo consenta di dominare le dinamiche escalatorie",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+   "pub_ts": 1798804876,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Open",
-     "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
-     "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»"
-    },
-    {
-     "name": "Nicola Porro",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/e-il-certificato-di-morte-della-lega-fontana-lo-sfogo-contro-salvini/",
-     "title": "“È tutto finito, è la morte della Lega”. Fontana, lo sfogo contro Salvini"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
-    }
-   ],
-   "area": "italia",
-   "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
-   "summary": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
-   "pub_ts": 1798752292,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
-     "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'"
-    }
-   ],
-   "tema": "Politica Italia"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+     "title": "Mattarella: 'Conflitti di inusitata drammaticità e minacce nucleari'"
     },
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    }
-   ],
-   "area": "italia",
-   "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
-   "summary": "",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
-   "pub_ts": 1798737898,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
     {
      "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
-     "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe"
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0346cb36-5e6f-454d-a14a-ad7bf6ffc644.html",
+     "title": "Mattarella, conflitti di inusitata drammaticità e minacce nucleari"
     }
    ],
    "tema": "Politica Italia"
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Incidente informatico a Capodanno",
+   "summary": "Da ieri il portale per i cittadini myCIVIS è stato colpito da un attacco informatico. Il Land conferma che non vi è stata alcuna fuga di dati e che la causa è già stata individuata.",
+   "link": "https://salto.bz/it/article/01012027/cybervorfall-silvester",
+   "pub_ts": 1798802336,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/01012027/cybervorfall-silvester",
+     "title": "Cybervorfall an Silvester"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Cybervorfall an Silvester",
+   "summary_orig": "Das Bürgerportal myCIVIS ist seit gestern von einem Cybervorfall betroffen. Das Land bestätigt, dass es keinen Datenabfluss gab und die Ursache bereits gefunden wurde.",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Mille anni sono un giorno",
+   "summary": "SALTO presenta ogni giorno (fino al 31 dicembre) le sette foto più significative dell'anno. Lasciatevi sorprendere! Lassen Sie sich überraschen!",
+   "link": "https://salto.bz/it/article/01012027/tausend-jahre-sind-ein-tag",
+   "pub_ts": 1798791600,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/01012027/tausend-jahre-sind-ein-tag",
+     "title": "Tausend Jahre sind ein Tag"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Tausend Jahre sind ein Tag",
+   "summary_orig": "SALTO presenta ogni giorno (bis zum 31. Dezember) die sieben bedeutendsten Fotos des Jahres. Lasciatevi sorprendere! Lassen Sie sich überraschen!",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Sci o divertimento sugli sci?",
+   "summary": "Il Plan de Corones, il cuore pulsante dell'industria sciistica altoatesina, attira molte persone sul Plan de Corones, alto 2.275 metri. Anche SALTO. Una panoramica sotto forma di galleria di immagini.",
+   "link": "https://salto.bz/it/article/30122026/skifahren-oder-skitummeln",
+   "pub_ts": 1798790400,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/skifahren-oder-skitummeln",
+     "title": "Skifahren oder Skitummeln?"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Skifahren oder Skitummeln?",
+   "summary_orig": "Der Kronplatz, das pochende Herz in der Südtiroler Skiindustrie, zieht viele Menschen auf den 2.275 hohen Plan de Corones. Auch SALTO. Ein Rundumblick als Bildergalerie.",
+   "tradotto": true
   },
   {
    "category": "locale",
@@ -314,112 +517,37 @@
     }
    ],
    "area": null,
-   "title": "#Per_Giorno_Libero",
-   "summary": "Ogni secondo venerdì nuove ridipinture su temi altoatesini.",
-   "link": "https://salto.bz/it/zumfreitag2027",
-   "pub_ts": 1798758000,
+   "title": "Tragedia sfiorata a San Silvestro: l'autobus si schianta contro le barriere (FOTO). Un'auto finisce nel fiume: al lavoro i sommozzatori. Trenta interventi in Alto Adige",
+   "summary": "NAZ-SCIAVES. L'autobus ha sbandato, forse a causa del fondo ghiacciato, urtato il guardrail ed è uscito di strada, con la parte anteriore del mezzo che è andata completamente distrutta.",
+   "link": "https://www.ildolomiti.it/cronaca/2027/tragedia-sfiorata-nella-notte-lautobus-si-schianta-contro-le-barriere-tre-feriti-unauto-finisce-nel-fiume-conducente-estratto-dai-soccorritori-trenta-interventi-a-san-silvestro-in-alto-adige",
+   "pub_ts": 1798789727,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/zumfreitag2027",
-     "title": "#Zum_Frei_Tag"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "#Zum_Frei_Tag",
-   "summary_orig": "Jeden zweiten Freitag neue Übermalungen zu Südtiroler Themen.",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "E' la miscela che conta",
-   "summary": "Guarda e ascolta! Una recensione SALTO dal punto di vista del reparto video e podcast. Nel 2026 c'era molto da vedere e sempre qualcosa per le orecchie. <img caricamento=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&itok=5Zewhvr4\" larghezza=\"800\" altezza=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
-   "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
-   "pub_ts": 1798711822,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
-     "title": "Die Mischung macht's"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Die Mischung macht's",
-   "summary_orig": "Schauen und hören Sie! Ein SALTO-Rückblick aus der Perspektive der Video- und Podcastabteilung. 2026 gab es einiges zu sehen und immer wieder etwas auf und für die Ohren. <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&amp;itok=5Zewhvr4\" width=\"800\" height=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Ringraziamenti & Neustart",
-   "summary": "Il CdA di Demos 2.0 ringrazia Simonetta Nardin per il lavoro svolto alla guida di SALTO. Außerdem wünschen wir dem neuen Chefredakteur Martin Hanni viel Erfolg! <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/simonetta_nardin_martin_hanni_salto.png?h=8abcec71&amp;itok=jhaXihQf\" width=\"800\" height=\"500\" alt=\"simonetta_nardin_martin_hanni_salto.png\"…",
-   "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
-   "pub_ts": 1798708542,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
-     "title": "Ringraziamenti & Neustart"
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2027/tragedia-sfiorata-nella-notte-lautobus-si-schianta-contro-le-barriere-tre-feriti-unauto-finisce-nel-fiume-conducente-estratto-dai-soccorritori-trenta-interventi-a-san-silvestro-in-alto-adige",
+     "title": "Tragedia sfiorata a San Silvestro: l'autobus si schianta contro le barriere (FOTO). Un'auto finisce nel fiume: al lavoro i sommozzatori. Trenta interventi in Alto Adige"
     }
    ]
   },
   {
    "category": "locale",
-   "contesto": [
-    {
-     "tema": "Alto Adige e autonomia",
-     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
-    }
-   ],
-   "area": null,
-   "title": "Echi 2026",
-   "summary": "Dieci storie musicali da SALTO: ritratti, interviste e resoconti tra l'Alto Adige, l'Italia, Berlino e i principali palcoscenici del mondo, raccolti per la lettura.",
-   "link": "https://salto.bz/it/article/29122026/nachklang-2026",
-   "pub_ts": 1798704000,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/29122026/nachklang-2026",
-     "title": "Nachklang 2026"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Nachklang 2026",
-   "summary_orig": "Zehn Musikgeschichten von SALTO – Porträts, Interviews und Berichte zwischen Südtirol, Italien, Berlin und den großen Bühnen der Welt, gesammelt zum Nachlesen.",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
    "contesto": [],
    "area": null,
-   "title": "Rapporti sull'esperienza nel parlamento regionale",
-   "summary": "Raja Shahed e Nicola Carbone sono intervenuti al Parlamento regionale su invito del presidente del Parlamento regionale Angelo Gennaccaro. Il discorso di Shahed può essere letto su SALTO.",
-   "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
-   "pub_ts": 1798703361,
+   "title": "IA, 2027: Il potere in pochissime mani",
+   "summary": "Quotazioni record, attacchi tra macchine, giovani senza gavetta: il 2026 è stato l&#039;anno dell&#039;IA. Cosa ci aspetta nel 2027? Ne parliamo con Alessandro Zuech.",
+   "link": "https://salto.bz/it/article/01012027/2027-il-potere-pochissime-mani",
+   "pub_ts": 1798776000,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
-     "title": "Erfahrungsberichte im Landtag"
+     "link": "https://salto.bz/it/article/01012027/2027-il-potere-pochissime-mani",
+     "title": "IA, 2027: Il potere in pochissime mani"
     }
-   ],
-   "lingua": "de",
-   "title_orig": "Erfahrungsberichte im Landtag",
-   "summary_orig": "Raja Shahed und Nicola Carbone sprachen auf Einladung von Landtagspräsident Angelo Gennaccaro im Landtag. Die Rede von Shahed gibt es auf SALTO zum Nachlesen.",
-   "tradotto": true
+   ]
   },
   {
    "category": "tech",
@@ -476,20 +604,20 @@
    ]
   },
   {
-   "category": "tech",
+   "category": "scienza",
    "contesto": [],
    "area": null,
-   "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok",
-   "summary": "Secondo il New York Times, gli ingegneri di SpaceX hanno utilizzato i modelli Claude di Anthropic per addestrare Grok (tecnica nota come distillazione).",
-   "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
-   "pub_ts": 1798709897,
+   "title": "Una catapulta per fare pipì: il trucco della lanterna maculata",
+   "summary": "Una piccola appendice permette alla lanterna maculata di scagliare lontano le gocce di melata, in modo simili a una catapulta L'articolo Una catapulta per fare pipì: il trucco della lanterna maculata sembra essere il primo su Galileo .",
+   "link": "https://www.galileonet.it/catapulta-anale-insetto-pipi/",
+   "pub_ts": 1798786757,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Punto Informatico",
-     "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
-     "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok"
+     "name": "Galileo",
+     "link": "https://www.galileonet.it/catapulta-anale-insetto-pipi/",
+     "title": "Una catapulta per fare pipì: il trucco della lanterna maculata"
     }
    ]
   },
@@ -513,6 +641,57 @@
      "name": "Media INAF",
      "link": "https://www.media.inaf.it/2026/12/31/rubin-observatory-intelligenza-artificiale/",
      "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Addio a Louie Pérez, fondatore dei Los Lobos di La Bamba",
+   "summary": "Il cantautore e musicista aveva 73 anni. La nascita della band, il successo con la reinterpretazione del brano di Ritchie Valens, le collaborazioni di prestigio",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/addio-a-louie-perez-fondatore-dei-los-lobos-di-la-bamba_8d17de5c-27ed-4f88-83d5-9bd1c48e54be.html",
+   "pub_ts": 1798806000,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/addio-a-louie-perez-fondatore-dei-los-lobos-di-la-bamba_8d17de5c-27ed-4f88-83d5-9bd1c48e54be.html",
+     "title": "Addio a Louie Pérez, fondatore dei Los Lobos di La Bamba"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/louie_perez_morto_los_lobos_la_bamba-425839242/?rss",
+     "title": "Louie Pérez, morto il cantante che con i Los Lobos trasformò “La bamba” in una hit planetaria"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/addio-a-louie-perez-anima-dei-los-lobos-la-bamba-3b991e46-562f-4957-b0ac-e8304d4fa31a.html",
+     "title": "Addio a Louie Pérez, anima dei Los Lobos, reinventarono \"La Bamba\""
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Vasco Rossi, 'saluto un anno supervissuto, l'8 gennaio 2027 prima folata di musica'",
+   "summary": "Il bilancio sui social: \"Vado al massimo, vado a gonfie vele!\"",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/vasco-rossi-saluto-un-anno-supervissuto-l8-gennaio-2027-prima-folata-di-musica_fc26a499-c399-4ade-bd98-a1b63cb0263a.html",
+   "pub_ts": 1798786841,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/vasco-rossi-saluto-un-anno-supervissuto-l8-gennaio-2027-prima-folata-di-musica_fc26a499-c399-4ade-bd98-a1b63cb0263a.html",
+     "title": "Vasco Rossi, 'saluto un anno supervissuto, l'8 gennaio 2027 prima folata di musica'"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/01/peanuts-2027-gennaio-01/",
+     "title": "Peanuts 2027 gennaio 01"
     }
    ]
   },
@@ -543,186 +722,140 @@
      "title": "Premio Tenco, \"Flaco\" Biondini tra le note con Guccini e diritti umani"
     }
    ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": null,
-   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre",
-   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
-   "pub_ts": 1798725600,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
-     "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2026/12/31/giovedi-31-dicembre-3/",
-     "title": "Giovedì 31 dicembre"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
-   "summary": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
-   "pub_ts": 1798732313,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
-     "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore"
-    }
-   ]
   }
  ],
  "articles": [
   {
-   "title": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
-   "link": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/?rss",
-   "description": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
-   "pub_ts": 1798761600,
+   "title": "Raul Castro rompe il silenzio: 'Cuba supererà ogni ostacolo'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_92f8f330-7641-4aa9-ad71-838449ef4c40.html",
+   "description": "“Andremo avanti e supereremo tutti gli ostacoli”. Raul Castro ha rotto il silenzio dopo l’attacco militare degli Usa contro le installazioni militari a L’Avana. “Con la convinzione che un 2027 migliore sia possibile, porgo i miei più sinceri auguri a tutti in occasione del nuovo anno e del 68° anniversario del Trionfo della Rivoluzione, certo…",
+   "pub_ts": 1798792967,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Dazi Usa al 35% su auto e componenti dal Canada. Pechino: 'Ritorsioni dopo il no alle nostre auto'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+   "description": "Pechino ha promesso di adottare misure di ritorsione dopo che Washington ha vietato la vendita dei suoi veicoli negli Stati Uniti, definendo tale mossa “spregevole“. “Adotteremo contromisure risolute per salvaguardare con fermezza la sovranità nazionale, la sicurezza e gli interessi legati allo sviluppo”, ha dichiarato un portavoce del Ministero del Commercio, rimasto anonimo, aggiungendo che […]…",
+   "pub_ts": 1798806076,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+   "description": "Il 2026 si chiude con un’altra, ennesima strage di migranti nel Mediterraneo: almeno 25 persone, tra cui molti bambini, sono morte in mare al largo della Tunisia, dopo che il gommone su cui erano a bordo ha urtato la piattaforma petrolifera dismessa Didon. Lo ha denunciato Sea Watch International su X e, secondo i sopravvissuti,…",
+   "pub_ts": 1798805205,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "“Esplosioni in Iran”, ma gli Usa negano il raid. Trump: no attacco imminente ma si comportano male",
+   "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_esplosioni_allarme_stati_uniti_negano_attacco_trump-425838997/?rss",
+   "description": "Il presidente esclude un nuovo raid nelle prossime ore. Secondo Fox News , però, sarebbero atterrati aerei cisterna americani a Tel Aviv",
+   "pub_ts": 1798786680,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
-   "description": "La misura \"entrerà in vigore in una data stabilita dal segretario al Commercio tramite un avviso nel Federal Register\" precisa la Casa Bianca",
-   "pub_ts": 1798759980,
-   "source": "ANSA Mondo",
+   "title": "In Francia esplosione durante un falò di Capodanno, venti i feriti",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html",
+   "description": "Boato poco prima di mezzanotte a Montataire. Sei persone versano in condizioni critiche, ma non risultano in pericolo di vita. Attivata l'unità di crisi",
+   "pub_ts": 1798776396,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Francesca Pascale a Kiev per Capodanno: 'Qui si difende anche la nostra libertà'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a6a586a0-c1c0-4725-8a40-a7a7d6540b39.html",
-   "description": "L'ex consorte del fondatore di Forza Italia ha preso parte a un viaggio organizzato dai Radicali: «Putin giocava con il mio cane Dudù»",
-   "pub_ts": 1798737723,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Un bambino di 11 anni è il nuovo capo spirituale del buddismo in Mongolia",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/un-bambino-di-11-anni-e-il-nuovo-capo-spirituale-del-buddismo-in-mongolia_d9f014cd-5c03-4745-8e21-940d3aa1dcbe.html",
-   "description": "Il rito martedì scorso a Ulaanbaatar. Nominato decimo Jebtsundamba Khutuktu, il bimbo, vestito coi vivaci abiti buddisti rossi, è stato omaggiato con sciarpe cerimoniali, scritture e altre offerte religiose. Ma il rito ha causato la protesta cinese",
-   "pub_ts": 1798726320,
-   "source": "ANSA",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_5d789b44-4e04-490d-99f9-a016cd9122aa.html",
-   "description": "Baghaei, 'bugia degli israeliani a Washington, che la usa come pretesto'",
-   "pub_ts": 1798769648,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Crans-Montana, si dimette il capo dei pompieri: il passo indietro a un anno dalla tragedia",
-   "link": "https://www.open.online/2026/12/31/crans-montana-dimissioni-capo-pompieri/",
-   "description": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita. Ho incontrato i familiari e i feriti, mi hanno ringraziato”",
-   "pub_ts": 1798743318,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Meloni a Mattarella: 'Lavoriamo a un ordine mondiale basato su pace e diritto'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/meloni-a-mattarella-lavoriamo-a-un-ordine-mondiale-basato-su-pace-e-diritto_c48e08ce-c30e-4a9d-8efd-fc4688e9fb12.html",
-   "description": "La politica si congeda dal 2026 con un plauso bipartisan attorno alle parole del presidente della Repubblica",
-   "pub_ts": 1798752274,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Lo sfogo di Attilio Fontana contro Salvini: «Ha solo voglia di vendetta. Questa non è la mia Lega, vorrei lasciare»",
-   "link": "https://www.open.online/2026/12/31/sfogo-attilio-fontana-lega-vendetta-salvini/",
-   "description": "Dopo la nomina di 18 commissari territoriali, il governatore lombardo avrebbe confidato a un amico di voler lasciare. Il retroscena del Foglio",
-   "pub_ts": 1798740502,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
-   "description": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
-   "pub_ts": 1798752292,
+   "title": "Spara contro un ristorante etnico, si barrica in casa e poi si suicida",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/spara-contro-un-ristorante-etnico-si-barrica-in-casa-e-poi-si-suicida_e0bc825e-14d3-4070-ad2b-680bcb862955.html",
+   "description": "Prima ha lanciato una molotov, poi ha sparato alcuni colpi di arma da fuoco dalla finestra di casa sua contro un ristorante etnico; ha ferito tre persone, si è barricato in casa e poi si è tolto la vita. È successo nel centro di Catania nella notte tra San Silvestro e Capodanno, quando le forze…",
+   "pub_ts": 1798803838,
    "source": "ANSA",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina e il decreto Milleproroghe",
-   "link": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-emana-il-decreto-sulla-proroga-degli-aiuti-allucraina-e-il-decreto-milleproroghe_def2b7c7-2e32-4af9-9888-1701db55f6de.html",
-   "description": "",
-   "pub_ts": 1798737898,
-   "source": "ANSA Politica",
+   "title": "È morto Ettore Salvini, il padre del leader della Lega",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/e-morto-ettore-salvini-il-padre-del-leader-della-lega-_28e5b102-a154-4cf5-bb64-6eef19ce0a53.html",
+   "description": "L'ex dirigente d'azienda si è spento nella giornata del 31 dicembre: avrebbe compiuto 82 anni il prossimo marzo. Riservato e lontano dai riflettori della politica, nel 2019 aveva raccontato a Panorama l'infanzia e i primi passi del leader della Lega",
+   "pub_ts": 1798803739,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "#Per_Giorno_Libero",
-   "link": "https://salto.bz/it/zumfreitag2027",
-   "description": "Ogni secondo venerdì nuove ridipinture su temi altoatesini.",
-   "pub_ts": 1798758000,
+   "title": "Crans-Montana, la cerimonia a un anno dalla strage. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-cerimonia-a-un-anno-dalla-strage.-il-presidente-svizzero-per-i-risarcimenti_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+   "description": "Dopo una notte di veglia e commozione davanti al luogo della strage di un anno fa, a Grone, in Svizzera è il momento del ricordo ma anche della richiesta di giustizia per il rogo di Capodanno al locale Le Constellation di Crans-Montana, costato la vita a 41 persone, tra cui sei italiani. “Per sostenere le…",
+   "pub_ts": 1798801213,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Milano intitolerà una strada a Giulio Regeni, ci sarà anche una panchina gialla",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/milano-intitolera-una-strada-a-giulio-regeni-ci-sara-anche-una-panchina_efbf6069-c4f1-41ae-8f11-1de7b5c9e664.html",
+   "description": "L’inaugurazione è fissata per il 15 gennaio tra via Festa del Perdono e largo Dario Fo, dove verrà installata anche una panchina gialla. Quello del capoluogo lombardo sarà il primo caso concreto in una grande città italiana",
+   "pub_ts": 1798800871,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Mattarella: 'Conflitti di inusitata drammaticità e minacce nucleari'",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+   "description": "Messaggio al Papa: ci interroga sulle 'prospettive inimmaginabili' della tecnologia. C'è l'illusione che un algoritmo consenta di dominare le dinamiche escalatorie",
+   "pub_ts": 1798804876,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Incidente informatico a Capodanno",
+   "link": "https://salto.bz/it/article/01012027/cybervorfall-silvester",
+   "description": "Da ieri il portale per i cittadini myCIVIS è stato colpito da un attacco informatico. Il Land conferma che non vi è stata alcuna fuga di dati e che la causa è già stata individuata.",
+   "pub_ts": 1798802336,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "E' la miscela che conta",
-   "link": "https://salto.bz/it/article/30122026/best-podcast-und-video",
-   "description": "Guarda e ascolta! Una recensione SALTO dal punto di vista del reparto video e podcast. Nel 2026 c'era molto da vedere e sempre qualcosa per le orecchie. <img caricamento=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2024-03/breaking_news_kartenspiel_video.png?h=c43ed5e4&itok=5Zewhvr4\" larghezza=\"800\" altezza=\"500\" alt=\"breaking_news_kartenspiel_video\"…",
-   "pub_ts": 1798711822,
+   "title": "Mille anni sono un giorno",
+   "link": "https://salto.bz/it/article/01012027/tausend-jahre-sind-ein-tag",
+   "description": "SALTO presenta ogni giorno (fino al 31 dicembre) le sette foto più significative dell'anno. Lasciatevi sorprendere! Lassen Sie sich überraschen!",
+   "pub_ts": 1798791600,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Ringraziamenti & Neustart",
-   "link": "https://salto.bz/it/article/31122026/ringraziamenti-neustart",
-   "description": "Il CdA di Demos 2.0 ringrazia Simonetta Nardin per il lavoro svolto alla guida di SALTO. Außerdem wünschen wir dem neuen Chefredakteur Martin Hanni viel Erfolg! <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/simonetta_nardin_martin_hanni_salto.png?h=8abcec71&amp;itok=jhaXihQf\" width=\"800\" height=\"500\" alt=\"simonetta_nardin_martin_hanni_salto.png\"…",
-   "pub_ts": 1798708542,
+   "title": "Sci o divertimento sugli sci?",
+   "link": "https://salto.bz/it/article/30122026/skifahren-oder-skitummeln",
+   "description": "Il Plan de Corones, il cuore pulsante dell'industria sciistica altoatesina, attira molte persone sul Plan de Corones, alto 2.275 metri. Anche SALTO. Una panoramica sotto forma di galleria di immagini.",
+   "pub_ts": 1798790400,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Echi 2026",
-   "link": "https://salto.bz/it/article/29122026/nachklang-2026",
-   "description": "Dieci storie musicali da SALTO: ritratti, interviste e resoconti tra l'Alto Adige, l'Italia, Berlino e i principali palcoscenici del mondo, raccolti per la lettura.",
-   "pub_ts": 1798704000,
-   "source": "Salto.bz",
+   "title": "Tragedia sfiorata a San Silvestro: l'autobus si schianta contro le barriere (FOTO). Un'auto finisce nel fiume: al lavoro i sommozzatori. Trenta interventi in Alto Adige",
+   "link": "https://www.ildolomiti.it/cronaca/2027/tragedia-sfiorata-nella-notte-lautobus-si-schianta-contro-le-barriere-tre-feriti-unauto-finisce-nel-fiume-conducente-estratto-dai-soccorritori-trenta-interventi-a-san-silvestro-in-alto-adige",
+   "description": "NAZ-SCIAVES. L'autobus ha sbandato, forse a causa del fondo ghiacciato, urtato il guardrail ed è uscito di strada, con la parte anteriore del mezzo che è andata completamente distrutta.",
+   "pub_ts": 1798789727,
+   "source": "Il Dolomiti",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Rapporti sull'esperienza nel parlamento regionale",
-   "link": "https://salto.bz/it/article/31122026/erfahrungsberichte-im-landtag",
-   "description": "Raja Shahed e Nicola Carbone sono intervenuti al Parlamento regionale su invito del presidente del Parlamento regionale Angelo Gennaccaro. Il discorso di Shahed può essere letto su SALTO.",
-   "pub_ts": 1798703361,
+   "title": "IA, 2027: Il potere in pochissime mani",
+   "link": "https://salto.bz/it/article/01012027/2027-il-potere-pochissime-mani",
+   "description": "Quotazioni record, attacchi tra macchine, giovani senza gavetta: il 2026 è stato l&#039;anno dell&#039;IA. Cosa ci aspetta nel 2027? Ne parliamo con Alessandro Zuech.",
+   "pub_ts": 1798776000,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
@@ -755,13 +888,13 @@
    "section": "tech"
   },
   {
-   "title": "SpaceX ha usato Claude di Anthropic per addestrare Grok",
-   "link": "https://www.punto-informatico.it/spacex-usato-claude-anthropic-addestrare-grok/",
-   "description": "Secondo il New York Times, gli ingegneri di SpaceX hanno utilizzato i modelli Claude di Anthropic per addestrare Grok (tecnica nota come distillazione).",
-   "pub_ts": 1798709897,
-   "source": "Punto Informatico",
+   "title": "Una catapulta per fare pipì: il trucco della lanterna maculata",
+   "link": "https://www.galileonet.it/catapulta-anale-insetto-pipi/",
+   "description": "Una piccola appendice permette alla lanterna maculata di scagliare lontano le gocce di melata, in modo simili a una catapulta L'articolo Una catapulta per fare pipì: il trucco della lanterna maculata sembra essere il primo su Galileo .",
+   "pub_ts": 1798786757,
+   "source": "Galileo",
    "source_priority": 1,
-   "section": "tech"
+   "section": "scienza"
   },
   {
    "title": "Alla scoperta dell’ignoto con l’aiuto dell’Ai",
@@ -773,28 +906,28 @@
    "section": "scienza"
   },
   {
-   "title": "Premio Tenco, il 2 gennaio su Rai1 lo speciale dedicato all'edizione 2026",
-   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/premio-tenco-il-2-gennaio-su-rai1-lo-speciale-dedicato-alledizione-2026_ea5a0801-0d3e-4e9c-ac45-44360f0a8c3b.html",
-   "description": "Lo speciale della 49esima edizione su Rai 1, sabato 2 gennaio",
-   "pub_ts": 1798763580,
+   "title": "Addio a Louie Pérez, fondatore dei Los Lobos di La Bamba",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/addio-a-louie-perez-fondatore-dei-los-lobos-di-la-bamba_8d17de5c-27ed-4f88-83d5-9bd1c48e54be.html",
+   "description": "Il cantautore e musicista aveva 73 anni. La nascita della band, il successo con la reinterpretazione del brano di Ritchie Valens, le collaborazioni di prestigio",
+   "pub_ts": 1798806000,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Stasera in TV: film, programmi e serie di oggi giovedì 31 dicembre",
-   "link": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/31/news/stasera_in_tv_film_programmi_serie_di_oggi_giovedi_31_dicembre-425835016/?rss",
-   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
-   "pub_ts": 1798725600,
-   "source": "Repubblica Spettacoli",
+   "title": "Vasco Rossi, 'saluto un anno supervissuto, l'8 gennaio 2027 prima folata di musica'",
+   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/vasco-rossi-saluto-un-anno-supervissuto-l8-gennaio-2027-prima-folata-di-musica_fc26a499-c399-4ade-bd98-a1b63cb0263a.html",
+   "description": "Il bilancio sui social: \"Vado al massimo, vado a gonfie vele!\"",
+   "pub_ts": 1798786841,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
-   "description": "Tanti residenti e turisti in posa per un selfie prima del tradizionale incendio",
-   "pub_ts": 1798732313,
+   "title": "Premio Tenco, il 2 gennaio su Rai1 lo speciale dedicato all'edizione 2026",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/31/premio-tenco-il-2-gennaio-su-rai1-lo-speciale-dedicato-alledizione-2026_ea5a0801-0d3e-4e9c-ac45-44360f0a8c3b.html",
+   "description": "Lo speciale della 49esima edizione su Rai 1, sabato 2 gennaio",
+   "pub_ts": 1798763580,
    "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
