@@ -1,6 +1,6 @@
 {
- "generated_at": 1798854790,
- "updated_at": 1798854790,
+ "generated_at": 1798878174,
+ "updated_at": 1798878174,
  "quotas": {
   "mondo": 5,
   "italia": 5,
@@ -14,26 +14,31 @@
    "category": "mondo",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    },
-    {
      "tema": "Iran",
      "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
     }
    ],
    "area": "mondo",
-   "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare",
-   "summary": "“Questa sera gli Stati Uniti hanno colpito la Repubblica islamica dell’Iran con un attacco missilistico, aereo e con droni di una portata raramente vista nell’era militare moderna”. Con queste parole Donald Trump ha confermato la notizia di un attacco congiunto, chiamato “Operazione vera alleanza” delle forze armate statunitensi e israeliane contro diversi obiettivi in Iran,…",
-   "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
-   "pub_ts": 1798854548,
-   "n_sources": 8,
+   "title": "Gli Usa sganciano la 'madre di tutte le bombe' contro un'isola iraniana",
+   "summary": "L'operazione congiunta \"Alleanza vera\" colpisce 27 province iraniane e provoca la reazione missilistica di Teheran su Israele e diversi Paesi arabi. Trump rivendica l'offensiva mentre i democratici si preparano a fermare la guerra al Congresso. L'articolo Usa e Israele attaccano l’Iran: sganciata la “Madre di tutte le bombe”. Pezeshkian: «La risposta sarà devastante; se ne pentiranno» – La…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html",
+   "pub_ts": 1798876939,
+   "n_sources": 11,
    "documented": true,
    "sources": [
     {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html",
+     "title": "Gli Usa sganciano la 'madre di tutte le bombe' contro un'isola iraniana"
+    },
+    {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
-     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss",
+     "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare"
     },
     {
      "name": "ANSA Mondo",
@@ -41,68 +46,44 @@
      "title": "Axios, Usa e Israele hanno lanciato attacco a Iran"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu",
-     "title": "Usa e Israele attaccano l'Iran, scatta operazione 'Vera Alleanza': nel mirino i leader e gli impianti nucleari"
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/gbu-43-ecco-caratteristiche-madre-tutte-bombe-sganciata-usa-sull-iran-AJWfkx2C",
+     "title": "GBU-43, ecco la caratteristiche della “madre di tutte le bombe” sganciata dagli Usa sull’Iran"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2027/01/attacco-usa-israele-alliran-nel-mirino-i-vertici-di-teheran-e-il-nucleare-17bf1618-1991-4c29-a828-b8d57025a4fe.html",
-     "title": "Attacco Usa-Israele all'Iran: nel mirino i vertici di Teheran e il nucleare"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/",
-     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
+     "link": "https://www.rainews.it/articoli/2027/01/attacco-alliran-cose-la-madre-di-tutte-le-bombe-sganciata-dagli-usa-la-scheda-dellordigno-6afdc98e-7212-42c2-ba28-27a0640703e8.html",
+     "title": "Attacco all'Iran: cos'è la \"madre di tutte le bombe\" sganciata dagli Usa"
     },
     {
      "name": "Open",
-     "link": "https://www.open.online/2027/01/01/trump-ipotesi-attacco-iran-israele/",
-     "title": "Trump valuta un nuovo attacco contro l’Iran: Israele in stato di «massima allerta», Londra ritira il personale dell’ambasciata"
+     "link": "https://www.open.online/2027/01/02/moab-gbu-43-madre-di-tutte-le-bombe-usa-iran-hormuz-video/",
+     "title": "Ecco come gli americani hanno sganciato la MOAB: la “madre di tutte le bombe” sull’Iran – Il video"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio-tempo-reale_32yrgBtZmua26mSGkDvrlR",
+     "title": "Iran, l'attacco di Usa e Israele: tutte le news di oggi 2 gennaio"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/usa-israele-attacco-iran-khamenei-obiettivi-teheran-basi-usa-dxad2k9b",
+     "title": "Attacco all’Iran, gli Usa: «Sviluppavano armi chimiche». Israele: «Colpito bunker di Khamenei». Teheran bersaglia i paesi del golfo"
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2027/usa-e-israele-raid-missilistico-contro-liran-utilizzata-anche-la-madre-di-tutte-le-bombe-trump-un-attacco-di-una-portata-raramente-vista-nellera-militare-moderna",
+     "title": "Usa e Israele, raid missilistico contro l'Iran (VIDEO): utilizzata anche la \"madre di tutte le bombe\". Trump: \"Attacco di una portata raramente vista nell'era militare moderna\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
+     "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare"
     },
     {
      "name": "Nicola Porro",
      "link": "https://www.nicolaporro.it/economia-finanza/ef-economia/iran-nuovo-attacco-di-usa-e-israele-khamenei-nel-mirino-cosa-cambia-per-petrolio-e-gas/",
      "title": "Iran: nuovo attacco di Usa e Israele, Khamenei nel mirino. Cosa cambia per petrolio e gas"
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2027/01/02/eisenkot-attacchi-usa-israele-iran-video-messaggio-colpire-capacita-nucleari/8617726/",
-     "title": "Usa e Israele attaccano l’Iran, Eisenkot: “L’obiettivo di questa operazione è colpire le loro capacità nucleari”"
-    }
-   ],
-   "tema": "Politica estera",
-   "paese": "Israele e Palestina"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    },
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    }
-   ],
-   "area": "mondo",
-   "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso",
-   "summary": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump.",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/?rss",
-   "pub_ts": 1798853762,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/?rss",
-     "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/",
-     "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso"
     }
    ],
    "tema": "Politica estera",
@@ -121,26 +102,115 @@
     }
    ],
    "area": "mondo",
-   "title": "Kiev, la tregua finisce tra morti e violazioni: torna la paura dei missili",
-   "summary": "Tra Russia e Ucraina pace lontana, Zelensky a Putin: “Macellaio”. Lo zar celebra i soldati russi: “Sappiamo che insieme vinceremo”",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/ucraina_tregua_capodanno_morti_violazioni_missili-425840363/?rss",
-   "pub_ts": 1798848000,
-   "n_sources": 2,
+   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+   "summary": "Il cessate il fuoco di 48 ore scade la sera del 1 gennaio. Le parti hanno raggiunto un accordo preliminare per un nuovo scambio di mille prigionieri di guerra",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+   "pub_ts": 1798854780,
+   "n_sources": 5,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2027/01/ucraina-scaduta-la-tregua-di-capodanno-accuse-reciproche-mosca-kyiv-c77dc3bf-f73c-4a7a-96d8-51d5251e7af1.html",
+     "title": "Ucraina, scaduta la tregua di Capodanno: accuse reciproche Mosca-Kyiv"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/01/ucraina-russia-violazioni-tregua-capodanno/",
+     "title": "È finita la tregua di Capodanno tra Russia e Ucraina"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-2027-sei-civili-uccisi-durante-la-tregua-di-capodanno-violata-lexaty8i",
+     "title": "Ucraina, sei civili uccisi durante la tregua di Capodanno. Kiev e Mosca si accusano a vicenda"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-1-gennaio_3U4FUjpKFYjd6dCg64SaXC",
+     "title": "Ucraina, Kiev denuncia violazioni della tregua: uccisi 6 civili e 15 feriti. Russia respinge le accuse: \"Rispettiamo il cessate il fuoco\""
+    }
+   ],
+   "tema": "Cronaca",
+   "paese": "Ucraina"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
+   "area": "mondo",
+   "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare",
+   "summary": "Raid con aerei, missili e droni, nel mirino Khamenei. Trump: fanatici, mio dovere reagire. La Cnn: durerà giorni. Scatta la rappresaglia, forti esplosioni a Tel Aviv e Gerusalemme",
+   "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
+   "pub_ts": 1798876454,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/ucraina_tregua_capodanno_morti_violazioni_missili-425840363/?rss",
-     "title": "Kiev, la tregua finisce tra morti e violazioni: torna la paura dei missili"
+     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
+     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
     },
     {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-6-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_2ac626a8-677d-4ae0-937b-9a4b02d71a33.html",
-     "title": "Kiev, 6 morti e 15 feriti in violazioni della tregua da parte dei russi"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-i-pasdaran-gli-attacchi-di-usa-e-israele-non-hanno-raggiunto-i-loro_1ebf6eab-1ec7-4dc4-a52e-d8890d9548bf.html",
+     "title": "Iran, i Pasdaran: 'Gli attacchi di Usa e Israele non hanno raggiunto i loro obiettivi'"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/iran-usa-israele-trump-guerra-news-2-gennaio_3VQjQeMrZLvalk1RHf2hZu",
+     "title": "Usa e Israele attaccano l'Iran, scatta operazione 'Vera Alleanza': nel mirino i leader e gli impianti nucleari"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/01/esplosioni-citta-iran/",
+     "title": "Gli attacchi di Stati Uniti e Israele contro l’Iran"
     }
    ],
    "tema": "Politica estera",
-   "paese": "Ucraina"
+   "paese": "Israele e Palestina"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Russia di Putin",
+     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
+    }
+   ],
+   "area": "mondo",
+   "title": "Nel segno di Giove, gli astri 2027 segno per segno",
+   "summary": "La speranza dei russi resta appesa ai fragili equilibri sul campo, dopo la fine della tregua di 48 ore, e all'attesa dei colloqui di gennaio",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
+   "pub_ts": 1798855320,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
+     "title": "Nel segno di Giove, gli astri 2027 segno per segno"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2027/01/mosca-saluta-il-2027-nel-segno-della-pace-basta-guerra-5af86dfc-aa02-4eba-aa04-7fc440806ef0.html",
+     "title": "Mosca saluta il 2027 nel segno della pace: \"Basta guerra\""
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Russia"
   },
   {
    "category": "mondo",
@@ -173,159 +243,6 @@
    "paese": "Iran"
   },
   {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    },
-    {
-     "tema": "Donald Trump",
-     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
-    }
-   ],
-   "area": "mondo",
-   "title": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
-   "summary": "Parallelo tra Ucraina e attacchi a Cuba e Iran, citato anche l'Iraq",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
-   "pub_ts": 1798846666,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
-     "title": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'"
-    }
-   ],
-   "tema": "Politica estera",
-   "paese": "Brasile"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
-    },
-    {
-     "tema": "Rai e informazione",
-     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
-    }
-   ],
-   "area": "italia",
-   "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
-   "summary": "Tra gli show di San Silvestro “L’anno che verrà” sulla rete ammiraglia Rai fa il 37,4%",
-   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_74d301b8-afa0-4cc1-96db-0af9ef5fb32c.html",
-   "pub_ts": 1798819320,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_74d301b8-afa0-4cc1-96db-0af9ef5fb32c.html",
-     "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella"
-    },
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_22132d28-322c-4981-ada8-2f12acc95c2b.html",
-     "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella"
-    },
-    {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2027/01/01/news/sergio_mattarella_discorso_di_fine_anno_presidente_della_repubblica_quirinale_ascolti_tv-425839376/?rss",
-     "title": "Oltre 6 milioni di spettatori e il 40,5% di share per il messaggio di fine anno di Mattarella"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "italia",
-   "contesto": [],
-   "area": "mondo",
-   "title": "Crans-Montana, presidente Svizzera 'famiglie hanno diritto a giustizia'",
-   "summary": "“Io come nonna ce l’ho sempre vicino: io lo sento, mi manda segnali. Non dico che Achille era, ma che Achille è”. Così la nonna di Achille Barosi, una delle due vittime milanesi della strage di Crans-Montana, il rogo nel locale Le Constellation che lo scorso Capodanno provocò la morte di 41 persone e il…",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_037f7ff8-00ae-4777-9315-350bace2d19d.html",
-   "pub_ts": 1798817215,
-   "n_sources": 3,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_037f7ff8-00ae-4777-9315-350bace2d19d.html",
-     "title": "Crans-Montana, presidente Svizzera 'famiglie hanno diritto a giustizia'"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2027/01/commemorazione-crans-montana-a-un-anno-incendio-al-costellation-i-parenti-il-presidente-svizzero-avete-diritto-alla-verita-fe881bd2-14b5-40bb-b7ca-65e8ced182af.html",
-     "title": "Crans-Montana, presidente svizzero: \"Per sostegno delle vittime non attendere la fine del processo\""
-    },
-    {
-     "name": "Il Fatto Quotidiano",
-     "link": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-nonna-achille-barosi-notizie/8617419/",
-     "title": "Crans-Montana, la nonna di Achille Barosi: “Lo sento sempre vicino, ora aspettiamo la giustizia”"
-    }
-   ],
-   "tema": "Attualità"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Elezioni americane",
-     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
-    },
-    {
-     "tema": "Cuba",
-     "testo": "Cuba è un'isola governata dal 1959 da un regime comunista a partito unico, oggi guidato dal presidente Miguel Díaz-Canel. È sotto embargo economico americano da oltre sessant'anni e in grave crisi economica. Ha come alleati Russia e Cina e rapporti storicamente tesi con gli Stati Uniti."
-    }
-   ],
-   "area": "mondo",
-   "title": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”",
-   "summary": "Intervista a Leon Panetta, ex capo della Cia e del Pentagono. “A Cuba non c’era una minaccia, il presidente ha violato la legge. Serve una intesa bipartisan per fermarlo”",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/?rss",
-   "pub_ts": 1798848000,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/?rss",
-     "title": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/",
-     "title": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    }
-   ],
-   "area": "mondo",
-   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-   "summary": "Kiev denuncia assalti russi nonostante lo stop ai missili, cessate il fuoco solo parziale",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-   "pub_ts": 1798828770,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate"
-    }
-   ],
-   "tema": "Politica estera"
-  },
-  {
    "category": "italia",
    "contesto": [
     {
@@ -338,20 +255,197 @@
     }
    ],
    "area": "italia",
-   "title": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori",
-   "summary": "(Adnkronos) - Allerta della Farnesina dopo i primi attacchi a Teheran, vertice in videoconferenza con i diplomatici nella regione mediorientale",
-   "link": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
-   "pub_ts": 1798849020,
-   "n_sources": 1,
-   "documented": false,
+   "title": "Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force per gli italiani»",
+   "summary": "Dopo i contatti con le sedi diplomatiche a Washington, Teheran e Tel Aviv, il ministro degli Esteri aggiorna la premier e attiva l'Unità di Crisi per monitorare la sicurezza dei connazionali in Medio Oriente, in vista di possibili operazioni militari prolungate. L'articolo Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force…",
+   "link": "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
+   "pub_ts": 1798874191,
+   "n_sources": 3,
+   "documented": true,
    "sources": [
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
+     "title": "Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force per gli italiani»"
+    },
     {
      "name": "Adnkronos Esteri",
      "link": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
      "title": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/iran-tajani-convoca-riunione-gli-ambasciatori-seguiamo-sviluppi-task-force-italiani-regione-AJiHMt2C",
+     "title": "Iran, Tajani convoca riunione con gli ambasciatori. «Seguiamo sviluppi, task force per italiani nella regione»"
     }
    ],
    "tema": "Politica Italia"
+  },
+  {
+   "category": "italia",
+   "contesto": [
+    {
+     "tema": "Manovra di bilancio",
+     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+    }
+   ],
+   "area": "italia",
+   "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
+   "summary": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
+   "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
+   "pub_ts": 1798862400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
+     "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027"
+    },
+    {
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/il-2027-porta-se-doppio-aumento-accise-sigarette-rincari-vista-AJ2JMB2C",
+     "title": "Manovra 2027, doppio aumento delle accise sulle sigarette: rincari in vista"
+    }
+   ],
+   "tema": "Politica Italia"
+  },
+  {
+   "category": "italia",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Giappone",
+     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
+    }
+   ],
+   "area": "italia",
+   "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi",
+   "summary": "L'escalation militare mette in crisi gli hub mediorientali, snodo cruciale per chi torna da Sud-Est asiatico, Giappone e Australia. Sospensioni e ritardi notturni, mentre la Farnesina prepara una task force per assistere i connazionali eventualmente bloccati. L'articolo Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi proviene…",
+   "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
+   "pub_ts": 1798874937,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
+     "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "italia",
+   "contesto": [
+    {
+     "tema": "Cina e Taiwan",
+     "testo": "La Cina di Xi Jinping considera Taiwan una propria provincia e non esclude di prenderla con la forza. Taiwan si governa in modo autonomo e ha il sostegno politico e militare degli Stati Uniti."
+    }
+   ],
+   "area": "mondo",
+   "title": "Ue, le attività cinesi a est di Taiwan rischiano di destabilizzare la regione",
+   "summary": "Portavoce: 'Garantire libertà di navigazione, no a modifiche unilaterali dello status quo'",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2027/01/01/ue-le-attivita-cinesi-a-est-di-taiwan-rischiano-di-destabilizzare-la-regione_93b8299a-7106-47ba-833f-a596980a7230.html",
+   "pub_ts": 1798806468,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2027/01/01/ue-le-attivita-cinesi-a-est-di-taiwan-rischiano-di-destabilizzare-la-regione_93b8299a-7106-47ba-833f-a596980a7230.html",
+     "title": "Ue, le attività cinesi a est di Taiwan rischiano di destabilizzare la regione"
+    }
+   ],
+   "tema": "Politica estera"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
+   "summary": "Polizia postale, 139 persone denunciate, 4 arresti e 51 perquisizioni nel 2026",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_7dbe465d-928e-4624-8fb3-8667fb0b4fc9.html",
+   "pub_ts": 1798873013,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_7dbe465d-928e-4624-8fb3-8667fb0b4fc9.html",
+     "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html",
+     "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert"
+    }
+   ],
+   "tema": "Cronaca"
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Come ti senti riguardo alle novità?",
+   "summary": "Come si informano i giovani della Wipptal: una classe del Centro scolastico di Vipiteno ha condotto un sondaggio tra oltre 400 studenti.",
+   "link": "https://salto.bz/it/article/31122026/wie-haeltst-dus-mit-den-nachrichten",
+   "pub_ts": 1798879390,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/31122026/wie-haeltst-dus-mit-den-nachrichten",
+     "title": "Wie hältst du’s mit den Nachrichten?"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Wie hältst du’s mit den Nachrichten?",
+   "summary_orig": "Wie sich Wipptaler Jugendliche informieren: Eine Klasse des Sterzinger Oberschulzentrums hat unter mehr als 400 Schülerinnen und Schülern eine Umfrage durchgeführt.",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "\"Radon, sicurezza non determinata\"",
+   "summary": "Il direttore sanitario delle Terme di Merano e altri tre membri del comitato scientifico riconoscono le incertezze sul lungo termine. Ma sul sito si fa finta di nulla",
+   "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
+   "pub_ts": 1798862400,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
+     "title": "\"Radon, sicurezza non determinata\""
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Il mio cuore sta facendo gli straordinari.",
+   "summary": "Saluti al nostro muscolo che lavora più duramente, il cuore. È ora di dargli un po' di amore e attenzione da parte di alcuni sostenitori del mondo vegetale.",
+   "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
+   "pub_ts": 1798862400,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
+     "title": "Mein Herz macht Überstunden."
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Mein Herz macht Überstunden.",
+   "summary_orig": "Ein Hoch auf unseren fleißigsten Muskel, dem Herzen. Zeit, ihm ein paar pflanzlichen Unterstützern etwas Liebe und Aufmerksamkeit zu schenken.",
+   "tradotto": true
   },
   {
    "category": "locale",
@@ -398,69 +492,20 @@
    "tradotto": true
   },
   {
-   "category": "locale",
+   "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Hypno-ambient con poesia",
-   "summary": "Suoni Incisi, un collettivo di artisti anonimi e una delle etichette italiane più interessanti. Il disco della settimana.",
-   "link": "https://salto.bz/it/article/27122026/suoni-incisi",
-   "pub_ts": 1798758059,
+   "title": "Cybersicurezza. Polizia Postale: gestiti 8.916 attacchi in un anno",
+   "summary": "Report annuale dell'attività della Polizia postale e per la sicurezza cibernetica",
+   "link": "https://www.rainews.it/articoli/2027/01/cybersicurezza-polizia-postale-gestiti-8916-attacchi-in-un-anno-b0a5a650-7798-445c-8876-c0d7aea7ac6f.html",
+   "pub_ts": 1798871280,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/27122026/suoni-incisi",
-     "title": "Hypno-Ambient mit Poesie"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Hypno-Ambient mit Poesie",
-   "summary_orig": "Suoni Incisi, ein anonymes Künstlerkollektiv und eines der interessantesten italienischen Labels. Die Platte der Woche.",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [
-    {
-     "tema": "Nato",
-     "testo": "La Nato è l'alleanza militare fondata nel 1949 di cui fanno parte 32 paesi, tra cui Italia e Stati Uniti. Il suo principio base è che un attacco a un membro è un attacco a tutti."
-    },
-    {
-     "tema": "Alto Adige e autonomia",
-     "testo": "L'Alto Adige (Südtirol) è una provincia autonoma con capoluogo Bolzano, parte della regione Trentino-Alto Adige. Ha un'ampia autonomia garantita da un accordo con l'Austria del 1946 e dallo Statuto di autonomia: decide da sé su scuola, sanità, ambiente e gran parte delle tasse. Convivono tre gruppi linguistici: tedesco (circa due terzi), italiano e ladino. La Provincia è guidata dal presidente Arno Kompatscher della Svp (Südtiroler Volkspartei)."
-    }
-   ],
-   "area": null,
-   "title": "Il primo bimbo, un maschietto, è nato a Glorenza. La prima bambina ha atteso l'alba ed è venuta alla luce a Brunico. Ecco tutte le nascite di Capodanno in Alto Adige",
-   "summary": "SILANDRO. Ha già un primato, ma non ha ancora un nome. Il primo nato del 2027 in Alto Adige è un maschietto ed è arrivato all'1.36 della notte di Capodanno all'ospedale di Silandro, in Val Venosta.",
-   "link": "https://www.ildolomiti.it/cronaca/2027/il-primo-bimbo-un-maschietto-e-nato-a-glorenza-la-prima-bambina-ha-atteso-lalba-ed-e-venuta-alla-luce-a-brunico-ecco-tutte-le-nascite-di-capodanno-in-alto-adige",
-   "pub_ts": 1798817749,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2027/il-primo-bimbo-un-maschietto-e-nato-a-glorenza-la-prima-bambina-ha-atteso-lalba-ed-e-venuta-alla-luce-a-brunico-ecco-tutte-le-nascite-di-capodanno-in-alto-adige",
-     "title": "Il primo bimbo, un maschietto, è nato a Glorenza. La prima bambina ha atteso l'alba ed è venuta alla luce a Brunico. Ecco tutte le nascite di Capodanno in Alto Adige"
-    }
-   ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Con l'abbonamento fino in Austria senza pagare un euro in più: la tratta che (forse) non tutti conoscono e le altre destinazioni da raggiungere in treno e in autobus",
-   "summary": "BOLZANO. Una giornata a Milano, una passeggiata sul lago di Garda, un salto in Tirolo oppure in Svizzera, attraverso la Val Monastero.",
-   "link": "https://www.ildolomiti.it/cronaca/2027/con-labbonamento-fino-in-austria-senza-pagare-un-euro-in-piu-la-tratta-che-forse-non-tutti-conoscono-e-le-altre-destinazioni-da-raggiungere-in-treno-e-in-autobus",
-   "pub_ts": 1798794369,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2027/con-labbonamento-fino-in-austria-senza-pagare-un-euro-in-piu-la-tratta-che-forse-non-tutti-conoscono-e-le-altre-destinazioni-da-raggiungere-in-treno-e-in-autobus",
-     "title": "Con l'abbonamento fino in Austria senza pagare un euro in più: la tratta che (forse) non tutti conoscono e le altre destinazioni da raggiungere in treno e in autobus"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/cybersicurezza-polizia-postale-gestiti-8916-attacchi-in-un-anno-b0a5a650-7798-445c-8876-c0d7aea7ac6f.html",
+     "title": "Cybersicurezza. Polizia Postale: gestiti 8.916 attacchi in un anno"
     }
    ]
   },
@@ -483,71 +528,30 @@
    ]
   },
   {
-   "category": "scienza",
-   "contesto": [],
-   "area": null,
-   "title": "Mediterraneo, in un libro il lato selvaggio del mare che credevamo di conoscere",
-   "summary": "Dai lupi sulle spiagge al ritorno della foca monaca, dalle rotte dei migratori agli incontri con gli squali. Tra overtourism, crisi climatica e sorprendenti storie di riconquista, Marco Colombo, Bruno D’Amicis e Ugo Mellone raccontano in “Mediterraneo. Il lato selvaggio”...",
-   "link": "https://www.repubblica.it/green-and-blue/2026/12/31/news/mediterraneo_in_un_libro_il_lato_selvaggio_del_mare_che_credevamo_di_conoscere-425832814/?rss",
-   "pub_ts": 1798743600,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Ambiente",
-     "link": "https://www.repubblica.it/green-and-blue/2026/12/31/news/mediterraneo_in_un_libro_il_lato_selvaggio_del_mare_che_credevamo_di_conoscere-425832814/?rss",
-     "title": "Mediterraneo, in un libro il lato selvaggio del mare che credevamo di conoscere"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "'Dalla via Gluck alla Luna', un viaggio immersivo nell'universo di Celentano",
-   "summary": "(Adnkronos) - Dal 27 febbraio al 30 giugno alla Fabbrica del Vapore",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dalla-via-gluck-alla-luna-un-viaggio-immersivo-nelluniverso-di-celentano_c54a0211-ddd8-4265-868d-cf2e423544fe.html",
-   "pub_ts": 1798809393,
-   "n_sources": 2,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dalla-via-gluck-alla-luna-un-viaggio-immersivo-nelluniverso-di-celentano_c54a0211-ddd8-4265-868d-cf2e423544fe.html",
-     "title": "'Dalla via Gluck alla Luna', un viaggio immersivo nell'universo di Celentano"
-    },
-    {
-     "name": "Adnkronos Cultura",
-     "link": "https://www.adnkronos.com/cultura/la-mostra-dedicata-adriano-celentano-arriva-a-milano_2bzLYvu72bSfDaXx9fo3T1",
-     "title": "'Dalla via Gluck alla Luna', a Milano un viaggio immersivo nell'universo di Celentano"
-    }
-   ]
-  },
-  {
    "category": "cultura",
    "contesto": [
     {
-     "tema": "Quirinale e Mattarella",
-     "testo": "Sergio Mattarella è presidente della Repubblica dal 2015 ed è stato rieletto nel 2022. Il mandato dura sette anni. Il presidente è il garante della Costituzione: nomina il governo, può rinviare le leggi e scioglie le Camere."
+     "tema": "Rai e informazione",
+     "testo": "La Rai è la tv pubblica, finanziata dal canone. I vertici sono nominati da governo e Parlamento, per questo ogni cambio di governo apre un dibattito sulla sua indipendenza."
     }
    ],
    "area": null,
-   "title": "L'euro compie 25 anni, la moneta unica vista dai giovani",
-   "summary": "Una generazione cresciuta senza conoscere le lire racconta i vantaggi della valuta europea: stabilità, maggiore potere d'acquisto e nuove opportunità. Sullo sfondo, l'invito di Mattarella a trasformare la paura in forza",
-   "link": "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html",
-   "pub_ts": 1798828020,
+   "title": "Central Park West del 02/01/2027",
+   "summary": "Stasera primo gennaio il film di Gene Saks diretto nel 1967 su Rai Movie alle 21.10",
+   "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
+   "pub_ts": 1798866842,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html",
-     "title": "L'euro compie 25 anni, la moneta unica vista dai giovani"
+     "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
+     "title": "Central Park West del 02/01/2027"
     },
     {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2027/01/01/euro-25-anni/",
-     "title": "La storia della moneta che usiamo da 25 anni"
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2027/01/01/news/stasera_tv_a_piedi_nudi_nel_parco_robert_redford_jane_fonda-425838723/?rss",
+     "title": "“A piedi nudi nel parco”, Robert Redford e Jane Fonda coppia perfetta a Central Park"
     }
    ]
   },
@@ -555,51 +559,73 @@
    "category": "cultura",
    "contesto": [],
    "area": null,
-   "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
-   "summary": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire",
-   "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/?rss",
-   "pub_ts": 1798823974,
-   "n_sources": 2,
-   "documented": true,
+   "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson",
+   "summary": "Sul nuovo numero del nostro supplemento in edicola da domenica 3 gennaio, sveliamo il lato meno conosciuto del grande sociologo: la passione per la fotografia, che usò per rivelare il suo sguardo sul mondo",
+   "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
+   "pub_ts": 1798848000,
+   "n_sources": 1,
+   "documented": false,
    "sources": [
     {
-     "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/?rss",
-     "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento"
-    },
+     "name": "Repubblica Cultura",
+     "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
+     "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
+   "summary": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
+   "pub_ts": 1798833830,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/",
-     "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
+     "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni"
     }
    ]
   }
  ],
  "articles": [
   {
+   "title": "Gli Usa sganciano la 'madre di tutte le bombe' contro un'isola iraniana",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html",
+   "description": "L'operazione congiunta \"Alleanza vera\" colpisce 27 province iraniane e provoca la reazione missilistica di Teheran su Israele e diversi Paesi arabi. Trump rivendica l'offensiva mentre i democratici si preparano a fermare la guerra al Congresso. L'articolo Usa e Israele attaccano l’Iran: sganciata la “Madre di tutte le bombe”. Pezeshkian: «La risposta sarà devastante; se ne pentiranno» – La…",
+   "pub_ts": 1798876939,
+   "source": "ANSA",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
+   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+   "description": "Il cessate il fuoco di 48 ore scade la sera del 1 gennaio. Le parti hanno raggiunto un accordo preliminare per un nuovo scambio di mille prigionieri di guerra",
+   "pub_ts": 1798854780,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
    "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare",
    "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
-   "description": "“Questa sera gli Stati Uniti hanno colpito la Repubblica islamica dell’Iran con un attacco missilistico, aereo e con droni di una portata raramente vista nell’era militare moderna”. Con queste parole Donald Trump ha confermato la notizia di un attacco congiunto, chiamato “Operazione vera alleanza” delle forze armate statunitensi e israeliane contro diversi obiettivi in Iran,…",
-   "pub_ts": 1798854548,
+   "description": "Raid con aerei, missili e droni, nel mirino Khamenei. Trump: fanatici, mio dovere reagire. La Cnn: durerà giorni. Scatta la rappresaglia, forti esplosioni a Tel Aviv e Gerusalemme",
+   "pub_ts": 1798876454,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/?rss",
-   "description": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump.",
-   "pub_ts": 1798853762,
-   "source": "Repubblica Esteri",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Kiev, la tregua finisce tra morti e violazioni: torna la paura dei missili",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/ucraina_tregua_capodanno_morti_violazioni_missili-425840363/?rss",
-   "description": "Tra Russia e Ucraina pace lontana, Zelensky a Putin: “Macellaio”. Lo zar celebra i soldati russi: “Sappiamo che insieme vinceremo”",
-   "pub_ts": 1798848000,
-   "source": "Repubblica Esteri",
+   "title": "Nel segno di Giove, gli astri 2027 segno per segno",
+   "link": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/30/nel-segno-di-giove-gli-astri-2027-segno-per-segno_ac9e4baa-943c-44cc-ab16-a2c1f9d1ad72.html",
+   "description": "La speranza dei russi resta appesa ai fragili equilibri sul campo, dopo la fine della tregua di 48 ore, e all'attesa dei colloqui di gennaio",
+   "pub_ts": 1798855320,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "mondo"
   },
@@ -613,58 +639,76 @@
    "section": "mondo"
   },
   {
-   "title": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
-   "description": "Parallelo tra Ucraina e attacchi a Cuba e Iran, citato anche l'Iraq",
-   "pub_ts": 1798846666,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
-   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_74d301b8-afa0-4cc1-96db-0af9ef5fb32c.html",
-   "description": "Tra gli show di San Silvestro “L’anno che verrà” sulla rete ammiraglia Rai fa il 37,4%",
-   "pub_ts": 1798819320,
-   "source": "ANSA Politica",
+   "title": "Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force per gli italiani»",
+   "link": "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
+   "description": "Dopo i contatti con le sedi diplomatiche a Washington, Teheran e Tel Aviv, il ministro degli Esteri aggiorna la premier e attiva l'Unità di Crisi per monitorare la sicurezza dei connazionali in Medio Oriente, in vista di possibili operazioni militari prolungate. L'articolo Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force…",
+   "pub_ts": 1798874191,
+   "source": "Open",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Crans-Montana, presidente Svizzera 'famiglie hanno diritto a giustizia'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-presidente-svizzera-famiglie-hanno-diritto-a-giustizia_037f7ff8-00ae-4777-9315-350bace2d19d.html",
-   "description": "“Io come nonna ce l’ho sempre vicino: io lo sento, mi manda segnali. Non dico che Achille era, ma che Achille è”. Così la nonna di Achille Barosi, una delle due vittime milanesi della strage di Crans-Montana, il rogo nel locale Le Constellation che lo scorso Capodanno provocò la morte di 41 persone e il…",
-   "pub_ts": 1798817215,
+   "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
+   "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
+   "description": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
+   "pub_ts": 1798862400,
+   "source": "la Repubblica",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi",
+   "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
+   "description": "L'escalation militare mette in crisi gli hub mediorientali, snodo cruciale per chi torna da Sud-Est asiatico, Giappone e Australia. Sospensioni e ritardi notturni, mentre la Farnesina prepara una task force per assistere i connazionali eventualmente bloccati. L'articolo Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi proviene…",
+   "pub_ts": 1798874937,
+   "source": "Open",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Ue, le attività cinesi a est di Taiwan rischiano di destabilizzare la regione",
+   "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2027/01/01/ue-le-attivita-cinesi-a-est-di-taiwan-rischiano-di-destabilizzare-la-regione_93b8299a-7106-47ba-833f-a596980a7230.html",
+   "description": "Portavoce: 'Garantire libertà di navigazione, no a modifiche unilaterali dello status quo'",
+   "pub_ts": 1798806468,
+   "source": "ANSA Europa",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_7dbe465d-928e-4624-8fb3-8667fb0b4fc9.html",
+   "description": "Polizia postale, 139 persone denunciate, 4 arresti e 51 perquisizioni nel 2026",
+   "pub_ts": 1798873013,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/?rss",
-   "description": "Intervista a Leon Panetta, ex capo della Cia e del Pentagono. “A Cuba non c’era una minaccia, il presidente ha violato la legge. Serve una intesa bipartisan per fermarlo”",
-   "pub_ts": 1798848000,
-   "source": "Repubblica Esteri",
+   "title": "Come ti senti riguardo alle novità?",
+   "link": "https://salto.bz/it/article/31122026/wie-haeltst-dus-mit-den-nachrichten",
+   "description": "Come si informano i giovani della Wipptal: una classe del Centro scolastico di Vipiteno ha condotto un sondaggio tra oltre 400 studenti.",
+   "pub_ts": 1798879390,
+   "source": "Salto.bz",
    "source_priority": 1,
-   "section": "italia"
+   "section": "locale"
   },
   {
-   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-   "description": "Kiev denuncia assalti russi nonostante lo stop ai missili, cessate il fuoco solo parziale",
-   "pub_ts": 1798828770,
-   "source": "ANSA Mondo",
+   "title": "\"Radon, sicurezza non determinata\"",
+   "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
+   "description": "Il direttore sanitario delle Terme di Merano e altri tre membri del comitato scientifico riconoscono le incertezze sul lungo termine. Ma sul sito si fa finta di nulla",
+   "pub_ts": 1798862400,
+   "source": "Salto.bz",
    "source_priority": 1,
-   "section": "italia"
+   "section": "locale"
   },
   {
-   "title": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori",
-   "link": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
-   "description": "(Adnkronos) - Allerta della Farnesina dopo i primi attacchi a Teheran, vertice in videoconferenza con i diplomatici nella regione mediorientale",
-   "pub_ts": 1798849020,
-   "source": "Adnkronos Esteri",
+   "title": "Il mio cuore sta facendo gli straordinari.",
+   "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
+   "description": "Saluti al nostro muscolo che lavora più duramente, il cuore. È ora di dargli un po' di amore e attenzione da parte di alcuni sostenitori del mondo vegetale.",
+   "pub_ts": 1798862400,
+   "source": "Salto.bz",
    "source_priority": 1,
-   "section": "italia"
+   "section": "locale"
   },
   {
    "title": "Ebner e Ebner – 2 uomini, una conversazione",
@@ -685,31 +729,13 @@
    "section": "locale"
   },
   {
-   "title": "Hypno-ambient con poesia",
-   "link": "https://salto.bz/it/article/27122026/suoni-incisi",
-   "description": "Suoni Incisi, un collettivo di artisti anonimi e una delle etichette italiane più interessanti. Il disco della settimana.",
-   "pub_ts": 1798758059,
-   "source": "Salto.bz",
+   "title": "Cybersicurezza. Polizia Postale: gestiti 8.916 attacchi in un anno",
+   "link": "https://www.rainews.it/articoli/2027/01/cybersicurezza-polizia-postale-gestiti-8916-attacchi-in-un-anno-b0a5a650-7798-445c-8876-c0d7aea7ac6f.html",
+   "description": "Report annuale dell'attività della Polizia postale e per la sicurezza cibernetica",
+   "pub_ts": 1798871280,
+   "source": "Rai News",
    "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Il primo bimbo, un maschietto, è nato a Glorenza. La prima bambina ha atteso l'alba ed è venuta alla luce a Brunico. Ecco tutte le nascite di Capodanno in Alto Adige",
-   "link": "https://www.ildolomiti.it/cronaca/2027/il-primo-bimbo-un-maschietto-e-nato-a-glorenza-la-prima-bambina-ha-atteso-lalba-ed-e-venuta-alla-luce-a-brunico-ecco-tutte-le-nascite-di-capodanno-in-alto-adige",
-   "description": "SILANDRO. Ha già un primato, ma non ha ancora un nome. Il primo nato del 2027 in Alto Adige è un maschietto ed è arrivato all'1.36 della notte di Capodanno all'ospedale di Silandro, in Val Venosta.",
-   "pub_ts": 1798817749,
-   "source": "Il Dolomiti",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Con l'abbonamento fino in Austria senza pagare un euro in più: la tratta che (forse) non tutti conoscono e le altre destinazioni da raggiungere in treno e in autobus",
-   "link": "https://www.ildolomiti.it/cronaca/2027/con-labbonamento-fino-in-austria-senza-pagare-un-euro-in-piu-la-tratta-che-forse-non-tutti-conoscono-e-le-altre-destinazioni-da-raggiungere-in-treno-e-in-autobus",
-   "description": "BOLZANO. Una giornata a Milano, una passeggiata sul lago di Garda, un salto in Tirolo oppure in Svizzera, attraverso la Val Monastero.",
-   "pub_ts": 1798794369,
-   "source": "Il Dolomiti",
-   "source_priority": 1,
-   "section": "locale"
+   "section": "tech"
   },
   {
    "title": "Mal di schiena, che tormento: come affrontare il dolore e curarsi",
@@ -721,38 +747,29 @@
    "section": "scienza"
   },
   {
-   "title": "Mediterraneo, in un libro il lato selvaggio del mare che credevamo di conoscere",
-   "link": "https://www.repubblica.it/green-and-blue/2026/12/31/news/mediterraneo_in_un_libro_il_lato_selvaggio_del_mare_che_credevamo_di_conoscere-425832814/?rss",
-   "description": "Dai lupi sulle spiagge al ritorno della foca monaca, dalle rotte dei migratori agli incontri con gli squali. Tra overtourism, crisi climatica e sorprendenti storie di riconquista, Marco Colombo, Bruno D’Amicis e Ugo Mellone raccontano in “Mediterraneo. Il lato selvaggio”...",
-   "pub_ts": 1798743600,
-   "source": "Repubblica Ambiente",
-   "source_priority": 1,
-   "section": "scienza"
-  },
-  {
-   "title": "'Dalla via Gluck alla Luna', un viaggio immersivo nell'universo di Celentano",
-   "link": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/dalla-via-gluck-alla-luna-un-viaggio-immersivo-nelluniverso-di-celentano_c54a0211-ddd8-4265-868d-cf2e423544fe.html",
-   "description": "(Adnkronos) - Dal 27 febbraio al 30 giugno alla Fabbrica del Vapore",
-   "pub_ts": 1798809393,
-   "source": "ANSA Cultura",
-   "source_priority": 1,
-   "section": "cultura"
-  },
-  {
-   "title": "L'euro compie 25 anni, la moneta unica vista dai giovani",
-   "link": "https://www.rainews.it/video/2027/01/leuro-compie-25-anni-la-moneta-unica-vista-dai-giovani-849b3ecb-536c-4b59-8bc9-fc88f036db16.html",
-   "description": "Una generazione cresciuta senza conoscere le lire racconta i vantaggi della valuta europea: stabilità, maggiore potere d'acquisto e nuove opportunità. Sullo sfondo, l'invito di Mattarella a trasformare la paura in forza",
-   "pub_ts": 1798828020,
+   "title": "Central Park West del 02/01/2027",
+   "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
+   "description": "Stasera primo gennaio il film di Gene Saks diretto nel 1967 su Rai Movie alle 21.10",
+   "pub_ts": 1798866842,
    "source": "Rai News",
    "source_priority": 1,
    "section": "cultura"
   },
   {
-   "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
-   "link": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/?rss",
-   "description": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire",
-   "pub_ts": 1798823974,
-   "source": "Repubblica Spettacoli",
+   "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson",
+   "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
+   "description": "Sul nuovo numero del nostro supplemento in edicola da domenica 3 gennaio, sveliamo il lato meno conosciuto del grande sociologo: la passione per la fotografia, che usò per rivelare il suo sguardo sul mondo",
+   "pub_ts": 1798848000,
+   "source": "Repubblica Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
+   "description": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
+   "pub_ts": 1798833830,
+   "source": "ANSA Cultura",
    "source_priority": 1,
    "section": "cultura"
   }
