@@ -472,6 +472,22 @@ def estera(g, kind):
     return bool(RE_GUERRA.search(titolo)) and not RE_ANCORA_IT.search(titolo)
 
 
+def cronaca_italiana(g):
+    """Cronaca che riguarda l'Italia (incidenti, inchieste, fatti di rilievo), con almeno due testate."""
+    sezioni = {a['section'] for a in g}
+    if sezioni & {'tech', 'varia_cultura', 'varia_scienza', 'locale'}:
+        return False
+    testo = ' '.join(a['title'] for a in g)
+    if RE_SPORT_GOSSIP.search(testo) or RE_ADDIO.search(testo):
+        return False
+    if not (RE_CRIMINE.search(testo) or RE_INCIDENTE.search(testo) or RE_GRANDE_EVENTO.search(testo)
+            or any(a['source'] == 'ANSA Cronaca' for a in g)):
+        return False
+    if estera(g, 'altro') or not riguarda_italia(g):
+        return False
+    return len({a['source'] for a in g}) >= 2
+
+
 def riguarda_italia(g):
     testo = ' '.join(a['title'] + ' ' + a.get('description', '')[:200] for a in g)
     return bool(RE_ANCORA_IT.search(testo) or RE_ITALIA_POL.search(testo))
@@ -545,11 +561,14 @@ def main():
     gruppi = clusterizza(arts)
     per_cat = {'politica': [], 'tech': [], 'cultura': [], 'scienza': [], 'cronaca': [], 'altro': [], 'locale': []}
     scartate_ieri = 0
+    cr_it = []
     for g in gruppi:
         if gia_proposta_prima(g, storico, oggi):
             scartate_ieri += 1
             continue
         c = categoria(g)
+        if c in (None, 'cronaca', 'politica') and cronaca_italiana(g):
+            cr_it.append((punteggio(g, adesso), g))
         if c:
             per_cat[c].append((punteggio(g, adesso), g))
         elif primo_piano_ammesso(g):
@@ -602,20 +621,38 @@ def main():
             v['paese'] = p
             out_mondo.append(v)
 
-    # --- In Italia: politica italiana, economia, salute, grandi eventi (max 2 per tema)
-    italiane = [(s_, g, k) for s_, g, k in generali if not estera(g, k)]
-    temi_usati, out_it = {}, []
-    for s_, g, k in italiane:
-        if len(out_it) >= QUOTE['italia']:
-            break
-        if not riguarda_italia(g):
-            continue   # In Italia: solo fatti che riguardano l'Italia
-        pn = propri(g)
-        if any(temi_usati.get(w, 0) >= MAX_PER_TEMA for w in pn):
-            continue
-        for w in pn:
-            temi_usati[w] = temi_usati.get(w, 0) + 1
-        out_it.append(crea(g, 'italia', k))
+    # --- In Italia: 2 di politica, 3 di cronaca (max 2 per tema); se manca qualcosa si riempie con economia/salute/eventi
+    italiane = [(s_, g, k) for s_, g, k in generali if not estera(g, k) and riguarda_italia(g)]
+    pol_it = [x for x in italiane if x[2] == 'politica']
+    cron_it = [(s_, g, 'cronaca') for s_, g in sorted(cr_it, key=lambda x: -x[0]) if not estera(g, 'altro')]
+    altre_it = [x for x in italiane if x[2] != 'politica']
+    temi_usati, out_it, visti = {}, [], set()
+
+    def prendi(lista, n):
+        presi = 0
+        for s_, g, k in lista:
+            if presi >= n or len(out_it) >= QUOTE['italia']:
+                break
+            if id(g) in visti:
+                continue
+            pn = propri(g)
+            if any(temi_usati.get(w, 0) >= MAX_PER_TEMA for w in pn):
+                continue
+            for w in pn:
+                temi_usati[w] = temi_usati.get(w, 0) + 1
+            visti.add(id(g))
+            v = crea(g, 'italia', k)
+            if k == 'cronaca':
+                v['tema'] = 'Cronaca'
+            out_it.append(v)
+            presi += 1
+
+    prendi(pol_it, 2)
+    prendi(cron_it, 3)
+    prendi(pol_it + altre_it, QUOTE['italia'])   # riempimento se mancano politica o cronaca
+    # stesso ordine di lettura: prima politica, poi cronaca, poi il resto
+    ordine = {'Politica Italia': 0, 'Politica estera': 0, 'Cronaca': 1}
+    out_it.sort(key=lambda v: ordine.get(v['tema'], 2))
 
     # --- Notizie locali: le 5 più rilevanti (più fonti, più recenti, bonus Bressanone/Val d'Isarco)
     loc = sorted(per_cat['locale'], key=lambda x: -(x[0] + (6 if any(a['source'] == 'Salto.bz' for a in x[1]) else 0) + (8 if RE_BRESSANONE.search(' '.join(a['title'] + ' ' + a.get('description', '') for a in x[1])) else 0)))
