@@ -1,6 +1,6 @@
 {
- "generated_at": 1798880221,
- "updated_at": 1798880221,
+ "generated_at": 1798906104,
+ "updated_at": 1798906104,
  "quotas": {
   "mondo": 5,
   "italia": 5,
@@ -14,61 +14,56 @@
    "category": "mondo",
    "contesto": [
     {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
     },
     {
      "tema": "Iran",
      "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
-   "area": "mondo",
-   "title": "Nuovo attacco Usa-Israele contro l'Iran, tutti i video",
-   "summary": "Usa e Israele hanno lanciato un nuovo attacco contro l’Iran, l’operazione “Vera alleanza”. Esplosioni sono state udite a Teheran ma anche in altre decine di città tra cui Mashhad, dove si trovava la guida suprema Mojtaba Khamenei. Uccisi due alti esponenti del regime iraniano. La risposta di Teheran che lancia missili su Israele e attacca negli Emirati Arabi Uniti, in Arabia Saudita, nel Bahrein,…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
-   "pub_ts": 1798879933,
-   "n_sources": 11,
+   "area": "italia",
+   "title": "Trump, io nel mirino dell'Iran ma anche i vertici di Nato e G7",
+   "summary": "L’Iran è “il principale Stato sponsor del terrorismo” al mondo e “da 47 anni il loro obiettivo sono gli Stati Uniti”. Ha esordito così Donald Trump nella prima conferenza stampa dall’avvio delle nuove operazioni contro la Repubblica islamica. “Ho fatto quello che gli altri presidenti avrebbero dovuto fare”, ha proseguito il presidente degli Stati Uniti,…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-io-nel-mirino-delliran-ma-anche-i-vertici-di-nato-e-g7_0d1045c9-8923-429d-b551-ae08bd51173c.html",
+   "pub_ts": 1798905660,
+   "n_sources": 10,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
-     "title": "Nuovo attacco Usa-Israele contro l'Iran, tutti i video"
-    },
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
-     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-io-nel-mirino-delliran-ma-anche-i-vertici-di-nato-e-g7_0d1045c9-8923-429d-b551-ae08bd51173c.html",
+     "title": "Trump, io nel mirino dell'Iran ma anche i vertici di Nato e G7"
     },
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-i-pasdaran-gli-attacchi-di-usa-e-israele-non-hanno-raggiunto-i-loro_1ebf6eab-1ec7-4dc4-a52e-d8890d9548bf.html",
-     "title": "Iran, i Pasdaran: 'Gli attacchi di Usa e Israele non hanno raggiunto i loro obiettivi'"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/03/04/mojtaba-chi-e-il-successore-di-khamenei_a9320de9-a87f-4da3-8a55-b26c221c3d15.html",
+     "title": "Mojtaba, chi è il successore di Khamenei"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/chi_e_mojtaba_khamenei_guerra_iran_usa_news-425841462/?rss",
+     "title": "Chi è Mojtaba Khamenei, l’uomo dell’ombra finito nel mistero"
     },
     {
      "name": "Rai News",
-     "link": "https://www.rainews.it/video/2027/01/mappa-animata-attacco-usa-israele-a-iran--197864cc-e9fe-4607-8e35-185f531b9128.html",
-     "title": "La mappa animata dell'attacco Usa-Israele all'Iran: i siti raggiunti dai missili"
+     "link": "https://www.rainews.it/articoli/2027/01/chi-e-mojtaba-khamenei-la-guida-suprema-iran-87ad3ef6-173a-4016-9059-f39f9d724fa0.html",
+     "title": "Chi è Mojtaba Khamenei, la Guida suprema dell'Iran nel mirino degli Usa e di Israele"
     },
     {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/iran-attacco-usa-israele-news-oggi-2-gennaio-tempo-reale_32yrgBtZmua26mSGkDvrlR",
-     "title": "Iran, l'attacco di Usa e Israele: tutte le news di oggi 2 gennaio - Diretta"
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/chi_e_mojtaba_khamenei_guerra_iran_usa_news-425841462/",
+     "title": "Chi è Mojtaba Khamenei, l’uomo dell’ombra finito nel mistero"
     },
     {
      "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/usa-israele-attacco-iran-khamenei-obiettivi-teheran-basi-usa-dxad2k9b",
-     "title": "Attacco all’Iran, gli Usa: «Sviluppavano armi chimiche». Israele: «Colpito bunker di Khamenei». Teheran bersaglia i paesi del golfo"
+     "link": "https://www.editorialedomani.it/politica/mondo/mistero-sulla-sorte-di-mojtaba-khamenei-la-guida-suprema-ombra-che-ha-ereditato-il-comando-gztbmdfn",
+     "title": "Mistero sulla sorte di Mojtaba Khamenei: la guida suprema “ombra” che ha ereditato il comando"
     },
     {
-     "name": "Il Dolomiti",
-     "link": "https://www.ildolomiti.it/cronaca/2027/usa-e-israele-raid-missilistico-contro-liran-utilizzata-anche-la-madre-di-tutte-le-bombe-trump-un-attacco-di-una-portata-raramente-vista-nellera-militare-moderna",
-     "title": "Usa e Israele, raid missilistico contro l'Iran (VIDEO): utilizzata anche la \"madre di tutte le bombe\". Trump: \"Attacco di una portata raramente vista nell'era militare moderna\""
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2027/01/02/attacco-iran-racconto-israele-rifugi-avvisi-eisenkot-video/",
-     "title": "L’attacco all’Iran, poi il messaggio di Eisenkot. Il giornalista di Open da Gerusalemme: «Gli allarmi e la corsa nei rifugi» – Il video"
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/chi-e-mojtaba-khamenei-iran-raid-usa-israele_6MzIJunXhHTJjbt4Zk2OiQ",
+     "title": "Chi è Mojtaba Khamenei, la Guida suprema dell'Iran nel mirino del nuovo attacco Usa-Israele"
     },
     {
      "name": "Il Post",
@@ -76,9 +71,9 @@
      "title": "Gli attacchi di Stati Uniti e Israele contro l’Iran"
     },
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/",
-     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/attacco-iran-trump-epic-fury-notizie/8617942/",
+     "title": "Attacco all’Iran, Trump: “Il regime era pronto a creare armi chimiche e batteriologiche. Voleva colpire me, i vertici Nato e il G7”"
     },
     {
      "name": "Nicola Porro",
@@ -87,154 +82,7 @@
     }
    ],
    "tema": "Politica estera",
-   "paese": "Israele e Palestina"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Governo Meloni",
-     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
-    },
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    }
-   ],
-   "area": "italia",
-   "title": "Tajani sente Meloni dopo i primi attacchi in Iran",
-   "summary": "Dopo i contatti con le sedi diplomatiche a Washington, Teheran e Tel Aviv, il ministro degli Esteri aggiorna la premier e attiva l'Unità di Crisi per monitorare la sicurezza dei connazionali in Medio Oriente, in vista di possibili operazioni militari prolungate. L'articolo Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force…",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_d17d256a-190a-4103-92ca-b6a06f6e2655.html",
-   "pub_ts": 1798879884,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_d17d256a-190a-4103-92ca-b6a06f6e2655.html",
-     "title": "Tajani sente Meloni dopo i primi attacchi in Iran"
-    },
-    {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html",
-     "title": "Tajani sente Meloni: 'Invitiamo tutte le parti a evitare ulteriori escalation nella regione'"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/attacco-iran-tajani-convoca-task-force-schlein-meloni-condanni-cd2sz7od",
-     "title": "Iran, Tajani convoca una task force. Schlein: «Meloni condanni l’attacco»"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
-     "title": "Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force per gli italiani»"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
-     "title": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori"
-    }
-   ],
-   "tema": "Politica Italia",
    "paese": "Iran"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    },
-    {
-     "tema": "Israele",
-     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
-    }
-   ],
-   "area": "mondo",
-   "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
-   "summary": "Lunga nove metri e con una potenza pari a 11 tonnellate di tritolo, la super-bomba americana torna in azione dopo quasi dieci anni dall'unico precedente in Afghanistan. Nel mirino un bunker su un'isola iraniana, mentre Trump non esclude raid sul monte Kolang",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss",
-   "pub_ts": 1798876920,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "Repubblica Esteri",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss",
-     "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare"
-    },
-    {
-     "name": "Sole 24 Ore Mondo",
-     "link": "https://www.ilsole24ore.com/art/gbu-43-ecco-caratteristiche-madre-tutte-bombe-sganciata-usa-sull-iran-AJWfkx2C",
-     "title": "GBU-43, ecco la caratteristiche della “madre di tutte le bombe” sganciata dagli Usa sull’Iran"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2027/01/attacco-alliran-cose-la-madre-di-tutte-le-bombe-sganciata-dagli-usa-la-scheda-dellordigno-6afdc98e-7212-42c2-ba28-27a0640703e8.html",
-     "title": "Attacco all'Iran: cos'è la \"madre di tutte le bombe\" sganciata dagli Usa"
-    },
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2027/01/02/moab-gbu-43-madre-di-tutte-le-bombe-usa-iran-hormuz-video/",
-     "title": "Ecco come gli americani hanno sganciato la MOAB: la “madre di tutte le bombe” sull’Iran – Il video"
-    },
-    {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
-     "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare"
-    }
-   ],
-   "tema": "Politica estera",
-   "paese": "Iran"
-  },
-  {
-   "category": "mondo",
-   "contesto": [
-    {
-     "tema": "Guerra in Ucraina",
-     "testo": "Il 24 febbraio 2022 la Russia ha invaso l'Ucraina. Da allora si combatte su un fronte lunghissimo e i raid aerei colpiscono anche le città. L'Ucraina è sostenuta da Stati Uniti, Unione europea e Nato con armi e aiuti; i tentativi di negoziato non hanno ancora portato a una pace stabile."
-    },
-    {
-     "tema": "Russia di Putin",
-     "testo": "Vladimir Putin guida la Russia dal 2000, tra presidenza e premierato. È al centro delle sanzioni occidentali dopo l'invasione dell'Ucraina."
-    }
-   ],
-   "area": "mondo",
-   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-   "summary": "Il cessate il fuoco di 48 ore scade la sera del 1 gennaio. Le parti hanno raggiunto un accordo preliminare per un nuovo scambio di mille prigionieri di guerra",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-   "pub_ts": 1798854780,
-   "n_sources": 5,
-   "documented": true,
-   "sources": [
-    {
-     "name": "ANSA Mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-     "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate"
-    },
-    {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/video/2027/01/ucraina-scaduta-la-tregua-di-capodanno-accuse-reciproche-mosca-kyiv-c77dc3bf-f73c-4a7a-96d8-51d5251e7af1.html",
-     "title": "Ucraina, scaduta la tregua di Capodanno: accuse reciproche Mosca-Kyiv"
-    },
-    {
-     "name": "Il Post",
-     "link": "https://www.ilpost.it/2027/01/01/ucraina-russia-violazioni-tregua-capodanno/",
-     "title": "È finita la tregua di Capodanno tra Russia e Ucraina"
-    },
-    {
-     "name": "Domani",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-2027-sei-civili-uccisi-durante-la-tregua-di-capodanno-violata-lexaty8i",
-     "title": "Ucraina, sei civili uccisi durante la tregua di Capodanno. Kiev e Mosca si accusano a vicenda"
-    },
-    {
-     "name": "Adnkronos Esteri",
-     "link": "https://www.adnkronos.com/internazionale/esteri/guerra-ucraina-russia-news-oggi-1-gennaio_3U4FUjpKFYjd6dCg64SaXC",
-     "title": "Ucraina, Kiev denuncia violazioni della tregua: uccisi 6 civili e 15 feriti. Russia respinge le accuse: \"Rispettiamo il cessate il fuoco\""
-    }
-   ],
-   "tema": "Cronaca",
-   "paese": "Ucraina"
   },
   {
    "category": "mondo",
@@ -249,22 +97,204 @@
     }
    ],
    "area": "mondo",
-   "title": "Pickaxe Mountain, la fortezza nucleare nel mirino di Trump",
-   "summary": "Si tratta del sito sotterraneo di roccia granitica dove si sospetta che Teheran arricchisca l'uranio",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/pickaxe-mountain-la-fortezza-nucleare-nel-mirino-di-trump_5acc90da-f046-44e8-b6f7-94d44becda39.html",
-   "pub_ts": 1798879625,
-   "n_sources": 2,
+   "title": "Trump attacca, 'Iran ha i democratici, ho visto che vogliono il mio impeachment'",
+   "summary": "Il discorso del presidente americano in conferenza stampa a Mar-a-Lago. Trump difende la ripresa della guerra contro Teheran, accusa il regime di voler eliminare la classe dirigente statunitense e torna a rivendicare il controllo sul petrolio mondiale L'articolo Iran, Trump dopo l’attacco promette la «vittoria totale» e sfida l’impeachment: «Volevano ucciderci, nel mirino anche i vertici di Nato…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_1cf71556-fbd4-4d39-85e2-5cc53c091bad.html",
+   "pub_ts": 1798902552,
+   "n_sources": 7,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_1cf71556-fbd4-4d39-85e2-5cc53c091bad.html",
+     "title": "Trump attacca, 'Iran ha i democratici, ho visto che vogliono il mio impeachment'"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/iran_burnham_contro_trump_alternative_attacco_militare-425841355/?rss",
+     "title": "Iran, Burnham attacca Trump: “La guerra non è la risposta, Londra non sosterrà i bombardamenti”"
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/02/donald-trump-discorso-attacco-usa-iran/",
+     "title": "Iran, Trump dopo l’attacco promette la «vittoria totale» e sfida l’impeachment: «Volevano ucciderci, nel mirino anche i vertici di Nato e G7»"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/trump-iran-conferenza-stampa-cosa-ha-detto_6ffcCYhuYrUe7FhP83fJMs",
+     "title": "Attacco all'Iran, Trump: \"Teheran poteva colpire Europa a Usa, io tra gli obiettivi. Avanti fino alla vittoria totale\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/iran_burnham_contro_trump_alternative_attacco_militare-425841355/",
+     "title": "Iran, Burnham attacca Trump: “La guerra non è la risposta, Londra non sosterrà i bombardamenti”"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/attacco-alliran-teheran-risponde-su-tel-aviv-cosa-sta-succedendo-la-nuova-offensiva-392f96ce-a60d-4ed7-a887-49e735065587.html",
+     "title": "Attacco all'Iran, Teheran risponde su Tel Aviv: cosa sta succedendo"
+    },
+    {
+     "name": "Sole 24 Ore Mondo",
+     "link": "https://www.ilsole24ore.com/art/trump-dovere-assoluto-nuovo-attacco-teheran-democratici-guerra-illegale-AJxi1o2C",
+     "title": "Trump, un «dovere assoluto» attaccare l’Iran. I democratici: «Guerra illegale»"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Iran"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Israele",
+     "testo": "Israele è una repubblica parlamentare: il governo nasce da una maggioranza di partiti alla Knesset (il Parlamento) e cade se la perde. Benjamin Netanyahu è stato premier per molti anni, con brevi interruzioni; il presidente Isaac Herzog ha un ruolo di garanzia, ma non governa."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    }
+   ],
+   "area": "italia",
+   "title": "Nuovo attacco Usa-Israele contro l'Iran, tutti i video",
+   "summary": "Dopo la ripresa della guerra in Iran, le compagnie aeree del Golfo Persico stanno affrontando interruzioni, cancellazioni e ritardi. Con ripercussioni non secondarie sul traffico aereo globale, visto che l’area è ospita alcuni degli aeroporti più trafficati al mondo. Emirates, la più grande compagnia aerea del Medio Oriente, sabato mattina ha dichiarato di aver sospeso…",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
+   "pub_ts": 1798904460,
+   "n_sources": 9,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
+     "title": "Nuovo attacco Usa-Israele contro l'Iran, tutti i video"
+    },
+    {
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_3697124a-a02e-49c4-912d-b9041cdde590.html",
+     "title": "Caos voli in molti scali nel Golfo, ritardi e cancellazioni. Turisti italiani bloccati"
+    },
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/01/news/iran_guerra_usa_israele_stato_allerta_aerei_iraq-425840597/?rss",
+     "title": "Israele-Usa, attacco all’Iran: operazione “Vera alleanza”. Obiettivi i leader e il nucleare"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/attacco-iran-voli-cancellati-fiumicino-scali-internazionali-israele-dubai-compagnie-aeree-36f3138e-ee68-4525-9e16-5db495de073c.html",
+     "title": "Attacco all'Iran, caos nei cieli tra ritardi e voli cancellati. Turisti italiani bloccati in Kenya"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/israele-italiani-bloccati-voli-aeroporti_2RWwXMS424hl5bjT2nYFWE",
+     "title": "Attacco all'Iran, Meghnagi: \"Tanti italiani bloccati in Israele\""
+    },
+    {
+     "name": "Il Dolomiti",
+     "link": "https://www.ildolomiti.it/cronaca/2027/usa-e-israele-raid-missilistico-contro-liran-utilizzata-anche-la-madre-di-tutte-le-bombe-trump-un-attacco-di-una-portata-raramente-vista-nellera-militare-moderna",
+     "title": "Usa e Israele, raid missilistico contro l'Iran (VIDEO): utilizzata anche la \"madre di tutte le bombe\". Trump: \"Attacco di una portata raramente vista nell'era militare moderna\""
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
+     "title": "Medio Oriente. Usa e Israele lanciano nuova offensiva sull’Iran. Trump: “Mai attacco più potente”"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/capodanno-trump-contro-cuba-attacco-iran-canada-maccartismo-aifcfild",
+     "title": "Il Capodanno di Trump contro tutti: l’Iran, Cuba, i dazi, il dissenso Usa"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/caos-voli-golfo-attacco-iran-farnesina-task-force-golfo/8617873/",
+     "title": "È caos voli dopo l’attacco all’Iran, Tajani: “Nell’area circa 100mila italiani, abbiamo attivato una task force Golfo”"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Israele e Palestina"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
+    },
+    {
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    }
+   ],
+   "area": "italia",
+   "title": "Domani riunione degli ambasciatori Ue. l'Onu: 'Escalation spaventosa per i civili'",
+   "summary": "Dopo l’attacco di Usa e Israele all’Iran la premier ha autorizzato l’invio della fregata Carabiniere. Tajani pronto a riferire in Parlamento: “Task force per i connazionali bloccati, nell’area sono centomila”. La Farnesina sconsiglia nuove partenze",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/von-der-leyen-lescalation-in-medio-oriente-minaccia-la-pace-mondiale_b3f51646-d201-43b4-bad9-971947687fd1.html",
+   "pub_ts": 1798903169,
+   "n_sources": 4,
    "documented": true,
    "sources": [
     {
      "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/pickaxe-mountain-la-fortezza-nucleare-nel-mirino-di-trump_5acc90da-f046-44e8-b6f7-94d44becda39.html",
-     "title": "Pickaxe Mountain, la fortezza nucleare nel mirino di Trump"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/von-der-leyen-lescalation-in-medio-oriente-minaccia-la-pace-mondiale_b3f51646-d201-43b4-bad9-971947687fd1.html",
+     "title": "Domani riunione degli ambasciatori Ue. l'Onu: 'Escalation spaventosa per i civili'"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2027/01/cose-il-pickaxe-mountain-la-fortezza-nucleare-nel-mirino-di-trump-e-perche-e-un-obiettivo-lattacco-alliran-7f6f2775-5127-4288-b348-d937541dd6f0.html",
-     "title": "Cos'è la Pickaxe Mountain, la fortezza nucleare nel mirino di Trump, e perchè è un obiettivo"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/onu-condanna-attacchi-a-iran-ed-escalation-spaventosa-per-i-civili_c27f63b1-ea37-4320-8976-682e6bc9232e.html",
+     "title": "Onu condanna attacchi a Iran ed escalation 'spaventosa per i civili'"
+    },
+    {
+     "name": "ANSA Europa",
+     "link": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2027/01/02/-domani-riunione-ambasciatori-ue-lunedi-consiglio-affari-esteri-_2742bb5a-bcb0-4c67-ad1d-7bb640c06bf3.html",
+     "title": "++ Domani riunione ambasciatori Ue, lunedì Consiglio Affari Esteri ++"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/politica/2027/01/02/diretta/tajani_meloni_schlein_attacco_usa_iran_reazioni-425841029/",
+     "title": "Meloni rientra da Istanbul, Schlein e Conte: “Condanni”. Domani il Consiglio europeo Affari esteri. Nave italiana verso Cipro"
+    }
+   ],
+   "tema": "Politica estera",
+   "paese": "Unione europea"
+  },
+  {
+   "category": "mondo",
+   "contesto": [
+    {
+     "tema": "Elezioni americane",
+     "testo": "Ogni due anni le elezioni di metà mandato (midterm) rinnovano tutta la Camera e un terzo del Senato americano e misurano il consenso del presidente. Le presidenziali si tengono ogni quattro anni: le prossime nel novembre 2028."
+    },
+    {
+     "tema": "Donald Trump",
+     "testo": "Donald Trump è presidente degli Stati Uniti dal 20 gennaio 2025, al secondo mandato. Governa con ordini esecutivi e usa i dazi come strumento di politica commerciale ed estera."
+    }
+   ],
+   "area": "mondo",
+   "title": "Congresso Usa, impeachment e finanziamenti bloccati: chi e come può fermare Trump?",
+   "summary": "L’attacco all’Iran arriva nella notte, un giorno prima dell’insediamento del nuovo Congresso, che cambierà gli equilibri di Camera e Senato Usa. Il 3 gennaio i dem sono pronti ad assumere il controllo di Capitol Hill e la priorità è quella, già la settimana prossima, di sottoporre al voto della Camera una risoluzione sui poteri di…",
+   "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_impeachment_iran_congresso_usa_midterm-425841127/?rss",
+   "pub_ts": 1798893120,
+   "n_sources": 4,
+   "documented": true,
+   "sources": [
+    {
+     "name": "Repubblica Esteri",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_impeachment_iran_congresso_usa_midterm-425841127/?rss",
+     "title": "Congresso Usa, impeachment e finanziamenti bloccati: chi e come può fermare Trump?"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/iran-il-nuovo-congresso-puo-davvero-fermare-la-guerra-di-trump-tutte-le-risposte_3qaBM6OgRlXZpwrJ1JSzN5",
+     "title": "Iran, il nuovo Congresso può davvero fermare la guerra di Trump? Tutte le risposte"
+    },
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_impeachment_iran_congresso_usa_midterm-425841127/",
+     "title": "Congresso Usa, impeachment e finanziamenti bloccati: chi e come può fermare Trump?"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/raid-iran-cuba-trump-impeachment-congresso-democratici-3-gennaio/8617782/",
+     "title": "Raid su Teheran, i dem all’attacco di Trump: “Subito l’impeachment” (ma non hanno i numeri). Ecco cosa può succedere col nuovo Congresso"
     }
    ],
    "tema": "Politica estera",
@@ -274,117 +304,109 @@
    "category": "italia",
    "contesto": [
     {
-     "tema": "Manovra di bilancio",
-     "testo": "La manovra (legge di bilancio) è la legge con cui il governo decide entrate e spese dell'anno successivo. Viene presentata in autunno e il Parlamento deve approvarla entro il 31 dicembre per evitare l'esercizio provvisorio."
+     "tema": "Governo Meloni",
+     "testo": "Giorgia Meloni (Fratelli d'Italia) guida dal 22 ottobre 2022 un governo di centrodestra con Lega e Forza Italia. È la prima donna presidente del Consiglio in Italia."
+    },
+    {
+     "tema": "Iran",
+     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
     }
    ],
    "area": "italia",
-   "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
-   "summary": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
-   "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
-   "pub_ts": 1798862400,
-   "n_sources": 2,
+   "title": "Meloni rientra in anticipo in Italia, Tajani sente gli ambasciatori. 'Priorità alla sicurezza degli italiani'. Una fregata verso Cipro",
+   "summary": "Dopo l’attacco di Usa e Israele all’Iran, le reazioni dei leader europei. La Farnesina organizza un’unità di crisi per gli italiani bloccati e le opposizioni chiamano in causa la premier: «Venga in Parlamento». Macron: «Assistenza ai francesi in Medio Oriente». La Gran Bretagna fa rientrare i diplomatici",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html",
+   "pub_ts": 1798904757,
+   "n_sources": 8,
    "documented": true,
    "sources": [
     {
-     "name": "la Repubblica",
-     "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
-     "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027"
+     "name": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html",
+     "title": "Meloni rientra in anticipo in Italia, Tajani sente gli ambasciatori. 'Priorità alla sicurezza degli italiani'. Una fregata verso Cipro"
+    },
+    {
+     "name": "ANSA Politica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/meloni-chiede-a-costa-una-riunione-straordinaria-dei-leader-ue-sulliran_b6d34635-9383-4fd1-bbf6-8ad797f1dcfe.html",
+     "title": "Meloni chiede a Costa una riunione straordinaria dei leader Ue sull'Iran"
+    },
+    {
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_d17d256a-190a-4103-92ca-b6a06f6e2655.html",
+     "title": "Tajani sente Meloni dopo i primi attacchi in Iran"
+    },
+    {
+     "name": "Rai News",
+     "link": "https://www.rainews.it/articoli/2027/01/meloni-chiede-una-riunione-straordinaria-dei-leader-ue-priorita-e-la-sicurezza-degli-italiani-f30d4de4-8949-47d9-8abb-f050e7d228ae.html",
+     "title": "Meloni chiede una riunione straordinaria dei leader Ue, \"priorità è la sicurezza degli italiani\""
+    },
+    {
+     "name": "Open",
+     "link": "https://www.open.online/2027/01/02/attacco-iran-tajani-meloni-riunione-farnesina-reazioni/",
+     "title": "Iran, Meloni chiede una riunione straordinaria dei leader Ue. Schlein incalza la premier: «Condanni l’attacco di Trump»"
+    },
+    {
+     "name": "Domani",
+     "link": "https://www.editorialedomani.it/politica/mondo/attacco-iran-tajani-convoca-task-force-schlein-meloni-condanni-cd2sz7od",
+     "title": "Iran, Meloni: «Evitare escalation». Schlein: «Condanni l’attacco»"
+    },
+    {
+     "name": "Adnkronos Esteri",
+     "link": "https://www.adnkronos.com/internazionale/esteri/tajani-meloni-attacco-iran_2iFd6SvBlVq4Rt5BthKmFF",
+     "title": "Iran, Tajani sente Meloni: sabato riunione alla Farnesina con gli ambasciatori"
     },
     {
      "name": "Il Sole 24 Ore Società",
-     "link": "https://www.ilsole24ore.com/art/il-2027-porta-se-doppio-aumento-accise-sigarette-rincari-vista-AJ2JMB2C",
-     "title": "Manovra 2027, doppio aumento delle accise sulle sigarette: rincari in vista"
+     "link": "https://www.ilsole24ore.com/art/iran-tajani-convoca-riunione-gli-ambasciatori-seguiamo-sviluppi-task-force-italiani-regione-AJiHMt2C",
+     "title": "Iran, Meloni: «Il Governo è preoccupato». L’Italia invia la nave Carabiniere in prossimità di Cipro"
     }
    ],
    "tema": "Politica Italia"
   },
   {
    "category": "italia",
-   "contesto": [
-    {
-     "tema": "Opposizione",
-     "testo": "L'opposizione è formata da Partito democratico (segretaria Elly Schlein), Movimento 5 Stelle (Giuseppe Conte) e Alleanza Verdi e Sinistra. L'ipotesi di un'alleanza elettorale tra loro è chiamata «campo largo»."
-    },
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    }
-   ],
+   "contesto": [],
    "area": "italia",
-   "title": "Schlein sull'Iran, l'Italia ripudia la guerra, Meloni esca dal silenzio e condanni",
-   "summary": "Attacco Usa ed Israele ulteriore episodio di rottura dell'ordine internazionale",
-   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/schlein-sulliran-litalia-ripudia-la-guerra-meloni-esca-dal-silenzio-e-condanni_2f548cd2-9472-4d12-a412-8068334058c1.html",
-   "pub_ts": 1798879771,
+   "title": "Tajani, circa 100.000 gli italiani nelle aree toccate dalla crisi",
+   "summary": "Compresi quelli legati ai voli da e per gli Emirati, nessuna segnalazione preoccupante",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-circa-100.000-gli-italiani-nelle-aree-toccate-dalla-crisi_02ff661f-4ad2-4eb9-9cde-9e3ac2eb5ac0.html",
+   "pub_ts": 1798890138,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "ANSA Politica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/schlein-sulliran-litalia-ripudia-la-guerra-meloni-esca-dal-silenzio-e-condanni_2f548cd2-9472-4d12-a412-8068334058c1.html",
-     "title": "Schlein sull'Iran, l'Italia ripudia la guerra, Meloni esca dal silenzio e condanni"
+     "name": "ANSA Mondo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-circa-100.000-gli-italiani-nelle-aree-toccate-dalla-crisi_02ff661f-4ad2-4eb9-9cde-9e3ac2eb5ac0.html",
+     "title": "Tajani, circa 100.000 gli italiani nelle aree toccate dalla crisi"
     }
    ],
    "tema": "Politica Italia"
-  },
-  {
-   "category": "italia",
-   "contesto": [
-    {
-     "tema": "Iran",
-     "testo": "L'Iran è sotto sanzioni internazionali per il suo programma nucleare. Nel giugno 2025 Israele e Stati Uniti hanno colpito siti nucleari iraniani. Lo Stretto di Hormuz, che l'Iran controlla in parte, è il passaggio di circa un quinto del petrolio mondiale."
-    },
-    {
-     "tema": "Giappone",
-     "testo": "Sanae Takaichi è la prima donna a guidare il governo giapponese, dall'ottobre 2025."
-    }
-   ],
-   "area": "italia",
-   "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi",
-   "summary": "L'escalation militare mette in crisi gli hub mediorientali, snodo cruciale per chi torna da Sud-Est asiatico, Giappone e Australia. Sospensioni e ritardi notturni, mentre la Farnesina prepara una task force per assistere i connazionali eventualmente bloccati. L'articolo Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi proviene…",
-   "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
-   "pub_ts": 1798874937,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Open",
-     "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
-     "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi"
-    }
-   ],
-   "tema": "Politica estera"
   },
   {
    "category": "italia",
    "contesto": [],
    "area": "mondo",
-   "title": "Femminicidio a Capodanno a Cagliari, marito trasferito in carcere",
-   "summary": "Giancarlo Poveromo, sottufficiale dell’Aeronautica Militare, ha atteso le Volanti dopo aver confessato il delitto al culmine di una lite. Disposta l'autopsia sulla vittima; non risultano denunce o episodi pregressi di violenza.",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/femminicidio-a-capodanno-a-cagliari-marito-trasferito-in-carcere_e2873688-213b-4042-8758-1412ed70ebed.html",
-   "pub_ts": 1798879474,
-   "n_sources": 4,
+   "title": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+   "summary": "Anche in Questura ha ribadito quanto aveva detto al telefono con gli operatori del 112: “L’ho strangolata“. Giancarlo Poveromo, 48 anni, ora è nel carcere di Uta in attesa dell’udienza di convalida: il maresciallo dell’Aeronautica è reo confesso dell’omicidio della moglie, Valeria Carta, avvenuto la sera di Capodanno a Cagliari. La bancaria 48enne è la…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html",
+   "pub_ts": 1798899460,
+   "n_sources": 3,
    "documented": true,
    "sources": [
     {
      "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/femminicidio-a-capodanno-a-cagliari-marito-trasferito-in-carcere_e2873688-213b-4042-8758-1412ed70ebed.html",
-     "title": "Femminicidio a Capodanno a Cagliari, marito trasferito in carcere"
-    },
-    {
-     "name": "ANSA",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html",
      "title": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari"
     },
     {
-     "name": "Open",
-     "link": "https://www.open.online/2027/01/02/femminicidio-cagliari-valeria-carta-marito-giancarlo-poveromo-genneruxi/",
-     "title": "Femminicidio a Cagliari, uccisa Valeria Carta: il marito sottufficiale chiama il 112 e confessa"
+     "name": "Rai News",
+     "link": "https://www.rainews.it/video/2027/01/cagliari-femminicidio-giancarlo-poveromo-uccide-la-moglie-valeria-carta-e-chiama-112-55f9da2d-00d2-4ad6-84a2-44127e377370.html",
+     "title": "Cagliari, strangola la moglie e chiama il 112. Valeria Carta aveva 48 anni"
     },
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/articoli/2027/01/cagliari-chiama-il-112-e-confessa-ho-ucciso-mia-moglie-cef76dee-e8a3-4562-982d-cbf80959a3f4.html",
-     "title": "Cagliari, chiama il 112 e confessa: \"Ho ucciso mia moglie\""
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/femminicidio-capodanno-cagliari-confessione-notizie/8617823/",
+     "title": "Femminicidio di Capodanno a Cagliari, maresciallo dell’Aeronautica confessa: “Ho strangolato mia moglie”"
     }
    ],
    "tema": "Cronaca"
@@ -393,25 +415,116 @@
    "category": "italia",
    "contesto": [],
    "area": "mondo",
-   "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
-   "summary": "Polizia postale, 139 persone denunciate, 4 arresti e 51 perquisizioni nel 2026. 161 casi di deep fake",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html",
-   "pub_ts": 1798878167,
+   "title": "Sbarcati a Bari 231 migranti tra cui 71 minori soli, 'non siano invisibili'",
+   "summary": "Sono durate quasi otto ore le operazioni di sbarco della Sea Watch, la nave dell’Ong tedesca che dal 27 al 30 dicembre ha completato sei operazioni di salvataggio nel mar Mediterraneo. Sbarcata al porto di Bari intorno alle 22.30 del primo gennaio, l’imbarcazione trasportava 231 migranti, di cui 78 minori. Tra loro anche quattro neonati,…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/sbarcati-a-bari-231-migranti-tra-cui-71-minori-soli-non-siano_c6984d13-4e54-49bf-b272-b8402f82c986.html",
+   "pub_ts": 1798905704,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html",
-     "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert"
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/sbarcati-a-bari-231-migranti-tra-cui-71-minori-soli-non-siano_c6984d13-4e54-49bf-b272-b8402f82c986.html",
+     "title": "Sbarcati a Bari 231 migranti tra cui 71 minori soli, 'non siano invisibili'"
     },
     {
-     "name": "ANSA Cronaca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_7dbe465d-928e-4624-8fb3-8667fb0b4fc9.html",
-     "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert"
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/sea-watch-sbarco-bari-migranti-video/8617991/",
+     "title": "Sea Watch, sbarcati a Bari 231 migranti: tra loro 78 minori, 4 neonati e i sopravvissuti al naufragio in Tunisia | Video"
     }
    ],
    "tema": "Cronaca"
+  },
+  {
+   "category": "italia",
+   "contesto": [],
+   "area": "mondo",
+   "title": "Truffa ad associazione bimbi malati, benefattrice pronta a donare intera somma",
+   "summary": "Una benefattrice milanese, decisa a restare anonima, si è fatta avanti per coprire il buco lasciato dalla tremenda truffa del 30 dicembre, quando alcuni criminali con l’inganno hanno svuotato il conto della onlus che si occupa di aiutare i bambini malati di tumore e le loro famiglie. Sono circa 100mila euro i soldi sottratti all’Associazione…",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/truffa-ad-associazione-bimbi-malati-benefattrice-pronta-a-donare-intera-somma_03455144-bd04-4e47-8e05-001e8e45161a.html",
+   "pub_ts": 1798903736,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cronaca",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/truffa-ad-associazione-bimbi-malati-benefattrice-pronta-a-donare-intera-somma_03455144-bd04-4e47-8e05-001e8e45161a.html",
+     "title": "Truffa ad associazione bimbi malati, benefattrice pronta a donare intera somma"
+    },
+    {
+     "name": "Il Fatto Quotidiano",
+     "link": "https://www.ilfattoquotidiano.it/2027/01/02/truffa-contro-bimbi-malati-tumore-benefattrice-anonima-risarcire-associazione/8617958/",
+     "title": "Truffa contro i bimbi malati di tumore: una benefattrice anonima si offre di risarcire l’associazione"
+    }
+   ],
+   "tema": "Cronaca"
+  },
+  {
+   "category": "locale",
+   "contesto": [
+    {
+     "tema": "Premi e festival del cinema",
+     "testo": "I tre festival europei più importanti sono Cannes (maggio, Palma d'oro), Venezia (fine agosto, Leone d'oro) e Berlino (febbraio, Orso d'oro). In Italia il premio principale è il David di Donatello; negli Stati Uniti l'Oscar."
+    }
+   ],
+   "area": null,
+   "title": "Baciami, sono in bolletta",
+   "summary": "Parigi, 1928. Una finta medium restituisce l’ispirazione a un pittore vedovo: con La Venere elettrica Salvadori firma una commedia in cui la bugia diventa una cura. <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/1262205-la-venus-electrique-le-film-de-pierre-salvadori-ouvrira-le-festival-de-cannes-2026.jpg?h=9994641b&amp;itok=uOpMNz9R\" width=\"800\" height=\"500\" alt=\"La…",
+   "link": "https://salto.bz/it/article/02012027/baciami-sono-bolletta",
+   "pub_ts": 1798894800,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/02012027/baciami-sono-bolletta",
+     "title": "Baciami, sono in bolletta"
+    }
+   ]
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Un'esistenza completamente rovinata",
+   "summary": "Il romanzo \"Bambino\" di Marco Balzano è uno psicodramma della vita quotidiana sotto il fascismo.",
+   "link": "https://salto.bz/it/article/02012027/eine-komplett-verkrachte-existenz",
+   "pub_ts": 1798881413,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/02012027/eine-komplett-verkrachte-existenz",
+     "title": "Eine komplett verkrachte Existenz"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Eine komplett verkrachte Existenz",
+   "summary_orig": "Marco Balzanos Roman &quot;Bambino&quot; ist ein Psychodrama des Alltags im Faschismus.",
+   "tradotto": true
+  },
+  {
+   "category": "locale",
+   "contesto": [],
+   "area": null,
+   "title": "Grandi salti",
+   "summary": "Devi vedere questo. Non è perdere. Una nuova immagine ogni giorno. Quest'anno è una nuova immagine.",
+   "link": "https://salto.bz/it/article/02012027/clone-tausend-jahre-sind-ein-tag",
+   "pub_ts": 1798880400,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Salto.bz",
+     "link": "https://salto.bz/it/article/02012027/clone-tausend-jahre-sind-ein-tag",
+     "title": "Große Sprünge"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "Große Sprünge",
+   "summary_orig": "Das müssen Sie gesehen haben. Da non perdere. Jeden Tag ein neues Bild. Ogni giorno una nuova immagine.",
+   "tradotto": true
   },
   {
    "category": "locale",
@@ -439,85 +552,41 @@
    "category": "locale",
    "contesto": [],
    "area": null,
-   "title": "\"Radon, sicurezza non determinata\"",
-   "summary": "Il direttore sanitario delle Terme di Merano e altri tre membri del comitato scientifico riconoscono le incertezze sul lungo termine. Ma sul sito si fa finta di nulla",
-   "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
-   "pub_ts": 1798862400,
+   "title": "“Non possiedo un lettore di e-book”",
+   "summary": "Raimund Obkircher ha studiato scienze politiche a Innsbruck ed è direttore del programma FILMCLUB dal 2011. E ha sempre risposto alle stesse domande di SALTO.",
+   "link": "https://salto.bz/it/article/02012027/ich-besitze-keinen-e-book-reader",
+   "pub_ts": 1798878160,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
      "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
-     "title": "\"Radon, sicurezza non determinata\""
+     "link": "https://salto.bz/it/article/02012027/ich-besitze-keinen-e-book-reader",
+     "title": "„Ich besitze keinen E-Book-Reader“"
+    }
+   ],
+   "lingua": "de",
+   "title_orig": "„Ich besitze keinen E-Book-Reader“",
+   "summary_orig": "Raimund Obkircher studierte Politikwissenschaft in Innsbruck und ist seit 2011 der Programmleiter im FILMCLUB. Und er hat die immer gleichen Fragen von SALTO beantwortet.",
+   "tradotto": true
+  },
+  {
+   "category": "tech",
+   "contesto": [],
+   "area": null,
+   "title": "Lo scandalo di Anthropic sulla gestione dei dati degli utenti",
+   "summary": "Negli ultimi giorni sono stati scoperti vari sistemi con cui gli utenti erano tracciati senza permesso: secondo l'azienda per errore",
+   "link": "https://www.ilpost.it/2027/01/02/anthropic-claude-dati-utenti-umber-finch-sift/",
+   "pub_ts": 1798891727,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/02/anthropic-claude-dati-utenti-umber-finch-sift/",
+     "title": "Lo scandalo di Anthropic sulla gestione dei dati degli utenti"
     }
    ]
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Il mio cuore sta facendo gli straordinari.",
-   "summary": "Saluti al nostro muscolo che lavora più duramente, il cuore. È ora di dargli un po' di amore e attenzione da parte di alcuni sostenitori del mondo vegetale.",
-   "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
-   "pub_ts": 1798862400,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
-     "title": "Mein Herz macht Überstunden."
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Mein Herz macht Überstunden.",
-   "summary_orig": "Ein Hoch auf unseren fleißigsten Muskel, dem Herzen. Zeit, ihm ein paar pflanzlichen Unterstützern etwas Liebe und Aufmerksamkeit zu schenken.",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Ebner e Ebner – 2 uomini, una conversazione",
-   "summary": "Il nuovo caporedattore Michl Ebner nella prima intervista con Dolomiten.",
-   "link": "https://salto.bz/it/article/31122026/ebner-und-ebner-2-maenner-ein-gespraech",
-   "pub_ts": 1798806600,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/31122026/ebner-und-ebner-2-maenner-ein-gespraech",
-     "title": "Ebner und Ebner – 2 Männer, ein Gespräch"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Ebner und Ebner – 2 Männer, ein Gespräch",
-   "summary_orig": "Der neue Chefredakteur Michl Ebner im ersten Dolomiten-Gespräch.",
-   "tradotto": true
-  },
-  {
-   "category": "locale",
-   "contesto": [],
-   "area": null,
-   "title": "Il futuro è il migliore",
-   "summary": "È un grande onore poter continuare a guidare il progetto europeo di punta SALTO in qualità di caporedattore. Purtroppo non ho il dono della preveggenza.",
-   "link": "https://salto.bz/it/article/31122026/die-zukunft-ist-die-beste",
-   "pub_ts": 1798798180,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Salto.bz",
-     "link": "https://salto.bz/it/article/31122026/die-zukunft-ist-die-beste",
-     "title": "Zukunft ist die Beste"
-    }
-   ],
-   "lingua": "de",
-   "title_orig": "Zukunft ist die Beste",
-   "summary_orig": "Es ist eine große Ehre, das europäische Vorzeigeprojekt SALTO als Chefredakteur weiterführen zu dürfen. In die Zukunft sehen kann ich leider nicht.",
-   "tradotto": true
   },
   {
    "category": "tech",
@@ -538,20 +607,74 @@
    ]
   },
   {
-   "category": "scienza",
+   "category": "tech",
    "contesto": [],
    "area": null,
-   "title": "Mal di schiena, che tormento: come affrontare il dolore e curarsi",
-   "summary": "Cattive posture, sedentarietà sforzi fisici eccessivi ma anche gli anni che passano. In Italia tra 8 e 10 milioni di persone convivono con il dolore",
-   "link": "https://www.repubblica.it/salute/2027/01/01/news/mal_di_schiena_che_tormento_come_affrontare_il_dolore_e_curarsi-425835761/?rss",
-   "pub_ts": 1798758000,
+   "title": "Dalla Sardegna ai Caraibi, le mete dei super yacht tra l’estate e Capodanno",
+   "summary": "È quanto emerge da una ricerca del Centro Studi Cipnes Gallura–UniOlbia, realizzata per delineare i grandi flussi stagionali della nautica Dalla Sardegna ai Caraibi, in un viaggio che dall’estate arriva...",
+   "link": "https://www.ilsole24ore.com/art/dalla-sardegna-caraibi-mete-super-yacht-l-estate-e-capodanno-AJqfR42C",
+   "pub_ts": 1798887530,
    "n_sources": 1,
    "documented": false,
    "sources": [
     {
-     "name": "Repubblica Salute",
-     "link": "https://www.repubblica.it/salute/2027/01/01/news/mal_di_schiena_che_tormento_come_affrontare_il_dolore_e_curarsi-425835761/?rss",
-     "title": "Mal di schiena, che tormento: come affrontare il dolore e curarsi"
+     "name": "Il Sole 24 Ore Società",
+     "link": "https://www.ilsole24ore.com/art/dalla-sardegna-caraibi-mete-super-yacht-l-estate-e-capodanno-AJqfR42C",
+     "title": "Dalla Sardegna ai Caraibi, le mete dei super yacht tra l’estate e Capodanno"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Eventi estremi e boom demografico: entro il 2100 molte città diventeranno quasi invivibili",
+   "summary": "Uno nuovo studio incrocia per la prima volta modelli climatici e proiezioni demografiche urbane fino a fine secolo. Negli scenari ad alte emissioni oltre 570 milioni di abitanti delle coste sono a rischio",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/eventi_estremi_e_boom_demografico_entro_il_2100_citta_invivibili-425833791/?rss",
+   "pub_ts": 1798869600,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/eventi_estremi_e_boom_demografico_entro_il_2100_citta_invivibili-425833791/?rss",
+     "title": "Eventi estremi e boom demografico: entro il 2100 molte città diventeranno quasi invivibili"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Jeremy Rifkin: “Stiamo assistendo all’inizio della fine di una vecchia visione del mondo”",
+   "summary": "L’economista, autore di “Pianeta Acqua”, spiega: “La prima cosa da riconoscere è che non abbiamo una comprensione adeguata del luogo in cui viviamo”. Riproponiamo questo articolo perché uno dei più apprezzati dai lettori nel 2026. È uscito il 3 marzo",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/jeremy_rifkin_intervista-425810722/?rss",
+   "pub_ts": 1798866000,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/jeremy_rifkin_intervista-425810722/?rss",
+     "title": "Jeremy Rifkin: “Stiamo assistendo all’inizio della fine di una vecchia visione del mondo”"
+    }
+   ]
+  },
+  {
+   "category": "scienza",
+   "contesto": [],
+   "area": null,
+   "title": "Antartide: il collasso dei ghiacci fa impennare le emissioni di zolfo",
+   "summary": "La disgregazione del ghiaccio marino costiero ha favorito una massiccia fioritura di fitoplancton con conseguente aumento delle concentrazioni di dimetilsolfuro nell'atmosfera",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/01/news/antartide_collasso_dei_ghiacci_aumento_emissioni_di_zolfo-425841793/?rss",
+   "pub_ts": 1798830000,
+   "n_sources": 1,
+   "documented": false,
+   "sources": [
+    {
+     "name": "Repubblica Ambiente",
+     "link": "https://www.repubblica.it/green-and-blue/2027/01/01/news/antartide_collasso_dei_ghiacci_aumento_emissioni_di_zolfo-425841793/?rss",
+     "title": "Antartide: il collasso dei ghiacci fa impennare le emissioni di zolfo"
     }
    ]
   },
@@ -564,152 +687,194 @@
     }
    ],
    "area": null,
-   "title": "Central Park West del 02/01/2027",
-   "summary": "Stasera primo gennaio il film di Gene Saks diretto nel 1967 su Rai Movie alle 21.10",
-   "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
-   "pub_ts": 1798866842,
+   "title": "Il Profeta, dal 15 gennaio su RaiPlay la serie ispirata al film di Jacques Audiard",
+   "summary": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/02/il-profeta-dal-15-gennaio-su-raiplay-la-serie-ispirata-al-film-di-jacques-audiard_222b3261-ee1d-4a25-b5dc-d97eda69f280.html",
+   "pub_ts": 1798898400,
+   "n_sources": 3,
+   "documented": true,
+   "sources": [
+    {
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/02/il-profeta-dal-15-gennaio-su-raiplay-la-serie-ispirata-al-film-di-jacques-audiard_222b3261-ee1d-4a25-b5dc-d97eda69f280.html",
+     "title": "Il Profeta, dal 15 gennaio su RaiPlay la serie ispirata al film di Jacques Audiard"
+    },
+    {
+     "name": "Repubblica Spettacoli",
+     "link": "https://www.repubblica.it/spettacoli/tv-radio/2027/01/02/news/stasera_in_tv_film_programmi_serie_di_oggi_sabato_2_gennaio-425839349/?rss",
+     "title": "Stasera in TV: film, programmi e serie di oggi sabato 2 gennaio"
+    },
+    {
+     "name": "Il Post",
+     "link": "https://www.ilpost.it/2027/01/02/sabato-2-gennaio-3/",
+     "title": "Sabato 2 gennaio"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Ottanta e novant'anni nel 2027, ancora sul palco ma già nel mito",
+   "summary": "Da Jane Fonda a Anthony Hopkins, Dustin Hoffman e Glenn Close, Santana e Cinquetti",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/02/ottanta-e-novantanni-nel-2027-ancora-sul-palco-ma-gia-nel-mito_5f81ee6a-3f6f-4c1e-a867-2a78b12d626b.html",
+   "pub_ts": 1798894687,
    "n_sources": 2,
    "documented": true,
    "sources": [
     {
-     "name": "Rai News",
-     "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
-     "title": "Central Park West del 02/01/2027"
+     "name": "ANSA Cultura",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/02/ottanta-e-novantanni-nel-2027-ancora-sul-palco-ma-gia-nel-mito_5f81ee6a-3f6f-4c1e-a867-2a78b12d626b.html",
+     "title": "Ottanta e novant'anni nel 2027, ancora sul palco ma già nel mito"
+    },
+    {
+     "name": "ANSA Cinema",
+     "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2027/01/02/ottanta-e-novantanni-nel-2027-ancora-sul-palco-ma-gia-nel-mito_a90640be-bf2e-4741-937e-031a5f9a211f.html",
+     "title": "Ottanta e novant'anni nel 2027, ancora sul palco ma già nel mito"
+    }
+   ]
+  },
+  {
+   "category": "cultura",
+   "contesto": [],
+   "area": null,
+   "title": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”",
+   "summary": "Ama gli inizi e insegue il piacere senza sosta, la cosa a cui non rinuncerebbe mai è la fantasia. Il 15 gennaio esce “Notti bianche” il quarto album in studio della cantautrice. Poi il tour. “Mi sento un po’ stronza, un po’ cogliona. E credo proprio che non ci sia niente di male”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/",
+   "pub_ts": 1798862400,
+   "n_sources": 2,
+   "documented": true,
+   "sources": [
+    {
+     "name": "la Repubblica",
+     "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/",
+     "title": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”"
     },
     {
      "name": "Repubblica Spettacoli",
-     "link": "https://www.repubblica.it/spettacoli/tv-radio/2027/01/01/news/stasera_tv_a_piedi_nudi_nel_parco_robert_redford_jane_fonda-425838723/?rss",
-     "title": "“A piedi nudi nel parco”, Robert Redford e Jane Fonda coppia perfetta a Central Park"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson",
-   "summary": "Sul nuovo numero del nostro supplemento in edicola da domenica 3 gennaio, sveliamo il lato meno conosciuto del grande sociologo: la passione per la fotografia, che usò per rivelare il suo sguardo sul mondo",
-   "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
-   "pub_ts": 1798848000,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "Repubblica Cultura",
-     "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
-     "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson"
-    }
-   ]
-  },
-  {
-   "category": "cultura",
-   "contesto": [],
-   "area": null,
-   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
-   "summary": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
-   "pub_ts": 1798833830,
-   "n_sources": 1,
-   "documented": false,
-   "sources": [
-    {
-     "name": "ANSA Cultura",
-     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
-     "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni"
+     "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/?rss",
+     "title": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”"
     }
    ]
   }
  ],
  "articles": [
   {
+   "title": "Trump, io nel mirino dell'Iran ma anche i vertici di Nato e G7",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-io-nel-mirino-delliran-ma-anche-i-vertici-di-nato-e-g7_0d1045c9-8923-429d-b551-ae08bd51173c.html",
+   "description": "L’Iran è “il principale Stato sponsor del terrorismo” al mondo e “da 47 anni il loro obiettivo sono gli Stati Uniti”. Ha esordito così Donald Trump nella prima conferenza stampa dall’avvio delle nuove operazioni contro la Repubblica islamica. “Ho fatto quello che gli altri presidenti avrebbero dovuto fare”, ha proseguito il presidente degli Stati Uniti,…",
+   "pub_ts": 1798905660,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
+   "title": "Trump attacca, 'Iran ha i democratici, ho visto che vogliono il mio impeachment'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/02/trump-attacca-iran-ha-i-democratici-ho-visto-che-vogliono-il-mio-impeachment_1cf71556-fbd4-4d39-85e2-5cc53c091bad.html",
+   "description": "Il discorso del presidente americano in conferenza stampa a Mar-a-Lago. Trump difende la ripresa della guerra contro Teheran, accusa il regime di voler eliminare la classe dirigente statunitense e torna a rivendicare il controllo sul petrolio mondiale L'articolo Iran, Trump dopo l’attacco promette la «vittoria totale» e sfida l’impeachment: «Volevano ucciderci, nel mirino anche i vertici di Nato…",
+   "pub_ts": 1798902552,
+   "source": "ANSA Mondo",
+   "source_priority": 1,
+   "section": "mondo"
+  },
+  {
    "title": "Nuovo attacco Usa-Israele contro l'Iran, tutti i video",
    "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/nuovo-attacco-usa-israele-contro-liran-tutti-i-video_7e182257-2359-467c-8434-180068b6a4f0.html",
-   "description": "Usa e Israele hanno lanciato un nuovo attacco contro l’Iran, l’operazione “Vera alleanza”. Esplosioni sono state udite a Teheran ma anche in altre decine di città tra cui Mashhad, dove si trovava la guida suprema Mojtaba Khamenei. Uccisi due alti esponenti del regime iraniano. La risposta di Teheran che lancia missili su Israele e attacca negli Emirati Arabi Uniti, in Arabia Saudita, nel Bahrein,…",
-   "pub_ts": 1798879933,
+   "description": "Dopo la ripresa della guerra in Iran, le compagnie aeree del Golfo Persico stanno affrontando interruzioni, cancellazioni e ritardi. Con ripercussioni non secondarie sul traffico aereo globale, visto che l’area è ospita alcuni degli aeroporti più trafficati al mondo. Emirates, la più grande compagnia aerea del Medio Oriente, sabato mattina ha dichiarato di aver sospeso…",
+   "pub_ts": 1798904460,
    "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Tajani sente Meloni dopo i primi attacchi in Iran",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-sente-meloni-dopo-i-primi-attacchi-in-iran_d17d256a-190a-4103-92ca-b6a06f6e2655.html",
-   "description": "Dopo i contatti con le sedi diplomatiche a Washington, Teheran e Tel Aviv, il ministro degli Esteri aggiorna la premier e attiva l'Unità di Crisi per monitorare la sicurezza dei connazionali in Medio Oriente, in vista di possibili operazioni militari prolungate. L'articolo Attacco in Iran, Tajani sente Meloni: convocata riunione alla Farnesina con gli ambasciatori. «Al lavoro su una task force…",
-   "pub_ts": 1798879884,
-   "source": "ANSA Mondo",
+   "title": "Domani riunione degli ambasciatori Ue. l'Onu: 'Escalation spaventosa per i civili'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/von-der-leyen-lescalation-in-medio-oriente-minaccia-la-pace-mondiale_b3f51646-d201-43b4-bad9-971947687fd1.html",
+   "description": "Dopo l’attacco di Usa e Israele all’Iran la premier ha autorizzato l’invio della fregata Carabiniere. Tajani pronto a riferire in Parlamento: “Task force per i connazionali bloccati, nell’area sono centomila”. La Farnesina sconsiglia nuove partenze",
+   "pub_ts": 1798903169,
+   "source": "ANSA",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
-   "link": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/?rss",
-   "description": "Lunga nove metri e con una potenza pari a 11 tonnellate di tritolo, la super-bomba americana torna in azione dopo quasi dieci anni dall'unico precedente in Afghanistan. Nel mirino un bunker su un'isola iraniana, mentre Trump non esclude raid sul monte Kolang",
-   "pub_ts": 1798876920,
+   "title": "Congresso Usa, impeachment e finanziamenti bloccati: chi e come può fermare Trump?",
+   "link": "https://www.repubblica.it/esteri/2027/01/02/news/trump_impeachment_iran_congresso_usa_midterm-425841127/?rss",
+   "description": "L’attacco all’Iran arriva nella notte, un giorno prima dell’insediamento del nuovo Congresso, che cambierà gli equilibri di Camera e Senato Usa. Il 3 gennaio i dem sono pronti ad assumere il controllo di Capitol Hill e la priorità è quella, già la settimana prossima, di sottoporre al voto della Camera una risoluzione sui poteri di…",
+   "pub_ts": 1798893120,
    "source": "Repubblica Esteri",
    "source_priority": 1,
    "section": "mondo"
   },
   {
-   "title": "La fragile la tregua di Capodanno, sei morti tra le accuse incrociate",
-   "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/la-fragile-la-tregua-di-capodanno-sei-morti-tra-le-accuse-incrociate_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-   "description": "Il cessate il fuoco di 48 ore scade la sera del 1 gennaio. Le parti hanno raggiunto un accordo preliminare per un nuovo scambio di mille prigionieri di guerra",
-   "pub_ts": 1798854780,
-   "source": "ANSA Mondo",
-   "source_priority": 1,
-   "section": "mondo"
-  },
-  {
-   "title": "Pickaxe Mountain, la fortezza nucleare nel mirino di Trump",
-   "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/pickaxe-mountain-la-fortezza-nucleare-nel-mirino-di-trump_5acc90da-f046-44e8-b6f7-94d44becda39.html",
-   "description": "Si tratta del sito sotterraneo di roccia granitica dove si sospetta che Teheran arricchisca l'uranio",
-   "pub_ts": 1798879625,
+   "title": "Meloni rientra in anticipo in Italia, Tajani sente gli ambasciatori. 'Priorità alla sicurezza degli italiani'. Una fregata verso Cipro",
+   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/tajani-sente-meloni-invitiamo-tutte-le-parti-a-evitare-ulteriori-escalation-nella_1ad42cee-da82-46e9-905b-1e8973677b6d.html",
+   "description": "Dopo l’attacco di Usa e Israele all’Iran, le reazioni dei leader europei. La Farnesina organizza un’unità di crisi per gli italiani bloccati e le opposizioni chiamano in causa la premier: «Venga in Parlamento». Macron: «Assistenza ai francesi in Medio Oriente». La Gran Bretagna fa rientrare i diplomatici",
+   "pub_ts": 1798904757,
    "source": "ANSA",
    "source_priority": 1,
-   "section": "mondo"
+   "section": "italia"
   },
   {
-   "title": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
-   "link": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/",
-   "description": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
-   "pub_ts": 1798862400,
-   "source": "la Repubblica",
+   "title": "Tajani, circa 100.000 gli italiani nelle aree toccate dalla crisi",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/tajani-circa-100.000-gli-italiani-nelle-aree-toccate-dalla-crisi_02ff661f-4ad2-4eb9-9cde-9e3ac2eb5ac0.html",
+   "description": "Compresi quelli legati ai voli da e per gli Emirati, nessuna segnalazione preoccupante",
+   "pub_ts": 1798890138,
+   "source": "ANSA Mondo",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "Schlein sull'Iran, l'Italia ripudia la guerra, Meloni esca dal silenzio e condanni",
-   "link": "https://www.ansa.it/sito/notizie/politica/2027/01/02/schlein-sulliran-litalia-ripudia-la-guerra-meloni-esca-dal-silenzio-e-condanni_2f548cd2-9472-4d12-a412-8068334058c1.html",
-   "description": "Attacco Usa ed Israele ulteriore episodio di rottura dell'ordine internazionale",
-   "pub_ts": 1798879771,
-   "source": "ANSA Politica",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi",
-   "link": "https://www.open.online/2027/01/02/caos-voli-golfo-attacco-iran-35mila-italiani-dubai-doha-abu-dhabi/",
-   "description": "L'escalation militare mette in crisi gli hub mediorientali, snodo cruciale per chi torna da Sud-Est asiatico, Giappone e Australia. Sospensioni e ritardi notturni, mentre la Farnesina prepara una task force per assistere i connazionali eventualmente bloccati. L'articolo Dopo gli attacchi in Iran è caos voli nel Golfo: 35mila italiani a rischio rientro tra scali a Dubai, Doha e Abu Dhabi proviene…",
-   "pub_ts": 1798874937,
-   "source": "Open",
-   "source_priority": 1,
-   "section": "italia"
-  },
-  {
-   "title": "Femminicidio a Capodanno a Cagliari, marito trasferito in carcere",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/femminicidio-a-capodanno-a-cagliari-marito-trasferito-in-carcere_e2873688-213b-4042-8758-1412ed70ebed.html",
-   "description": "Giancarlo Poveromo, sottufficiale dell’Aeronautica Militare, ha atteso le Volanti dopo aver confessato il delitto al culmine di una lite. Disposta l'autopsia sulla vittima; non risultano denunce o episodi pregressi di violenza.",
-   "pub_ts": 1798879474,
+   "title": "Uomo chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/uomo-chiama-il-112-e-confessa-di-aver-ucciso-la-moglie-a-cagliari_5c1e1f13-3337-4b2c-9746-ad8ca76480f6.html",
+   "description": "Anche in Questura ha ribadito quanto aveva detto al telefono con gli operatori del 112: “L’ho strangolata“. Giancarlo Poveromo, 48 anni, ora è nel carcere di Uta in attesa dell’udienza di convalida: il maresciallo dell’Aeronautica è reo confesso dell’omicidio della moglie, Valeria Carta, avvenuto la sera di Capodanno a Cagliari. La bancaria 48enne è la…",
+   "pub_ts": 1798899460,
    "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "italia"
   },
   {
-   "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia, 50mila alert",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia-50mila-alert_0ee9fbf7-1fa8-44aa-ab95-072e4bd74980.html",
-   "description": "Polizia postale, 139 persone denunciate, 4 arresti e 51 perquisizioni nel 2026. 161 casi di deep fake",
-   "pub_ts": 1798878167,
-   "source": "ANSA",
+   "title": "Sbarcati a Bari 231 migranti tra cui 71 minori soli, 'non siano invisibili'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/sbarcati-a-bari-231-migranti-tra-cui-71-minori-soli-non-siano_c6984d13-4e54-49bf-b272-b8402f82c986.html",
+   "description": "Sono durate quasi otto ore le operazioni di sbarco della Sea Watch, la nave dell’Ong tedesca che dal 27 al 30 dicembre ha completato sei operazioni di salvataggio nel mar Mediterraneo. Sbarcata al porto di Bari intorno alle 22.30 del primo gennaio, l’imbarcazione trasportava 231 migranti, di cui 78 minori. Tra loro anche quattro neonati,…",
+   "pub_ts": 1798905704,
+   "source": "ANSA Cronaca",
    "source_priority": 1,
    "section": "italia"
+  },
+  {
+   "title": "Truffa ad associazione bimbi malati, benefattrice pronta a donare intera somma",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/truffa-ad-associazione-bimbi-malati-benefattrice-pronta-a-donare-intera-somma_03455144-bd04-4e47-8e05-001e8e45161a.html",
+   "description": "Una benefattrice milanese, decisa a restare anonima, si è fatta avanti per coprire il buco lasciato dalla tremenda truffa del 30 dicembre, quando alcuni criminali con l’inganno hanno svuotato il conto della onlus che si occupa di aiutare i bambini malati di tumore e le loro famiglie. Sono circa 100mila euro i soldi sottratti all’Associazione…",
+   "pub_ts": 1798903736,
+   "source": "ANSA Cronaca",
+   "source_priority": 1,
+   "section": "italia"
+  },
+  {
+   "title": "Baciami, sono in bolletta",
+   "link": "https://salto.bz/it/article/02012027/baciami-sono-bolletta",
+   "description": "Parigi, 1928. Una finta medium restituisce l’ispirazione a un pittore vedovo: con La Venere elettrica Salvadori firma una commedia in cui la bugia diventa una cura. <img loading=\"lazy\" src=\"/sites/default/files/styles/teaser/public/2026-12/1262205-la-venus-electrique-le-film-de-pierre-salvadori-ouvrira-le-festival-de-cannes-2026.jpg?h=9994641b&amp;itok=uOpMNz9R\" width=\"800\" height=\"500\" alt=\"La…",
+   "pub_ts": 1798894800,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Un'esistenza completamente rovinata",
+   "link": "https://salto.bz/it/article/02012027/eine-komplett-verkrachte-existenz",
+   "description": "Il romanzo \"Bambino\" di Marco Balzano è uno psicodramma della vita quotidiana sotto il fascismo.",
+   "pub_ts": 1798881413,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
+  },
+  {
+   "title": "Grandi salti",
+   "link": "https://salto.bz/it/article/02012027/clone-tausend-jahre-sind-ein-tag",
+   "description": "Devi vedere questo. Non è perdere. Una nuova immagine ogni giorno. Quest'anno è una nuova immagine.",
+   "pub_ts": 1798880400,
+   "source": "Salto.bz",
+   "source_priority": 1,
+   "section": "locale"
   },
   {
    "title": "Come ti senti riguardo alle novità?",
@@ -721,40 +886,22 @@
    "section": "locale"
   },
   {
-   "title": "\"Radon, sicurezza non determinata\"",
-   "link": "https://salto.bz/it/article/30122026/radon-sicurezza-non-determinata",
-   "description": "Il direttore sanitario delle Terme di Merano e altri tre membri del comitato scientifico riconoscono le incertezze sul lungo termine. Ma sul sito si fa finta di nulla",
-   "pub_ts": 1798862400,
+   "title": "“Non possiedo un lettore di e-book”",
+   "link": "https://salto.bz/it/article/02012027/ich-besitze-keinen-e-book-reader",
+   "description": "Raimund Obkircher ha studiato scienze politiche a Innsbruck ed è direttore del programma FILMCLUB dal 2011. E ha sempre risposto alle stesse domande di SALTO.",
+   "pub_ts": 1798878160,
    "source": "Salto.bz",
    "source_priority": 1,
    "section": "locale"
   },
   {
-   "title": "Il mio cuore sta facendo gli straordinari.",
-   "link": "https://salto.bz/it/article/08112026/mein-herz-macht-ueberstunden",
-   "description": "Saluti al nostro muscolo che lavora più duramente, il cuore. È ora di dargli un po' di amore e attenzione da parte di alcuni sostenitori del mondo vegetale.",
-   "pub_ts": 1798862400,
-   "source": "Salto.bz",
+   "title": "Lo scandalo di Anthropic sulla gestione dei dati degli utenti",
+   "link": "https://www.ilpost.it/2027/01/02/anthropic-claude-dati-utenti-umber-finch-sift/",
+   "description": "Negli ultimi giorni sono stati scoperti vari sistemi con cui gli utenti erano tracciati senza permesso: secondo l'azienda per errore",
+   "pub_ts": 1798891727,
+   "source": "Il Post",
    "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Ebner e Ebner – 2 uomini, una conversazione",
-   "link": "https://salto.bz/it/article/31122026/ebner-und-ebner-2-maenner-ein-gespraech",
-   "description": "Il nuovo caporedattore Michl Ebner nella prima intervista con Dolomiten.",
-   "pub_ts": 1798806600,
-   "source": "Salto.bz",
-   "source_priority": 1,
-   "section": "locale"
-  },
-  {
-   "title": "Il futuro è il migliore",
-   "link": "https://salto.bz/it/article/31122026/die-zukunft-ist-die-beste",
-   "description": "È un grande onore poter continuare a guidare il progetto europeo di punta SALTO in qualità di caporedattore. Purtroppo non ho il dono della preveggenza.",
-   "pub_ts": 1798798180,
-   "source": "Salto.bz",
-   "source_priority": 1,
-   "section": "locale"
+   "section": "tech"
   },
   {
    "title": "Cybersicurezza. Polizia Postale: gestiti 8.916 attacchi in un anno",
@@ -766,38 +913,65 @@
    "section": "tech"
   },
   {
-   "title": "Mal di schiena, che tormento: come affrontare il dolore e curarsi",
-   "link": "https://www.repubblica.it/salute/2027/01/01/news/mal_di_schiena_che_tormento_come_affrontare_il_dolore_e_curarsi-425835761/?rss",
-   "description": "Cattive posture, sedentarietà sforzi fisici eccessivi ma anche gli anni che passano. In Italia tra 8 e 10 milioni di persone convivono con il dolore",
-   "pub_ts": 1798758000,
-   "source": "Repubblica Salute",
+   "title": "Dalla Sardegna ai Caraibi, le mete dei super yacht tra l’estate e Capodanno",
+   "link": "https://www.ilsole24ore.com/art/dalla-sardegna-caraibi-mete-super-yacht-l-estate-e-capodanno-AJqfR42C",
+   "description": "È quanto emerge da una ricerca del Centro Studi Cipnes Gallura–UniOlbia, realizzata per delineare i grandi flussi stagionali della nautica Dalla Sardegna ai Caraibi, in un viaggio che dall’estate arriva...",
+   "pub_ts": 1798887530,
+   "source": "Il Sole 24 Ore Società",
+   "source_priority": 1,
+   "section": "tech"
+  },
+  {
+   "title": "Eventi estremi e boom demografico: entro il 2100 molte città diventeranno quasi invivibili",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/eventi_estremi_e_boom_demografico_entro_il_2100_citta_invivibili-425833791/?rss",
+   "description": "Uno nuovo studio incrocia per la prima volta modelli climatici e proiezioni demografiche urbane fino a fine secolo. Negli scenari ad alte emissioni oltre 570 milioni di abitanti delle coste sono a rischio",
+   "pub_ts": 1798869600,
+   "source": "Repubblica Ambiente",
    "source_priority": 1,
    "section": "scienza"
   },
   {
-   "title": "Central Park West del 02/01/2027",
-   "link": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
-   "description": "Stasera primo gennaio il film di Gene Saks diretto nel 1967 su Rai Movie alle 21.10",
-   "pub_ts": 1798866842,
-   "source": "Rai News",
+   "title": "Jeremy Rifkin: “Stiamo assistendo all’inizio della fine di una vecchia visione del mondo”",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/02/news/jeremy_rifkin_intervista-425810722/?rss",
+   "description": "L’economista, autore di “Pianeta Acqua”, spiega: “La prima cosa da riconoscere è che non abbiamo una comprensione adeguata del luogo in cui viviamo”. Riproponiamo questo articolo perché uno dei più apprezzati dai lettori nel 2026. È uscito il 3 marzo",
+   "pub_ts": 1798866000,
+   "source": "Repubblica Ambiente",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
   },
   {
-   "title": "La società liquida in una foto: il Bauman segreto sul nuovo Robinson",
-   "link": "https://www.repubblica.it/cultura/2027/01/02/news/cosa_c_e_sul_nuovo_robinson_in_edicola_dal_3_gennaio_bauman_fotografie_sociologo-425840089/?rss",
-   "description": "Sul nuovo numero del nostro supplemento in edicola da domenica 3 gennaio, sveliamo il lato meno conosciuto del grande sociologo: la passione per la fotografia, che usò per rivelare il suo sguardo sul mondo",
-   "pub_ts": 1798848000,
-   "source": "Repubblica Cultura",
+   "title": "Antartide: il collasso dei ghiacci fa impennare le emissioni di zolfo",
+   "link": "https://www.repubblica.it/green-and-blue/2027/01/01/news/antartide_collasso_dei_ghiacci_aumento_emissioni_di_zolfo-425841793/?rss",
+   "description": "La disgregazione del ghiaccio marino costiero ha favorito una massiccia fioritura di fitoplancton con conseguente aumento delle concentrazioni di dimetilsolfuro nell'atmosfera",
+   "pub_ts": 1798830000,
+   "source": "Repubblica Ambiente",
    "source_priority": 1,
-   "section": "cultura"
+   "section": "scienza"
   },
   {
-   "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
-   "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
-   "description": "Autore de 'L'errore di Cartesio', presiedeva il Premio Nonino; aveva 82 anni",
-   "pub_ts": 1798833830,
+   "title": "Il Profeta, dal 15 gennaio su RaiPlay la serie ispirata al film di Jacques Audiard",
+   "link": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/02/il-profeta-dal-15-gennaio-su-raiplay-la-serie-ispirata-al-film-di-jacques-audiard_222b3261-ee1d-4a25-b5dc-d97eda69f280.html",
+   "description": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset",
+   "pub_ts": 1798898400,
    "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Ottanta e novant'anni nel 2027, ancora sul palco ma già nel mito",
+   "link": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/02/ottanta-e-novantanni-nel-2027-ancora-sul-palco-ma-gia-nel-mito_5f81ee6a-3f6f-4c1e-a867-2a78b12d626b.html",
+   "description": "Da Jane Fonda a Anthony Hopkins, Dustin Hoffman e Glenn Close, Santana e Cinquetti",
+   "pub_ts": 1798894687,
+   "source": "ANSA Cultura",
+   "source_priority": 1,
+   "section": "cultura"
+  },
+  {
+   "title": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”",
+   "link": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/",
+   "description": "Ama gli inizi e insegue il piacere senza sosta, la cosa a cui non rinuncerebbe mai è la fantasia. Il 15 gennaio esce “Notti bianche” il quarto album in studio della cantautrice. Poi il tour. “Mi sento un po’ stronza, un po’ cogliona. E credo proprio che non ci sia niente di male”",
+   "pub_ts": 1798862400,
+   "source": "la Repubblica",
    "source_priority": 1,
    "section": "cultura"
   }
