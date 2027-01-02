@@ -402,6 +402,7 @@ PAESI = [
     ('Egitto', r"egitto|egiziano|cairo"),
     ('Libia', r"libia|libico|tripoli|bengasi"),
     ('Arabia Saudita e Golfo', r"arabia saudita|saudita|emirati|qatar|golfo persico"),
+    ('Svizzera', r"svizzera|svizzero|svizzeri|crans-montana|berna"),
     ('America Latina', r"panama|colombia|petro\b|cile|perù|peru|bolivia|ecuador|honduras|nicaragua|guatemala|haiti"),
     ('Argentina', r"argentina|milei|buenos aires"),
     ('Brasile', r"brasile|brasiliano|lula|bolsonaro"),
@@ -410,7 +411,7 @@ PAESI = [
     ('Australia', r"australia|australiano|sydney|canberra"),
 ]
 POTENZE = [
-    ('Stati Uniti', r"stati uniti|usa|u\.s\.a|americano|americani|america\b|trump|casa bianca|washington|rubio|vance|hegseth|bolton|pentagono|congresso americano|midterm|democratici|repubblicani|fed\b"),
+    ('Stati Uniti', r"stati uniti|usa|u\.s\.a|americano|americani|america\b|trump|casa bianca|washington|rubio|vance|hegseth|bolton|pentagono|congresso americano|congresso|panetta|midterm|democratici|repubblicani|fed\b"),
     ('Russia', r"russia|russo|russi|putin|cremlino|mosca|lavrov|peskov"),
     ('Cina', r"cina|cinese|cinesi|pechino|xi jinping"),
     ('Unione europea', r"unione europea|\bue\b|bruxelles|von der leyen|commissione europea|parlamento europeo|consiglio europeo"),
@@ -444,14 +445,36 @@ def paese(g):
     return None
 
 
+RE_INTERNA = re.compile(
+    r"\b(manovra|legge di bilancio|legge elettorale|quirinale|mattarella|parlamento|camera dei deputati|senato|"
+    r"regionali|comunali|referendum|decreto|ddl|csm|nordio|piantedosi|giorgetti|lega|pd|m5s|schlein|salvini|"
+    r"fratelli d'italia|forza italia|vannacci|renzi|calenda|sindac\w*|consiglio comunale|regione|inps|istat|"
+    r"pnrr|ilva|stellantis|italiani|sanit\w* italian\w*)\b", re.I)
+RE_GUERRA = re.compile(r"\b(tregua|cessate il fuoco|raid|missil\w*|bombard\w*|esercito|guerra|attacco militare|negoziat\w*)\b", re.I)
+RE_ANCORA_IT = re.compile(
+    r"\b(italia|italian\w*|roma|milano|napoli|torino|palermo|genova|bologna|firenze|venezia|bari|catania|sicilia|sardegna|"
+    r"lombardia|lazio|veneto|piemonte|campania|puglia|toscana|emilia|calabria|liguria|friuli|marche|abruzzo|umbria|"
+    r"basilicata|molise|trentino|bolzano|governo|manovra|parlamento|senato|camera|regione|comune|comuni|inps|istat|"
+    r"bankitalia|banca d'italia|consob|ilva|stellantis|pnrr|meloni|mattarella|salvini|tajani|schlein|conte|"
+    r"questura|carabinieri|procura|tribunale|ministero|ministro)\b", re.I)
+
+
 def estera(g, kind):
+    """True se il fatto riguarda l'estero (anche se a parlarne è un politico italiano)."""
     titolo = sorted(g, key=lambda a: (a['source_priority'], -a['pub_ts']))[0]['title']
-    if RE_ITALIANA_FORTE.search(titolo):
+    if RE_INTERNA.search(titolo):
         return False
-    p = paese(g)
-    if p:
+    if paese(g):
         return True
-    return kind == 'politica' and area(g) == 'mondo' and bool(RE_ESTERO.search(titolo))
+    if kind == 'politica' and area(g) == 'mondo' and bool(RE_ESTERO.search(titolo)):
+        return True
+    # guerre e tregue senza un paese citato: sono notizie dal mondo
+    return bool(RE_GUERRA.search(titolo)) and not RE_ANCORA_IT.search(titolo)
+
+
+def riguarda_italia(g):
+    testo = ' '.join(a['title'] + ' ' + a.get('description', '')[:200] for a in g)
+    return bool(RE_ANCORA_IT.search(testo) or RE_ITALIA_POL.search(testo))
 
 
 # ---------------------------------------------------------------- storico (niente ripetizioni da un giorno all'altro)
@@ -585,6 +608,8 @@ def main():
     for s_, g, k in italiane:
         if len(out_it) >= QUOTE['italia']:
             break
+        if not riguarda_italia(g):
+            continue   # In Italia: solo fatti che riguardano l'Italia
         pn = propri(g)
         if any(temi_usati.get(w, 0) >= MAX_PER_TEMA for w in pn):
             continue
